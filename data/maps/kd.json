@@ -1,0 +1,192 @@
+{
+ "dom": "kd",
+ "sum": "Kinh doanh trả lời câu hỏi: làm thế nào một tổ chức tạo ra thứ khách hàng sẵn lòng trả cao hơn chi phí làm ra nó, và giữ lại được một phần chênh lệch ấy một cách bền vững. Nhìn như một hệ thống, doanh nghiệp chọn nơi cạnh tranh và cách thắng (chiến lược), dựng bộ máy và ranh giới (tổ chức), biến đầu vào thành đầu ra (vận hành), hướng nỗ lực của con người (khuyến khích), rồi đo lường và ra quyết định để tự điều chỉnh.",
+ "flow": [
+  "Hiểu khách hàng và thị trường",
+  "Chọn chiến lược và vị thế",
+  "Tổ chức bộ máy, nguồn lực",
+  "Vận hành tạo ra sản phẩm",
+  "Bán hàng, thu tiền, trả phí",
+  "Đo lường rồi tái đầu tư"
+ ],
+ "branches": [
+  {
+   "t": "Tạo và giữ giá trị",
+   "d": "Nền của mọi nhánh khác: doanh nghiệp tạo ra giá trị gì cho ai, bằng hoạt động nào, và giữ lại được bao nhiêu.",
+   "kids": [
+    {
+     "t": "Tạo giá trị, chia giá trị",
+     "d": "Giá trị bằng mức sẵn lòng trả trừ chi phí cơ hội; giá cả chia giá trị ấy cho khách hàng, doanh nghiệp và nhà cung cấp.",
+     "ls": [
+      "kd-08"
+     ]
+    },
+    {
+     "t": "Chuỗi giá trị các hoạt động",
+     "d": "Các hoạt động chính và hỗ trợ nối nhau từ đầu vào đến dịch vụ sau bán, là nơi giá trị và chi phí phát sinh.",
+     "ls": [
+      "kd-08"
+     ]
+    },
+    {
+     "t": "Mô hình kinh doanh",
+     "d": "Cách các mảnh ghép khách hàng, đề xuất giá trị, nguồn lực, doanh thu và chi phí khớp với nhau thành một câu chuyện có lãi.",
+     "ls": [
+      "kd-08"
+     ]
+    },
+    {
+     "t": "Tài chính và dòng tiền",
+     "d": "Vốn, dòng tiền và các chỉ số tài chính cho biết cỗ máy có tự nuôi được mình không; thuộc phạm vi lĩnh vực Tài chính.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Chiến lược và cạnh tranh",
+   "d": "Chọn cạnh tranh ở đâu và thắng bằng cách nào; quyết định hướng cho tổ chức, vận hành và đổi mới.",
+   "kids": [
+    {
+     "t": "Cấu trúc ngành, năm lực lượng",
+     "d": "Năm lực lượng cạnh tranh định hình việc giá trị của một ngành được chia cho ai.",
+     "ls": [
+      "kd-09"
+     ]
+    },
+    {
+     "t": "Định vị, đánh đổi, nguồn lực",
+     "d": "Lợi thế bền đến từ lựa chọn làm khác đi, hệ thống hoạt động ăn khớp và nguồn lực khó bắt chước.",
+     "ls": [
+      "kd-09"
+     ]
+    },
+    {
+     "t": "Đổi mới và đột phá",
+     "d": "Công nghệ và mô hình mới làm thay đổi vị thế của người dẫn đầu ra sao, và lý thuyết đột phá đúng đến đâu.",
+     "ls": [
+      "kd-03"
+     ]
+    },
+    {
+     "t": "Chiến lược cấp tập đoàn",
+     "d": "Đa dạng hóa, mua bán sáp nhập và vai trò của công ty mẹ đối với các đơn vị kinh doanh.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Tổ chức và ranh giới",
+   "d": "Dựng bộ máy để thực hiện chiến lược: chia việc, ghép việc, và quyết định việc nào làm trong nhà.",
+   "kids": [
+    {
+     "t": "Phân công, phối hợp, cấu trúc",
+     "d": "Các dạng cấu trúc tổ chức, cơ chế phối hợp và sự đánh đổi của từng dạng theo hoàn cảnh.",
+     "ls": [
+      "kd-10"
+     ]
+    },
+    {
+     "t": "Ranh giới: tự làm, thuê ngoài",
+     "d": "Chi phí giao dịch quyết định hoạt động nào nên nằm trong doanh nghiệp, hoạt động nào nên mua ngoài thị trường.",
+     "ls": [
+      "kd-02"
+     ]
+    },
+    {
+     "t": "Văn hóa và lãnh đạo",
+     "d": "Chuẩn mực ngầm và vai trò người đứng đầu trong việc gắn kết tổ chức; chưa có bài riêng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Con người và khuyến khích",
+   "d": "Làm cho lợi ích của từng người gắn với mục tiêu chung; nối trực tiếp với cấu trúc tổ chức và đo lường.",
+   "kids": [
+    {
+     "t": "Quan hệ ủy quyền, đại diện",
+     "d": "Người ủy quyền và người đại diện có lợi ích khác nhau và thông tin không cân xứng, sinh ra chi phí đại diện.",
+     "ls": [
+      "kd-05"
+     ]
+    },
+    {
+     "t": "Chỉ tiêu, lương thưởng",
+     "d": "Thưởng theo chỉ số có tác dụng mạnh, kể cả tác dụng kéo nỗ lực khỏi những việc khó đo.",
+     "ls": [
+      "kd-05"
+     ]
+    },
+    {
+     "t": "Tuyển dụng, phát triển nhân lực",
+     "d": "Thu hút, đào tạo và giữ người phù hợp với công việc và tổ chức; chưa có bài riêng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Vận hành và quy trình",
+   "d": "Biến đầu vào thành sản phẩm, dịch vụ một cách đều đặn; là nơi chiến lược và tổ chức thành kết quả hằng ngày.",
+   "kids": [
+    {
+     "t": "Điểm nghẽn và dòng chảy",
+     "d": "Đầu ra của một chuỗi công đoạn do khâu chậm nhất quyết định, nên tối ưu từng khâu có thể làm chậm cả hệ thống.",
+     "ls": [
+      "kd-04"
+     ]
+    },
+    {
+     "t": "Hàng đợi, công suất, tồn kho",
+     "d": "Biến động phải được đệm bằng tồn kho, công suất dự phòng hoặc thời gian chờ.",
+     "ls": [
+      "kd-04"
+     ]
+    },
+    {
+     "t": "Thực hành quản trị, năng suất",
+     "d": "Theo dõi hoạt động, đặt mục tiêu và khuyến khích là những thực hành đo được và có tác động đến năng suất.",
+     "ls": [
+      "kd-07"
+     ]
+    },
+    {
+     "t": "Chất lượng và chuỗi cung ứng",
+     "d": "Quản lý chất lượng, nhà cung cấp và hậu cần từ đầu vào đến tay khách hàng; chưa có bài riêng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Ra quyết định, bằng chứng",
+   "d": "Vòng phản hồi của hệ thống: dự báo, đo lường và học từ kết quả để điều chỉnh các nhánh còn lại.",
+   "kids": [
+    {
+     "t": "Dự báo và lập kế hoạch",
+     "d": "Kế hoạch thường lạc quan có hệ thống; góc nhìn bên ngoài và lớp tham chiếu giúp hiệu chỉnh.",
+     "ls": [
+      "kd-06"
+     ]
+    },
+    {
+     "t": "Học đúng từ thành công",
+     "d": "Hiệu ứng hào quang, thiên kiến kẻ sống sót và hồi quy về trung bình làm sai lệch các bài học rút từ công ty thắng.",
+     "ls": [
+      "kd-01"
+     ]
+    },
+    {
+     "t": "Thực nghiệm và đo nhân quả",
+     "d": "Phân biệt tương quan với nhân quả trong quản trị bằng khảo sát có hệ thống và thực nghiệm có đối chứng.",
+     "ls": [
+      "kd-07"
+     ]
+    },
+    {
+     "t": "Quản trị rủi ro",
+     "d": "Nhận diện và chuẩn bị cho những biến cố làm lệch kế hoạch; chưa có bài riêng.",
+     "ls": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "dom": "lt",
+ "sum": "Lĩnh vực này trả lời câu hỏi: vật chất và ánh sáng ở thang nguyên tử gồm những gì và tuân theo quy tắc nào. Nhìn như một hệ thống, vài loại hạt và bốn lực, vận hành theo bộ quy tắc lượng tử (lượng tử hóa, hàm sóng, bất định, loại trừ), tạo ra nguyên tử, bảng tuần hoàn, vật liệu và hạt nhân. Công nghệ lượng tử là tầng trên cùng, nơi con người điều khiển trực tiếp chồng chập và rối.",
+ "flow": [
+  "Hạt và lực cơ bản",
+  "Quy tắc lượng tử",
+  "Nguyên tử, mức năng lượng",
+  "Bảng tuần hoàn, hóa học",
+  "Vật rắn và linh kiện",
+  "Công nghệ lượng tử"
+ ],
+ "branches": [
+  {
+   "t": "Thành phần và các lực",
+   "d": "Những hạt cấu tạo nên vật chất và bốn lực giữ chúng lại; là nền cho mọi nhánh còn lại.",
+   "kids": [
+    {
+     "t": "Hạt nhân, electron, quark",
+     "d": "Nguyên tử gồm hạt nhân (proton, neutron, vốn làm từ quark) và các electron bao quanh.",
+     "ls": [
+      "lt-08",
+      "lt-10"
+     ]
+    },
+    {
+     "t": "Bốn lực cơ bản",
+     "d": "Lực mạnh chi phối hạt nhân, lực điện từ chi phối nguyên tử và vật liệu, lực yếu gây biến đổi hạt, lực hấp dẫn không đáng kể ở thang này.",
+     "ls": [
+      "lt-08"
+     ]
+    },
+    {
+     "t": "Thang kích thước, năng lượng",
+     "d": "Hạt nhân nhỏ hơn nguyên tử cỡ trăm nghìn lần, và năng lượng hạt nhân lớn hơn năng lượng hóa học cỡ triệu lần.",
+     "ls": [
+      "lt-08",
+      "lt-01"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Quy tắc lượng tử",
+   "d": "Bộ quy tắc thay cho cơ học Newton ở thang nguyên tử; các nhánh cấu trúc nguyên tử, hạt nhân và công nghệ đều dùng nó.",
+   "kids": [
+    {
+     "t": "Lượng tử hóa và photon",
+     "d": "Năng lượng được trao đổi theo từng phần rời rạc; ánh sáng tần số f đi theo từng photon mang năng lượng hf.",
+     "ls": [
+      "lt-09"
+     ]
+    },
+    {
+     "t": "Hàm sóng, chồng chập, giao thoa",
+     "d": "Trạng thái được mô tả bằng biên độ xác suất; các khả năng cộng lại và có thể triệt tiêu nhau.",
+     "ls": [
+      "lt-02",
+      "lt-08"
+     ]
+    },
+    {
+     "t": "Nguyên lý bất định",
+     "d": "Không trạng thái nào có đồng thời vị trí và động lượng sắc nét; đây là tính chất của trạng thái, không phải lỗi dụng cụ.",
+     "ls": [
+      "lt-03"
+     ]
+    },
+    {
+     "t": "Phép đo, mất kết hợp",
+     "d": "Tương tác với môi trường làm rò thông tin và xóa giao thoa; vì sao mỗi lần đo chỉ cho một kết quả vẫn còn tranh luận.",
+     "ls": [
+      "lt-02"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Cấu trúc nguyên tử",
+   "d": "Áp quy tắc lượng tử vào electron quanh hạt nhân; kết quả là mức năng lượng, kích thước nguyên tử và bảng tuần hoàn.",
+   "kids": [
+    {
+     "t": "Mức năng lượng, quang phổ",
+     "d": "Electron chỉ ở các mức rời rạc; photon phát ra mang đúng phần chênh lệch nên mỗi nguyên tố có bộ vạch riêng.",
+     "ls": [
+      "lt-09"
+     ]
+    },
+    {
+     "t": "Đám mây electron, kích thước",
+     "d": "Electron không có quỹ đạo; kích thước nguyên tử là thế cân bằng giữa lực hút điện và động năng do bị giam.",
+     "ls": [
+      "lt-01"
+     ]
+    },
+    {
+     "t": "Nguyên lý Pauli, bảng tuần hoàn",
+     "d": "Hai electron không thể cùng trạng thái nên phải xếp thành lớp; lớp ngoài cùng quyết định tính chất hóa học.",
+     "ls": [
+      "lt-01",
+      "lt-08"
+     ]
+    },
+    {
+     "t": "Spin của electron",
+     "d": "Tính chất lượng tử nội tại của electron, là một trong bốn số lượng tử và là gốc của từ tính; chưa có bài riêng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Phân tử và vật rắn",
+   "d": "Khi nhiều nguyên tử ghép lại, quy tắc lượng tử tạo ra liên kết hóa học và tính chất vật liệu; đây là nền của điện tử học.",
+   "kids": [
+    {
+     "t": "Liên kết hóa học",
+     "d": "Nguyên tử trao hoặc dùng chung electron lớp ngoài để tạo phân tử; chưa có bài riêng.",
+     "ls": []
+    },
+    {
+     "t": "Dải năng lượng, bán dẫn",
+     "d": "Trong vật rắn các mức tách thành dải; dải đầy hay trống và khe rộng hay hẹp quyết định chất dẫn điện, cách điện, bán dẫn.",
+     "ls": [
+      "lt-08"
+     ]
+    },
+    {
+     "t": "Laser, LED, bộ nhớ flash",
+     "d": "Linh kiện khai thác mức năng lượng (laser, LED) và hiệu ứng đường hầm (bộ nhớ flash, kính hiển vi quét chui hầm).",
+     "ls": [
+      "lt-09",
+      "lt-04"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Vật lý hạt nhân",
+   "d": "Cấu trúc và biến đổi của hạt nhân dưới lực mạnh; nối với quy tắc lượng tử qua hiệu ứng đường hầm.",
+   "kids": [
+    {
+     "t": "Năng lượng liên kết hạt nhân",
+     "d": "Lực mạnh tầm ngắn thắng lực đẩy điện; độ hụt khối cho năng lượng liên kết, đạt đỉnh trên mỗi nucleon ở vùng sắt.",
+     "ls": [
+      "lt-10"
+     ]
+    },
+    {
+     "t": "Phóng xạ, chu kỳ bán rã",
+     "d": "Hạt nhân không bền tự biến đổi theo quy luật thống kê; phân rã alpha là hiện tượng chui hầm.",
+     "ls": [
+      "lt-10",
+      "lt-04"
+     ]
+    },
+    {
+     "t": "Phân hạch và nhiệt hạch",
+     "d": "Tách hạt nhân nặng và ghép hạt nhân nhẹ đều tỏa năng lượng; nhiệt hạch trong Mặt Trời xảy ra nhờ chui hầm.",
+     "ls": [
+      "lt-10",
+      "lt-04"
+     ]
+    },
+    {
+     "t": "Bức xạ: an toàn, ứng dụng",
+     "d": "Liều bức xạ, che chắn, ứng dụng trong y học và công nghiệp; chưa có bài riêng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Công nghệ lượng tử",
+   "d": "Điều khiển trực tiếp chồng chập và rối của từng hệ; dựa trên nhánh quy tắc lượng tử và phần cứng từ nhánh vật rắn.",
+   "kids": [
+    {
+     "t": "Rối lượng tử, định lý Bell",
+     "d": "Tương quan giữa các hạt rối vượt mọi lý thuyết biến ẩn định xứ nhưng không truyền được tin.",
+     "ls": [
+      "lt-05"
+     ]
+    },
+    {
+     "t": "Máy tính lượng tử, sửa lỗi",
+     "d": "Thuật toán dàn xếp giao thoa của biên độ; trở ngại chính là lỗi và mất kết hợp, cần mã sửa lỗi.",
+     "ls": [
+      "lt-06"
+     ]
+    },
+    {
+     "t": "Mật mã hậu lượng tử, QKD",
+     "d": "Thuật toán Shor đe dọa mật mã khóa công khai; lời giải là thuật toán mới chạy trên máy thường, hoặc phân phối khóa lượng tử.",
+     "ls": [
+      "lt-07",
+      "lt-05"
+     ]
+    },
+    {
+     "t": "Cảm biến, đo lường lượng tử",
+     "d": "Dùng trạng thái lượng tử để đo chính xác hơn, ví dụ ánh sáng nén trong máy dò sóng hấp dẫn.",
+     "ls": [
+      "lt-03"
+     ]
+    }
+   ]
+  }
+ ]
+}

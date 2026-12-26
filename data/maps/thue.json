@@ -1,0 +1,199 @@
+{
+ "dom": "thue",
+ "sum": "Thuế trả lời câu hỏi: nhà nước lấy nguồn lực từ ai, trên cơ sở nào và bằng cách nào để chi tiêu công. Nhìn như một hệ thống, lĩnh vực gồm các sắc thuế đánh vào thu nhập, tiêu dùng, tài sản, cùng một bộ máy quản lý đưa tiền từ từng giao dịch vào ngân sách qua tự khai, khấu trừ tại nguồn và hóa đơn. Phía trên là lớp nguyên lý kinh tế cho biết ai thật sự gánh thuế và người nộp thuế phản ứng ra sao.",
+ "flow": [
+  "Giao dịch phát sinh nghĩa vụ",
+  "Xác định căn cứ, thuế suất",
+  "Khai thuế hoặc bị khấu trừ",
+  "Nộp tiền vào ngân sách",
+  "Quyết toán: hoàn hoặc nộp thêm",
+  "Kiểm tra, xử lý sai phạm"
+ ],
+ "branches": [
+  {
+   "t": "Nguyên lý thuế",
+   "d": "Các khái niệm kinh tế dùng chung cho mọi sắc thuế; là ngôn ngữ để đọc các nhánh còn lại.",
+   "kids": [
+    {
+     "t": "Cơ sở thuế và phân loại",
+     "d": "Thuế đánh vào thu nhập, tiêu dùng hay tài sản; trực thu hay gián thu.",
+     "ls": [
+      "thue-08"
+     ]
+    },
+    {
+     "t": "Năm bộ phận của sắc thuế",
+     "d": "Người nộp, đối tượng chịu thuế, căn cứ tính thuế, thuế suất, miễn giảm và khấu trừ.",
+     "ls": [
+      "thue-08"
+     ]
+    },
+    {
+     "t": "Thuế suất biên và trung bình",
+     "d": "Biểu lũy tiến từng phần, điểm gãy và bậc thềm tạo động cơ khác nhau cho người nộp thuế.",
+     "ls": [
+      "thue-01",
+      "thue-05"
+     ]
+    },
+    {
+     "t": "Ai thật sự gánh thuế",
+     "d": "Gánh nặng kinh tế chia theo độ co giãn, không theo việc luật bắt ai nộp.",
+     "ls": [
+      "thue-03",
+      "thue-09"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Thuế thu nhập",
+   "d": "Nhóm thuế trực thu đánh vào thu nhập của cá nhân và tổ chức; nối với nhánh quản lý thuế qua khấu trừ tại nguồn và quyết toán.",
+   "kids": [
+    {
+     "t": "Thuế thu nhập cá nhân",
+     "d": "Tiền lương, tiền công chịu biểu lũy tiến sau giảm trừ gia cảnh, tạm thu trong năm và quyết toán cuối năm.",
+     "ls": [
+      "thue-01",
+      "thue-02"
+     ]
+    },
+    {
+     "t": "Thuế thu nhập doanh nghiệp",
+     "d": "Thu nhập tính thuế bằng doanh thu trừ chi phí được trừ, nhân thuế suất, có ưu đãi và chuyển lỗ.",
+     "ls": [
+      "thue-09"
+     ]
+    },
+    {
+     "t": "Hộ và cá nhân kinh doanh",
+     "d": "Sau khi bỏ thuế khoán, nghĩa vụ dựa trên doanh thu thực tế và ngưỡng doanh thu không phải nộp thuế.",
+     "ls": [
+      "thue-05",
+      "thue-06"
+     ]
+    },
+    {
+     "t": "Thu nhập từ vốn, tài sản",
+     "d": "Thuế với cổ tức, lãi, chuyển nhượng chứng khoán, bất động sản, thừa kế và quà tặng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Thuế tiêu dùng",
+   "d": "Nhóm thuế gián thu tính trong giá hàng hóa, dịch vụ; dựa vào hóa đơn nên gắn chặt với nhánh quản lý thuế.",
+   "kids": [
+    {
+     "t": "Thuế giá trị gia tăng",
+     "d": "Thu ở từng khâu trên phần giá trị tăng thêm; mức truyền dẫn vào giá quyết định ai gánh.",
+     "ls": [
+      "thue-03",
+      "thue-04"
+     ]
+    },
+    {
+     "t": "Khấu trừ, hoàn thuế, hóa đơn",
+     "d": "Thuế đầu ra trừ thuế đầu vào; hóa đơn vừa là công cụ tự cưỡng chế vừa là kẽ hở gian lận.",
+     "ls": [
+      "thue-04"
+     ]
+    },
+    {
+     "t": "Thuế tiêu thụ đặc biệt",
+     "d": "Đánh thêm lên một số hàng hóa, dịch vụ chọn lọc nhằm điều tiết tiêu dùng.",
+     "ls": []
+    },
+    {
+     "t": "Thuế xuất khẩu, nhập khẩu",
+     "d": "Đánh lên hàng hóa qua biên giới, do cơ quan hải quan quản lý thu.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Thuế tài sản, tài nguyên",
+   "d": "Nhóm thuế đánh vào việc nắm giữ, sử dụng đất và khai thác tài nguyên; bổ sung cho hai nhóm thu nhập và tiêu dùng.",
+   "kids": [
+    {
+     "t": "Thuế sử dụng đất",
+     "d": "Đánh hằng năm lên việc sử dụng đất nông nghiệp và phi nông nghiệp.",
+     "ls": []
+    },
+    {
+     "t": "Thuế tài nguyên, môi trường",
+     "d": "Đánh lên khai thác tài nguyên và lên sản phẩm gây tác động xấu đến môi trường.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Quản lý thuế",
+   "d": "Bộ máy vận hành chung của mọi sắc thuế: đưa tiền từ giao dịch vào ngân sách và phát hiện, xử lý sai phạm.",
+   "kids": [
+    {
+     "t": "Tự khai, tự nộp",
+     "d": "Người nộp thuế tự xác định nghĩa vụ và chịu trách nhiệm; cơ quan thuế kiểm tra sau.",
+     "ls": [
+      "thue-10"
+     ]
+    },
+    {
+     "t": "Khấu trừ tại nguồn, nộp thay",
+     "d": "Nơi trả thu nhập hoặc nền tảng giữ lại thuế và nộp thay, biến bên thứ ba thành đầu mối thu.",
+     "ls": [
+      "thue-02",
+      "thue-06"
+     ]
+    },
+    {
+     "t": "Kiểm tra, ấn định, xử phạt",
+     "d": "Tiền chậm nộp, ấn định thuế, xử phạt và cưỡng chế là cái giá của khai sai, nộp chậm.",
+     "ls": [
+      "thue-10"
+     ]
+    },
+    {
+     "t": "Quản lý rủi ro, dữ liệu",
+     "d": "Phân nhóm người nộp thuế và dùng dữ liệu bên thứ ba, hóa đơn điện tử để chọn hồ sơ cần xem.",
+     "ls": [
+      "thue-10",
+      "thue-04"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Thuế quốc tế",
+   "d": "Quy tắc chia quyền đánh thuế giữa các nước và chống dịch chuyển lợi nhuận; nối với thuế thu nhập doanh nghiệp và ưu đãi thuế.",
+   "kids": [
+    {
+     "t": "Tránh thuế và trốn thuế",
+     "d": "Trốn thuế là vi phạm pháp luật; tránh thuế hợp lệ về hình thức nhưng trái mục đích của quy định.",
+     "ls": [
+      "thue-07"
+     ]
+    },
+    {
+     "t": "Chuyển giá, giao dịch liên kết",
+     "d": "Giá nội bộ giữa các bên liên kết phải theo nguyên tắc giao dịch độc lập.",
+     "ls": [
+      "thue-07"
+     ]
+    },
+    {
+     "t": "Thuế tối thiểu toàn cầu",
+     "d": "Mức sàn 15% về thuế suất thực tế với tập đoàn đa quốc gia lớn làm đổi giá trị của ưu đãi thuế.",
+     "ls": [
+      "thue-07"
+     ]
+    },
+    {
+     "t": "Hiệp định thuế song phương",
+     "d": "Thỏa thuận giữa hai nước để tránh đánh thuế hai lần lên cùng một khoản thu nhập.",
+     "ls": []
+    }
+   ]
+  }
+ ]
+}

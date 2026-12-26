@@ -1,0 +1,205 @@
+{
+ "dom": "tc",
+ "sum": "Tài chính trả lời câu hỏi: làm sao đưa tiền từ người đang thừa sang người đang cần, qua thời gian và trong điều kiện không chắc chắn, với giá nào và ai chịu rủi ro. Nhìn như một hệ thống, đó là dòng vốn chảy qua ngân hàng và thị trường, được định giá bằng lãi suất, được ngân hàng trung ương điều tiết, và luôn mang theo rủi ro thanh khoản, rủi ro vỡ nợ và đòn bẩy.",
+ "flow": [
+  "Người có tiền tiết kiệm",
+  "Ngân hàng và thị trường vốn",
+  "Người vay dùng vốn",
+  "Sản xuất tạo ra thu nhập",
+  "Trả gốc, lãi và lợi tức",
+  "Ngân hàng trung ương điều tiết"
+ ],
+ "branches": [
+  {
+   "t": "Tiền, lãi suất, lạm phát",
+   "d": "Đơn vị đo và giá cả của toàn hệ thống: tiền là gì, giá của việc dùng tiền theo thời gian, và sức mua thay đổi ra sao; mọi nhánh khác đều tính bằng các đại lượng này.",
+   "kids": [
+    {
+     "t": "Tiền và cách tiền sinh ra",
+     "d": "Phần lớn tiền hiện đại là tiền gửi do ngân hàng thương mại tạo ra khi cho vay.",
+     "ls": [
+      "tc-03"
+     ]
+    },
+    {
+     "t": "Giá trị thời gian của tiền",
+     "d": "Lãi kép và chiết khấu cho phép so sánh một đồng hôm nay với một đồng trong tương lai.",
+     "ls": []
+    },
+    {
+     "t": "Lãi suất danh nghĩa và thực",
+     "d": "Chỉ lãi suất sau khi trừ lạm phát mới cho biết sức mua tăng hay giảm.",
+     "ls": [
+      "tc-01"
+     ]
+    },
+    {
+     "t": "Lạm phát và giảm phát",
+     "d": "Mức giá chung tăng hay giảm làm đổi giá trị thực của thu nhập, tiền tiết kiệm và nợ.",
+     "ls": [
+      "tc-04",
+      "tc-01"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Trung gian và thị trường",
+   "d": "Hai con đường đưa vốn từ người thừa sang người thiếu; chúng dùng lãi suất làm giá và chịu sự điều tiết của ngân hàng trung ương.",
+   "kids": [
+    {
+     "t": "Bản đồ hệ thống tài chính",
+     "d": "Các khối của hệ thống và những chức năng không đổi: tạo thông tin, gom vốn, chia rủi ro, thanh toán.",
+     "ls": [
+      "tc-08"
+     ]
+    },
+    {
+     "t": "Ngân hàng thương mại",
+     "d": "Trung gian nhận tiền gửi, cấp tín dụng, thanh toán, và tạo tiền gửi mới khi cho vay.",
+     "ls": [
+      "tc-03",
+      "tc-08"
+     ]
+    },
+    {
+     "t": "Thị trường cổ phiếu, trái phiếu",
+     "d": "Nơi bên cần vốn huy động trực tiếp từ nhà đầu tư, gồm thị trường sơ cấp và thứ cấp.",
+     "ls": [
+      "tc-08"
+     ]
+    },
+    {
+     "t": "Bảo hiểm và quỹ đầu tư",
+     "d": "Các trung gian gom tiền của nhiều người để chia sẻ rủi ro và đầu tư dài hạn.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Ngân hàng trung ương",
+   "d": "Tầng điều tiết: phát hành tiền, đặt lãi suất điều hành, quản lý tỷ giá; tác động lên mọi nhánh qua chi phí vốn.",
+   "kids": [
+    {
+     "t": "Công cụ và truyền dẫn",
+     "d": "Lãi suất điều hành lan qua lãi suất thị trường, tín dụng, tỷ giá và kỳ vọng, với độ trễ một đến hai năm.",
+     "ls": [
+      "tc-10"
+     ]
+    },
+    {
+     "t": "Mục tiêu lạm phát",
+     "d": "Vì sao ngân hàng trung ương nhắm một mức lạm phát dương, thấp và con số đó được chọn thế nào.",
+     "ls": [
+      "tc-04"
+     ]
+    },
+    {
+     "t": "Tỷ giá và dòng vốn",
+     "d": "Bộ ba bất khả thi ràng buộc lãi suất trong nước với tỷ giá và mức độ mở cửa vốn.",
+     "ls": [
+      "tc-06"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Tài chính doanh nghiệp",
+   "d": "Cách một doanh nghiệp huy động, sử dụng và đo lường vốn; đây là phía người dùng vốn của hệ thống.",
+   "kids": [
+    {
+     "t": "Bảng cân đối và vốn chủ",
+     "d": "Tài sản bằng nợ cộng vốn chủ; vốn chủ là tấm đệm chịu lỗ trước chủ nợ.",
+     "ls": [
+      "tc-09"
+     ]
+    },
+    {
+     "t": "Lợi nhuận và dòng tiền",
+     "d": "Kế toán dồn tích tách lợi nhuận khỏi tiền, nên doanh nghiệp có lãi vẫn có thể cạn tiền.",
+     "ls": [
+      "tc-02"
+     ]
+    },
+    {
+     "t": "Cơ cấu vốn, chi phí vốn",
+     "d": "Lựa chọn giữa vay nợ và vốn chủ, và mức sinh lời tối thiểu mà người cấp vốn đòi hỏi.",
+     "ls": []
+    },
+    {
+     "t": "Thẩm định dự án đầu tư",
+     "d": "Dùng dòng tiền chiết khấu để quyết định một khoản đầu tư có tạo thêm giá trị không.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Rủi ro và ổn định",
+   "d": "Mặt trái của chuyển đổi kỳ hạn và đòn bẩy; nối ngân hàng, doanh nghiệp và chính sách thành một hệ thống có thể đổ vỡ cùng lúc.",
+   "kids": [
+    {
+     "t": "Thiếu thanh khoản và hết vốn",
+     "d": "Thiếu tiền tạm thời khác với mất khả năng trả nợ, và mỗi tình trạng cần một cách xử lý riêng.",
+     "ls": [
+      "tc-09",
+      "tc-05"
+     ]
+    },
+    {
+     "t": "Rút tiền hàng loạt",
+     "d": "Nỗi sợ người khác rút tiền có thể tự thành sự thật; bảo hiểm tiền gửi ngăn điều đó nhưng sinh rủi ro đạo đức.",
+     "ls": [
+      "tc-05"
+     ]
+    },
+    {
+     "t": "Đòn bẩy, chu kỳ tín dụng",
+     "d": "Thời kỳ yên ổn khuyến khích vay nợ rủi ro hơn, khiến khủng hoảng tài chính lặp lại.",
+     "ls": [
+      "tc-07"
+     ]
+    },
+    {
+     "t": "Quy định an toàn vốn",
+     "d": "Yêu cầu vốn tối thiểu và giám sát giới hạn mức rủi ro mà ngân hàng được nhận.",
+     "ls": [
+      "tc-03"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Tài chính cá nhân",
+   "d": "Áp dụng các nguyên lý trên cho một hộ gia đình: người vừa gửi tiền, vừa đi vay, vừa chịu lạm phát.",
+   "kids": [
+    {
+     "t": "Bảng cân đối của gia đình",
+     "d": "Lập tài sản, nợ và giá trị ròng để thử sức chịu đựng về thanh khoản và về vốn.",
+     "ls": [
+      "tc-09"
+     ]
+    },
+    {
+     "t": "Bảo vệ sức mua",
+     "d": "Tính lương, tiền tiết kiệm và mục tiêu dài hạn theo giá trị thực thay vì con số danh nghĩa.",
+     "ls": [
+      "tc-01",
+      "tc-04"
+     ]
+    },
+    {
+     "t": "Vay nợ và đòn bẩy",
+     "d": "Xếp từng khoản nợ theo khả năng trả bằng dòng tiền thường xuyên, không bằng kỳ vọng tài sản tăng giá.",
+     "ls": [
+      "tc-07"
+     ]
+    },
+    {
+     "t": "Dự phòng, bảo hiểm, hưu trí",
+     "d": "Các lớp đệm trước cú sốc thu nhập và kế hoạch tài chính cho tuổi già.",
+     "ls": []
+    }
+   ]
+  }
+ ]
+}

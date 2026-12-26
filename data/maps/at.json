@@ -1,0 +1,189 @@
+{
+ "dom": "at",
+ "sum": "An toàn thông tin trả lời câu hỏi: làm sao giữ cho thông tin bí mật, đúng và dùng được trước cả kẻ tấn công lẫn sai sót. Nhìn như một hệ thống, nó là vòng quản trị rủi ro: biết mình có gì, ước lượng điều gì có thể hỏng, dựng nhiều lớp bảo vệ (danh tính, mật mã, con người, kỹ thuật), rồi phát hiện, ứng phó và khôi phục khi một lớp bị thủng. Động lực kinh tế và pháp luật quyết định các lớp ấy có được làm thật hay không.",
+ "flow": [
+  "Xác định tài sản",
+  "Đánh giá rủi ro",
+  "Bảo vệ nhiều lớp",
+  "Phát hiện bất thường",
+  "Ứng phó sự cố",
+  "Khôi phục, rút kinh nghiệm"
+ ],
+ "branches": [
+  {
+   "t": "Nền tảng và quản trị",
+   "d": "Khái niệm gốc và cách ra quyết định theo rủi ro; nhánh này định hướng và phân bổ nguồn lực cho mọi nhánh còn lại.",
+   "kids": [
+    {
+     "t": "Bảo mật, toàn vẹn, sẵn sàng",
+     "d": "Ba thuộc tính của thông tin mà mọi biện pháp đều nhằm giữ.",
+     "ls": [
+      "at-08"
+     ]
+    },
+    {
+     "t": "Tài sản, đe dọa, rủi ro",
+     "d": "Rủi ro là hàm của tác động và khả năng xảy ra, dùng để xếp thứ tự ưu tiên.",
+     "ls": [
+      "at-08"
+     ]
+    },
+    {
+     "t": "Sáu chức năng phòng thủ",
+     "d": "Quản trị, nhận diện, bảo vệ, phát hiện, ứng phó, khôi phục theo khung NIST CSF 2.0.",
+     "ls": [
+      "at-08"
+     ]
+    },
+    {
+     "t": "Động lực và trách nhiệm",
+     "d": "Ai chịu thiệt khi hỏng thì người đó mới có động lực bảo vệ; pháp luật phân bổ lại trách nhiệm.",
+     "ls": [
+      "at-07"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Danh tính và truy cập",
+   "d": "Trả lời ai đang yêu cầu và được làm gì; là lớp bảo vệ đầu tiên, và là thứ kẻ lừa đảo ở nhánh con người tìm cách chiếm.",
+   "kids": [
+    {
+     "t": "Xác thực và phân quyền",
+     "d": "Ba bước định danh, xác thực, phân quyền và lý do phải tách chúng.",
+     "ls": [
+      "at-09"
+     ]
+    },
+    {
+     "t": "Mật khẩu",
+     "d": "Độ dài và tính duy nhất quan trọng hơn độ phức tạp và việc đổi định kỳ.",
+     "ls": [
+      "at-01"
+     ]
+    },
+    {
+     "t": "Xác thực đa yếu tố",
+     "d": "Các lớp thứ hai mạnh yếu khác nhau; khóa gắn tên miền chống được lừa đảo.",
+     "ls": [
+      "at-02"
+     ]
+    },
+    {
+     "t": "Quyền tối thiểu, zero trust",
+     "d": "Mặc định từ chối, cấp quyền vừa đủ và không tin cậy theo vị trí mạng.",
+     "ls": [
+      "at-09"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Mật mã và riêng tư",
+   "d": "Công cụ toán học bảo vệ dữ liệu khi truyền và khi lưu, cùng giới hạn của nó với siêu dữ liệu và dữ liệu cá nhân; là nền kỹ thuật của nhánh danh tính.",
+   "kids": [
+    {
+     "t": "Mã hóa, băm, chữ ký số",
+     "d": "Bốn viên gạch: khóa đối xứng, khóa công khai, hàm băm và chữ ký số.",
+     "ls": [
+      "at-10"
+     ]
+    },
+    {
+     "t": "Kênh truyền an toàn (HTTPS)",
+     "d": "TLS và chứng thư bảo đảm nối đúng tên miền, không bảo đảm chủ trang đáng tin.",
+     "ls": [
+      "at-10"
+     ]
+    },
+    {
+     "t": "Mã hóa đầu cuối",
+     "d": "Nội dung được che nhưng siêu dữ liệu (ai liên lạc với ai, khi nào) thì vẫn lộ.",
+     "ls": [
+      "at-05"
+     ]
+    },
+    {
+     "t": "Riêng tư và tái định danh",
+     "d": "Bỏ tên chưa phải ẩn danh; quyền của chủ thể dữ liệu theo pháp luật.",
+     "ls": [
+      "at-06"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Con người và lừa đảo",
+   "d": "Tấn công đi qua tâm lý thay vì kỹ thuật; nối với nhánh danh tính (mục tiêu là thông tin đăng nhập) và nhánh quản trị (quy trình).",
+   "kids": [
+    {
+     "t": "Kỹ thuật xã hội",
+     "d": "Kịch bản lừa đảo ghép uy quyền, gấp gáp và thiện cảm để khai thác phản xạ.",
+     "ls": [
+      "at-03"
+     ]
+    },
+    {
+     "t": "Tập huấn và giới hạn",
+     "d": "Bằng chứng thực địa cho thấy tập huấn đơn thuần ít làm giảm tỷ lệ bị lừa.",
+     "ls": [
+      "at-03"
+     ]
+    },
+    {
+     "t": "Quy trình xác minh độc lập",
+     "d": "Kiểm tra qua kênh thứ hai để một cú bấm nhầm không thành thiệt hại.",
+     "ls": [
+      "at-03"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Hệ thống và phần mềm",
+   "d": "An toàn của thiết bị, mạng và phần mềm, nơi điểm yếu kỹ thuật bị khai thác; là đối tượng mà các nhánh bảo vệ và phát hiện phải che chắn.",
+   "kids": [
+    {
+     "t": "Điểm yếu và bản vá",
+     "d": "Vòng đời lỗ hổng phần mềm và việc cập nhật; chưa có bài riêng.",
+     "ls": []
+    },
+    {
+     "t": "Mã độc",
+     "d": "Phần mềm độc hại, tiêu biểu là mã độc tống tiền mã hóa dữ liệu để đòi tiền.",
+     "ls": [
+      "at-04"
+     ]
+    },
+    {
+     "t": "An toàn mạng và thiết bị",
+     "d": "Tường lửa, phân vùng mạng, bảo vệ thiết bị đầu cuối; chưa có bài riêng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Phát hiện và khôi phục",
+   "d": "Nửa sau của vòng phòng thủ, dùng khi lớp bảo vệ thủng; phụ thuộc vào kế hoạch từ nhánh quản trị.",
+   "kids": [
+    {
+     "t": "Giám sát và phát hiện",
+     "d": "Nhật ký, cảnh báo và việc tìm ra dấu hiệu bị xâm nhập; chưa có bài riêng.",
+     "ls": []
+    },
+    {
+     "t": "Ứng phó sự cố",
+     "d": "Khoanh vùng, xử lý và thông báo khi có sự cố; chưa có bài riêng.",
+     "ls": []
+    },
+    {
+     "t": "Sao lưu và khôi phục",
+     "d": "Quy tắc 3-2-1, bản sao ngoại tuyến và việc thử khôi phục định kỳ.",
+     "ls": [
+      "at-04"
+     ]
+    }
+   ]
+  }
+ ]
+}

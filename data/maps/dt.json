@@ -1,0 +1,209 @@
+{
+ "dom": "dt",
+ "sum": "Đầu tư trả lời câu hỏi: đặt tiền hôm nay vào đâu để có nhiều sức mua hơn về sau, và phải chịu bấp bênh đến mức nào để đổi lấy điều đó. Nhìn như một hệ thống: tiền tiết kiệm mua các quyền đòi dòng tiền, thị trường định giá chúng theo thông tin và rủi ro, người gánh rủi ro chung được trông đợi phần bù. Kết quả về túi người đầu tư còn tùy cách ghép danh mục, chi phí và hành vi của chính họ.",
+ "flow": [
+  "Tiết kiệm thành vốn",
+  "Mua quyền đòi dòng tiền",
+  "Thị trường định giá",
+  "Gánh rủi ro, nhận phần bù",
+  "Ghép thành danh mục",
+  "Trừ chi phí và hành vi"
+ ],
+ "branches": [
+  {
+   "t": "Tài sản và thị trường",
+   "d": "Các loại quyền đòi dòng tiền và nơi chúng được mua bán; đây là nguyên liệu cho mọi nhánh còn lại.",
+   "kids": [
+    {
+     "t": "Cổ phiếu, trái phiếu, tín phiếu",
+     "d": "Mỗi loại là một kiểu quyền nhận tiền khác nhau về thứ tự được trả và mức chắc chắn.",
+     "ls": [
+      "dt-08"
+     ]
+    },
+    {
+     "t": "Thị trường sơ cấp, thứ cấp",
+     "d": "Doanh nghiệp nhận vốn khi phát hành; sau đó nhà đầu tư mua bán lại với nhau.",
+     "ls": [
+      "dt-08"
+     ]
+    },
+    {
+     "t": "Lợi nhuận lệch giữa các mã",
+     "d": "Số ít cổ phiếu tạo ra phần lớn giá trị, nên cổ phiếu điển hình khác xa bình quân thị trường.",
+     "ls": [
+      "dt-01"
+     ]
+    },
+    {
+     "t": "Phái sinh, tài sản thay thế",
+     "d": "Hợp đồng tương lai, quyền chọn, bất động sản, vốn tư nhân và hàng hóa có cơ chế định giá riêng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Rủi ro và lợi nhuận",
+   "d": "Cách đo kết quả và cái giá phải chịu để có nó; nhánh này nối tài sản với định giá và danh mục.",
+   "kids": [
+    {
+     "t": "Lãi kép, lợi nhuận thực",
+     "d": "Phân biệt danh nghĩa với thực, bình quân cộng với bình quân nhân để đọc đúng một con số lợi nhuận.",
+     "ls": [
+      "dt-09"
+     ]
+    },
+    {
+     "t": "Phần bù rủi ro",
+     "d": "Tài sản bấp bênh hơn phải có lợi nhuận trông đợi cao hơn thì mới có người chịu nắm.",
+     "ls": [
+      "dt-08",
+      "dt-09"
+     ]
+    },
+    {
+     "t": "Beta và mô hình CAPM",
+     "d": "Chỉ rủi ro chung của thị trường mới được trả công; bằng chứng thực nghiệm cho mô hình còn yếu.",
+     "ls": [
+      "dt-09"
+     ]
+    },
+    {
+     "t": "Độ lệch và phân phối đuôi",
+     "d": "Kết quả nhân dồn tạo phân phối lệch, khiến trung bình khác xa trải nghiệm của một người.",
+     "ls": [
+      "dt-01",
+      "dt-07"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Giá và giá trị",
+   "d": "Thị trường quy dòng tiền tương lai thành giá hôm nay ra sao; nhánh này dùng rủi ro làm đầu vào cho tỷ suất chiết khấu.",
+   "kids": [
+    {
+     "t": "Chiết khấu dòng tiền",
+     "d": "Giá trị bằng các dòng tiền tương lai quy về hiện tại, rất nhạy với lãi suất và tăng trưởng giả định.",
+     "ls": [
+      "dt-10"
+     ]
+    },
+    {
+     "t": "Thị trường hiệu quả",
+     "d": "Giá phản ánh thông tin sẵn có nên khó thắng thị trường, nhưng không thể hiệu quả tuyệt đối.",
+     "ls": [
+      "dt-10",
+      "dt-02"
+     ]
+    },
+    {
+     "t": "Tỷ số định giá, dự báo",
+     "d": "Các tỷ số như CAPE liên quan tới lợi nhuận dài hạn nhưng không cho biết thời điểm.",
+     "ls": [
+      "dt-06"
+     ]
+    },
+    {
+     "t": "Định giá trái phiếu, lãi suất",
+     "d": "Giá trái phiếu đi ngược lãi suất; kỳ hạn càng dài càng nhạy, và còn có rủi ro tín dụng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Xây dựng danh mục",
+   "d": "Ghép các tài sản thành một tổng thể hợp với mục tiêu; nhánh này dùng kết quả của ba nhánh trên.",
+   "kids": [
+    {
+     "t": "Phân bổ tài sản",
+     "d": "Tỷ lệ giữa các loại tài sản quyết định phần lớn mức lên xuống của một danh mục.",
+     "ls": [
+      "dt-08"
+     ]
+    },
+    {
+     "t": "Đa dạng hóa và tương quan",
+     "d": "Nắm nhiều tài sản ít tương quan giảm được rủi ro riêng, nhưng tương quan tăng khi thị trường giảm.",
+     "ls": [
+      "dt-05"
+     ]
+    },
+    {
+     "t": "Kích cỡ vị thế, đòn bẩy",
+     "d": "Đặt bao nhiêu vào mỗi cơ hội quyết định tốc độ tăng trưởng dài hạn và khả năng sống sót.",
+     "ls": [
+      "dt-07"
+     ]
+    },
+    {
+     "t": "Tái cân bằng danh mục",
+     "d": "Đưa tỷ trọng về mức mục tiêu theo định kỳ để giữ mức rủi ro đã chọn.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Chi phí, quản lý quỹ",
+   "d": "Ai quản lý tiền, thu bao nhiêu và đo kết quả thế nào; nhánh này quyết định phần lợi nhuận còn lại cho người góp vốn.",
+   "kids": [
+    {
+     "t": "Chủ động và thụ động",
+     "d": "Trước phí, đồng vốn chủ động bình quân bằng thị trường; sau phí thì thua đồng vốn thụ động.",
+     "ls": [
+      "dt-02"
+     ]
+    },
+    {
+     "t": "Phí, thuế, lạm phát",
+     "d": "Các khoản hao hụt nhỏ mỗi năm nhân dồn thành phần lớn chênh lệch tài sản cuối kỳ.",
+     "ls": [
+      "dt-02",
+      "dt-08"
+     ]
+    },
+    {
+     "t": "Đo thành tích người góp vốn",
+     "d": "Lợi nhuận của quỹ khác lợi nhuận tính trên dòng tiền thật của người nộp, rút.",
+     "ls": [
+      "dt-04"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Hành vi nhà đầu tư",
+   "d": "Những thói quen có tính hệ thống làm kết quả thực thấp hơn kết quả của tài sản; nhánh này giải thích khoảng cách giữa lý thuyết và thực tế.",
+   "kids": [
+    {
+     "t": "Giao dịch quá nhiều",
+     "d": "Tự tin thái quá dẫn tới mua bán dày, và chi phí giao dịch ăn mòn lợi nhuận ròng.",
+     "ls": [
+      "dt-03"
+     ]
+    },
+    {
+     "t": "Hiệu ứng ngược vị thế",
+     "d": "Xu hướng chốt lãi sớm và giữ lỗ lâu vì lấy giá mua làm điểm mốc.",
+     "ls": [
+      "dt-03"
+     ]
+    },
+    {
+     "t": "Chạy theo thành tích quá khứ",
+     "d": "Tiền vào nhiều sau khi giá đã tăng khiến người góp vốn nhận ít hơn chính quỹ của mình.",
+     "ls": [
+      "dt-04"
+     ]
+    },
+    {
+     "t": "Chọn thời điểm thị trường",
+     "d": "Biết thị trường đắt hay rẻ không đủ để biết khi nào giá đổi chiều.",
+     "ls": [
+      "dt-06"
+     ]
+    }
+   ]
+  }
+ ]
+}

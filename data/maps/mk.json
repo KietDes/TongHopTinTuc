@@ -1,0 +1,165 @@
+{
+ "dom": "mk",
+ "sum": "Marketing trả lời câu hỏi: làm sao để nhiều người mua biết đến, chọn và tiếp tục mua thứ doanh nghiệp làm ra, với mức giá có lãi. Nhìn như một hệ thống, nó là một vòng lặp: hiểu thị trường, chọn nơi cạnh tranh, thiết kế chào hàng (sản phẩm, giá, phân phối, truyền thông), rồi đo kết quả để điều chỉnh. Thương hiệu, tức ký ức của người mua, là thứ tích lũy qua các vòng và làm mỗi vòng sau hiệu quả hơn.",
+ "flow": [
+  "Hiểu thị trường",
+  "Chọn khách và định vị",
+  "Thiết kế chào hàng 4P",
+  "Đưa ra thị trường",
+  "Đo kết quả",
+  "Điều chỉnh"
+ ],
+ "branches": [
+  {
+   "t": "Thị trường và người mua",
+   "d": "Nền của mọi quyết định: ai mua, mua thế nào và vì sao; kết quả đo lường quay về nhánh này.",
+   "kids": [
+    {
+     "t": "Bức tranh toàn hệ thống",
+     "d": "Bốn khối quyết định của marketing và cách chúng ràng buộc lẫn nhau.",
+     "ls": [
+      "mk-08"
+     ]
+    },
+    {
+     "t": "Nghiên cứu thị trường",
+     "d": "Các phương pháp thu thập và phân tích thông tin về người mua và đối thủ.",
+     "ls": []
+    },
+    {
+     "t": "Quy luật mua lặp lại",
+     "d": "Các quy luật thực nghiệm về độ thâm nhập, tần suất mua và lòng trung thành.",
+     "ls": [
+      "mk-01"
+     ]
+    },
+    {
+     "t": "Tâm lý ra quyết định",
+     "d": "Cách số lượng phương án, con số tham chiếu và lối tắt tư duy chi phối lựa chọn.",
+     "ls": [
+      "mk-02",
+      "mk-03",
+      "mk-09"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Chiến lược: STP",
+   "d": "Chọn nơi cạnh tranh và vị trí trong đầu người mua; định hướng cho thương hiệu và 4P.",
+   "kids": [
+    {
+     "t": "Phân khúc và chọn mục tiêu",
+     "d": "Chia người mua thành nhóm và quyết định phục vụ nhóm nào, cùng giới hạn thực nghiệm của cách làm này.",
+     "ls": [
+      "mk-08"
+     ]
+    },
+    {
+     "t": "Định vị và khác biệt",
+     "d": "Vị trí muốn chiếm so với đối thủ, và tranh luận giữa khác biệt với dễ nhận diện.",
+     "ls": [
+      "mk-08",
+      "mk-09"
+     ]
+    },
+    {
+     "t": "Nguồn tăng trưởng",
+     "d": "Tăng trưởng đến chủ yếu từ thêm người mua hay từ khách cũ mua nhiều hơn.",
+     "ls": [
+      "mk-01"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Thương hiệu",
+   "d": "Ký ức và liên tưởng của người mua; là kết quả tích lũy của 4P và làm 4P hiệu quả hơn.",
+   "kids": [
+    {
+     "t": "Tài sản thương hiệu",
+     "d": "Phần chênh trong phản ứng của người mua khi chào hàng có tên so với không tên.",
+     "ls": [
+      "mk-09"
+     ]
+    },
+    {
+     "t": "Nhận biết và độ nổi bật",
+     "d": "Khả năng thương hiệu có trong trí nhớ và nảy ra ở tình huống mua.",
+     "ls": [
+      "mk-09"
+     ]
+    },
+    {
+     "t": "Xây thương hiệu và kích hoạt",
+     "d": "Cân đối giữa bồi đắp ký ức thương hiệu dài hạn và thúc đẩy doanh số tức thời.",
+     "ls": [
+      "mk-05"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Marketing hỗn hợp 4P",
+   "d": "Các quyết định chào hàng cụ thể; phải khớp với định vị và khớp với nhau.",
+   "kids": [
+    {
+     "t": "Sản phẩm và danh mục",
+     "d": "Bán cái gì và bày bao nhiêu phương án cho người mua chọn.",
+     "ls": [
+      "mk-02"
+     ]
+    },
+    {
+     "t": "Giá và trình bày giá",
+     "d": "Mức giá, giá tham chiếu và cấu trúc bảng giá nhiều phương án.",
+     "ls": [
+      "mk-03"
+     ]
+    },
+    {
+     "t": "Phân phối",
+     "d": "Kênh bán và sự có mặt của hàng ở nơi người mua tìm đến.",
+     "ls": []
+    },
+    {
+     "t": "Truyền thông và khuyến mãi",
+     "d": "Quảng cáo, khuyến mãi và cách chia ngân sách giữa các loại hoạt động.",
+     "ls": [
+      "mk-05",
+      "mk-06"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Đo lường và kiểm chứng",
+   "d": "Xác định điều gì thật sự có tác dụng; kết quả quay lại điều chỉnh mọi nhánh khác.",
+   "kids": [
+    {
+     "t": "Ba tầng chỉ số",
+     "d": "Chỉ số nhận thức, hành vi và tài chính, cùng giới hạn của từng chỉ số đơn lẻ.",
+     "ls": [
+      "mk-10",
+      "mk-04"
+     ]
+    },
+    {
+     "t": "Lợi suất và phần tăng thêm",
+     "d": "Phân biệt doanh số đi qua quảng cáo với doanh số do quảng cáo tạo ra.",
+     "ls": [
+      "mk-10",
+      "mk-06"
+     ]
+    },
+    {
+     "t": "Thử nghiệm có đối chứng",
+     "d": "Thiết kế và đọc thử nghiệm A/B sao cho kết quả đáng tin.",
+     "ls": [
+      "mk-07"
+     ]
+    }
+   ]
+  }
+ ]
+}

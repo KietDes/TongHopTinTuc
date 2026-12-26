@@ -1,0 +1,171 @@
+{
+ "dom": "tt",
+ "sum": "Truyền thông trả lời câu hỏi: thông tin đi từ ai, qua đâu, đến ai, và làm thay đổi điều gì trong hiểu biết, thái độ, hành vi của con người. Nhìn như một hệ thống, nguồn phát tạo thông điệp, người gác cổng và thuật toán chọn lọc rồi phân phối, công chúng diễn giải và chuyển tiếp, còn phản ứng của họ quay ngược lại định hình nội dung tiếp theo.",
+ "flow": [
+  "Nguồn phát tạo thông điệp",
+  "Người gác cổng chọn lọc",
+  "Kênh và thuật toán phân phối",
+  "Công chúng tiếp nhận, diễn giải",
+  "Hiệu quả lên dư luận",
+  "Phản hồi quay về nguồn"
+ ],
+ "branches": [
+  {
+   "t": "Nền tảng lý thuyết",
+   "d": "Các mô hình mô tả quá trình truyền thông nói chung; đây là bản đồ để định vị mọi nhánh còn lại.",
+   "kids": [
+    {
+     "t": "Mô hình quá trình truyền thông",
+     "d": "Lasswell, Shannon và Schramm mô tả các khối nguồn, thông điệp, kênh, người nhận, hiệu quả cùng nhiễu và phản hồi.",
+     "ls": [
+      "tt-08"
+     ]
+    },
+    {
+     "t": "Chức năng xã hội truyền thông",
+     "d": "Truyền thông giúp xã hội giám sát môi trường, liên kết các bộ phận và truyền di sản qua các thế hệ.",
+     "ls": [
+      "tt-08"
+     ]
+    },
+    {
+     "t": "Dòng chảy hai bước",
+     "d": "Thông tin từ phương tiện đại chúng thường đến số đông qua những người dẫn dắt ý kiến.",
+     "ls": [
+      "tt-08"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Báo chí, sản xuất tin",
+   "d": "Khối nguồn phát chuyên nghiệp: tạo và chọn tin để đưa vào kênh phân phối, đồng thời chịu tác động ngược từ phản ứng của công chúng.",
+   "kids": [
+    {
+     "t": "Gác cổng và giá trị tin",
+     "d": "Tin đến tay công chúng đã qua nhiều lượt chọn theo các tiêu chí nghề nghiệp dùng chung.",
+     "ls": [
+      "tt-09"
+     ]
+    },
+    {
+     "t": "Chuẩn mực nghề và kiểm chứng",
+     "d": "Nghĩa vụ với sự thật, quy trình xác minh và cải chính là điều phân biệt báo chí với nguồn tin khác.",
+     "ls": [
+      "tt-09"
+     ]
+    },
+    {
+     "t": "Kinh tế, sở hữu báo chí",
+     "d": "Nguồn thu, mô hình kinh doanh và chủ sở hữu ảnh hưởng đến việc tin nào được làm và làm ra sao.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Kênh và nền tảng số",
+   "d": "Khâu phân phối nối nguồn phát với công chúng; trên nền tảng số, khâu này do thuật toán xếp hạng đảm nhận.",
+   "kids": [
+    {
+     "t": "Thuật toán xếp hạng bảng tin",
+     "d": "Hệ thống xếp bài theo tương tác dự đoán nên có xu hướng khuếch đại nội dung gây phản ứng mạnh.",
+     "ls": [
+      "tt-10"
+     ]
+    },
+    {
+     "t": "Bong bóng lọc, buồng vang",
+     "d": "Giả thuyết rằng thuật toán và lựa chọn cá nhân thu hẹp nguồn tin, cùng bằng chứng kiểm tra giả thuyết ấy.",
+     "ls": [
+      "tt-04"
+     ]
+    },
+    {
+     "t": "Quản trị, pháp luật nền tảng",
+     "d": "Quy định của nhà nước và chính sách kiểm duyệt nội dung của nền tảng đặt giới hạn cho những gì được phân phối.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Công chúng và hiệu ứng",
+   "d": "Khâu tiếp nhận: người nhận xử lý thông điệp ra sao và truyền thông để lại tác động gì lên nhận thức, thái độ, dư luận.",
+   "kids": [
+    {
+     "t": "Lặp lại tạo cảm giác đúng",
+     "d": "Thông tin gặp nhiều lần được xử lý dễ hơn và vì thế được cho là đúng hơn.",
+     "ls": [
+      "tt-02"
+     ]
+    },
+    {
+     "t": "Nghị sự và đóng khung",
+     "d": "Truyền thông ảnh hưởng đến việc công chúng nghĩ về vấn đề nào và nhìn vấn đề ấy theo khía cạnh nào.",
+     "ls": [
+      "tt-03"
+     ]
+    },
+    {
+     "t": "Thuyết phục, đổi thái độ",
+     "d": "Các lý thuyết về việc thông điệp thay đổi thái độ và hành vi trong điều kiện nào.",
+     "ls": []
+    },
+    {
+     "t": "Dư luận xã hội",
+     "d": "Cách ý kiến chung hình thành, được đo lường và tác động trở lại cá nhân.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Tin sai và ứng phó",
+   "d": "Trục trặc của hệ thống khi thông điệp sai đi qua kênh và công chúng, cùng các cách can thiệp trước và sau khi tin lan.",
+   "kids": [
+    {
+     "t": "Vì sao tin sai lan",
+     "d": "Tin sai lan xa hơn chủ yếu do hành vi chia sẻ của người thật trước cái mới lạ và gợi cảm xúc.",
+     "ls": [
+      "tt-01"
+     ]
+    },
+    {
+     "t": "Đính chính và kiểm chứng",
+     "d": "Sửa tin sai sau khi nó lan: có tác dụng lên niềm tin về dữ kiện nhưng không xóa hết ảnh hưởng.",
+     "ls": [
+      "tt-05"
+     ]
+    },
+    {
+     "t": "Tiêm chủng nhận thức",
+     "d": "Chuẩn bị trước cho người đọc bằng cách cho họ thấy dạng yếu của thủ thuật thao túng.",
+     "ls": [
+      "tt-06"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Truyền thông của tổ chức",
+   "d": "Tổ chức trong vai nguồn phát có chủ đích: xây dựng quan hệ với công chúng và phản hồi khi có sự cố.",
+   "kids": [
+    {
+     "t": "Quan hệ công chúng",
+     "d": "Hoạt động có kế hoạch nhằm xây dựng và giữ quan hệ, danh tiếng của tổ chức với các nhóm công chúng.",
+     "ls": []
+    },
+    {
+     "t": "Truyền thông khủng hoảng",
+     "d": "Chọn cách phản hồi theo mức trách nhiệm công chúng quy cho tổ chức và theo thời điểm lên tiếng.",
+     "ls": [
+      "tt-07"
+     ]
+    },
+    {
+     "t": "Truyền thông rủi ro, sức khỏe",
+     "d": "Truyền đạt nguy cơ và hướng dẫn hành động cho cộng đồng trong các vấn đề an toàn và y tế.",
+     "ls": []
+    }
+   ]
+  }
+ ]
+}

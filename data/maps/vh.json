@@ -1,0 +1,204 @@
+{
+ "dom": "vh",
+ "sum": "Lĩnh vực văn hóa trả lời câu hỏi: vì sao các nhóm người sống, nghĩ và ứng xử khác nhau, và những khác biệt ấy được tạo ra, truyền lại, biến đổi thế nào. Nhìn như một hệ thống, điều kiện sống và lịch sử tiếp xúc sinh ra giá trị và chuẩn mực; chuẩn mực được giữ bằng chế tài, thể hiện qua ngôn ngữ, biểu tượng và thiết chế, rồi được thế hệ sau học lại và thay đổi khi gặp nền văn hóa khác.",
+ "flow": [
+  "Môi trường và sinh kế",
+  "Giá trị, giả định ngầm",
+  "Chuẩn mực và chế tài",
+  "Hành vi, biểu tượng, hiện vật",
+  "Truyền dạy cho thế hệ sau",
+  "Tiếp xúc làm biến đổi"
+ ],
+ "branches": [
+  {
+   "t": "Khái niệm, cấu trúc",
+   "d": "Văn hóa là gì và gồm những khối nào; đây là bộ khung mà mọi nhánh còn lại dựa vào.",
+   "kids": [
+    {
+     "t": "Định nghĩa văn hóa",
+     "d": "Nghĩa nhân học: mọi thứ con người học được với tư cách thành viên của một nhóm.",
+     "ls": [
+      "vh-08"
+     ]
+    },
+    {
+     "t": "Biểu tượng, giá trị, chuẩn mực",
+     "d": "Ba khối phi vật chất nối với nhau, được chế tài giữ cho ổn định.",
+     "ls": [
+      "vh-08"
+     ]
+    },
+    {
+     "t": "Ba tầng nông sâu",
+     "d": "Hiện vật, giá trị được tuyên bố và giả định nền; tầng càng sâu càng khó đổi.",
+     "ls": [
+      "vh-08"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Phương pháp nghiên cứu",
+   "d": "Cách quan sát, đo và so sánh các nền văn hóa; quyết định độ tin cậy của mọi nhận định ở các nhánh khác.",
+   "kids": [
+    {
+     "t": "Vị chủng, tương đối văn hóa",
+     "d": "Lấy mình làm thước đo, hay hiểu một thực hành trong bối cảnh của nó trước khi đánh giá.",
+     "ls": [
+      "vh-09"
+     ]
+    },
+    {
+     "t": "Điền dã, emic và etic",
+     "d": "Sống cùng cộng đồng; phân biệt phạm trù của người trong cuộc với thước đo của người quan sát.",
+     "ls": [
+      "vh-09"
+     ]
+    },
+    {
+     "t": "Đo và so sánh văn hóa",
+     "d": "Các chiều văn hóa quốc gia và giới hạn khi suy từ trung bình nhóm ra cá nhân.",
+     "ls": [
+      "vh-06"
+     ]
+    },
+    {
+     "t": "Mẫu WEIRD, khái quát hóa",
+     "d": "Kết luận về «con người» thường rút từ một nhóm dân số hẹp và ít đại diện.",
+     "ls": [
+      "vh-05"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Ngôn ngữ, chữ viết",
+   "d": "Hệ biểu tượng chính và kênh truyền văn hóa; nối nhánh khái niệm với nhánh văn hóa Việt Nam.",
+   "kids": [
+    {
+     "t": "Ngôn ngữ và tư duy",
+     "d": "Ngôn ngữ ảnh hưởng đến chú ý và phân loại ở mức nào; bản mạnh và bản yếu của giả thuyết.",
+     "ls": [
+      "vh-04"
+     ]
+    },
+    {
+     "t": "Xưng hô xếp vai",
+     "d": "Từ xưng hô tiếng Việt xác lập quan hệ về tuổi, vị thế và tình cảm mỗi lần nói.",
+     "ls": [
+      "vh-04"
+     ]
+    },
+    {
+     "t": "Chữ viết và di sản",
+     "d": "Đổi hệ chữ viết làm thay đổi ai đọc được gì trong kho tri thức cũ.",
+     "ls": [
+      "vh-02"
+     ]
+    },
+    {
+     "t": "Vay mượn từ vựng",
+     "d": "Từ ngữ đi theo các lần tiếp xúc văn hóa mà gốc ngôn ngữ vẫn giữ.",
+     "ls": [
+      "vh-10"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Tổ chức xã hội",
+   "d": "Sinh kế và các thiết chế nơi chuẩn mực được tạo ra và giữ gìn; là phần «vì sao» của nhánh khái niệm.",
+   "kids": [
+    {
+     "t": "Sinh kế tạo chuẩn mực",
+     "d": "Cấu trúc phụ thuộc trong công việc, như canh tác lúa nước, có thể định hình cách ứng xử.",
+     "ls": [
+      "vh-03"
+     ]
+    },
+    {
+     "t": "Làng xã, hành động tập thể",
+     "d": "Cộng đồng hợp tác nhờ chuẩn mực đạo lý hay nhờ tính toán lợi ích của từng hộ.",
+     "ls": [
+      "vh-07"
+     ]
+    },
+    {
+     "t": "Thân tộc và gia đình",
+     "d": "Dòng họ, hôn nhân, thừa kế: thiết chế cơ bản truyền văn hóa qua các thế hệ.",
+     "ls": []
+    },
+    {
+     "t": "Tín ngưỡng và nghi lễ",
+     "d": "Niềm tin và nghi lễ gắn kết cộng đồng, từ thờ cúng tổ tiên đến các tôn giáo lớn.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Văn hóa Việt Nam",
+   "d": "Áp bộ khung chung vào một trường hợp cụ thể; lấy tư liệu từ nhánh ngôn ngữ và nhánh tổ chức xã hội.",
+   "kids": [
+    {
+     "t": "Nền bản địa Đông Nam Á",
+     "d": "Cơ tầng chung với khu vực từ thời tiền sử, tiêu biểu là văn hóa Đông Sơn.",
+     "ls": [
+      "vh-10"
+     ]
+    },
+    {
+     "t": "Ba lần tiếp xúc lớn",
+     "d": "Giao lưu và tiếp biến với Trung Hoa, Ấn Độ và phương Tây.",
+     "ls": [
+      "vh-10",
+      "vh-02"
+     ]
+    },
+    {
+     "t": "Đa tộc người, đa ngữ hệ",
+     "d": "54 dân tộc với ngôn ngữ thuộc nhiều nhóm khác nhau cùng tạo nên văn hóa quốc gia.",
+     "ls": [
+      "vh-10"
+     ]
+    },
+    {
+     "t": "Các vùng văn hóa",
+     "d": "Khác biệt giữa các vùng trong nước về lịch sử, môi trường và lối sống.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Biến đổi, bản sắc",
+   "d": "Văn hóa thay đổi thế nào và một nhóm tự nhận diện mình ra sao; khép vòng trở lại nhánh khái niệm.",
+   "kids": [
+    {
+     "t": "Sáng tạo, khuếch tán, tiếp biến",
+     "d": "Ba con đường khiến một nền văn hóa thay đổi từ bên trong và từ bên ngoài.",
+     "ls": [
+      "vh-08"
+     ]
+    },
+    {
+     "t": "Truyền thống được sáng tạo",
+     "d": "Nhiều biểu tượng «ngàn đời» được định hình khá gần đây để gắn kết cộng đồng.",
+     "ls": [
+      "vh-01"
+     ]
+    },
+    {
+     "t": "Đổi chuẩn và cái giá",
+     "d": "Thay một hệ thống nền tảng thì được tốc độ nhưng dễ bỏ lại tri thức cũ.",
+     "ls": [
+      "vh-02"
+     ]
+    },
+    {
+     "t": "Toàn cầu hóa, bản sắc",
+     "d": "Bản sắc được giữ và làm mới thế nào khi tiếp xúc ngày càng dày đặc.",
+     "ls": []
+    }
+   ]
+  }
+ ]
+}

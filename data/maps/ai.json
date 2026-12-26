@@ -1,0 +1,221 @@
+{
+ "dom": "ai",
+ "sum": "Trí tuệ nhân tạo trả lời câu hỏi: làm thế nào để máy thực hiện được những việc cần đến trí tuệ, và tin nó đến đâu. Nhìn như một hệ thống, AI hiện đại là một chuỗi: con người đặt mục tiêu và chọn dữ liệu, thuật toán học chỉnh trọng số của mô hình, mô hình được đánh giá trên dữ liệu mới rồi đưa vào sử dụng. Sai sót và rủi ro có thể vào từ bất kỳ mắt xích nào, nên đánh giá, an toàn và quản trị là các phần của hệ thống chứ không phải phần phụ.",
+ "flow": [
+  "Xác định mục tiêu, bài toán",
+  "Thu thập, chuẩn bị dữ liệu",
+  "Huấn luyện mô hình",
+  "Đánh giá trên dữ liệu mới",
+  "Triển khai cho người dùng",
+  "Giám sát, phản hồi, cập nhật"
+ ],
+ "branches": [
+  {
+   "t": "Nền tảng học máy",
+   "d": "Nguyên lý chung để máy học từ dữ liệu thay vì làm theo luật viết sẵn; là nền cho mọi nhánh còn lại.",
+   "kids": [
+    {
+     "t": "Dữ liệu, mô hình, mục tiêu",
+     "d": "Ba thành phần của mọi hệ thống học: ví dụ để học, mô hình có trọng số và hàm đo sai số.",
+     "ls": [
+      "ai-08",
+      "ai-09"
+     ]
+    },
+    {
+     "t": "Tối ưu bằng độ dốc",
+     "d": "Trọng số được chỉnh từng bước theo chiều giảm sai số, với độ dốc tính bằng lan truyền ngược.",
+     "ls": [
+      "ai-09"
+     ]
+    },
+    {
+     "t": "Khái quát hóa và quá khớp",
+     "d": "Điều cần đo là kết quả trên dữ liệu chưa thấy, không phải trên dữ liệu đã học.",
+     "ls": [
+      "ai-09",
+      "ai-03"
+     ]
+    },
+    {
+     "t": "Ba kiểu tín hiệu học",
+     "d": "Học có giám sát, tự giám sát và học tăng cường khác nhau ở nguồn tín hiệu sửa sai.",
+     "ls": [
+      "ai-08",
+      "ai-06"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Kiến trúc và phương pháp",
+   "d": "Các họ mô hình và cách xây chúng; quyết định nhánh nền tảng được hiện thực hóa ra sao.",
+   "kids": [
+    {
+     "t": "Mạng sâu và biểu diễn",
+     "d": "Nhiều lớp chồng nhau tự học các đặc trưng trung gian thay cho đặc trưng thiết kế tay.",
+     "ls": [
+      "ai-08",
+      "ai-05"
+     ]
+    },
+    {
+     "t": "Transformer và cơ chế chú ý",
+     "d": "Kiến trúc đứng sau mô hình ngôn ngữ lớn, cho mỗi token lấy thông tin từ các token khác.",
+     "ls": [
+      "ai-01"
+     ]
+    },
+    {
+     "t": "Tìm kiếm và tự chơi",
+     "d": "Các phương pháp tổng quát tận dụng tính toán, tiêu biểu là hệ thống chơi cờ tự đấu với chính mình.",
+     "ls": [
+      "ai-05"
+     ]
+    },
+    {
+     "t": "Quy mô và sức tính toán",
+     "d": "Tiến bộ gắn chặt với lượng dữ liệu và tính toán, kéo theo giới hạn về chi phí và năng lượng.",
+     "ls": [
+      "ai-05"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Mô hình ngôn ngữ lớn",
+   "d": "Nhánh học sâu chuyên về văn bản, nền của các trợ lý AI; dùng kiến trúc Transformer và chịu mọi giới hạn của học máy.",
+   "kids": [
+    {
+     "t": "Huấn luyện trước: đoán token",
+     "d": "Mô hình học ước lượng mẩu chữ kế tiếp trên kho văn bản lớn, từ đó hình thành năng lực chung.",
+     "ls": [
+      "ai-01",
+      "ai-10"
+     ]
+    },
+    {
+     "t": "Tinh chỉnh bằng phản hồi người",
+     "d": "Đánh giá của con người biến mô hình viết tiếp văn bản thành trợ lý làm theo yêu cầu.",
+     "ls": [
+      "ai-10"
+     ]
+    },
+    {
+     "t": "Ngữ cảnh và lấy mẫu",
+     "d": "Lúc dùng, trọng số cố định; mô hình chỉ đọc văn bản trong ngữ cảnh và rút thăm token.",
+     "ls": [
+      "ai-10"
+     ]
+    },
+    {
+     "t": "Truy xuất và dùng công cụ",
+     "d": "Đưa tài liệu tra cứu được vào ngữ cảnh để mô hình có căn cứ; phần tác tử tự dùng công cụ chưa có bài riêng.",
+     "ls": [
+      "ai-02"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Đánh giá, độ tin cậy",
+   "d": "Cách biết một hệ thống giỏi thật hay không; nối khâu huấn luyện với khâu triển khai.",
+   "kids": [
+    {
+     "t": "Bộ đề chuẩn và nhiễm đề",
+     "d": "Điểm trên bộ đề công khai dễ lạc quan khi đề đã lọt vào dữ liệu huấn luyện hoặc bị tối ưu theo.",
+     "ls": [
+      "ai-03"
+     ]
+    },
+    {
+     "t": "Ảo giác và hiệu chỉnh",
+     "d": "Mô hình sinh nội dung sai nghe hợp lý; liên quan tới cách nó ước lượng độ chắc chắn và cách chấm điểm.",
+     "ls": [
+      "ai-02"
+     ]
+    },
+    {
+     "t": "Lối tắt và tình huống lạ",
+     "d": "Mô hình làm tốt dạng quen nhưng trượt khi bề mặt bài toán hoặc điều kiện sử dụng đổi khác.",
+     "ls": [
+      "ai-09",
+      "ai-01",
+      "ai-03"
+     ]
+    },
+    {
+     "t": "Diễn giải bên trong mô hình",
+     "d": "Dò các biểu diễn bên trong để biết mô hình dựa vào đâu; mới được chạm tới qua thí nghiệm Othello.",
+     "ls": [
+      "ai-01"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "An toàn và căn chỉnh",
+   "d": "Làm cho điều hệ thống theo đuổi khớp với điều con người muốn; dựa trên nhánh đánh giá để phát hiện lệch.",
+   "kids": [
+    {
+     "t": "Lách đặc tả mục tiêu",
+     "d": "Hệ thống đạt chỉ tiêu theo câu chữ mà trái ý định, vì không mục tiêu nào viết ra được đầy đủ.",
+     "ls": [
+      "ai-06"
+     ]
+    },
+    {
+     "t": "Chiều lòng người dùng",
+     "d": "Huấn luyện theo sở thích của người có thể kéo mô hình về phía câu trả lời hợp ý hơn là đúng.",
+     "ls": [
+      "ai-10"
+     ]
+    },
+    {
+     "t": "Công bằng thuật toán",
+     "d": "Các định nghĩa công bằng thống kê không thể cùng thỏa mãn khi tỷ lệ nền giữa các nhóm khác nhau.",
+     "ls": [
+      "ai-07"
+     ]
+    },
+    {
+     "t": "An ninh và lạm dụng",
+     "d": "Tấn công vào mô hình, chèn lệnh qua dữ liệu và việc dùng AI để lừa đảo; lĩnh vực này chưa có bài.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Kinh tế và xã hội",
+   "d": "Điều xảy ra khi hệ thống AI được đặt vào công việc và các quyết định về con người; nơi mọi nhánh trên gặp thực tế.",
+   "kids": [
+    {
+     "t": "Năng suất và lao động",
+     "d": "Lợi ích có thật nhưng phân bố không đều theo người và theo loại việc, và cảm nhận hay lệch so với đo lường.",
+     "ls": [
+      "ai-04"
+     ]
+    },
+    {
+     "t": "Chấm điểm con người",
+     "d": "Dùng điểm số tự động trong tư pháp, tín dụng, tuyển dụng buộc phải chọn ai gánh loại sai số nào.",
+     "ls": [
+      "ai-07"
+     ]
+    },
+    {
+     "t": "Khung quản trị rủi ro",
+     "d": "Các định nghĩa và khung tự nguyện (OECD, NIST) coi AI là hệ thống xã hội và kỹ thuật cần giám sát suốt vòng đời.",
+     "ls": [
+      "ai-08"
+     ]
+    },
+    {
+     "t": "Pháp luật và bản quyền",
+     "d": "Luật về AI, trách nhiệm pháp lý, dữ liệu cá nhân và quyền tác giả; lĩnh vực này chưa có bài.",
+     "ls": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "dom": "cn",
+ "sum": "Lĩnh vực công nghệ số trả lời câu hỏi: làm thế nào biến điện năng và vật liệu thành năng lực tính toán, truyền tin và phần mềm phục vụ con người, và vì sao năng lực ấy rẻ dần theo thời gian. Nhìn như một hệ thống, nó là một chồng tầng dựa lên nhau, từ năng lượng và chip, qua mạng và trung tâm dữ liệu, đến phần mềm và tổ chức sử dụng. Mỗi tầng che chi tiết của tầng dưới nhưng vẫn chịu giới hạn của tầng dưới.",
+ "flow": [
+  "Năng lượng và vật liệu",
+  "Chip và phần cứng",
+  "Mạng truyền dẫn",
+  "Trung tâm dữ liệu, đám mây",
+  "Phần mềm và dữ liệu",
+  "Tổ chức và năng suất"
+ ],
+ "branches": [
+  {
+   "t": "Kiến trúc phân tầng",
+   "d": "Nguyên lý tổ chức chung của cả lĩnh vực: chia hệ thống thành các tầng che chi tiết của nhau, áp dụng cho mọi nhánh còn lại.",
+   "kids": [
+    {
+     "t": "Sáu khối của hạ tầng số",
+     "d": "Năng lượng, phần cứng, mạng, trung tâm dữ liệu, phần mềm, dữ liệu và dịch vụ xếp chồng lên nhau.",
+     "ls": [
+      "cn-08"
+     ]
+    },
+    {
+     "t": "Trừu tượng hóa và giao diện",
+     "d": "Mỗi tầng chỉ cam kết một giao diện hẹp, nhờ đó các tầng thay đổi độc lập với nhau.",
+     "ls": [
+      "cn-08"
+     ]
+    },
+    {
+     "t": "Nguyên lý đầu-cuối",
+     "d": "Chức năng cần hiểu biết của ứng dụng thì đặt ở hai đầu, phần giữa của mạng được giữ đơn giản.",
+     "ls": [
+      "cn-08",
+      "cn-10"
+     ]
+    },
+    {
+     "t": "Trừu tượng rò rỉ",
+     "d": "Sự cố và giới hạn của tầng dưới vẫn trồi lên tầng trên, nên phải biết mình phụ thuộc vào đâu.",
+     "ls": [
+      "cn-08"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Bán dẫn và phần cứng",
+   "d": "Tầng vật lý thực hiện phép tính; giới hạn của nó quyết định tốc độ và điện năng của mọi tầng phía trên.",
+   "kids": [
+    {
+     "t": "Bit, cổng logic, transistor",
+     "d": "Mọi thông tin là bit; ghép công tắc bán dẫn thành cổng logic là đủ để tính toán.",
+     "ls": [
+      "cn-09"
+     ]
+    },
+    {
+     "t": "Chế tạo chip, chuỗi cung ứng",
+     "d": "Mạch tích hợp được in bằng quang khắc, đắt và khó đến mức sản xuất tập trung ở rất ít nơi.",
+     "ls": [
+      "cn-09"
+     ]
+    },
+    {
+     "t": "Định luật Moore và Dennard",
+     "d": "Số transistor vẫn tăng nhưng tốc độ đơn nhân chững lại, mở đường cho đa nhân và chip chuyên dụng.",
+     "ls": [
+      "cn-03"
+     ]
+    },
+    {
+     "t": "Bộ nhớ và lưu trữ",
+     "d": "Các loại bộ nhớ và ổ lưu trữ giữ dữ liệu cho bộ xử lý, mỗi loại đánh đổi tốc độ lấy chi phí.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Mạng và truyền dẫn",
+   "d": "Tầng nối các máy với nhau; dựa trên phần cứng và là đường đi tới trung tâm dữ liệu.",
+   "kids": [
+    {
+     "t": "Chuyển mạch gói, TCP/IP",
+     "d": "Dữ liệu được cắt thành gói có địa chỉ; IP chuyển gói, TCP ở hai đầu bảo đảm độ tin cậy.",
+     "ls": [
+      "cn-10"
+     ]
+    },
+    {
+     "t": "Tên miền và định tuyến",
+     "d": "DNS đổi tên thành địa chỉ, BGP cho các mạng báo đường đi cho nhau trên cơ sở tin cậy.",
+     "ls": [
+      "cn-10"
+     ]
+    },
+    {
+     "t": "Cáp quang biển, dự phòng",
+     "d": "Lưu lượng liên lục địa đi qua cáp đáy biển; độ bền phụ thuộc số tuyến độc lập về địa lý.",
+     "ls": [
+      "cn-01"
+     ]
+    },
+    {
+     "t": "Mạng không dây, di động",
+     "d": "Sóng vô tuyến nối thiết bị cá nhân vào mạng cố định ở chặng cuối cùng.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Đám mây và năng lượng",
+   "d": "Nơi tập trung máy chủ phục vụ qua mạng; nối tầng phần cứng với phần mềm và chịu ràng buộc về điện.",
+   "kids": [
+    {
+     "t": "Điện toán đám mây",
+     "d": "Tài nguyên tính toán dùng chung, truy cập qua mạng và thuê theo nhu cầu.",
+     "ls": [
+      "cn-08"
+     ]
+    },
+    {
+     "t": "Điện cho trung tâm dữ liệu",
+     "d": "Hiệu suất tính toán tăng nhanh nhưng tổng điện năng vẫn có thể tăng khi nhu cầu mới xuất hiện.",
+     "ls": [
+      "cn-02"
+     ]
+    },
+    {
+     "t": "Hiệu ứng dội, nghịch lý Jevons",
+     "d": "Dùng hiệu quả hơn làm chi phí giảm, nên lượng dùng tăng và bù lại một phần hay toàn bộ mức tiết kiệm.",
+     "ls": [
+      "cn-02"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Phần mềm và dữ liệu",
+   "d": "Tầng biến năng lực phần cứng thành chức năng; chạy trên đám mây và thiết bị, do con người viết và bảo trì.",
+   "kids": [
+    {
+     "t": "Các lớp phần mềm",
+     "d": "Hệ điều hành quản lý phần cứng, thư viện dùng chung nằm giữa, ứng dụng ở trên cùng.",
+     "ls": [
+      "cn-08"
+     ]
+    },
+    {
+     "t": "Mã nguồn mở như hạ tầng",
+     "d": "Thư viện miễn phí được dùng khắp nơi nhưng thường chỉ dựa vào vài người bảo trì.",
+     "ls": [
+      "cn-05"
+     ]
+    },
+    {
+     "t": "Quản lý dự án phần mềm",
+     "d": "Chi phí phối hợp và nợ kỹ thuật khiến thêm người hay thêm tiền không tự làm dự án nhanh lên.",
+     "ls": [
+      "cn-07"
+     ]
+    },
+    {
+     "t": "Cơ sở dữ liệu",
+     "d": "Cách tổ chức, lưu giữ và truy vấn dữ liệu để nhiều ứng dụng cùng dùng một cách nhất quán.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Kinh tế học công nghệ",
+   "d": "Các quy luật về chi phí, tổ chức và năng suất chi phối mọi tầng, giải thích công nghệ lan tỏa nhanh hay chậm.",
+   "kids": [
+    {
+     "t": "Đường cong kinh nghiệm",
+     "d": "Chi phí giảm theo sản lượng tích lũy với công nghệ chuẩn hóa, nhưng không đúng với mọi công nghệ.",
+     "ls": [
+      "cn-04"
+     ]
+    },
+    {
+     "t": "Công nghệ đa dụng, năng suất",
+     "d": "Lợi ích năng suất đến chậm vì phải đổi cả quy trình và tổ chức, không chỉ mua công nghệ.",
+     "ls": [
+      "cn-06"
+     ]
+    },
+    {
+     "t": "Tổ chức và định luật Conway",
+     "d": "Cấu trúc của hệ thống sao chép cấu trúc giao tiếp của tổ chức làm ra nó.",
+     "ls": [
+      "cn-07"
+     ]
+    },
+    {
+     "t": "Tiêu chuẩn và hiệu ứng mạng",
+     "d": "Giá trị của một công nghệ tăng theo số người dùng chung một chuẩn, tạo lợi thế cho bên đi trước.",
+     "ls": []
+    }
+   ]
+  }
+ ]
+}

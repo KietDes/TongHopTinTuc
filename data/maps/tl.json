@@ -1,0 +1,202 @@
+{
+ "dom": "tl",
+ "sum": "Lĩnh vực này hỏi: tâm trí con người vận hành ra sao, và những lời dạy về cách sống của Phật giáo, Nho gia, Đạo gia đứng ở đâu trước bằng chứng thực nghiệm. Nó vận hành như một quy trình đối chiếu: đọc kinh điển để biết lời dạy thật sự nói gì, tìm khái niệm tâm lý học gần nhất, cân bằng chứng, rồi ghi rõ chỗ khớp và chỗ lệch. Tâm lý học cung cấp phần mô tả ở nhiều tầng (sinh học, nhận thức và cảm xúc, xã hội); ba truyền thống cung cấp câu hỏi chuẩn tắc về việc nên sống thế nào.",
+ "flow": [
+  "Kinh điển nêu câu hỏi",
+  "Tìm khái niệm tâm lý gần",
+  "Xét bằng chứng thực nghiệm",
+  "Ghi chỗ khớp, chỗ lệch",
+  "Vận dụng có giới hạn"
+ ],
+ "branches": [
+  {
+   "t": "Phương pháp và bằng chứng",
+   "d": "Cách tâm lý học kiểm tra một phát biểu; đây là thước đo dùng chung cho mọi nhánh còn lại.",
+   "kids": [
+    {
+     "t": "Mô tả và chuẩn tắc",
+     "d": "Khoa học cho biết con người vận hành ra sao; kinh điển chủ yếu nói nên sống thế nào, nên không bên nào thay được bên kia.",
+     "ls": [
+      "tl-08"
+     ]
+    },
+    {
+     "t": "Thiết kế nghiên cứu, nhân quả",
+     "d": "Tương quan chưa phải nhân quả; muốn nói nhân quả cần phân nhóm ngẫu nhiên và nhóm đối chứng tốt.",
+     "ls": [
+      "tl-10"
+     ]
+    },
+    {
+     "t": "Cỡ hiệu ứng và lặp lại",
+     "d": "Một kết quả đáng tin khi hiệu ứng đủ lớn và được nhóm độc lập làm lại, tốt nhất là có đăng ký trước.",
+     "ls": [
+      "tl-10",
+      "tl-06"
+     ]
+    },
+    {
+     "t": "Quy trình đối chiếu bốn bước",
+     "d": "Đọc nguyên điển, tìm khái niệm gần nhất, xét bằng chứng, ghi chỗ lệch; «tương thích» chưa phải «chứng minh».",
+     "ls": [
+      "tl-08",
+      "tl-07"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Ba truyền thống phương Đông",
+   "d": "Nguồn của các câu hỏi về cách sống; mỗi truyền thống nối với một vùng khác nhau của tâm lý học.",
+   "kids": [
+    {
+     "t": "Phật giáo: khổ và dứt khổ",
+     "d": "Tứ diệu đế, khát ái, năm uẩn, quán sát thân tâm; nối với nhánh cảm xúc, chú ý và động lực.",
+     "ls": [
+      "tl-09",
+      "tl-01",
+      "tl-03"
+     ]
+    },
+    {
+     "t": "Nho gia: nhân, lễ, tu thân",
+     "d": "Thành người trong quan hệ nhờ học và khuôn phép lặp lại; nối với nhánh thói quen và phát triển đạo đức.",
+     "ls": [
+      "tl-09",
+      "tl-04",
+      "tl-06"
+     ]
+    },
+    {
+     "t": "Đạo gia: tự nhiên, vô vi",
+     "d": "Sống thuận với Đạo, bớt cưỡng ép và ham muốn; nối với nhánh kỹ năng tự động và câu hỏi về «đủ».",
+     "ls": [
+      "tl-09",
+      "tl-02",
+      "tl-05"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Cảm xúc và chú ý",
+   "d": "Tầng trải nghiệm tức thời của tâm trí; là nơi Phật giáo và tâm lý học lâm sàng gặp nhau nhiều nhất.",
+   "kids": [
+    {
+     "t": "Đau và khổ vì đau",
+     "d": "Cường độ cảm giác và độ khó chịu là hai chiều tách được, có cơ sở thần kinh khác nhau.",
+     "ls": [
+      "tl-01"
+     ]
+    },
+    {
+     "t": "Chú ý, tâm trí lang thang",
+     "d": "Tâm trí thường tự rời khỏi việc đang làm, gắn với hoạt động của mạng mặc định trong não.",
+     "ls": [
+      "tl-07"
+     ]
+    },
+    {
+     "t": "Điều hòa cảm xúc",
+     "d": "Các cách con người thay đổi cảm xúc của mình (đánh giá lại, kìm nén, chấp nhận) và hệ quả của từng cách.",
+     "ls": []
+    },
+    {
+     "t": "Chánh niệm trong lâm sàng",
+     "d": "Thiền được đưa vào chương trình trị liệu và thử nghiệm; hiệu quả ghi nhận ở mức nhỏ đến vừa, không thay thế điều trị.",
+     "ls": [
+      "tl-01",
+      "tl-07",
+      "tl-08"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Động lực và hạnh phúc",
+   "d": "Vì sao con người muốn, và điều đạt được làm họ hài lòng đến đâu; nối với khát ái của Phật giáo và tri túc của Đạo gia.",
+   "kids": [
+    {
+     "t": "Muốn và thích",
+     "d": "Lực thôi thúc tìm kiếm và khoái cảm khi hưởng là hai hệ tách được trong não.",
+     "ls": [
+      "tl-03"
+     ]
+    },
+    {
+     "t": "Thích nghi khoái lạc",
+     "d": "Cảm xúc với hoàn cảnh mới phai dần theo thời gian, nhưng sự thích nghi không hoàn toàn.",
+     "ls": [
+      "tl-03"
+     ]
+    },
+    {
+     "t": "Thu nhập, so sánh, biết đủ",
+     "d": "Hạnh phúc tăng theo logarit thu nhập và chịu ảnh hưởng của mốc so sánh với người xung quanh.",
+     "ls": [
+      "tl-02"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Thói quen và kỹ năng",
+   "d": "Cách hành vi được hình thành và tự động hóa; nối với lễ của Nho gia và vô vi của Đạo gia.",
+   "kids": [
+    {
+     "t": "Tự chủ và thói quen",
+     "d": "Người tự chủ chủ yếu dựa vào thói quen gắn với bối cảnh, ít dựa vào sức mạnh ý chí từng lúc.",
+     "ls": [
+      "tl-04"
+     ]
+    },
+    {
+     "t": "Kỹ năng tự động, áp lực",
+     "d": "Chú ý có ý thức vào từng bước làm hỏng kỹ năng đã thành thạo, nhất là khi căng thẳng.",
+     "ls": [
+      "tl-05"
+     ]
+    },
+    {
+     "t": "Luyện tập có chủ đích",
+     "d": "Sự thành thạo đến từ luyện tập nhiều nỗ lực nhắm vào điểm yếu; sự dễ dàng là kết quả, không phải phương pháp.",
+     "ls": [
+      "tl-05"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Cái tôi và xã hội",
+   "d": "Con người là ai và trở nên tốt bằng cách nào; nơi các câu hỏi triết học của ba truyền thống khó kiểm chứng nhất.",
+   "kids": [
+    {
+     "t": "Cái tôi và vô ngã",
+     "d": "Suy nghĩ quy chiếu về bản thân có cơ sở thần kinh, nhưng điều đó không trả lời câu hỏi triết học về tự ngã.",
+     "ls": [
+      "tl-07"
+     ]
+    },
+    {
+     "t": "Phát triển đạo đức ở trẻ",
+     "d": "Khuynh hướng giúp đỡ xuất hiện sớm đến đâu, và bằng chứng trên trẻ nhỏ có lặp lại được không.",
+     "ls": [
+      "tl-06"
+     ]
+    },
+    {
+     "t": "Nhân cách, khác biệt cá nhân",
+     "d": "Những nét tính cách ổn định khiến người này khác người kia và mức độ chúng thay đổi theo thời gian.",
+     "ls": []
+    },
+    {
+     "t": "Ảnh hưởng xã hội, văn hóa",
+     "d": "Người khác và nền văn hóa định hình suy nghĩ, hành vi ra sao; kết quả trên mẫu phương Tây có đúng ở nơi khác không.",
+     "ls": [
+      "tl-10"
+     ]
+    }
+   ]
+  }
+ ]
+}

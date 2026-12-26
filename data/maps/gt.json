@@ -1,0 +1,177 @@
+{
+ "dom": "gt",
+ "sum": "Giao tiếp trả lời câu hỏi: làm thế nào để điều trong đầu một người trở thành hiểu biết chung và hành động chung của nhiều người. Nhìn như một hệ thống, đó là vòng lặp mã hóa, truyền qua kênh, giải mã và phản hồi, diễn ra trong một quan hệ và một bối cảnh. Trên vòng lặp nền ấy là các mục đích khó dần: hiểu nhau, góp ý, thuyết phục, xử lý xung đột và đàm phán.",
+ "flow": [
+  "Ý định và mục đích",
+  "Mã hóa thành thông điệp",
+  "Truyền qua kênh",
+  "Người nhận giải mã",
+  "Phản hồi và điều chỉnh",
+  "Cập nhật nền chung"
+ ],
+ "branches": [
+  {
+   "t": "Quá trình giao tiếp",
+   "d": "Khung nền của lĩnh vực: các thành phần và mô hình mô tả một cuộc trao đổi; mọi nhánh khác đều là một khâu hoặc một mục đích đặt trên khung này.",
+   "kids": [
+    {
+     "t": "Mô hình và thành phần",
+     "d": "Người gửi, mã hóa, kênh, nhiễu, giải mã, phản hồi và bối cảnh, qua ba mô hình truyền tin, tương tác, giao dịch.",
+     "ls": [
+      "gt-08"
+     ]
+    },
+    {
+     "t": "Nội dung và quan hệ",
+     "d": "Mỗi thông điệp vừa mang thông tin vừa ngầm nói về quan hệ giữa hai bên, và mặt sau định hướng cách hiểu mặt trước.",
+     "ls": [
+      "gt-08"
+     ]
+    },
+    {
+     "t": "Nền chung và hiểu lầm",
+     "d": "Hiểu nhau là việc làm chung; hiểu lầm nảy sinh khi một bên tưởng điều mình biết cũng là điều bên kia biết.",
+     "ls": [
+      "gt-08",
+      "gt-03"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Kênh và tín hiệu",
+   "d": "Khâu truyền của vòng lặp: mỗi kênh mang được những loại tín hiệu khác nhau, nên cùng một ý định có thể đến nơi rất khác; nối trực tiếp với nhánh tiếp nhận.",
+   "kids": [
+    {
+     "t": "Lời và phi ngôn ngữ",
+     "d": "Câu chữ mang thông tin và lập luận, còn giọng và nét mặt mang thái độ; khi hai bên lệch nhau, người nghe tin điệu bộ hơn.",
+     "ls": [
+      "gt-01"
+     ]
+    },
+    {
+     "t": "Giao tiếp qua văn bản",
+     "d": "Chữ viết mất tín hiệu giọng điệu, người viết không nhận ra điều đó và người đọc lấp chỗ trống theo hướng tiêu cực.",
+     "ls": [
+      "gt-04"
+     ]
+    },
+    {
+     "t": "Chọn kênh theo thông điệp",
+     "d": "Cân nhắc giữa kênh giàu tín hiệu (gặp, gọi) và kênh lưu vết (văn bản) tùy độ mơ hồ và độ nhạy cảm của nội dung.",
+     "ls": [
+      "gt-04"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Nghe, nói và phản hồi",
+   "d": "Khâu mã hóa, giải mã và phản hồi ở cấp hai người: kỹ năng nền mà thuyết phục, xử lý xung đột và đàm phán đều dựa vào.",
+   "kids": [
+    {
+     "t": "Lắng nghe và đặt câu hỏi",
+     "d": "Câu hỏi nối tiếp và việc diễn đạt lại là bằng chứng nhìn thấy được rằng mình đã nghe và hiểu.",
+     "ls": [
+      "gt-02"
+     ]
+    },
+    {
+     "t": "Diễn đạt cho người mới",
+     "d": "Người thạo việc khó hình dung trạng thái chưa biết, nên phải kiểm chứng mức hiểu trên người thật.",
+     "ls": [
+      "gt-03"
+     ]
+    },
+    {
+     "t": "Phản hồi và góp ý",
+     "d": "Góp ý có ích khi hướng chú ý vào việc và bước tiếp theo, thay vì vào con người và lòng tự trọng.",
+     "ls": [
+      "gt-05"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Thuyết phục và ảnh hưởng",
+   "d": "Giao tiếp nhằm thay đổi thái độ và hành vi của người khác; dựa trên nhánh nghe nói và là công cụ của nhánh xung đột, đàm phán.",
+   "kids": [
+    {
+     "t": "Uy tín, cảm xúc, lập luận",
+     "d": "Ba phương tiện thuyết phục cổ điển của Aristotle: ethos, pathos, logos.",
+     "ls": [
+      "gt-09"
+     ]
+    },
+    {
+     "t": "Hai con đường thuyết phục",
+     "d": "Người nghe xử lý kỹ lập luận khi có động lực và khả năng; nếu không, họ dựa vào tín hiệu ngoại vi.",
+     "ls": [
+      "gt-09"
+     ]
+    },
+    {
+     "t": "Kháng cự và tự thuyết phục",
+     "d": "Ép buộc gây phản kháng; người lưỡng lự đổi ý dễ hơn khi chính họ nói ra lý do thay đổi.",
+     "ls": [
+      "gt-07"
+     ]
+    },
+    {
+     "t": "Ảnh hưởng xã hội, tuân thủ",
+     "d": "Các nguyên tắc như đáp lễ, cam kết, bằng chứng xã hội và chuẩn mực nhóm.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Xung đột và đàm phán",
+   "d": "Giao tiếp khi mục tiêu của các bên vênh nhau; dùng toàn bộ các nhánh trước: nghe để tìm lợi ích, thuyết phục để đi đến thỏa thuận.",
+   "kids": [
+    {
+     "t": "Loại xung đột, cách ứng xử",
+     "d": "Xung đột nhiệm vụ, quan hệ, quy trình và năm cách ứng xử trên hai trục quyết đoán, hợp tác.",
+     "ls": [
+      "gt-10"
+     ]
+    },
+    {
+     "t": "Lợi ích, BATNA, neo giá",
+     "d": "Tìm lợi ích sau lập trường, biết phương án thay thế của mình và hiểu tác động của đề nghị đầu tiên.",
+     "ls": [
+      "gt-06"
+     ]
+    },
+    {
+     "t": "Hòa giải và đối thoại khó",
+     "d": "Vai trò của bên thứ ba và cách dẫn dắt những cuộc trao đổi nặng cảm xúc.",
+     "ls": []
+    }
+   ]
+  },
+  {
+   "t": "Tổ chức và văn hóa",
+   "d": "Giao tiếp ở cấp nhóm, tổ chức và giữa các nền văn hóa: bối cảnh bao quanh và định hình mọi nhánh trên.",
+   "kids": [
+    {
+     "t": "Giao tiếp trong nhóm",
+     "d": "Cách nhóm trao đổi, góp ý và xử lý bất đồng ảnh hưởng đến hiệu quả chung.",
+     "ls": [
+      "gt-10",
+      "gt-05"
+     ]
+    },
+    {
+     "t": "Trình bày trước công chúng",
+     "d": "Cấu trúc bài nói, kể chuyện và trình bày số liệu cho một người nói với nhiều người nghe.",
+     "ls": []
+    },
+    {
+     "t": "Giao tiếp liên văn hóa",
+     "d": "Khác biệt về mức trực tiếp, ngữ cảnh và thể diện giữa các nền văn hóa.",
+     "ls": []
+    }
+   ]
+  }
+ ]
+}
