@@ -38,7 +38,8 @@ js/pages.js             trang Hôm nay, Tiến độ, khung Cài đặt
 js/bubble.js            bong bóng 💬: Hỏi AI · Sổ ghi · Ghi lỗi
 js/sync.js              đồng bộ qua kho GitHub riêng tư
 js/update.js            tự nhận bản mới (PHẢI nạp cuối cùng)
-data/lessons/<id>.json  bài học, mỗi lĩnh vực một tệp (13 tệp × 7 bài = 91 bài)
+data/lessons/<id>.json  bài học, mỗi lĩnh vực một tệp (13 tệp × 10 bài = 130 bài); THỨ TỰ TRONG TỆP = thứ tự học, từ nền đến nâng cao
+data/maps/<id>.json     sơ đồ tư duy hệ thống của từng lĩnh vực
 data/news.json          bảng tin, do GitHub Actions ghi lại 4 lần mỗi ngày
 assets/                 logo.svg, icon PNG, favicon, og-image (sinh bằng scripts/make_icons.py)
 scripts/fetch_news.py   lấy RSS → data/news.json
@@ -114,14 +115,14 @@ Thân bài chỉ dùng `**đậm**` và chú thích `[n]` trỏ tới `src[n-1]`
 
 Mã lĩnh vực: `cn` công nghệ · `ai` · `tt` truyền thông · `mk` marketing · `tc` tài chính · `kd` kinh doanh · `dt` đầu tư · `thue` · `tl` tâm lý Phật Đạo Nho · `gt` giao tiếp · `at` an toàn thông tin · `vh` văn hóa · `lt` lượng tử nguyên tử. Danh sách, biểu tượng, màu: `DOMS` trong `core.js`.
 
-**Kế hoạch ngày** (`learn.js`): thứ tự gốc là bài số 1 của cả 13 lĩnh vực, rồi bài số 2…, nên mỗi ngày 3 lĩnh vực khác nhau. Hết bài mới thì lấy bài đang nhớ kém nhất. 91 bài ≈ 30 ngày. Người dùng đổi từng bài được (↻), tắt lĩnh vực được (⚙️).
+**Kế hoạch ngày** (`learn.js`): thứ tự gốc là bài đứng đầu tệp (nền nhất, `L.ord = 0`) của cả 13 lĩnh vực, rồi bài thứ hai…, nên mỗi ngày 3 lĩnh vực khác nhau. Số trong `id` KHÔNG còn là thứ tự học (bài `-08` thường đứng đầu); không đổi `id` vì thẻ ôn tập gắn theo `id`. Hết bài mới thì lấy bài đang nhớ kém nhất. 130 bài ≈ 43 ngày. Người dùng đổi từng bài được (↻), tắt lĩnh vực được (⚙️).
 
 **Buổi học 50 phút, 6 phần cố định**:
 
 | # | Phần | Phút | Làm gì |
 |---|---|---|---|
-| 1 | Khởi động | 7 | Ôn thẻ đến hạn (sắp quên nhất trước). Còn giờ: «đoán trước» câu số 6 của mỗi bài sắp học, không tính điểm. |
-| 2–4 | Bài 1, 2, 3 | 13, 13, 11 | Đọc bài (chưa hiện ý chốt) → gấp bài → 4 câu đầu từ trí nhớ → câu sai hỏi lại → hiện ý chốt. |
+| 1 | Khởi động | 7 | Ôn thẻ đến hạn của bài ĐÃ HỌC (sắp quên nhất trước), rồi xem trước ba bài hôm nay. Không hỏi gì về bài chưa học (v2, theo góp ý người học). |
+| 2–4 | Bài 1, 2, 3 | 13, 13, 11 | Xem video (nếu có), đọc hoặc nghe đọc bài (chưa hiện ý chốt) → gấp bài → 4 câu đầu từ trí nhớ → câu sai hỏi lại → hiện ý chốt. |
 | 5 | Tự luận | 4 | Viết trả lời một câu hỏi; tự đánh dấu các ý đã có, hoặc nhờ AI chấm. |
 | 6 | Chốt bài | 2 | Mỗi bài một câu (câu đã sai, hoặc câu số 5); sai thì hỏi lại đến khi đúng. |
 
@@ -133,6 +134,16 @@ Mã lĩnh vực: `cn` công nghệ · `ai` · `tt` truyền thông · `mk` marke
 - Trang đọc bài trong Thư viện: bấm «Làm 6 câu hỏi» thì bài được gấp lại (hỏi là để nhớ lại, không phải để dò).
 
 **Chất lượng câu hỏi**: `validate_lessons.py` chặn (a) lựa chọn kiểu «tất cả các ý trên» vì app xáo thứ tự, (b) đáp án đúng là lựa chọn dài nhất ở hơn 3/6 câu của một bài, (c) đáp án đúng dài hơn hẳn. Lý do: người học không được đoán ra đáp án nhờ độ dài.
+
+**Video trong bài** (v2): trường tùy chọn `vid: { id (11 ký tự YouTube), t, ch, lang: 'vi'|'en' }`. Bài hiện ảnh bìa; bấm mới nạp khung `youtube-nocookie.com/embed/<id>` ngay trong bài (không mở trang khác). Khung video phải có `referrerpolicy="strict-origin-when-cross-origin"` vì trang đặt `no-referrer` (thiếu là YouTube báo lỗi 153). Video là của bên thứ ba, chỉ để nghe giảng thêm; câu hỏi dựa trên bài viết. Kiểm tra video còn sống: gọi `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<id>&format=json` phải ra 200. Bài AI soạn không bao giờ có video.
+
+**Nghe đọc bài** (v2): nút «🔊 Nghe đọc bài» dùng `speechSynthesis` của trình duyệt, giọng `vi-VN`; tự dừng khi sang câu hỏi hoặc đổi trang. Máy không có giọng Việt thì báo cách thêm.
+
+**Sơ đồ hệ thống** (v2): `data/maps/<id>.json` = `{ dom, sum, flow[4–6 mắt xích], branches[4–6 × { t, d, kids[2–4 × { t, d, ls[id bài] }] }] }`. Hiện ở đầu trang lĩnh vực (`#lib/<id>`); mỗi ý con trỏ tới bài dạy nó, `ls: []` nghĩa là chưa có bài (chỗ cần soạn thêm). Thêm bài mới thì thêm `id` vào `ls` phù hợp. `A.loadMap(id)` nạp lười; thiếu tệp thì trang vẫn chạy.
+
+**Trang lĩnh vực** (v2): thanh tiến độ, sơ đồ, rồi «Lộ trình» đánh số Bài 1…n; mỗi dòng cho biết đã học chưa (✓), số lần, điểm lần cuối, % còn nhớ.
+
+**Nhắc học qua mail** (v2): thẻ ở trang Tiến độ, bật/tắt và chọn tối đa 2 giờ nhắc (`S.remind`, giờ Việt Nam, đi theo đồng bộ); `sync.js` ghi lại tệp lịch trong kho dữ liệu với `cron` tương ứng.
 
 ## 6. Phần tin tức
 
@@ -215,7 +226,8 @@ rồi mở http://localhost:8766. Cấu hình sẵn tên `trithuc` trong `..\.cl
 
 ## 13. Giới hạn đã biết
 
-- Nguồn dẫn: 277 đường dẫn đã được kiểm là mở được (12/2026), nhưng nhiều con số trong bài được người soạn (AI) ghi theo trí nhớ về công trình gốc, chưa đối chiếu toàn văn. Thấy sai: ghi vào 💬 → Lỗi.
+- Việc cần cập nhật sau 01/01/2027: `thue-03` (mức GTGT 8% hết hạn 31/12/2026), `tc-10` (lãi suất điều hành hiện hành), `tc-03`/`tc-06` (Luật NHNN sửa đổi, room tín dụng), `at-06` (luật an ninh mạng, dữ liệu mới), `lt-07` (ngày phát hành NIST IR 8547 bản chính thức).
+- Nguồn dẫn: 277 đường dẫn của 91 bài đầu đã được kiểm là mở được (12/2026); đường dẫn của 39 bài thêm ở v2 do tác tử soạn tự kiểm, nhưng nhiều con số trong bài được người soạn (AI) ghi theo trí nhớ về công trình gốc, chưa đối chiếu toàn văn. Thấy sai: ghi vào 💬 → Lỗi.
 - Bài lĩnh vực `thue`: nhiều chi tiết lấy từ bản tóm tắt của hãng kiểm toán và báo chí vì trang văn bản gốc chặn truy cập. Trước khi áp dụng phải tra văn bản gốc.
 - RSS của báo có thể đổi địa chỉ: xem `feeds` trong `data/news.json` hoặc nhật ký Actions để biết nguồn nào hỏng.
 - Lịch `cron` của GitHub có thể trễ 5–30 phút, và tự tắt nếu kho không có hoạt động 60 ngày (commit bản tin hằng ngày giữ cho kho luôn có hoạt động).
@@ -232,3 +244,14 @@ rồi mở http://localhost:8766. Cấu hình sẵn tên `trithuc` trong `..\.cl
 - Kiểm tra 277 đường dẫn nguồn; sửa 2 đường dẫn hỏng.
 - Chạy thử trên trình duyệt: trọn một buổi 6 phần, báo cáo, bảng tin, xu hướng, thời tiết, kho lưu, thư viện, trang bài, tiến độ, cài đặt, bong bóng, bản điện thoại, giao diện tối, gộp dữ liệu và dấu «đã xóa».
 - Chưa thử được với GitHub thật: đồng bộ (cần token của người dùng) và AI (cần khóa của người dùng). Mã hai phần này chuyển từ app Tiếng Trung đang chạy ổn.
+
+### 2026-12-26 · Phiên 2 · sửa 6 ghi chú lỗi đầu tiên của người học (v2)
+Người học bật đồng bộ và ghi 6 ghi chú ở 💬 → Lỗi. Đã sửa cả 6:
+1. «Chưa có nền mà đã cho làm bài»: bỏ phần «đoán trước» ở Khởi động; chỉ ôn bài đã học, rồi xem trước ba bài.
+2. «Có video, học trong app, không mở trang khác»: thêm `vid` (120/130 bài có video YouTube nhúng) và nút nghe đọc bài.
+3. «Thêm kiến thức, sắp từ cơ bản đến nâng cao, đọc xong hiểu một hệ thống»: mỗi lĩnh vực thêm 3 bài nền (id `-08`, `-09`, `-10`, trong đó một bài toàn cảnh đứng đầu), sắp lại thứ tự cả 10 bài. Tổng 130 bài.
+4. «Mỗi mục có sơ đồ tư duy hệ thống»: `data/maps/*.json` + khung hiển thị.
+5. «Đánh dấu đã học và học được bao nhiêu; chủ đề chỉ thêm không bớt; thông tin phải chính xác»: dòng bài hiện ✓, số lần, điểm, % nhớ. Không xóa bài nào. Về độ chính xác: 3 bài mới của mỗi lĩnh vực chỉ ghi con số khi tác tử soạn đã thấy trong nguồn mở được; chỗ chưa xác minh được viết định tính (danh sách chi tiết nằm trong báo cáo phiên, tóm tắt ở mục 13).
+6. «Cài nhắc hẹn mail ngay trong app»: thẻ nhắc mail ở trang Tiến độ, chọn được giờ.
+Việc khác: gỡ 6 video quá dài (≥ 45 phút) hoặc lệch nội dung bài; sửa một câu hỏi của `gt-02` lệch số với thân bài.
+Video chỉ được chọn theo tiêu đề, kênh, thời lượng (không ai xem hết nội dung); thấy video lệch bài thì xóa `vid` của bài đó.

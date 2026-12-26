@@ -1,172 +1,383 @@
 [
  {
-  "id": "tt-01",
+  "id": "tt-08",
   "dom": "tt",
-  "title": "Tin sai chạy nhanh hơn tin đúng: lỗi của bot hay của người?",
-  "q": "Ai cũng đoán tin sai lan nhanh là do tài khoản máy và thuật toán. Bộ dữ liệu lớn về chuyện này lại chỉ vào một thủ phạm khác. Đó là ai, và kết luận ấy vững đến đâu?",
+  "title": "Truyền thông như một hệ thống: ai nói gì, qua kênh nào, với ai, để làm gì",
+  "q": "Một bài đăng lan khắp mạng, một bản tin tối, một thông cáo xử lý sự cố: ba việc trông chẳng liên quan gì nhau. Có bản đồ chung nào để nhìn chúng như các bộ phận của cùng một cỗ máy không?",
   "lv": 1,
   "secs": [
    {
-    "h": "Một lời giải thích dễ chịu",
+    "h": "Một chữ, quá nhiều nghĩa",
     "p": [
-     "Khi một tin thất thiệt lan khắp mạng, lời giải thích thường nghe nhất là có một «đội quân» tài khoản tự động (bot) đẩy tin, hoặc thuật toán của nền tảng ưu ái nội dung giật gân. Cách giải thích này dễ chịu ở chỗ nó đặt lỗi ra ngoài người dùng bình thường.",
-     "Năm 2018, ba nhà nghiên cứu ở Viện Công nghệ Massachusetts (MIT) công bố trên tạp chí Science một phân tích cho phép kiểm tra giả định ấy bằng dữ liệu. Kết quả không khớp với trực giác. [1]"
+     "Hỏi mười người «truyền thông là gì», ta dễ nhận mười câu trả lời: báo chí, quảng cáo, mạng xã hội, phát ngôn của doanh nghiệp. Mỗi câu chỉ vào một bộ phận. Thiếu bức tranh chung, người ta dễ quy mọi chuyện cho bộ phận mình thấy rõ nhất: tin sai lan là «tại thuật toán», thông điệp thất bại là «tại người nghe».",
+     "Ngành nghiên cứu truyền thông có một bản đồ khá ổn định từ giữa thế kỷ XX. Nó không trả lời hộ từng câu hỏi, nhưng cho biết câu hỏi đang nằm ở khâu nào của hệ thống và khâu ấy nối với khâu nào."
     ]
    },
    {
-    "h": "Dữ liệu cho thấy gì",
+    "h": "Ba mô hình nền: Lasswell, Shannon, Schramm",
     "p": [
-     "Vosoughi, Roy và Aral thu thập các câu chuyện lan trên Twitter trong giai đoạn 2006–2017 đã được sáu tổ chức kiểm chứng độc lập xếp loại đúng hoặc sai: khoảng 126.000 câu chuyện, do khoảng 3 triệu người đăng hơn 4,5 triệu lần. Sáu tổ chức này đồng thuận với nhau 95–98% về cách xếp loại. [1]",
-     "Ở mọi nhóm chủ đề, tin sai đi xa hơn, nhanh hơn, sâu hơn và rộng hơn tin đúng. Chênh lệch lớn nhất nằm ở tin chính trị, so với tin về khủng bố, thiên tai, khoa học, truyền thuyết đô thị hay tài chính. Theo ước lượng của nhóm tác giả, một tin sai có khả năng được đăng lại cao hơn tin đúng khoảng 70%, kể cả sau khi tính đến tuổi tài khoản, mức độ hoạt động và số người theo dõi của người đăng đầu tiên. [1]",
-     "Điểm đáng chú ý nhất: khi dùng công cụ nhận diện để loại các tài khoản máy khỏi dữ liệu, kết luận không đổi. Bot đẩy tin đúng và tin sai với tốc độ như nhau. Phần chênh lệch đến từ **con người**. [1]"
+     "Năm 1948, nhà khoa học chính trị Harold Lasswell đề nghị mô tả một hành vi truyền thông bằng năm câu hỏi: ai nói, nói gì, qua kênh nào, với ai, và đạt hiệu quả gì. [1] Năm câu hỏi ứng với năm khối của lĩnh vực: **nguồn phát** (nhà báo, tổ chức, người làm quảng cáo, và nay là bất kỳ ai có tài khoản mạng xã hội), **thông điệp**, **kênh** (báo in, phát thanh, truyền hình, nền tảng số), **công chúng**, và **hiệu quả**, tức những thay đổi trong hiểu biết, thái độ, hành vi.",
+     "Cũng trong bài viết ấy, Lasswell nêu ba chức năng mà truyền thông đảm nhận cho một xã hội: giám sát môi trường để biết chuyện gì đang xảy ra, liên kết các bộ phận của xã hội để ứng phó với môi trường, và truyền di sản xã hội từ thế hệ này sang thế hệ sau. [1]",
+     "Cùng năm 1948, kỹ sư Claude Shannon công bố một mô hình toán học về truyền tin: nguồn tạo ra thông điệp, bộ phát mã hóa nó thành tín hiệu, tín hiệu đi qua kênh, bộ thu giải mã, và thông điệp đến đích. Trên đường đi, tín hiệu có thể bị **nhiễu** làm méo. [2] Mô hình để lại cho nghiên cứu truyền thông hai ý bền vững: thông điệp luôn phải qua mã hóa và giải mã, và cái đến nơi không nhất thiết là cái được gửi đi.",
+     "Wilbur Schramm (1954) chuyển mô hình ấy sang con người và bổ sung hai điều. Một là **phản hồi**: người nhận đáp lại, nên truyền thông là một vòng tuần hoàn chứ không phải đường một chiều. Hai là **trường kinh nghiệm**: mỗi người mã hóa và giải mã bằng vốn trải nghiệm, niềm tin và giá trị riêng; thông điệp chỉ được hiểu đúng ý trong phần giao nhau giữa trường kinh nghiệm của hai bên. [3] Chỗ thông điệp bị méo vì thế thường nằm ở khâu diễn giải của người nhận, không nằm trên đường truyền."
     ]
    },
    {
-    "h": "Vì sao người thật lại chuộng tin sai",
+    "h": "Công chúng không phải tấm bia: dòng chảy hai bước",
     "p": [
-     "Nhóm tác giả đưa ra hai manh mối. Thứ nhất là **tính mới lạ**: tin sai khác với những gì người dùng đã thấy trước đó nhiều hơn tin đúng. Thứ hai là cảm xúc: phần trả lời dưới tin sai thể hiện sợ hãi, ghê tởm và ngạc nhiên; dưới tin đúng là mong đợi, buồn, vui và tin cậy. [1]",
-     "Pennycook và cộng sự (2021, Nature) bổ sung một lời giải thích khác. Trong các khảo sát thử nghiệm của họ, việc tiêu đề đúng hay sai ảnh hưởng mạnh đến đánh giá «tin này có chính xác không», nhưng ảnh hưởng rất ít đến ý định chia sẻ, dù phần lớn người tham gia nói rằng chỉ nên chia sẻ tin chính xác. Nhóm tác giả kết luận: nhiều người chia sẻ tin sai không phải vì tin nó, mà vì lúc bấm nút, sự chú ý của họ đặt vào thứ khác. Khi được nhắc khéo nghĩ về độ chính xác, chất lượng tin họ chia sẻ tăng lên, kể cả trong một thử nghiệm thực địa trên Twitter. [4]"
+     "Nếu thông điệp cứ bắn đi là trúng thì ai nắm kênh sẽ nắm luôn dư luận. Nghiên cứu về kỳ bầu cử tổng thống Mỹ năm 1940 ở hạt Erie, bang Ohio, do Paul Lazarsfeld chủ trì, cho kết quả khác: cử tri bàn chuyện chính trị với người quanh mình nhiều hơn là theo dõi báo đài, và các cuộc trò chuyện ấy dễ làm họ đổi ý hơn. Elihu Katz và Lazarsfeld (1955) phát triển kết quả này thành giả thuyết **dòng chảy hai bước**: thông tin đi từ phương tiện đại chúng tới những **người dẫn dắt ý kiến**, rồi từ họ tới người xung quanh. [4]",
+     "Công chúng vì thế là một mạng lưới: người nhận chọn lọc, diễn giải và chuyển tiếp, nay qua nút «chia sẻ»."
+    ]
+   },
+   {
+    "h": "Hệ thống hôm nay: thêm một tầng xếp hạng",
+    "p": [
+     "Bản đồ năm khối vẫn dùng được, nhưng khối kênh đã đổi chất. Theo Báo cáo Tin tức số 2025 của Viện Reuters, khảo sát tại 48 thị trường, ở Mỹ tỷ lệ người xem tin qua mạng xã hội và nền tảng video (54%) lần đầu vượt truyền hình (50%). Niềm tin chung vào tin tức ở mức 40%, và 58% người được hỏi lo về việc phân biệt thật giả trên mạng. [5]",
+     "Khi kênh là một nền tảng số, giữa nguồn phát và công chúng có thêm một tầng mới: thuật toán xếp hạng quyết định bài nào hiện ra trước, dựa trên chính phản ứng của người dùng. Vòng phản hồi của Schramm giờ chạy liên tục và tự động."
     ]
    },
    {
     "h": "Phản biện và giới hạn",
     "p": [
-     "Kết quả năm 2018 hay bị kể lại quá tay. Mẫu nghiên cứu chỉ gồm những tin **đã được kiểm chứng**, tức những tin đủ gây tranh cãi để có người đi kiểm. Nó không đại diện cho toàn bộ tin tức, và chỉ phản ánh Twitter đến năm 2017. [1]",
-     "Juul và Ugander (2021, PNAS) phân tích lại chính bộ dữ liệu này. Khi so các chuỗi lan truyền có cùng kích thước, những khác biệt về cấu trúc mà bài gốc báo cáo gần như được giải thích hết bởi việc chuỗi tin sai lớn hơn. Theo họ, tin sai và tin đúng lan theo cơ chế khá giống nhau; khác biệt chủ yếu là tin sai «dễ lây» hơn ở mỗi bước. [2]",
-     "Lan nhanh cũng không có nghĩa là chiếm phần lớn những gì người dùng nhìn thấy. Grinberg và cộng sự (2019, Science) khảo sát cử tri có đăng ký ở Mỹ trên Twitter trong kỳ bầu cử 2016 và thấy mức độ cực kỳ tập trung: 1% số người chiếm 80% lượt tiếp xúc với nguồn tin giả, 0,1% chiếm gần 80% lượt chia sẻ. Với người dùng ở mọi khuynh hướng, tin chính trị vẫn chủ yếu đến từ báo chí chính thống. [3]"
+     "Các mô hình trên là bản đồ, không phải lãnh thổ. Giới nghiên cứu về sau phê bình mô hình Lasswell là tuyến tính, một chiều, thiếu vòng phản hồi và không tính đến bối cảnh. Mô hình Shannon bị cho là không phù hợp nếu đem nguyên xi vào phân tích các quá trình xã hội.",
+     "Giả thuyết dòng chảy hai bước cũng bị chất vấn từ sớm: một số nghiên cứu về sau cho thấy nhiều người biết tin trực tiếp từ phương tiện đại chúng, và trên mạng xã hội các kiểu dòng chảy một bước, hai bước, nhiều bước cùng tồn tại. Số liệu của Viện Reuters đến từ khảo sát trực tuyến nên phản ánh người dùng Internet, không phải toàn bộ dân số. [5]"
     ]
    },
    {
     "h": "Vận dụng",
     "p": [
-     "Ba nhóm bằng chứng gợi ý cùng một hướng: điểm can thiệp nằm ở khoảnh khắc trước khi bấm chia sẻ. Một tin vừa rất lạ vừa khiến ta sợ hoặc phẫn nộ mang đúng hai dấu hiệu mà nghiên cứu gắn với tin sai [1]. Đó là lúc nên hỏi «điều này có chính xác không» trước khi hỏi «có đáng chia sẻ không» [4].",
-     "Với người làm truyền thông trong tổ chức, dữ liệu của Grinberg nhắc một việc cụ thể: trước khi kết luận «cả mạng đang nói về chuyện này», hãy kiểm tra xem lượt chia sẻ có dồn vào một nhóm rất nhỏ tài khoản hay không. [3]"
+     "Trước một hiện tượng truyền thông, hãy định vị nó trên bản đồ trước khi tìm thủ phạm. Thông điệp không được hiểu: lỗi ở khâu mã hóa, ở kênh, hay ở chỗ trường kinh nghiệm của hai bên không giao nhau? [2][3] Một tin lan nhanh: do nguồn phát, do tầng xếp hạng của kênh, hay do người nhận chuyển tiếp? [4] Một chiến dịch bị chê «không hiệu quả»: hiệu quả đang được đo ở hiểu biết, thái độ hay hành vi? [1]"
     ]
    }
   ],
   "keys": [
-   "Trong dữ liệu Twitter 2006–2017, tin sai đã qua kiểm chứng lan xa và nhanh hơn tin đúng, và phần chênh lệch đến từ người thật chứ không phải tài khoản máy.",
-   "Tin sai thường mới lạ hơn và gợi sợ hãi, ghê tởm, ngạc nhiên; đó là hai đặc điểm gắn với việc được đăng lại nhiều.",
-   "Nhiều người chia sẻ tin sai vì không chú ý đến độ chính xác lúc chia sẻ, không hẳn vì họ tin nó.",
-   "Lan nhanh không đồng nghĩa với phổ biến: tiếp xúc và chia sẻ tin giả tập trung ở một nhóm rất nhỏ người dùng.",
-   "Mẫu chỉ gồm tin đã được kiểm chứng trên một nền tảng, nên không thể suy rộng thành «phần lớn tin trên mạng là sai»."
+   "Một hành vi truyền thông có năm khối: nguồn phát, thông điệp, kênh, công chúng và hiệu quả.",
+   "Thông điệp luôn qua mã hóa và giải mã; người nhận hiểu nó bằng trường kinh nghiệm của riêng mình.",
+   "Truyền thông là một vòng có phản hồi, và công chúng là mạng lưới biết chọn lọc, diễn giải, chuyển tiếp.",
+   "Trên nền tảng số, thuật toán xếp hạng là tầng mới nằm giữa nguồn phát và công chúng.",
+   "Các mô hình là bản đồ giản lược để định vị vấn đề, không phải mô tả đầy đủ thực tế."
   ],
   "terms": [
    {
-    "t": "Chuỗi lan truyền (cascade)",
-    "d": "Toàn bộ các lượt đăng lại nối tiếp nhau bắt nguồn từ một bài đăng gốc."
+    "t": "Công thức Lasswell (Lasswell's formula)",
+    "d": "Cách mô tả truyền thông bằng năm câu hỏi: ai nói, nói gì, qua kênh nào, với ai, đạt hiệu quả gì."
    },
    {
-    "t": "Tài khoản máy (bot)",
-    "d": "Tài khoản mạng xã hội do phần mềm điều khiển tự động thay vì một người thật."
+    "t": "Nhiễu (noise)",
+    "d": "Mọi tác động ngoài ý muốn làm thông điệp nhận được khác với thông điệp gửi đi."
    },
    {
-    "t": "Giả thuyết mới lạ (novelty hypothesis)",
-    "d": "Giả thuyết rằng thông tin khác với những gì người ta từng thấy thì dễ được chia sẻ hơn."
+    "t": "Phản hồi (feedback)",
+    "d": "Thông điệp mà người nhận gửi ngược lại, khiến truyền thông thành một vòng tuần hoàn."
    },
    {
-    "t": "Nhắc về độ chính xác (accuracy prompt)",
-    "d": "Can thiệp nhỏ khiến người dùng nghĩ đến việc tin có đúng không trước khi chia sẻ."
+    "t": "Trường kinh nghiệm (field of experience)",
+    "d": "Vốn trải nghiệm, niềm tin và giá trị mà mỗi người dùng để mã hóa và giải mã thông điệp."
    },
    {
-    "t": "Tổ chức kiểm chứng (fact-checking organization)",
-    "d": "Đơn vị chuyên thẩm định độ đúng sai của các tuyên bố đang lưu hành và công bố kết quả."
+    "t": "Dòng chảy hai bước (two-step flow)",
+    "d": "Giả thuyết rằng thông tin đi từ phương tiện đại chúng qua người dẫn dắt ý kiến rồi mới đến số đông."
+   },
+   {
+    "t": "Người dẫn dắt ý kiến (opinion leader)",
+    "d": "Người theo dõi một chủ đề sát hơn và được người xung quanh tin, hỏi ý kiến về chủ đề đó."
    }
   ],
   "src": [
    {
-    "c": "Vosoughi, S., Roy, D., & Aral, S. (2018). The spread of true and false news online. Science, 359(6380), 1146–1151.",
-    "u": "https://doi.org/10.1126/science.aap9559"
+    "c": "Lasswell, H. D. (1948). The structure and function of communication in society. Trong L. Bryson (chủ biên), The Communication of Ideas (tr. 37–51). New York: Institute for Religious and Social Studies."
    },
    {
-    "c": "Juul, J. L., & Ugander, J. (2021). Comparing information diffusion mechanisms by matching on cascade size. Proceedings of the National Academy of Sciences, 118(46), e2100786118.",
-    "u": "https://doi.org/10.1073/pnas.2100786118"
+    "c": "Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423.",
+    "u": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
    },
    {
-    "c": "Grinberg, N., Joseph, K., Friedland, L., Swire-Thompson, B., & Lazer, D. (2019). Fake news on Twitter during the 2016 U.S. presidential election. Science, 363(6425), 374–378.",
-    "u": "https://doi.org/10.1126/science.aau2706"
+    "c": "Schramm, W. (chủ biên) (1954). The Process and Effects of Mass Communication. Urbana: University of Illinois Press."
    },
    {
-    "c": "Pennycook, G., Epstein, Z., Mosleh, M., Arechar, A. A., Eckles, D., & Rand, D. G. (2021). Shifting attention to accuracy can reduce misinformation online. Nature, 592(7855), 590–595.",
-    "u": "https://doi.org/10.1038/s41586-021-03344-2"
+    "c": "Katz, E., & Lazarsfeld, P. F. (1955). Personal Influence: The Part Played by People in the Flow of Mass Communications. Glencoe, IL: Free Press."
+   },
+   {
+    "c": "Newman, N. (2025). Overview and key findings of the 2025 Digital News Report. Reuters Institute for the Study of Journalism, University of Oxford.",
+    "u": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary"
    }
   ],
   "quiz": [
    {
-    "q": "Một đồng nghiệp nói: «Tin sai lan nhanh là do bot, người thật không liên quan». Kết quả nào của Vosoughi và cộng sự (2018) trực tiếp bác nhận định này?",
+    "q": "Một công ty gửi thông báo đổi chính sách viết toàn thuật ngữ pháp lý; nhân viên đọc đủ nhưng hiểu sai gần hết. Theo mô hình của Schramm, trục trặc nằm ở đâu?",
     "o": [
-     "Loại tài khoản máy khỏi dữ liệu thì chênh lệch giữa tin sai và tin đúng vẫn còn",
-     "Tin sai về chính trị lan mạnh hơn rõ rệt so với tin sai về thiên tai hay về khoa học",
-     "Sáu tổ chức kiểm chứng độc lập đồng thuận với nhau 95–98% khi xếp loại các tin",
-     "Phần trả lời dưới tin đúng thường thể hiện sự tin cậy và sự mong đợi của người đọc"
-    ],
-    "a": 0,
-    "why": "Bot đẩy tin đúng và tin sai nhanh như nhau, nên khi bỏ bot ra chênh lệch vẫn còn: phần khác biệt là do người thật. Các lựa chọn còn lại đều là kết quả có thật của bài báo nhưng không nói gì về vai trò của bot."
-   },
-   {
-    "q": "Theo nhóm tác giả năm 2018, hai đặc điểm nào của tin sai giúp giải thích việc con người hay đăng lại nó?",
-    "o": [
-     "Ngắn gọn hơn và thường có nhiều hình ảnh minh họa hơn tin đúng",
-     "Mới lạ hơn và gợi sợ hãi, ghê tởm, ngạc nhiên ở người đọc",
-     "Thường do tài khoản có rất nhiều người theo dõi đăng đầu tiên",
-     "Được thuật toán gợi ý ưu tiên hơn các tin đã qua kiểm chứng"
-    ],
-    "a": 1,
-    "why": "Bài báo đo được tin sai mới lạ hơn và gợi các cảm xúc sợ hãi, ghê tởm, ngạc nhiên. Chênh lệch vẫn còn sau khi đã tính đến số người theo dõi của người đăng đầu tiên, nên không thể quy cho tài khoản lớn."
-   },
-   {
-    "q": "Phân tích lại của Juul và Ugander (2021) thay đổi cách hiểu kết quả năm 2018 ở điểm nào?",
-    "o": [
-     "Tin sai thật ra lan chậm hơn tin đúng khi đo đạc cho chính xác",
-     "Dữ liệu Twitter gốc có lỗi nên kết luận năm 2018 hết giá trị",
-     "Khác biệt về cấu trúc lan truyền chủ yếu do chuỗi tin sai lớn hơn",
-     "Tài khoản máy mới là nguyên nhân chính khi tính bằng cách khác"
+     "Kênh thư điện tử bị nhiễu kỹ thuật làm méo tín hiệu ngay trên đường truyền",
+     "Nguồn phát thiếu uy tín nên người nhận từ chối giải mã thông điệp",
+     "Thông điệp được mã hóa ngoài vùng giao nhau trường kinh nghiệm hai bên",
+     "Người dẫn dắt ý kiến trong công ty chưa kịp chuyển tiếp thông báo ấy"
     ],
     "a": 2,
-    "why": "Khi so các chuỗi cùng kích thước, khác biệt về độ sâu, độ rộng, tốc độ gần như biến mất; tin sai chủ yếu «dễ lây» hơn chứ không lan theo một kiểu riêng. Họ không phủ nhận việc tin sai lan rộng hơn, cũng không quy cho bot."
+    "why": "Thông báo đến nơi nguyên vẹn nhưng được viết bằng thứ ngôn ngữ nằm ngoài vốn hiểu biết của người đọc, tức ngoài phần giao nhau của hai trường kinh nghiệm. Đây không phải nhiễu kỹ thuật trên kênh, và tình huống không nói gì về uy tín nguồn phát."
    },
    {
-    "q": "Một người vừa chia sẻ một tin sai. Theo Pennycook và cộng sự (2021), lời giải thích nào phù hợp với bằng chứng nhất cho phần lớn trường hợp như vậy?",
+    "q": "Mô hình của Shannon (1948) để lại cho nghiên cứu truyền thông ý nào sau đây?",
     "o": [
-     "Người đó tin chắc rằng tin ấy đúng nên mới quyết định chia sẻ",
-     "Người đó cố ý đánh lừa người khác để thu lợi ích cho riêng mình",
-     "Người đó coi trọng lập trường phe mình hơn hẳn sự chính xác",
-     "Lúc chia sẻ, người đó không đặt sự chú ý vào độ chính xác"
-    ],
-    "a": 3,
-    "why": "Nghiên cứu thấy người tham gia phân biệt đúng sai khá tốt khi được hỏi, nhưng ý định chia sẻ gần như không phụ thuộc vào đúng sai; nhắc về độ chính xác thì chất lượng chia sẻ tăng. Điều đó trái với giả định rằng họ tin tin sai hoặc đặt phe phái lên trên sự thật."
-   },
-   {
-    "q": "Phòng truyền thông thấy một tin giả về công ty có hàng nghìn lượt chia sẻ. Áp dụng phát hiện của Grinberg và cộng sự (2019), việc nên làm trước tiên là gì?",
-    "o": [
-     "Xem các lượt chia sẻ có dồn vào một nhóm rất nhỏ tài khoản không",
-     "Coi như đa số khách hàng đã đọc và đã tin vào tin giả ấy",
-     "Yêu cầu nền tảng tắt thuật toán gợi ý đối với mọi tin về công ty",
-     "Chờ tin tự lắng xuống vì tin sai luôn tắt nhanh hơn tin đúng"
+     "Thông điệp phải qua mã hóa, giải mã và có thể bị nhiễu làm méo",
+     "Công chúng nhận thông tin chủ yếu qua người dẫn dắt ý kiến",
+     "Truyền thông giúp xã hội truyền di sản cho các thế hệ đến sau này",
+     "Người nhận luôn đáp lại nên truyền thông là vòng tuần hoàn"
     ],
     "a": 0,
-    "why": "Trong dữ liệu của Grinberg, 0,1% người dùng tạo ra gần 80% lượt chia sẻ nguồn tin giả, nên số lượt chia sẻ lớn chưa chắc phản ánh số đông. Suy ngay ra «đa số đã tin» là bước nhảy mà dữ liệu không ủng hộ."
+    "why": "Shannon mô tả chuỗi nguồn, bộ phát, kênh, bộ thu, đích và nguồn nhiễu. Người dẫn dắt ý kiến thuộc về Katz và Lazarsfeld, chức năng truyền di sản thuộc về Lasswell, còn vòng phản hồi là bổ sung của Schramm."
    },
    {
-    "q": "Vì sao không thể từ nghiên cứu năm 2018 suy ra rằng phần lớn tin tức trên mạng xã hội là tin sai?",
+    "q": "Giả thuyết dòng chảy hai bước của Katz và Lazarsfeld (1955) gợi ý gì cho một chiến dịch truyền thông sức khỏe?",
     "o": [
-     "Vì các tài khoản máy đã bị loại khỏi bộ dữ liệu ngay từ đầu",
-     "Vì mẫu chỉ gồm những tin đã được tổ chức kiểm chứng xếp loại",
-     "Vì tin đúng được đăng lại nhiều hơn tin sai khoảng 70 phần trăm",
-     "Vì nghiên cứu chỉ đo cảm xúc chứ không đo số lượt đăng lại"
+     "Chỉ cần tăng tần suất phát sóng thì thái độ công chúng sẽ đổi theo",
+     "Nên bỏ hẳn phương tiện đại chúng vì chúng không tạo ra tác động",
+     "Nên nhắm vào người ít quan tâm vì họ dễ bị thuyết phục hơn",
+     "Nên tính đến những người được người quanh họ tin và hỏi ý kiến"
+    ],
+    "a": 3,
+    "why": "Giả thuyết cho rằng thông tin tới số đông qua những người dẫn dắt ý kiến, nên chiến dịch cần tính đến họ. Nó không nói phương tiện đại chúng vô dụng: đó vẫn là bước thứ nhất của dòng chảy."
+   },
+   {
+    "q": "Một bài đăng sai sự thật lan rộng. Đồng nghiệp nói ngay: «Tại thuật toán». Dùng bản đồ năm khối của Lasswell, bước phân tích hợp lý đầu tiên là gì?",
+    "o": [
+     "Xác nhận nhận định ấy, vì kênh luôn là khối quyết định mọi hiệu quả",
+     "Xét lần lượt nguồn phát, thông điệp, kênh và người nhận chuyển tiếp",
+     "Bỏ qua khối công chúng, vì người nhận chỉ tiếp thu thụ động",
+     "Chỉ đo số lượt xem, vì đó là thước đo hiệu quả duy nhất của tin"
     ],
     "a": 1,
-    "why": "Tin được đem đi kiểm chứng là tin gây tranh cãi, không phải mẫu ngẫu nhiên của mọi tin tức, nên nghiên cứu nói về tốc độ lan chứ không nói về tỷ trọng. Con số 70% là lợi thế của tin sai, không phải của tin đúng."
+    "why": "Bản đồ năm khối dùng để định vị vấn đề trước khi quy trách nhiệm: nguồn phát, nội dung, tầng xếp hạng của kênh và hành vi chuyển tiếp của người nhận đều có thể góp phần. Coi công chúng là thụ động chính là giả định mà nghiên cứu của Lazarsfeld đã bác."
+   },
+   {
+    "q": "Điểm nào là giới hạn thường bị phê bình của mô hình Lasswell (1948)?",
+    "o": [
+     "Nó quá phức tạp nên khó áp dụng vào một tình huống cụ thể",
+     "Nó chỉ mô tả truyền thông giữa hai cá nhân, bỏ qua kênh đại chúng",
+     "Nó coi nhẹ vai trò của kênh truyền và của nội dung thông điệp",
+     "Nó mô tả quá trình một chiều, thiếu vòng phản hồi từ người nhận"
+    ],
+    "a": 3,
+    "why": "Phê bình phổ biến nhất là mô hình tuyến tính, một chiều, không có phản hồi và bối cảnh. Mô hình này vốn đơn giản, và có hẳn hai câu hỏi dành cho thông điệp và kênh."
+   },
+   {
+    "q": "Theo bài, khi kênh là nền tảng số thì hệ thống truyền thông khác trước ở điểm cốt lõi nào?",
+    "o": [
+     "Có thêm tầng xếp hạng dựa trên phản ứng của chính người dùng",
+     "Khối nguồn phát biến mất vì không còn ai chủ động tạo nội dung",
+     "Nhiễu không còn tồn tại vì tín hiệu số được truyền chính xác",
+     "Người dẫn dắt ý kiến hết vai trò vì ai cũng đọc tin trực tiếp"
+    ],
+    "a": 0,
+    "why": "Năm khối vẫn còn nguyên, nhưng giữa nguồn phát và công chúng có thêm thuật toán xếp hạng chạy bằng dữ liệu phản hồi. Nhiễu ở khâu diễn giải và vai trò của người chuyển tiếp không hề mất đi."
    }
   ],
   "think": {
-   "q": "Nhớ lại một tin bạn đã chia sẻ hoặc suýt chia sẻ trong nhóm chat công việc hay gia đình mà sau đó hóa ra sai hoặc thiếu chính xác. Dùng các phát hiện trong bài để phân tích vì sao lúc đó bạn muốn chia sẻ, và bạn sẽ đặt «chốt chặn» nào cho mình.",
+   "q": "Chọn một lần truyền thông gần đây ở nơi bạn làm việc mà kết quả không như mong đợi (một thông báo, một chiến dịch, một bài đăng). Đặt nó lên bản đồ năm khối và vòng phản hồi: trục trặc nằm ở khâu nào, và bạn dựa vào dấu hiệu gì để nói vậy?",
    "pts": [
-    "Chỉ ra tin đó có mang tính mới lạ và gợi cảm xúc mạnh (sợ, ghê tởm, ngạc nhiên) hay không.",
-    "Phân biệt giữa việc mình tin tin đó với việc mình không nghĩ đến độ chính xác lúc bấm chia sẻ.",
-    "Nêu một thói quen cụ thể trước khi chia sẻ, ví dụ tự hỏi về độ chính xác hoặc tìm nguồn gốc.",
-    "Không quy toàn bộ nguyên nhân cho bot hay thuật toán khi dữ liệu chỉ vào hành vi của người dùng."
+    "Mô tả đủ năm khối của tình huống: ai nói, nói gì, qua kênh nào, với ai, mong hiệu quả gì.",
+    "Phân biệt trục trặc ở kênh (thông điệp không đến nơi) với trục trặc ở diễn giải (đến nơi nhưng hiểu khác).",
+    "Xét vai trò của những người chuyển tiếp hoặc dẫn dắt ý kiến trong nhóm người nhận.",
+    "Chỉ ra kênh phản hồi nào đã có hoặc còn thiếu để người gửi biết thông điệp được hiểu ra sao.",
+    "Nêu rõ hiệu quả được đo ở tầng nào: biết, tin hay làm."
    ]
+  },
+  "vid": {
+   "id": "AD7N-1Mj-DU",
+   "t": "Introduction to Media Literacy: Crash Course Media Literacy #1",
+   "ch": "CrashCourse",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "tt-09",
+  "dom": "tt",
+  "title": "Vì sao tin này lên trang nhất? Người gác cổng và giá trị tin",
+  "q": "Mỗi ngày có vô số sự kiện, chỉ một phần rất nhỏ thành tin. Ai chọn, chọn theo tiêu chí gì, và khi người đọc cũng tham gia chọn thì bộ lọc ấy đổi ra sao?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Tin tức không phải tấm gương",
+    "p": [
+     "Nhiều người hình dung tin tức như một tấm gương: chuyện gì quan trọng xảy ra thì báo đưa. Thực tế, số sự kiện mỗi ngày vượt xa số chỗ trên trang báo hay số phút của bản tin. Trước khi một tin đến mắt ta, nó đã qua nhiều lượt chọn: phóng viên chọn đề tài, biên tập viên chọn bài, tòa soạn chọn vị trí. Bản tin vì thế là một **sản phẩm được chọn lọc**."
+    ]
+   },
+   {
+    "h": "Ông Gates và chín phần mười bản tin bị bỏ",
+    "p": [
+     "David Manning White (1950) mượn khái niệm **người gác cổng** (gatekeeper) của nhà tâm lý học Kurt Lewin để nghiên cứu tòa soạn. Ông đề nghị một biên tập viên tin điện của một tờ báo buổi sáng ở vùng Trung Tây nước Mỹ, người có 25 năm trong nghề và được gọi là «ông Gates», giữ lại trong một tuần mọi bản tin hãng thông tấn gửi về mà ông không dùng, kèm lý do. Khoảng **chín phần mười** số tin bị loại. [1]",
+     "Lý do phần lớn rơi vào hai nhóm: tin không đáng đăng, hoặc đã chọn một tin khác về cùng sự kiện. Bên cạnh đó có những lý do rất riêng, như không ưa một loại đề tài hay chê bài viết tẻ nhạt. Thứ công chúng coi là «tin trong ngày», theo White, phụ thuộc đáng kể vào kinh nghiệm và thái độ của người đứng ở cổng. [1]"
+    ]
+   },
+   {
+    "h": "Giá trị tin, và vì sao tin xấu thắng thế",
+    "p": [
+     "Nếu việc chọn tin chỉ là sở thích cá nhân thì các tờ báo phải khác nhau hoàn toàn; thực tế trang nhất của chúng thường khá giống nhau, gợi ý có những tiêu chí chung. Galtung và Ruge (1965), khi phân tích cách bốn tờ báo Na Uy đưa tin về các cuộc khủng hoảng ở Congo, Cuba và Síp, đề xuất mười hai yếu tố khiến một sự kiện dễ thành tin. [2] Từ đó có khái niệm **giá trị tin** (news values).",
+     "Harcup và O'Neill (2017) kiểm tra lại bằng 711 bài dẫn trang của mười tờ báo Anh trong tháng 11 năm 2014, đối chiếu thêm với những tin được chia sẻ nhiều nhất trên mạng xã hội. Danh sách cập nhật của họ gồm mười lăm giá trị, trong đó có tin xấu, xung đột, bất ngờ, tầm vóc, sự gần gũi với độc giả, giới quyền lực, người nổi tiếng, tính độc quyền, hình ảnh bắt mắt, tin tốt, và một giá trị mới: **khả năng được chia sẻ**. Theo hai tác giả, một sự kiện thường phải đáp ứng ít nhất một, tốt hơn là vài tiêu chí thì mới được chọn. [3]",
+     "«Tin xấu» có mặt trong danh sách giá trị tin, và dữ liệu hành vi cho thấy một lý do. Robertson và cộng sự (2023) phân tích các thử nghiệm tiêu đề của trang Upworthy: khoảng 105.000 biến thể tiêu đề, hơn 370 triệu lượt hiển thị, khoảng 5,7 triệu lượt bấm. Với một tiêu đề dài trung bình, mỗi từ tiêu cực thêm vào làm tỷ lệ bấm tăng khoảng 2,3%, còn mỗi từ tích cực làm tỷ lệ ấy giảm khoảng 1,0%. [4]",
+     "Tòa soạn sống nhờ sự chú ý của độc giả, qua quảng cáo hoặc thuê bao, nên tín hiệu ấy quay lại thành áp lực lên việc chọn tin và đặt tít. Bộ lọc tin vì vậy phản ánh cả phản ứng của người đọc."
+    ]
+   },
+   {
+    "h": "Điều phân biệt báo chí: kiểm chứng và trách nhiệm",
+    "p": [
+     "Chọn lọc thì trang mạng nào cũng làm. Điều khiến báo chí khác các nguồn khác, theo cách Kovach và Rosenstiel tổng kết trong cuốn The Elements of Journalism, là một bộ nguyên tắc nghề nghiệp, đứng đầu là nghĩa vụ đối với sự thật. [5] Nghĩa vụ ấy đi kèm quy trình: xác minh trước khi đăng và sửa công khai khi sai.",
+     "Ở nhiều nước, một phần các nguyên tắc này được đưa vào luật. Tại Việt Nam, Luật Báo chí số 126/2025/QH15, được Quốc hội thông qua ngày 10/12/2025 và có hiệu lực từ ngày 1/7/2026 (một số điều khoản có mốc hiệu lực riêng), có quy định về quyền yêu cầu cải chính thông tin. [6] Khi cần áp dụng, nên tra văn bản gốc."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Nghiên cứu của White chỉ theo dõi một người trong một tuần. Nó cho thấy sự chọn lọc là có thật và rất mạnh, nhưng không chứng minh rằng cá nhân biên tập viên là yếu tố quyết định. [1]",
+     "Danh sách giá trị tin có giới hạn riêng. Công trình của Galtung và Ruge dựa trên việc nêu giả thuyết về tiêu chí chọn tin, trong một nghiên cứu về tin quốc tế trên báo Na Uy. [3] Harcup và O'Neill chỉ phân tích những bài đã đăng nên không thấy được tin bị loại; chính họ thừa nhận không bảng phân loại nào giải thích được mọi thứ, vì việc chọn tin còn tùy nguồn lực, thời gian và vị trí của người chọn. [3] Kết quả về từ tiêu cực đến từ một trang chuyên nội dung dễ lan truyền; hiệu ứng nhỏ và giảm dần theo thời gian. [4]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi đọc một tin, thử hỏi: nó được chọn nhờ giá trị tin nào, và giá trị ấy có liên quan đến tầm quan trọng thật của sự việc đối với mình không? Một tin vừa xấu, vừa bất ngờ, vừa có hình ảnh mạnh sẽ nổi lên dù ảnh hưởng thực tế nhỏ. [3][4]",
+     "Người cần đưa thông tin của tổ chức ra công chúng có thể dùng chính danh sách ấy để hiểu vì sao một thông cáo không được đăng. Còn khi chia sẻ lại một tin, chính ta đang đứng ở cổng. [1]"
+    ]
+   }
+  ],
+  "keys": [
+   "Tin tức là sản phẩm được chọn lọc qua nhiều cổng, không phải tấm gương phản chiếu mọi sự kiện.",
+   "Giá trị tin là bộ tiêu chí chung khiến một sự kiện dễ được chọn, như tin xấu, bất ngờ, xung đột, tầm vóc, người nổi tiếng.",
+   "Phản ứng của người đọc quay lại ảnh hưởng đến việc chọn tin: tiêu đề tiêu cực được bấm nhiều hơn một chút.",
+   "Báo chí khác nguồn tin khác ở nghĩa vụ với sự thật, quy trình xác minh và trách nhiệm sửa sai.",
+   "Khi chia sẻ lại một tin, mỗi người dùng mạng xã hội cũng đang làm người gác cổng."
+  ],
+  "terms": [
+   {
+    "t": "Người gác cổng (gatekeeper)",
+    "d": "Người hoặc khâu quyết định thông tin nào được đi tiếp đến công chúng và thông tin nào bị chặn lại."
+   },
+   {
+    "t": "Giá trị tin (news values)",
+    "d": "Những đặc điểm của một sự kiện khiến tòa soạn coi nó là đáng đưa tin."
+   },
+   {
+    "t": "Tin điện (wire copy)",
+    "d": "Bản tin do hãng thông tấn gửi đến các tòa soạn để chọn dùng."
+   },
+   {
+    "t": "Khả năng được chia sẻ (shareability)",
+    "d": "Giá trị tin chỉ việc một bài được cho là dễ khiến người đọc chia sẻ và bình luận trên mạng xã hội."
+   },
+   {
+    "t": "Tỷ lệ bấm (click-through rate)",
+    "d": "Tỷ lệ giữa số lượt bấm vào một tiêu đề và số lượt tiêu đề ấy được hiển thị."
+   },
+   {
+    "t": "Cải chính",
+    "d": "Việc cơ quan báo chí công bố lại cho đúng một thông tin đã đăng sai."
+   }
+  ],
+  "src": [
+   {
+    "c": "White, D. M. (1950). The \"Gate Keeper\": A case study in the selection of news. Journalism Quarterly, 27(4), 383–390.",
+    "u": "https://doi.org/10.1177/107769905002700403"
+   },
+   {
+    "c": "Galtung, J., & Ruge, M. H. (1965). The structure of foreign news: The presentation of the Congo, Cuba and Cyprus crises in four Norwegian newspapers. Journal of Peace Research, 2(1), 64–90.",
+    "u": "https://doi.org/10.1177/002234336500200104"
+   },
+   {
+    "c": "Harcup, T., & O'Neill, D. (2017). What is news? News values revisited (again). Journalism Studies, 18(12), 1470–1488.",
+    "u": "https://eprints.whiterose.ac.uk/95423/"
+   },
+   {
+    "c": "Robertson, C. E., Pröllochs, N., Schwarzenegger, K., Pärnamets, P., Van Bavel, J. J., & Feuerriegel, S. (2023). Negativity drives online news consumption. Nature Human Behaviour, 7(5), 812–822.",
+    "u": "https://doi.org/10.1038/s41562-023-01538-4"
+   },
+   {
+    "c": "Kovach, B., & Rosenstiel, T. (2021). The Elements of Journalism: What Newspeople Should Know and the Public Should Expect (bản sửa đổi, in lần thứ tư). New York: Crown."
+   },
+   {
+    "c": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam (2025). Luật Báo chí, Luật số 126/2025/QH15, thông qua ngày 10/12/2025, có hiệu lực từ ngày 1/7/2026."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Kết quả «khoảng chín phần mười tin điện bị loại» trong nghiên cứu của White (1950) cho thấy điều gì về tin tức?",
+    "o": [
+     "Phần lớn tin do hãng thông tấn gửi về là sai sự thật nên phải bỏ",
+     "Tin đến tay độc giả là kết quả chọn lọc mạnh của người gác cổng",
+     "Biên tập viên luôn chọn tin theo một bộ tiêu chí hoàn toàn khách quan",
+     "Độc giả thời đó chỉ quan tâm đến một phần mười số tin được in"
+    ],
+    "a": 1,
+    "why": "Phần lớn tin bị loại vì thiếu chỗ, vì trùng sự kiện hoặc vì đánh giá của biên tập viên, không phải vì sai sự thật. Chính các lý do rất riêng mà ông Gates ghi lại cho thấy sự chọn lọc không hoàn toàn khách quan."
+   },
+   {
+    "q": "Trang nhất của nhiều tờ báo khác nhau thường khá giống nhau. Khái niệm nào trong bài giải thích điều này tốt nhất?",
+    "o": [
+     "Trường kinh nghiệm riêng của từng biên tập viên trực ca hôm đó",
+     "Sở thích cá nhân của người gác cổng, giống trường hợp ông Gates",
+     "Quy định pháp luật buộc các báo phải đăng cùng một số tin",
+     "Giá trị tin, tức bộ tiêu chí chung khiến sự kiện dễ được chọn"
+    ],
+    "a": 3,
+    "why": "Nếu chỉ có sở thích cá nhân thì các báo phải khác nhau nhiều; sự giống nhau gợi ý những tiêu chí nghề nghiệp dùng chung, tức giá trị tin. Không có quy định nào buộc các báo đăng cùng tin."
+   },
+   {
+    "q": "Một tai nạn hiếm gặp, có video kịch tính nhưng chỉ ảnh hưởng vài người, lại chiếm sóng suốt ngày. Theo danh sách của Harcup và O'Neill (2017), vì sao?",
+    "o": [
+     "Nó đáp ứng nhiều giá trị tin: tin xấu, bất ngờ, hình ảnh bắt mắt",
+     "Nó có tầm vóc lớn vì tác động trực tiếp đến số đông dân cư",
+     "Nó thuộc nhóm tin tốt nên được ưu tiên để cân bằng bản tin",
+     "Nó là tin độc quyền nên mọi tòa soạn buộc phải đăng lại"
+    ],
+    "a": 0,
+    "why": "Một sự kiện càng đáp ứng nhiều giá trị tin càng dễ được chọn, dù tầm vóc thật nhỏ. Tình huống nói rõ chỉ vài người bị ảnh hưởng nên không thể viện đến tầm vóc, và đây cũng không phải tin tốt."
+   },
+   {
+    "q": "Dữ liệu Upworthy của Robertson và cộng sự (2023) cho phép kết luận nào?",
+    "o": [
+     "Tiêu đề có từ tiêu cực làm tỷ lệ bấm tăng lên gấp nhiều lần",
+     "Độc giả nói họ thích tin tiêu cực hơn khi được hỏi trực tiếp",
+     "Thêm từ tiêu cực vào tiêu đề làm tỷ lệ bấm tăng ở mức nhỏ",
+     "Tin tiêu cực chính xác hơn nên được người đọc tin tưởng hơn"
+    ],
+    "a": 2,
+    "why": "Mỗi từ tiêu cực thêm vào gắn với mức tăng tương đối khoảng 2,3% của tỷ lệ bấm: có thật nhưng nhỏ. Nghiên cứu đo hành vi bấm, không hỏi sở thích và không nói gì về độ chính xác của tin."
+   },
+   {
+    "q": "Theo bài, điều gì phân biệt báo chí với một trang chỉ tổng hợp và chọn lọc nội dung?",
+    "o": [
+     "Nghĩa vụ với sự thật kèm quy trình xác minh và sửa sai công khai",
+     "Việc chỉ đăng những tin đáp ứng đủ mười lăm giá trị tin nêu trên",
+     "Việc không chịu bất kỳ áp lực nào từ sự chú ý của người đọc",
+     "Việc đăng lại nguyên văn mọi tin do hãng thông tấn gửi về"
+    ],
+    "a": 0,
+    "why": "Chọn lọc thì nguồn nào cũng làm; khác biệt nằm ở nguyên tắc nghề nghiệp và trách nhiệm đi kèm. Tòa soạn vẫn chịu áp lực từ sự chú ý của độc giả, và một tin chỉ cần đáp ứng một vài giá trị tin."
+   },
+   {
+    "q": "Vì sao phân tích các bài đã đăng, như cách của Harcup và O'Neill, chưa giải thích trọn vẹn việc chọn tin?",
+    "o": [
+     "Vì số bài báo được đem ra phân tích quá ít để rút ra kết luận",
+     "Vì các tờ báo Anh không dùng giá trị tin khi chọn bài dẫn trang",
+     "Vì nó không thấy tin bị loại và các ràng buộc về nguồn lực",
+     "Vì danh sách giá trị tin chỉ dùng được cho tin quốc tế trên báo in"
+    ],
+    "a": 2,
+    "why": "Nhìn vào bài đã đăng thì không biết những gì bị bỏ và vì sao, cũng không thấy ràng buộc về thời gian, nguồn lực, vị trí của người chọn; chính hai tác giả nêu giới hạn này. Mẫu 711 bài không phải là nhỏ."
+   }
+  ],
+  "think": {
+   "q": "Mở trang nhất của tờ báo hoặc bảng tin bạn đọc hôm nay và chọn ba tin nổi bật nhất. Mỗi tin được chọn nhờ những giá trị tin nào? Có sự việc nào quan trọng với công việc hay cuộc sống của bạn mà không xuất hiện, và vì sao nó khó lọt qua cổng?",
+   "pts": [
+    "Gọi đúng tên các giá trị tin của từng bài, ví dụ tin xấu, bất ngờ, người nổi tiếng, hình ảnh.",
+    "Tách bạch «được chọn vì dễ thu hút» với «quan trọng thật đối với mình».",
+    "Nêu được ít nhất một sự việc quan trọng nhưng vắng mặt và giải thích nó thiếu giá trị tin nào.",
+    "Nhận ra vai trò gác cổng của chính mình khi chia sẻ lại và nêu một tiêu chí mình sẽ áp dụng.",
+    "Phân biệt nguồn có quy trình xác minh, sửa sai với nguồn chỉ chọn lọc lại nội dung."
+   ]
+  },
+  "vid": {
+   "id": "q-Y-z6HmRgI",
+   "t": "How to choose your news - Damon Brown",
+   "ch": "TED-Ed",
+   "lang": "en"
   }
  },
  {
@@ -345,6 +556,188 @@
     "Nêu cách kiểm tra cụ thể: tìm nguồn gốc ban đầu, dữ liệu gốc hoặc nghiên cứu có bình duyệt.",
     "Nêu một thói quen phòng ngừa, ví dụ tự đánh giá đúng sai ngay lần đầu gặp một nhận định mới."
    ]
+  },
+  "vid": {
+   "id": "cebFWOlx848",
+   "t": "The Illusion of Truth",
+   "ch": "Veritasium",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "tt-01",
+  "dom": "tt",
+  "title": "Tin sai chạy nhanh hơn tin đúng: lỗi của bot hay của người?",
+  "q": "Ai cũng đoán tin sai lan nhanh là do tài khoản máy và thuật toán. Bộ dữ liệu lớn về chuyện này lại chỉ vào một thủ phạm khác. Đó là ai, và kết luận ấy vững đến đâu?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Một lời giải thích dễ chịu",
+    "p": [
+     "Khi một tin thất thiệt lan khắp mạng, lời giải thích thường nghe nhất là có một «đội quân» tài khoản tự động (bot) đẩy tin, hoặc thuật toán của nền tảng ưu ái nội dung giật gân. Cách giải thích này dễ chịu ở chỗ nó đặt lỗi ra ngoài người dùng bình thường.",
+     "Năm 2018, ba nhà nghiên cứu ở Viện Công nghệ Massachusetts (MIT) công bố trên tạp chí Science một phân tích cho phép kiểm tra giả định ấy bằng dữ liệu. Kết quả không khớp với trực giác. [1]"
+    ]
+   },
+   {
+    "h": "Dữ liệu cho thấy gì",
+    "p": [
+     "Vosoughi, Roy và Aral thu thập các câu chuyện lan trên Twitter trong giai đoạn 2006–2017 đã được sáu tổ chức kiểm chứng độc lập xếp loại đúng hoặc sai: khoảng 126.000 câu chuyện, do khoảng 3 triệu người đăng hơn 4,5 triệu lần. Sáu tổ chức này đồng thuận với nhau 95–98% về cách xếp loại. [1]",
+     "Ở mọi nhóm chủ đề, tin sai đi xa hơn, nhanh hơn, sâu hơn và rộng hơn tin đúng. Chênh lệch lớn nhất nằm ở tin chính trị, so với tin về khủng bố, thiên tai, khoa học, truyền thuyết đô thị hay tài chính. Theo ước lượng của nhóm tác giả, một tin sai có khả năng được đăng lại cao hơn tin đúng khoảng 70%, kể cả sau khi tính đến tuổi tài khoản, mức độ hoạt động và số người theo dõi của người đăng đầu tiên. [1]",
+     "Điểm đáng chú ý nhất: khi dùng công cụ nhận diện để loại các tài khoản máy khỏi dữ liệu, kết luận không đổi. Bot đẩy tin đúng và tin sai với tốc độ như nhau. Phần chênh lệch đến từ **con người**. [1]"
+    ]
+   },
+   {
+    "h": "Vì sao người thật lại chuộng tin sai",
+    "p": [
+     "Nhóm tác giả đưa ra hai manh mối. Thứ nhất là **tính mới lạ**: tin sai khác với những gì người dùng đã thấy trước đó nhiều hơn tin đúng. Thứ hai là cảm xúc: phần trả lời dưới tin sai thể hiện sợ hãi, ghê tởm và ngạc nhiên; dưới tin đúng là mong đợi, buồn, vui và tin cậy. [1]",
+     "Pennycook và cộng sự (2021, Nature) bổ sung một lời giải thích khác. Trong các khảo sát thử nghiệm của họ, việc tiêu đề đúng hay sai ảnh hưởng mạnh đến đánh giá «tin này có chính xác không», nhưng ảnh hưởng rất ít đến ý định chia sẻ, dù phần lớn người tham gia nói rằng chỉ nên chia sẻ tin chính xác. Nhóm tác giả kết luận: nhiều người chia sẻ tin sai không phải vì tin nó, mà vì lúc bấm nút, sự chú ý của họ đặt vào thứ khác. Khi được nhắc khéo nghĩ về độ chính xác, chất lượng tin họ chia sẻ tăng lên, kể cả trong một thử nghiệm thực địa trên Twitter. [4]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Kết quả năm 2018 hay bị kể lại quá tay. Mẫu nghiên cứu chỉ gồm những tin **đã được kiểm chứng**, tức những tin đủ gây tranh cãi để có người đi kiểm. Nó không đại diện cho toàn bộ tin tức, và chỉ phản ánh Twitter đến năm 2017. [1]",
+     "Juul và Ugander (2021, PNAS) phân tích lại chính bộ dữ liệu này. Khi so các chuỗi lan truyền có cùng kích thước, những khác biệt về cấu trúc mà bài gốc báo cáo gần như được giải thích hết bởi việc chuỗi tin sai lớn hơn. Theo họ, tin sai và tin đúng lan theo cơ chế khá giống nhau; khác biệt chủ yếu là tin sai «dễ lây» hơn ở mỗi bước. [2]",
+     "Lan nhanh cũng không có nghĩa là chiếm phần lớn những gì người dùng nhìn thấy. Grinberg và cộng sự (2019, Science) khảo sát cử tri có đăng ký ở Mỹ trên Twitter trong kỳ bầu cử 2016 và thấy mức độ cực kỳ tập trung: 1% số người chiếm 80% lượt tiếp xúc với nguồn tin giả, 0,1% chiếm gần 80% lượt chia sẻ. Với người dùng ở mọi khuynh hướng, tin chính trị vẫn chủ yếu đến từ báo chí chính thống. [3]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Ba nhóm bằng chứng gợi ý cùng một hướng: điểm can thiệp nằm ở khoảnh khắc trước khi bấm chia sẻ. Một tin vừa rất lạ vừa khiến ta sợ hoặc phẫn nộ mang đúng hai dấu hiệu mà nghiên cứu gắn với tin sai [1]. Đó là lúc nên hỏi «điều này có chính xác không» trước khi hỏi «có đáng chia sẻ không» [4].",
+     "Với người làm truyền thông trong tổ chức, dữ liệu của Grinberg nhắc một việc cụ thể: trước khi kết luận «cả mạng đang nói về chuyện này», hãy kiểm tra xem lượt chia sẻ có dồn vào một nhóm rất nhỏ tài khoản hay không. [3]"
+    ]
+   }
+  ],
+  "keys": [
+   "Trong dữ liệu Twitter 2006–2017, tin sai đã qua kiểm chứng lan xa và nhanh hơn tin đúng, và phần chênh lệch đến từ người thật chứ không phải tài khoản máy.",
+   "Tin sai thường mới lạ hơn và gợi sợ hãi, ghê tởm, ngạc nhiên; đó là hai đặc điểm gắn với việc được đăng lại nhiều.",
+   "Nhiều người chia sẻ tin sai vì không chú ý đến độ chính xác lúc chia sẻ, không hẳn vì họ tin nó.",
+   "Lan nhanh không đồng nghĩa với phổ biến: tiếp xúc và chia sẻ tin giả tập trung ở một nhóm rất nhỏ người dùng.",
+   "Mẫu chỉ gồm tin đã được kiểm chứng trên một nền tảng, nên không thể suy rộng thành «phần lớn tin trên mạng là sai»."
+  ],
+  "terms": [
+   {
+    "t": "Chuỗi lan truyền (cascade)",
+    "d": "Toàn bộ các lượt đăng lại nối tiếp nhau bắt nguồn từ một bài đăng gốc."
+   },
+   {
+    "t": "Tài khoản máy (bot)",
+    "d": "Tài khoản mạng xã hội do phần mềm điều khiển tự động thay vì một người thật."
+   },
+   {
+    "t": "Giả thuyết mới lạ (novelty hypothesis)",
+    "d": "Giả thuyết rằng thông tin khác với những gì người ta từng thấy thì dễ được chia sẻ hơn."
+   },
+   {
+    "t": "Nhắc về độ chính xác (accuracy prompt)",
+    "d": "Can thiệp nhỏ khiến người dùng nghĩ đến việc tin có đúng không trước khi chia sẻ."
+   },
+   {
+    "t": "Tổ chức kiểm chứng (fact-checking organization)",
+    "d": "Đơn vị chuyên thẩm định độ đúng sai của các tuyên bố đang lưu hành và công bố kết quả."
+   }
+  ],
+  "src": [
+   {
+    "c": "Vosoughi, S., Roy, D., & Aral, S. (2018). The spread of true and false news online. Science, 359(6380), 1146–1151.",
+    "u": "https://doi.org/10.1126/science.aap9559"
+   },
+   {
+    "c": "Juul, J. L., & Ugander, J. (2021). Comparing information diffusion mechanisms by matching on cascade size. Proceedings of the National Academy of Sciences, 118(46), e2100786118.",
+    "u": "https://doi.org/10.1073/pnas.2100786118"
+   },
+   {
+    "c": "Grinberg, N., Joseph, K., Friedland, L., Swire-Thompson, B., & Lazer, D. (2019). Fake news on Twitter during the 2016 U.S. presidential election. Science, 363(6425), 374–378.",
+    "u": "https://doi.org/10.1126/science.aau2706"
+   },
+   {
+    "c": "Pennycook, G., Epstein, Z., Mosleh, M., Arechar, A. A., Eckles, D., & Rand, D. G. (2021). Shifting attention to accuracy can reduce misinformation online. Nature, 592(7855), 590–595.",
+    "u": "https://doi.org/10.1038/s41586-021-03344-2"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một đồng nghiệp nói: «Tin sai lan nhanh là do bot, người thật không liên quan». Kết quả nào của Vosoughi và cộng sự (2018) trực tiếp bác nhận định này?",
+    "o": [
+     "Loại tài khoản máy khỏi dữ liệu thì chênh lệch giữa tin sai và tin đúng vẫn còn",
+     "Tin sai về chính trị lan mạnh hơn rõ rệt so với tin sai về thiên tai hay về khoa học",
+     "Sáu tổ chức kiểm chứng độc lập đồng thuận với nhau 95–98% khi xếp loại các tin",
+     "Phần trả lời dưới tin đúng thường thể hiện sự tin cậy và sự mong đợi của người đọc"
+    ],
+    "a": 0,
+    "why": "Bot đẩy tin đúng và tin sai nhanh như nhau, nên khi bỏ bot ra chênh lệch vẫn còn: phần khác biệt là do người thật. Các lựa chọn còn lại đều là kết quả có thật của bài báo nhưng không nói gì về vai trò của bot."
+   },
+   {
+    "q": "Theo nhóm tác giả năm 2018, hai đặc điểm nào của tin sai giúp giải thích việc con người hay đăng lại nó?",
+    "o": [
+     "Ngắn gọn hơn và thường có nhiều hình ảnh minh họa hơn tin đúng",
+     "Mới lạ hơn và gợi sợ hãi, ghê tởm, ngạc nhiên ở người đọc",
+     "Thường do tài khoản có rất nhiều người theo dõi đăng đầu tiên",
+     "Được thuật toán gợi ý ưu tiên hơn các tin đã qua kiểm chứng"
+    ],
+    "a": 1,
+    "why": "Bài báo đo được tin sai mới lạ hơn và gợi các cảm xúc sợ hãi, ghê tởm, ngạc nhiên. Chênh lệch vẫn còn sau khi đã tính đến số người theo dõi của người đăng đầu tiên, nên không thể quy cho tài khoản lớn."
+   },
+   {
+    "q": "Phân tích lại của Juul và Ugander (2021) thay đổi cách hiểu kết quả năm 2018 ở điểm nào?",
+    "o": [
+     "Tin sai thật ra lan chậm hơn tin đúng khi đo đạc cho chính xác",
+     "Dữ liệu Twitter gốc có lỗi nên kết luận năm 2018 hết giá trị",
+     "Khác biệt về cấu trúc lan truyền chủ yếu do chuỗi tin sai lớn hơn",
+     "Tài khoản máy mới là nguyên nhân chính khi tính bằng cách khác"
+    ],
+    "a": 2,
+    "why": "Khi so các chuỗi cùng kích thước, khác biệt về độ sâu, độ rộng, tốc độ gần như biến mất; tin sai chủ yếu «dễ lây» hơn chứ không lan theo một kiểu riêng. Họ không phủ nhận việc tin sai lan rộng hơn, cũng không quy cho bot."
+   },
+   {
+    "q": "Một người vừa chia sẻ một tin sai. Theo Pennycook và cộng sự (2021), lời giải thích nào phù hợp với bằng chứng nhất cho phần lớn trường hợp như vậy?",
+    "o": [
+     "Người đó tin chắc rằng tin ấy đúng nên mới quyết định chia sẻ",
+     "Người đó cố ý đánh lừa người khác để thu lợi ích cho riêng mình",
+     "Người đó coi trọng lập trường phe mình hơn hẳn sự chính xác",
+     "Lúc chia sẻ, người đó không đặt sự chú ý vào độ chính xác"
+    ],
+    "a": 3,
+    "why": "Nghiên cứu thấy người tham gia phân biệt đúng sai khá tốt khi được hỏi, nhưng ý định chia sẻ gần như không phụ thuộc vào đúng sai; nhắc về độ chính xác thì chất lượng chia sẻ tăng. Điều đó trái với giả định rằng họ tin tin sai hoặc đặt phe phái lên trên sự thật."
+   },
+   {
+    "q": "Phòng truyền thông thấy một tin giả về công ty có hàng nghìn lượt chia sẻ. Áp dụng phát hiện của Grinberg và cộng sự (2019), việc nên làm trước tiên là gì?",
+    "o": [
+     "Xem các lượt chia sẻ có dồn vào một nhóm rất nhỏ tài khoản không",
+     "Coi như đa số khách hàng đã đọc và đã tin vào tin giả ấy",
+     "Yêu cầu nền tảng tắt thuật toán gợi ý đối với mọi tin về công ty",
+     "Chờ tin tự lắng xuống vì tin sai luôn tắt nhanh hơn tin đúng"
+    ],
+    "a": 0,
+    "why": "Trong dữ liệu của Grinberg, 0,1% người dùng tạo ra gần 80% lượt chia sẻ nguồn tin giả, nên số lượt chia sẻ lớn chưa chắc phản ánh số đông. Suy ngay ra «đa số đã tin» là bước nhảy mà dữ liệu không ủng hộ."
+   },
+   {
+    "q": "Vì sao không thể từ nghiên cứu năm 2018 suy ra rằng phần lớn tin tức trên mạng xã hội là tin sai?",
+    "o": [
+     "Vì các tài khoản máy đã bị loại khỏi bộ dữ liệu ngay từ đầu",
+     "Vì mẫu chỉ gồm những tin đã được tổ chức kiểm chứng xếp loại",
+     "Vì tin đúng được đăng lại nhiều hơn tin sai khoảng 70 phần trăm",
+     "Vì nghiên cứu chỉ đo cảm xúc chứ không đo số lượt đăng lại"
+    ],
+    "a": 1,
+    "why": "Tin được đem đi kiểm chứng là tin gây tranh cãi, không phải mẫu ngẫu nhiên của mọi tin tức, nên nghiên cứu nói về tốc độ lan chứ không nói về tỷ trọng. Con số 70% là lợi thế của tin sai, không phải của tin đúng."
+   }
+  ],
+  "think": {
+   "q": "Nhớ lại một tin bạn đã chia sẻ hoặc suýt chia sẻ trong nhóm chat công việc hay gia đình mà sau đó hóa ra sai hoặc thiếu chính xác. Dùng các phát hiện trong bài để phân tích vì sao lúc đó bạn muốn chia sẻ, và bạn sẽ đặt «chốt chặn» nào cho mình.",
+   "pts": [
+    "Chỉ ra tin đó có mang tính mới lạ và gợi cảm xúc mạnh (sợ, ghê tởm, ngạc nhiên) hay không.",
+    "Phân biệt giữa việc mình tin tin đó với việc mình không nghĩ đến độ chính xác lúc bấm chia sẻ.",
+    "Nêu một thói quen cụ thể trước khi chia sẻ, ví dụ tự hỏi về độ chính xác hoặc tìm nguồn gốc.",
+    "Không quy toàn bộ nguyên nhân cho bot hay thuật toán khi dữ liệu chỉ vào hành vi của người dùng."
+   ]
+  },
+  "vid": {
+   "id": "-7ORAKULel4",
+   "t": "How we can protect truth in the age of misinformation | Sinan Aral",
+   "ch": "TED",
+   "lang": "en"
   }
  },
  {
@@ -520,6 +913,198 @@
     "Xác định chỗ dùng khung «được» hoặc «mất», khung tình tiết hoặc khung chủ đề.",
     "Đề xuất cách trình bày lại, ví dụ nêu con số theo hai chiều hoặc bổ sung bối cảnh chung."
    ]
+  },
+  "vid": {
+   "id": "9yFENr7ABcc",
+   "t": "Max McCombs on Agenda-Setting Theory",
+   "ch": "A First Look at Communication Theory",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "tt-10",
+  "dom": "tt",
+  "title": "Bảng tin của bạn được xếp thế nào: thuật toán và bài toán tương tác",
+  "q": "Mỗi lần mở mạng xã hội, có hàng nghìn bài có thể hiện ra nhưng bạn chỉ thấy vài chục. Cỗ máy chọn chúng tối ưu cho điều gì, và điều đó có trùng với thứ bạn nói mình muốn xem không?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Người gác cổng không có mặt người",
+    "p": [
+     "Trên báo in, biên tập viên chọn tin. Trên nền tảng số, số bài một người có thể xem luôn vượt xa thời gian họ có. Herbert Simon đã mô tả tình thế này từ năm 1971: thông tin dồi dào thì sự chú ý trở nên khan hiếm. [5] Nền tảng giải bài toán ấy bằng một hệ thống xếp hạng tự động. Tranh luận về thuật toán thường nhảy thẳng đến hậu quả; muốn đánh giá các nhận định đó, trước hết cần biết cỗ máy làm gì."
+    ]
+   },
+   {
+    "h": "Ba cách một bài đăng đến được với bạn",
+    "p": [
+     "Narayanan (2023) phân biệt ba mô hình phân phối. Mô hình **đăng ký**: bạn chỉ thấy bài của những người bạn theo dõi. Mô hình **mạng lưới**: bạn thấy thêm bài mà người trong mạng của bạn chia sẻ lại, nhờ đó một bài có thể lan thành chuỗi. Mô hình **thuật toán**: bạn thấy bài mà hệ thống dự đoán bạn sẽ tương tác, bất kể bạn có theo dõi người đăng hay không. Các nền tảng thường trộn cả ba, và ngay trong hai mô hình đầu, thứ tự hiển thị vẫn thường do thuật toán xếp. [1]"
+    ]
+   },
+   {
+    "h": "Cỗ máy tối ưu cho điều gì",
+    "p": [
+     "Theo Narayanan, mục tiêu chính của hầu hết thuật toán đề xuất là xếp các bài theo khả năng người dùng **tương tác** với chúng. Tương tác (bấm thích, bình luận, chia sẻ, thời gian xem) được dùng làm thước đo thay thế cho những mục tiêu khó đo hơn như doanh thu quảng cáo và việc người dùng quay lại, vì nó đo được cho từng quyết định hiển thị. [1]",
+     "Cách tính về nguyên tắc khá đơn giản. Hệ thống trước tiên rút kho nội dung xuống vài trăm bài ứng viên. Với mỗi bài, nó dự đoán xác suất bạn thực hiện từng loại tương tác, nhân mỗi xác suất với một trọng số do nền tảng đặt, rồi cộng lại thành điểm. Trong công thức của Facebook năm 2018 mà Narayanan dựng lại từ tài liệu đã công khai, một lượt chia sẻ lại được tính nặng gấp khoảng 30 lần một lượt thích. [1]",
+     "Nguyên liệu quan trọng nhất là dữ liệu hành vi: hệ thống hỏi những người giống người này đã phản ứng thế nào với những bài giống bài này. Nó tìm quy luật trong hành vi chứ không hiểu nội dung theo cách con người hiểu. [1]"
+    ]
+   },
+   {
+    "h": "Tối ưu tương tác khuếch đại cái gì",
+    "p": [
+     "Nếu điểm số dựa trên phản ứng, loại nội dung gây phản ứng mạnh sẽ được lợi. Brady và cộng sự (2017) phân tích bài đăng Twitter về ba chủ đề gây tranh cãi và thấy mỗi từ mang sắc thái đạo đức và cảm xúc thêm vào một bài gắn với mức lan truyền cao hơn khoảng 20%, chủ yếu trong nội bộ từng phe. [3]",
+     "Huszár và cộng sự (2022) tận dụng một thí nghiệm dài hạn của Twitter: từ khi bảng tin xếp hạng ra đời năm 2016, nền tảng giữ một nhóm đối chứng ngẫu nhiên khoảng 1% người dùng, gần 2 triệu tài khoản hoạt động hằng ngày, ở chế độ xếp theo thời gian. So hai nhóm, họ thấy ở sáu trên bảy nước được xét, thuật toán khuếch đại nội dung của cánh hữu dòng chính nhiều hơn cánh tả dòng chính; đồng thời không thấy bằng chứng rằng các nhóm cực tả hay cực hữu được khuếch đại nhiều hơn nhóm ôn hòa. [2]",
+     "Milli và cộng sự (2025) kiểm toán thuật toán của Twitter theo một thiết kế đăng ký trước và hỏi thẳng người dùng. So với bảng tin theo thời gian, bảng tin xếp theo tương tác đẩy lên nhiều nội dung giàu cảm xúc và thù địch với phe bên kia, loại nội dung mà người dùng nói khiến họ có cảm nhận xấu hơn về phe đối lập. Người dùng cũng không ưa các bài chính trị mà thuật toán chọn cho họ. [4] Đây là khoảng cách giữa **sở thích bộc lộ qua hành vi** và **sở thích được nói ra**."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, dự đoán tương tác kém chính xác hơn hình dung phổ biến: theo Narayanan, tỷ lệ tương tác thường dưới 1%, và tác động lớn là do cộng dồn trên quy mô rất lớn. Ông cũng lưu ý bảng tin theo thời gian không hề trung lập. [1]",
+     "Thứ hai, khuếch đại không đồng nghĩa với thay đổi thái độ. Nghiên cứu của Huszár đo mức tiếp cận chứ không đo niềm tin. [2] Kết quả của Brady là tương quan quan sát được trên một nền tảng. [3] Trong nghiên cứu của Milli, xếp hạng theo sở thích được nói ra làm giảm nội dung giận dữ và thù địch nhưng có thể làm tăng nội dung hợp với quan điểm sẵn có của người dùng. [4]",
+     "Thứ ba, công thức thay đổi liên tục, và hiểu biết công khai dựa phần lớn vào tài liệu do nền tảng công bố hoặc bị rò rỉ. [1]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Mỗi lượt dừng xem, bình luận hay chia sẻ là một tín hiệu. Bình luận phản đối một bài cũng là tương tác, và công thức cộng điểm không phân biệt bạn tương tác vì tán thành hay vì bực. [1]",
+     "Với người làm nội dung cho tổ chức, hiểu cơ chế giúp đọc số liệu tỉnh táo hơn: lượt tương tác cao cho biết bài gây phản ứng, chưa cho biết người xem hài lòng hay tin tưởng hơn. [4] Và khi nghe một nhận định về «thuật toán», nên hỏi nó nói về nền tảng nào, thời điểm nào, đo mức tiếp cận hay đo thái độ. [2]"
+    ]
+   }
+  ],
+  "keys": [
+   "Bài đăng đến với người dùng theo ba mô hình: đăng ký, mạng lưới và thuật toán; các nền tảng thường trộn cả ba.",
+   "Thuật toán xếp hạng chủ yếu tối ưu cho tương tác dự đoán, tính bằng xác suất từng loại tương tác nhân trọng số.",
+   "Tối ưu tương tác có xu hướng đẩy lên nội dung giàu cảm xúc và thù địch phe khác, thứ người dùng nói họ không muốn xem.",
+   "Khuếch đại mức tiếp cận chưa phải là thay đổi thái độ; hai điều cần bằng chứng riêng.",
+   "Hành vi của chính người dùng là nguyên liệu của thuật toán, kể cả khi tương tác để phản đối."
+  ],
+  "terms": [
+   {
+    "t": "Thuật toán đề xuất (recommendation algorithm)",
+    "d": "Hệ thống tự động chọn và xếp thứ tự nội dung hiển thị cho từng người dùng."
+   },
+   {
+    "t": "Tương tác (engagement)",
+    "d": "Các hành động đo được của người dùng với một bài đăng như thích, bình luận, chia sẻ, thời gian xem."
+   },
+   {
+    "t": "Khuếch đại thuật toán (algorithmic amplification)",
+    "d": "Mức tiếp cận tăng thêm mà một nội dung có được nhờ xếp hạng, so với bảng tin theo thời gian."
+   },
+   {
+    "t": "Kinh tế chú ý (attention economy)",
+    "d": "Cách nhìn coi sự chú ý của con người là nguồn lực khan hiếm mà các bên cạnh tranh để giành lấy."
+   },
+   {
+    "t": "Sở thích được nói ra (stated preference)",
+    "d": "Điều người dùng trả lời là mình muốn xem khi được hỏi, phân biệt với điều họ thực sự bấm vào."
+   }
+  ],
+  "src": [
+   {
+    "c": "Narayanan, A. (2023). Understanding social media recommendation algorithms. Knight First Amendment Institute at Columbia University, 9/3/2023.",
+    "u": "https://knightcolumbia.org/content/understanding-social-media-recommendation-algorithms"
+   },
+   {
+    "c": "Huszár, F., Ktena, S. I., O'Brien, C., Belli, L., Schlaikjer, A., & Hardt, M. (2022). Algorithmic amplification of politics on Twitter. Proceedings of the National Academy of Sciences, 119(1), e2025334119.",
+    "u": "https://doi.org/10.1073/pnas.2025334119"
+   },
+   {
+    "c": "Brady, W. J., Wills, J. A., Jost, J. T., Tucker, J. A., & Van Bavel, J. J. (2017). Emotion shapes the diffusion of moralized content in social networks. Proceedings of the National Academy of Sciences, 114(28), 7313–7318.",
+    "u": "https://doi.org/10.1073/pnas.1618923114"
+   },
+   {
+    "c": "Milli, S., Carroll, M., Wang, Y., Pandey, S., Zhao, S., & Dragan, A. D. (2025). Engagement, user satisfaction, and the amplification of divisive content on social media. PNAS Nexus, 4(3), pgaf062.",
+    "u": "https://doi.org/10.1093/pnasnexus/pgaf062"
+   },
+   {
+    "c": "Simon, H. A. (1971). Designing organizations for an information-rich world. Trong M. Greenberger (chủ biên), Computers, Communications, and the Public Interest (tr. 37–52). Baltimore: Johns Hopkins University Press."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Bạn không theo dõi tài khoản nấu ăn nào, nhưng sau khi xem hết vài video nấu ăn, bảng tin liên tục hiện video cùng loại của người lạ. Theo Narayanan (2023), đây là mô hình phân phối nào?",
+    "o": [
+     "Mô hình đăng ký, vì bài đến từ tài khoản mà bạn đã chọn",
+     "Mô hình mạng lưới, vì bạn bè của bạn đã chia sẻ lại bài",
+     "Mô hình biên tập, vì có người duyệt tay từng video cho bạn",
+     "Mô hình thuật toán, vì hệ thống dự đoán bạn sẽ tương tác"
+    ],
+    "a": 3,
+    "why": "Bài đến từ người lạ, không qua người bạn theo dõi hay bạn bè chia sẻ, mà dựa trên hành vi xem trước đó: đó là mô hình thuật toán. Mô hình đăng ký và mạng lưới đều cần một mối liên hệ xã hội với người đăng hoặc người chia sẻ."
+   },
+   {
+    "q": "Theo mô tả trong bài, điểm xếp hạng của một bài đăng được tính về nguyên tắc như thế nào?",
+    "o": [
+     "Lấy tổng số lượt thích bài đã nhận chia cho số giờ từ lúc đăng",
+     "Cộng các xác suất tương tác dự đoán, mỗi loại nhân một trọng số",
+     "Chấm điểm độ chính xác của nội dung rồi xếp từ cao xuống thấp",
+     "Đếm số người theo dõi của tác giả rồi ưu tiên tài khoản lớn"
+    ],
+    "a": 1,
+    "why": "Hệ thống dự đoán xác suất từng loại tương tác của riêng bạn với bài đó, nhân với trọng số rồi cộng lại. Điểm số vì thế mang tính cá nhân hóa và không dựa trên độ chính xác của nội dung."
+   },
+   {
+    "q": "Bạn bình luận gay gắt dưới một bài mình rất ghét. Một hệ thống xếp hạng theo tương tác nhiều khả năng xử lý tín hiệu ấy ra sao?",
+    "o": [
+     "Giảm hiển thị loại bài ấy vì nhận ra bạn đang phản đối nó",
+     "Bỏ qua, vì chỉ lượt thích mới được tính vào điểm xếp hạng",
+     "Coi là một tương tác và có thể hiển thị thêm bài cùng loại",
+     "Chuyển bài cho người kiểm duyệt xem xét trước khi xếp hạng"
+    ],
+    "a": 2,
+    "why": "Bình luận là một loại tương tác có trọng số, và công thức cộng điểm không phân biệt tán thành với phản đối. Vì vậy phản ứng giận dữ có thể dạy hệ thống đưa thêm đúng loại nội dung ấy."
+   },
+   {
+    "q": "Kết quả của Milli và cộng sự (2025) minh họa khoảng cách nào?",
+    "o": [
+     "Giữa nội dung người dùng tương tác và nội dung họ nói muốn xem",
+     "Giữa số bài người dùng đăng và số bài họ thực sự đọc mỗi ngày",
+     "Giữa bảng tin trên điện thoại và bảng tin trên máy tính để bàn",
+     "Giữa quảng cáo trả tiền và bài đăng thường của cùng tài khoản"
+    ],
+    "a": 0,
+    "why": "Xếp theo tương tác đẩy lên nội dung thù địch phe khác, nhưng khi được hỏi, người dùng không ưa các bài chính trị mà thuật toán chọn. Đó là khoảng cách giữa sở thích bộc lộ qua hành vi và sở thích được nói ra."
+   },
+   {
+    "q": "Vì sao nghiên cứu của Huszár và cộng sự (2022) cho phép nói về tác động nhân quả của thuật toán lên mức tiếp cận?",
+    "o": [
+     "Vì các tác giả phỏng vấn sâu người dùng về cảm nhận bảng tin",
+     "Vì có nhóm đối chứng chọn ngẫu nhiên dùng bảng tin theo thời gian",
+     "Vì dữ liệu được thu thập ở bảy nước trong cùng một giai đoạn",
+     "Vì nhóm nghiên cứu độc lập hoàn toàn với nền tảng được xét"
+    ],
+    "a": 1,
+    "why": "Nhóm đối chứng được chọn ngẫu nhiên và không bị xếp hạng, nên chênh lệch mức tiếp cận giữa hai nhóm có thể quy cho thuật toán. Số nước chỉ cho biết phạm vi; nghiên cứu dựa trên dữ liệu và thí nghiệm của chính Twitter."
+   },
+   {
+    "q": "Một bài viết kết luận: «Thuật toán khuếch đại nội dung X nên đã làm người dùng tin X hơn». Theo phần giới hạn của bài, lập luận này thiếu gì?",
+    "o": [
+     "Thiếu bằng chứng rằng thuật toán có xếp hạng lại các bài đăng",
+     "Thiếu số liệu về tổng số người dùng của nền tảng được nêu",
+     "Thiếu so sánh giữa bài có hình ảnh và bài chỉ có chữ viết",
+     "Thiếu bước nối từ mức tiếp cận tăng sang thái độ thay đổi"
+    ],
+    "a": 3,
+    "why": "Khuếch đại là chuyện mức tiếp cận; thay đổi niềm tin là một kết quả khác cần bằng chứng riêng. Nghiên cứu đo khuếch đại như của Huszár không đo thái độ của người xem."
+   }
+  ],
+  "think": {
+   "q": "Xem lại bảng tin mạng xã hội bạn dùng nhiều nhất trong mười phút và ghi lại mười bài đầu tiên. Bài nào đến theo mô hình đăng ký, mạng lưới, thuật toán? Hành vi nào của bạn trong mấy tuần qua có thể đã «dạy» hệ thống đưa chúng lên, và chúng có trùng với thứ bạn nói mình muốn xem không?",
+   "pts": [
+    "Phân loại được từng bài theo ba mô hình phân phối và nhận ra phần do thuật toán chọn.",
+    "Liên hệ nội dung được đẩy lên với hành vi cụ thể của bản thân: dừng xem, bình luận, chia sẻ.",
+    "So sánh sở thích bộc lộ qua hành vi với sở thích mình nói ra, và chỉ ra chỗ lệch.",
+    "Nêu một thay đổi hành vi cụ thể để điều chỉnh tín hiệu gửi cho hệ thống.",
+    "Không suy từ «bài này được đẩy lên» sang «bài này đã thay đổi thái độ của mọi người»."
+   ]
+  },
+  "vid": {
+   "id": "M5YKW6fhlss",
+   "t": "Social Media: Crash Course Navigating Digital Information #10",
+   "ch": "CrashCourse",
+   "lang": "en"
   }
  },
  {
@@ -1055,6 +1640,12 @@
     "Cách kiểm tra dùng cả thông tin thật lẫn thông tin giả để đo năng lực phân biệt, không chỉ đo mức nghi ngờ.",
     "Nêu rủi ro của việc làm mọi người nghi ngờ cả thông tin chính thống."
    ]
+  },
+  "vid": {
+   "id": "Jqt7B857ooM",
+   "t": "The Vaccine for Fake News",
+   "ch": "Cambridge University",
+   "lang": "en"
   }
  },
  {
@@ -1235,6 +1826,12 @@
     "Chọn mức nhận trách nhiệm tương ứng với mức quy kết, có cân nhắc chi phí của chiến lược quá mạnh hoặc quá yếu.",
     "Cân nhắc việc tự công bố trước và nêu giới hạn của bằng chứng (phần lớn từ thí nghiệm tình huống giả định)."
    ]
+  },
+  "vid": {
+   "id": "2zctIlJUeoA",
+   "t": "SITUATIONAL CRISIS COMMUNICATION THEORY - Timothy Coombs",
+   "ch": "asbcast",
+   "lang": "en"
   }
  }
 ]

@@ -21,11 +21,11 @@
   ];
   const TOTAL = 50, PASS = 70, ASK = 4; /* ASK: số câu hỏi ngay sau khi đọc; các câu còn lại của bài để dành cho phần Chốt và các ngày ôn sau */
   const pct = (ok, n) => n ? Math.round(100 * ok / n) : null;
-  const lessonNo = L => +(L.id.split('-')[1]) || 99;
+  const lessonNo = L => L.ord ?? 99;
   const domOn = id => !Array.isArray(S.doms) || !S.doms.length || S.doms.includes(id);
 
   /* ---------- Kế hoạch hôm nay ----------
-     Thứ tự gốc: bài số 1 của cả 13 lĩnh vực, rồi bài số 2… → mỗi ngày 3 lĩnh vực khác nhau, hơn 4 ngày đi hết một vòng 13 lĩnh vực.
+     Thứ tự gốc: bài đầu (nền nhất) của cả 13 lĩnh vực, rồi bài thứ hai… (thứ tự trong tệp là từ nền đến nâng cao) → mỗi ngày 3 lĩnh vực khác nhau, hơn 4 ngày đi hết một vòng 13 lĩnh vực.
      Hết bài mới thì lấy bài đã học mà đang nhớ kém nhất để học lại. */
   function queue(skip = []) {
     const pool = D.lessons.filter(L => domOn(L.dom) && !skip.includes(L.id));
@@ -59,6 +59,32 @@
   const lvDots = lv => '●'.repeat(lv || 1) + '○'.repeat(3 - (lv || 1));
   const readMin = L => Math.max(3, Math.round(A.lessonWords(L) / 170));
   /** opt.keys: hiện ý chốt (trong buổi học, ý chốt chỉ hiện SAU khi làm câu hỏi để việc nhớ lại là thật). */
+  /* Video và nghe đọc: học ngay trong app, không mở trang khác. Video chỉ nạp khi bấm (nhẹ máy, và YouTube không biết gì cho tới lúc đó). */
+  const canSpeak = () => 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  function mediaHtml(L) {
+    const v = L.vid;
+    return `<div class="l-media">
+      ${v ? `<figure class="l-vid"><button class="vid-thumb" data-vid="${esc(v.id)}" aria-label="Phát video"><img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="vid-play">▶</span></button>
+        <figcaption><b>🎬 ${esc(v.t)}</b><small>${esc(v.ch)} · ${v.lang === 'vi' ? 'tiếng Việt' : 'tiếng Anh (bấm CC trong khung video để bật phụ đề, ⚙ → Dịch tự động → Tiếng Việt)'} · Video của bên thứ ba để nghe giảng thêm; câu hỏi dựa trên bài viết bên dưới.</small></figcaption></figure>` : ''}
+      ${canSpeak() ? `<button class="btn ghost sm l-speak" data-speak="${esc(L.id)}">🔊 Nghe đọc bài</button>` : ''}
+    </div>`;
+  }
+  let speaking = '';
+  function stopSpeak() { if (!speaking) return; speaking = ''; try { speechSynthesis.cancel(); } catch { } $$('.l-speak').forEach(b => { b.textContent = '🔊 Nghe đọc bài'; b.classList.remove('on'); }); }
+  function speak(L, btn) {
+    if (speaking) { const same = speaking === L.id; stopSpeak(); if (same) return; }
+    const plain = t => String(t).replace(/\*\*/g, '').replace(/\[\d+\]/g, '');
+    const parts = [L.title, L.q, ...L.secs.flatMap(s => [s.h, ...s.p])].filter(Boolean).map(plain);
+    const voice = speechSynthesis.getVoices().find(v => /^vi/i.test(v.lang));
+    speaking = L.id; btn.textContent = '⏹ Dừng đọc'; btn.classList.add('on');
+    parts.forEach((t, i) => { const u = new SpeechSynthesisUtterance(t); u.lang = 'vi-VN'; if (voice) u.voice = voice; u.rate = 1; if (i === parts.length - 1) u.onend = () => { if (speaking === L.id) stopSpeak(); }; u.onerror = e => { if (e.error !== 'canceled' && e.error !== 'interrupted' && speaking === L.id) { stopSpeak(); A.toast('Máy này chưa có giọng đọc tiếng Việt. Vào Cài đặt của máy → Trợ năng → Nội dung được đọc để thêm giọng.', 6000); } }; speechSynthesis.speak(u); });
+  }
+  document.addEventListener('click', e => {
+    const t = e.target.closest?.('.vid-thumb');
+    if (t) { stopSpeak(); const id = t.dataset.vid; if (!/^[\w-]{11}$/.test(id)) return; t.outerHTML = `<div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&hl=vi&cc_lang_pref=vi" title="Video bài học" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`; return; }
+    const b = e.target.closest?.('.l-speak'); if (b) { const L = D.byId[b.dataset.speak]; if (L) speak(L, b); }
+  });
+  addEventListener('hashchange', stopSpeak); addEventListener('pagehide', stopSpeak);
   function lessonHtml(L, opt = { keys: true }) {
     const dom = DOM[L.dom];
     return `<article class="lesson" data-lesson="${esc(L.id)}">
@@ -66,6 +92,7 @@
       <h2>${esc(L.title)}</h2>
       ${L.ai ? '<p class="tip ai-flag">✨ Bài do AI soạn theo yêu cầu của bạn. Nguồn dẫn chưa được kiểm chứng độc lập: hãy tra lại trước khi dùng.</p>' : ''}
       ${L.q ? `<p class="l-q">${esc(L.q)}</p>` : ''}
+      ${mediaHtml(L)}
       ${L.secs.map(s => `<h3>${esc(s.h)}</h3>${s.p.map(p => `<p>${md(p, L.id)}</p>`).join('')}`).join('')}
       ${opt.keys && L.keys.length ? `<div class="keys"><h4>🔑 Ý chốt</h4><ul>${L.keys.map(k => `<li>${md(k)}</li>`).join('')}</ul></div>` : ''}
       ${L.terms.length ? `<details class="l-box"><summary>📘 Thuật ngữ (${L.terms.length})</summary><dl>${L.terms.map(t => `<dt>${esc(t.t)}</dt><dd>${esc(t.d)}</dd>`).join('')}</dl></details>` : ''}
@@ -181,26 +208,19 @@
   /* 1. Khởi động */
   function stepReview(box, s) {
     const L3 = lessonsOf(s), due = A.dueCards(40).filter(c => !s.ids.includes(c.L.id)), budget = STEPS[0].min * 60;
-    box.innerHTML = head('🔁 Khởi động', due.length ? `${due.length} câu của các bài trước đang đến hạn ôn. Nhớ lại đúng lúc sắp quên là cách nhớ lâu nhất.` : 'Chưa có gì để ôn. Thử đoán trước một câu của mỗi bài sắp học.');
+    box.innerHTML = head('🔁 Khởi động', due.length ? `${due.length} câu của các bài ĐÃ HỌC đang đến hạn ôn. Nhớ lại đúng lúc sắp quên là cách nhớ lâu nhất.` : 'Chưa có bài cũ nào cần ôn. Xem qua ba bài hôm nay rồi vào học: học trước, câu hỏi sau.');
     const main = $('#step-main'); let i = 0;
-    const pretest = () => {
-      const qs = L3.map(L => ({ L, qi: L.quiz.length - 1 })).filter(x => !S.cards[x.L.id + '#' + x.qi]); let j = 0;
-      const one = () => {
-        if (j >= qs.length || (due.length && s.spent[0] > budget)) return done();
-        const { L, qi } = qs[j++];
-        A.mcq(main, { ...L.quiz[qi], tag: `🎲 Đoán trước · ${esc(DOM[L.dom].icon + ' ' + L.title)}`, note: 'Câu đoán trước không tính điểm. Đoán sai rồi mới học thì nhớ lâu hơn là chỉ đọc (hiệu ứng kiểm tra trước).', onDone: one });
-      };
-      if (!qs.length) return done();
-      one();
-    };
+    /* Không hỏi gì về bài CHƯA học (góp ý của người học: chưa có nền thì không làm bài được). Chỉ ôn bài cũ, rồi cho xem trước ba bài hôm nay. */
+    const preview = () => `<div class="col pre-list">${L3.map((L, k) => `<div class="pre-item" style="--c:${DOM[L.dom].color}"><span class="l-ic">${DOM[L.dom].icon}</span><span><small>Bài ${k + 1} · ${esc(DOM[L.dom].name)}${L.vid ? ' · 🎬 có video' : ''}</small><b>${esc(L.title)}</b>${L.q ? `<i>${esc(L.q)}</i>` : ''}</span></div>`).join('')}</div>`;
     const done = () => {
       const [ok, n] = s.sc.review;
       main.innerHTML = `<div class="center pad"><div class="big-emoji">${n ? (ok / n >= 0.8 ? '💪' : '🧩') : '🚀'}</div><h3>${n ? `Ôn xong: đúng ${ok}/${n} câu` : 'Sẵn sàng'}</h3>
-        <p class="muted">${n ? 'Câu sai sẽ quay lại vào ngày mai; câu đúng sẽ lùi xa dần.' : 'Giờ vào bài đầu tiên.'}</p>${nextBtn('Vào Bài 1 ➜')}</div>`;
+        <p class="muted">${n ? 'Câu sai sẽ quay lại vào ngày mai; câu đúng sẽ lùi xa dần.' : 'Mỗi bài: xem video hoặc đọc (nghe) bài trước, sau đó mới trả lời câu hỏi.'}</p></div>
+        <h4>Hôm nay học</h4>${preview()}${nextBtn('Vào Bài 1 ➜')}`;
       $('#step-next').onclick = nextStep;
     };
     const one = () => {
-      if (i >= due.length || s.spent[0] > budget) return pretest();
+      if (i >= due.length || s.spent[0] > budget) return done();
       const c = due[i++];
       A.mcq(main, { ...c.q, tag: `🔁 Ôn ${i}/${due.length} · ${esc(DOM[c.L.dom].icon + ' ' + c.L.title)}`, onDone: (ok, ms) => { A.grade(c.cid, ok, ms); s.sc.review[1]++; if (ok) s.sc.review[0]++; else s.wrong.push(c.cid); save(); one(); } });
     };
@@ -213,11 +233,11 @@
     if (!L) return nextStep();
     const read = () => {
       s.sub = { stage: 'read' }; save();
-      box.innerHTML = lessonHtml(L, { keys: false }) + `<div class="read-foot"><p class="small muted">Đọc xong thì bài sẽ được gấp lại và bạn trả lời ${ASK} câu hỏi từ trí nhớ. Đọc chậm, tự hỏi «vì sao» ở mỗi phần.</p><button class="btn big" id="read-done">✅ Đọc xong · làm ${ASK} câu hỏi</button></div>`;
+      box.innerHTML = lessonHtml(L, { keys: false }) + `<div class="read-foot"><p class="small muted">Học xong (xem video, đọc hoặc nghe) thì bài sẽ được gấp lại và bạn trả lời ${ASK} câu hỏi từ trí nhớ. Chưa chắc thì cứ đọc lại, không ai giục.</p><button class="btn big" id="read-done">✅ Học xong · làm ${ASK} câu hỏi</button></div>`;
       $('#read-done').onclick = quiz; scrollTo(0, 0);
     };
     const quiz = () => {
-      s.sub = { stage: 'quiz' }; save();
+      s.sub = { stage: 'quiz' }; save(); stopSpeak();
       box.innerHTML = head(`🧠 ${esc(L.title)}`, 'Trả lời từ trí nhớ. Sai không sao: lời giải thích ngay sau mỗi câu mới là lúc học.'); scrollTo(0, 0);
       const idxs = [...Array(Math.min(ASK, L.quiz.length)).keys()];
       runQuiz($('#step-main'), L, idxs, r => {
@@ -379,7 +399,11 @@
   /* ---------- Thư viện ---------- */
   const domStat = d => { const Ls = D.byDom[d.id] || [], done = Ls.filter(L => S.lessons[L.id]).length, ms = Ls.map(L => A.mastery(L)).filter(x => x != null); return { n: Ls.length, done, m: ms.length ? Math.round(ms.reduce((a, b) => a + b, 0) / Ls.length) : 0 }; };
   A.domStat = domStat;
-  const lrow = L => { const r = S.lessons[L.id], m = A.mastery(L); return `<a class="lrow" href="#lesson/${esc(L.id)}"><span class="l-ic" style="--c:${DOM[L.dom].color}">${DOM[L.dom].icon}</span><span><b>${esc(L.title)}</b><small>${L.ai ? '✨ AI soạn · ' : ''}${lvDots(L.lv)} · ≈ ${readMin(L)} phút${r ? ` · đã học ${r.n || 1} lần` : ''}</small></span>${m != null ? `<span class="badge ${m >= 70 ? 'ok' : m >= 40 ? 'mid' : 'low'}" title="Mức nhớ hiện tại">${m}%</span>` : '<span class="badge new">mới</span>'}${S.marks[L.id] ? '<span title="Đã đánh dấu">🔖</span>' : ''}</a>`; };
+  /** Một dòng bài học. no: số thứ tự trong lộ trình (trang lĩnh vực). Luôn cho thấy: đã học chưa, học mấy lần, điểm lần cuối, còn nhớ bao nhiêu. */
+  const lrow = (L, no) => {
+    const r = S.lessons[L.id], m = A.mastery(L);
+    return `<a class="lrow ${r ? 'done' : ''}" href="#lesson/${esc(L.id)}"><span class="l-ic" style="--c:${DOM[L.dom].color}">${r ? '✓' : typeof no === 'number' ? no : DOM[L.dom].icon}</span><span><b>${typeof no === 'number' ? `Bài ${no}. ` : ''}${esc(L.title)}</b><small>${L.ai ? '✨ AI soạn · ' : ''}${lvDots(L.lv)} · ≈ ${readMin(L)} phút${L.vid ? ' · 🎬 video' : ''}${r ? ` · đã học ${r.n || 1} lần${r.sc != null ? ` · lần cuối đúng ${r.sc}%` : ''}` : ' · chưa học'}</small>${m != null ? `<span class="mini"><i style="width:${m}%"></i></span>` : ''}</span>${m != null ? `<span class="badge ${m >= 70 ? 'ok' : m >= 40 ? 'mid' : 'low'}" title="Mức nhớ hiện tại">nhớ ${m}%</span>` : '<span class="badge new">mới</span>'}${S.marks[L.id] ? '<span title="Đã đánh dấu">🔖</span>' : ''}</a>`;
+  };
   A.lrow = lrow;
   A.pages.lib = {
     title: 'Thư viện',
@@ -397,18 +421,35 @@
         const q = norm(inp.value.trim()); $('#lib-doms').hidden = !!q;
         if (!q) return res.innerHTML = '';
         const hit = D.lessons.filter(L => norm(L.title + ' ' + L.q + ' ' + L.keys.join(' ') + ' ' + L.terms.map(t => t.t).join(' ')).includes(q)).slice(0, 30);
-        res.innerHTML = hit.length ? `<div class="col">${hit.map(lrow).join('')}</div>` : '<p class="muted pad center">Không thấy bài nào khớp.</p>';
+        res.innerHTML = hit.length ? `<div class="col">${hit.map(L => lrow(L)).join('')}</div>` : '<p class="muted pad center">Không thấy bài nào khớp.</p>';
       };
     },
   };
+  /* Sơ đồ tư duy của lĩnh vực: dòng vận hành chính + các nhánh; mỗi ý con trỏ tới bài dạy nó (✓ = đã học). */
+  function mapHtml(m, d) {
+    const chip = id => { const L = D.byId[id]; if (!L) return ''; const done = !!S.lessons[id]; return `<a class="mm-l ${done ? 'done' : ''}" href="#lesson/${esc(id)}" title="${esc(L.title)}">${done ? '✓ ' : ''}Bài ${L.ord + 1}</a>`; };
+    const kids = b => (Array.isArray(b.kids) ? b.kids : []).filter(k => k && k.t);
+    return `<section class="card pad mm" style="--c:${d.color}"><h3>🧭 Sơ đồ hệ thống</h3>
+      ${m.sum ? `<p class="mm-sum">${esc(m.sum)}</p>` : ''}
+      ${Array.isArray(m.flow) && m.flow.length ? `<div class="mm-flow">${m.flow.map(x => `<span>${esc(x)}</span>`).join('<i>➜</i>')}</div>` : ''}
+      <div class="mm-root"><span>${d.icon} ${esc(d.name)}</span></div>
+      <div class="mm-grid">${m.branches.filter(b => b && b.t).map(b => `<div class="mm-b"><b>${esc(b.t)}</b>${b.d ? `<small>${esc(b.d)}</small>` : ''}
+        <ul>${kids(b).map(k => `<li><span>${esc(k.t)}</span>${k.d ? `<small>${esc(k.d)}</small>` : ''}<span class="mm-ls">${(Array.isArray(k.ls) ? k.ls : []).map(chip).join('') || '<em>chưa có bài</em>'}</span></li>`).join('')}</ul></div>`).join('')}</div>
+      <p class="small muted">Bấm vào «Bài n» để mở bài dạy ý đó. ✓ là bài đã học.</p></section>`;
+  }
   function domPage(view, d) {
-    const Ls = D.byDom[d.id] || [], st = domStat(d);
-    view.innerHTML = `<div class="page-head"><a class="back" href="#lib">‹ Thư viện</a><h2><span style="color:${d.color}">${d.icon}</span> ${esc(d.name)}</h2><p class="muted">${st.done}/${st.n} bài đã học · mức nhớ trung bình ${st.m}%</p></div>
-      <div class="col">${Ls.length ? Ls.map(lrow).join('') : '<p class="muted pad center">Chưa có bài nào cho lĩnh vực này.</p>'}</div>
+    const Ls = D.byDom[d.id] || [], st = domStat(d), core = Ls.filter(L => !L.ai), extra = Ls.filter(L => L.ai), next = core.find(L => !S.lessons[L.id]);
+    view.innerHTML = `<div class="page-head"><a class="back" href="#lib">‹ Thư viện</a><h2><span style="color:${d.color}">${d.icon}</span> ${esc(d.name)}</h2>
+        <div class="dom-prog" style="--c:${d.color}"><div><i style="width:${st.n ? st.done / st.n * 100 : 0}%"></i></div><b>Đã học ${st.done}/${st.n} bài</b><span class="muted">· còn nhớ trung bình ${st.m}%</span></div></div>
+      <div id="dom-map"></div>
+      <div class="sec-h"><h3>🪜 Lộ trình: từ nền đến nâng cao</h3>${next ? `<a href="#lesson/${esc(next.id)}">Học bài tiếp theo ›</a>` : ''}</div>
+      <div class="col">${core.length ? core.map((L, i) => lrow(L, i + 1)).join('') : '<p class="muted pad center">Chưa có bài nào cho lĩnh vực này.</p>'}</div>
+      ${extra.length ? `<div class="sec-h"><h3>✨ Bài AI soạn thêm</h3></div><div class="col">${extra.map(L => lrow(L)).join('')}</div>` : ''}
       <section class="card pad ai-make"><h3>✨ Nhờ AI soạn bài mới</h3>
         <p class="small muted">Hết bài, hoặc muốn đào sâu một đề tài riêng trong lĩnh vực này? AI soạn một bài đúng khuôn (vấn đề, lập luận, phản biện, 6 câu hỏi). Bài AI soạn luôn được gắn nhãn, và nguồn dẫn cần bạn tự kiểm lại.</p>
         ${A.aiOn() ? `<div class="row nowrap"><input class="input" id="mk-topic" placeholder="Đề tài muốn học (để trống: AI tự chọn)" autocomplete="off"><button class="btn" id="mk-go">Soạn bài</button></div><p class="small" id="mk-msg"></p>` : '<button class="btn ghost" id="mk-key">🔑 Thêm khóa AI để dùng</button>'}
       </section>`;
+    A.loadMap(d.id).then(m => { const box = $('#dom-map'); if (m && box && A.page === 'lib' && A.arg === d.id) box.innerHTML = mapHtml(m, d); });
     $('#mk-key')?.addEventListener('click', () => A.openSettings?.('ai'));
     const go = $('#mk-go'); if (go) { $('#mk-topic').onkeydown = e => { e.stopPropagation(); if (e.key === 'Enter') go.click(); }; go.onclick = () => makeLesson(d, $('#mk-topic').value.trim(), go, $('#mk-msg')); }
   }
@@ -446,7 +487,7 @@
       $('#l-note').onclick = () => A.bubble?.open('nb', { ref: L.id });
       $('#l-quiz').onclick = () => {
         /* Gấp bài lại trước khi hỏi: nhìn bài mà trả lời thì không phải là nhớ lại. */
-        const box = $('#l-quiz-box'), hide = [$('#view .lesson'), $('#view .l-think'), $('.l-act')].filter(Boolean); hide.forEach(x => x.hidden = true); scrollTo(0, 0);
+        stopSpeak(); const box = $('#l-quiz-box'), hide = [$('#view .lesson'), $('#view .l-think'), $('.l-act')].filter(Boolean); hide.forEach(x => x.hidden = true); scrollTo(0, 0);
         runQuiz(box, L, L.quiz.map((_, i) => i), res => {
           markLesson(L, pct(res.ok, res.n));
           box.innerHTML = `<div class="center pad"><div class="big-emoji">${res.ok === res.n ? '🎯' : '👍'}</div><h3>Đúng ${res.ok}/${res.n}</h3><p class="muted">Các câu này đã vào lịch ôn ngắt quãng.</p><div class="row center"><button class="btn ghost" id="l-again">📖 Mở lại bài</button><a class="btn" href="#lib/${d.id}">Về ${esc(d.name)}</a></div></div>`;

@@ -4,9 +4,10 @@
 
 ## Trạng thái (2026-12-26)
 
-- Phiên bản đang phát: **v1** tại https://kietdes.github.io/TongHopTinTuc/ (Pages đã bật, nguồn «GitHub Actions», 2026-12-26).
+- Phiên bản đang phát: **v2** tại https://kietdes.github.io/TongHopTinTuc/ (Pages đã bật, nguồn «GitHub Actions», 2026-12-26).
 - Kho: `KietDes/TongHopTinTuc`, nhánh `main`. GitHub Pages lấy nguồn từ **GitHub Actions** (quy trình `site.yml`).
-- 91 bài học, 13 lĩnh vực, mọi tệp qua `validate_lessons.py`.
+- 130 bài học (13 lĩnh vực × 10), 120 bài có video, 13 sơ đồ hệ thống; mọi tệp qua `validate_lessons.py`.
+- Người học đã bật đồng bộ; ghi chú lỗi nằm ở `trithuc.json` trong kho dữ liệu. 6 ghi chú đầu đã sửa ở v2.
 - Bảng tin tự chạy theo lịch 4 lần mỗi ngày.
 
 ## Chưa kiểm được với dịch vụ thật
@@ -19,7 +20,7 @@
 
 ## Việc nên làm tiếp (theo thứ tự giá trị)
 
-1. Thêm bài: mỗi lĩnh vực mới có 7 bài (đủ khoảng 30 ngày). Soạn thêm theo `docs/SOAN-BAI.md`, ưu tiên lĩnh vực người dùng học nhiều.
+1. Thêm bài vào các ý `ls: []` trong `data/maps/*.json` (đó là danh sách chủ đề còn thiếu của từng lĩnh vực). Soạn thêm theo `docs/SOAN-BAI.md`, ưu tiên lĩnh vực người dùng học nhiều.
 2. Đối chiếu lại con số trong bài với toàn văn nguồn (xem mục 13 của BRAIN). Ưu tiên lĩnh vực `thue` vì luật đổi nhanh.
 3. Theo dõi tab Actions vài ngày đầu: nguồn RSS nào hay hỏng thì thay trong `scripts/fetch_news.py`.
 

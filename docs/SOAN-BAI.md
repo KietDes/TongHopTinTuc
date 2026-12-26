@@ -76,3 +76,10 @@ Quy tắc từng trường:
 | `at` | An toàn thông tin | Mật khẩu và xác thực, lừa đảo trực tuyến, mã hóa, quyền riêng tư, an toàn cho cá nhân và tổ chức nhỏ |
 | `vh` | Văn hóa | Văn hóa Việt Nam và so sánh liên văn hóa, nhân học, ngôn ngữ, bản sắc, biến đổi văn hóa |
 | `lt` | Lượng tử và nguyên tử | Cấu trúc nguyên tử, cơ học lượng tử, hạt nhân, công nghệ lượng tử (máy tính, cảm biến, mật mã) |
+
+## Bổ sung từ v2
+
+- **Thứ tự trong tệp là thứ tự học**: bài nền đứng trước, bài nâng cao đứng sau. Thêm bài thì chèn vào đúng chỗ; không đổi `id` bài cũ.
+- **`vid` (tùy chọn)**: `{"id": "<11 ký tự YouTube>", "t": "tiêu đề", "ch": "tên kênh", "lang": "vi" | "en"}`. Chỉ lấy kênh đáng tin, 4–25 phút, đã kiểm bằng oembed (trả 200). Lấy `t` và `ch` từ chính oembed. Không có video đạt thì bỏ trống.
+- **Sơ đồ**: sau khi thêm bài, ghi `id` bài vào `ls` của ý con phù hợp trong `data/maps/<lĩnh vực>.json`.
+- **Con số**: chỉ ghi khi đã thấy trong nguồn mở được lúc soạn; không thì viết định tính.

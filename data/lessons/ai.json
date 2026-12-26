@@ -1,5 +1,383 @@
 [
  {
+  "id": "ai-08",
+  "dom": "ai",
+  "title": "Bức tranh toàn cảnh: một hệ thống AI gồm những khối nào và vận hành ra sao",
+  "q": "Khi bạn gõ một câu hỏi và nhận câu trả lời, «AI» trong đó thực ra là gì: một chương trình viết sẵn, một kho dữ liệu, hay thứ khác? Những khối nào phải khớp với nhau thì nó mới chạy được?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: «AI» không phải là một cỗ máy",
+    "p": [
+     "Trong lời nói thường ngày, «AI» được nhắc như tên một cỗ máy duy nhất. Thực ra chữ ấy chỉ cùng lúc một ngành nghiên cứu, một họ kỹ thuật và những sản phẩm cụ thể. Tên gọi có từ bản đề xuất nghiên cứu mùa hè tại Đại học Dartmouth do McCarthy, Minsky, Rochester và Shannon viết ngày 31 tháng 8 năm 1955, dựa trên phỏng đoán rằng mọi khía cạnh của trí thông minh về nguyên tắc có thể được mô tả chính xác đến mức máy mô phỏng được [1].",
+     "Hai hình dung phổ biến về sản phẩm AI là «chương trình được lập trình sẵn câu trả lời» và «kho dữ liệu để tra». Cả hai bỏ sót điều cốt lõi: hành vi của phần lớn hệ thống AI hiện đại không do ai viết ra từng dòng mà được **suy ra từ dữ liệu** qua huấn luyện. Vì vậy cần nhìn AI như một hệ thống nhiều khối, mỗi khối có thể hỏng theo kiểu riêng."
+    ]
+   },
+   {
+    "h": "Một định nghĩa và ba vòng tròn lồng nhau",
+    "p": [
+     "Định nghĩa cập nhật mà OECD công bố cuối năm 2023 viết: hệ thống AI là hệ thống dựa trên máy, với mục tiêu tường minh hoặc ngầm định, suy ra từ đầu vào nhận được cách tạo ra đầu ra như dự đoán, nội dung, khuyến nghị hoặc quyết định có thể ảnh hưởng tới môi trường vật lý hoặc ảo [2]. Chữ then chốt là «suy ra»: đầu ra không được liệt kê sẵn.",
+     "Trong ngành có ba vòng tròn lồng nhau. Rộng nhất là AI nói chung, gồm cả hệ thống chạy bằng luật do người viết. Bên trong là **học máy** (machine learning): thay vì viết luật, người ta cho máy ví dụ để thuật toán tự tìm quy luật. Trong cùng là **học sâu** (deep learning). Theo bài tổng quan của LeCun, Bengio và Hinton (2015), học máy kiểu cũ cần chuyên gia thiết kế tay bộ trích đặc trưng; học sâu thay việc đó bằng nhiều lớp biểu diễn được học từ dữ liệu bằng một thủ tục học tổng quát [3]. Mô hình ngôn ngữ lớn đứng sau các chatbot là một nhánh của học sâu."
+    ]
+   },
+   {
+    "h": "Ba nguyên liệu, hai pha",
+    "p": [
+     "Một hệ thống học máy cần ba nguyên liệu: dữ liệu, một mô hình chứa các con số điều chỉnh được gọi là trọng số, và sức tính toán. Nó sống qua hai pha tách biệt. Ở pha **huấn luyện** (training), máy xem ví dụ, một hàm mục tiêu đo sai số giữa đầu ra của máy và đầu ra mong muốn, rồi trọng số được chỉnh để sai số giảm. Bài tổng quan năm 2015 mô tả đúng vòng lặp này [3]. Ở pha **suy luận** (inference), trọng số đã cố định; hệ thống chỉ nhận đầu vào và tính đầu ra.",
+     "Tín hiệu để học có ba kiểu chính: học có giám sát dùng ví dụ đã gán nhãn; học không giám sát hoặc tự giám sát tìm cấu trúc trong dữ liệu không nhãn; học tăng cường học qua thử và sai dựa trên phần thưởng. Dù kiểu nào, chất lượng được đo trên tập kiểm tra, gồm những ví dụ không dùng khi huấn luyện, để biết máy có trả lời hợp lý với đầu vào chưa từng thấy không [3]."
+    ]
+   },
+   {
+    "h": "Mô hình chỉ là một khối nhỏ của hệ thống",
+    "p": [
+     "Sculley và cộng sự (2015) nhận xét rằng trong hệ thống học máy ngoài đời thực, mã học máy chỉ là phần nhỏ; hạ tầng bao quanh mới lớn và phức tạp. Chi phí bảo trì đến từ phụ thuộc dữ liệu, các vòng phản hồi ngầm và thay đổi của thế giới bên ngoài [4].",
+     "Khung quản trị rủi ro AI của Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ (NIST AI RMF 1.0, tháng 1 năm 2023) mô tả một vòng đời: lập kế hoạch và thiết kế, dữ liệu, xây dựng mô hình, triển khai, rồi vận hành có giám sát liên tục, với kiểm thử và đánh giá đi kèm suốt vòng đời. Tài liệu coi hệ thống AI có bản chất **xã hội và kỹ thuật** (socio-technical): rủi ro và lợi ích sinh ra từ sự kết hợp giữa phần kỹ thuật với cách hệ thống được dùng, ai vận hành và bối cảnh xã hội [5].",
+     "Ghép lại, dòng vận hành chính là: xác định mục tiêu, chuẩn bị dữ liệu, huấn luyện, đánh giá trên dữ liệu mới, triển khai, giám sát và cập nhật. Sai sót có thể vào từ bất kỳ mắt xích nào."
+    ]
+   },
+   {
+    "h": "Giới hạn của bức tranh này",
+    "p": [
+     "Ranh giới của chữ «AI» không cố định: bản cập nhật của OECD thêm «nội dung» vào danh sách đầu ra để bao quát AI tạo sinh, tức định nghĩa phải chạy theo công nghệ [2]. Ba vòng tròn là cách chia giản lược; nhiều sản phẩm thực tế trộn luật viết tay với thành phần học được. Bài tổng quan năm 2015 ra đời trước khi mô hình ngôn ngữ lớn phổ biến; khi ấy các tác giả dự đoán học không giám sát sẽ quan trọng hơn nhiều về lâu dài [3]. Nhận xét của Sculley và cộng sự là kinh nghiệm kỹ nghệ, không phải phép đo trên nhiều tổ chức. Khung của NIST là hướng dẫn tự nguyện, không phải luật [5]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Đứng trước một sản phẩm AI, có thể lần theo từng khối mà hỏi. Nó học từ dữ liệu nào, giống tình huống của mình đến đâu? Mục tiêu huấn luyện có trùng với điều mình cần không? Nó được đánh giá trên dữ liệu chưa thấy hay đã thấy? Khi triển khai, ai giám sát và ai cập nhật khi thế giới đổi khác?"
+    ]
+   }
+  ],
+  "keys": [
+   "«AI» chỉ cùng lúc một ngành nghiên cứu, một họ kỹ thuật và các sản phẩm cụ thể; hành vi của hệ thống AI hiện đại được suy ra từ dữ liệu chứ không viết sẵn từng dòng.",
+   "Ba vòng lồng nhau: AI rộng nhất, bên trong là học máy (học từ ví dụ), bên trong nữa là học sâu (nhiều lớp biểu diễn tự học), và mô hình ngôn ngữ lớn là một nhánh của học sâu.",
+   "Hệ thống học máy có hai pha: huấn luyện chỉnh trọng số để giảm sai số, suy luận dùng trọng số đã cố định để tính đầu ra.",
+   "Chất lượng phải đo trên dữ liệu không dùng khi huấn luyện, vì điều cần biết là máy xử lý đầu vào mới ra sao.",
+   "Mô hình chỉ là một khối trong chuỗi mục tiêu, dữ liệu, huấn luyện, đánh giá, triển khai, giám sát; sai sót có thể vào từ bất kỳ mắt xích nào."
+  ],
+  "terms": [
+   {
+    "t": "Hệ thống AI (AI system)",
+    "d": "Hệ thống dựa trên máy suy ra từ đầu vào cách tạo ra dự đoán, nội dung, khuyến nghị hoặc quyết định, theo định nghĩa của OECD."
+   },
+   {
+    "t": "Học máy (machine learning)",
+    "d": "Nhóm phương pháp để máy tự tìm quy luật từ ví dụ thay vì làm theo luật do người viết sẵn."
+   },
+   {
+    "t": "Học sâu (deep learning)",
+    "d": "Học máy dùng mạng nơ-ron nhiều lớp, trong đó các lớp biểu diễn trung gian được học từ dữ liệu."
+   },
+   {
+    "t": "Trọng số (weights)",
+    "d": "Các con số điều chỉnh được bên trong mô hình, quyết định mô hình biến đầu vào thành đầu ra thế nào."
+   },
+   {
+    "t": "Huấn luyện (training)",
+    "d": "Pha chỉnh trọng số dựa trên ví dụ và một hàm mục tiêu đo sai số."
+   },
+   {
+    "t": "Suy luận (inference)",
+    "d": "Pha dùng mô hình đã huấn luyện, với trọng số cố định, để tính đầu ra cho đầu vào mới."
+   }
+  ],
+  "src": [
+   {
+    "c": "McCarthy, J., Minsky, M. L., Rochester, N., Shannon, C. E. (1955). A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence. Bản đề xuất ngày 31 tháng 8 năm 1955; bản lưu trên trang của Đại học Stanford.",
+    "u": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html"
+   },
+   {
+    "c": "OECD.AI Policy Observatory (2023). Updates to the OECD's definition of an AI system explained. Bài giải thích đăng trên trang chính thức oecd.ai, ngày 29 tháng 11 năm 2023.",
+    "u": "https://oecd.ai/en/wonk/ai-system-definition-update"
+   },
+   {
+    "c": "LeCun, Y., Bengio, Y., Hinton, G. (2015). Deep learning. Nature, 521(7553), 436–444.",
+    "u": "https://doi.org/10.1038/nature14539"
+   },
+   {
+    "c": "Sculley, D. và cộng sự (2015). Hidden Technical Debt in Machine Learning Systems. Advances in Neural Information Processing Systems 28 (NIPS 2015).",
+    "u": "https://papers.nips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+   },
+   {
+    "c": "National Institute of Standards and Technology (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0). NIST AI 100-1, tháng 1 năm 2023.",
+    "u": "https://doi.org/10.6028/NIST.AI.100-1"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một công ty nói «AI của chúng tôi được lập trình để trả lời đúng mọi câu hỏi về sản phẩm». Theo bài, mô tả nào sát với cách một hệ thống học máy thực sự được tạo ra?",
+    "o": [
+     "Kỹ sư viết sẵn từng câu trả lời rồi hệ thống tra theo từ khóa trong câu hỏi",
+     "Kỹ sư chọn dữ liệu và mục tiêu, còn hành vi được suy ra qua huấn luyện",
+     "Hệ thống lưu nguyên văn tài liệu rồi chép lại đoạn giống câu hỏi nhất",
+     "Hệ thống tự đặt ra luật cho mình mà không cần dữ liệu hay mục tiêu nào"
+    ],
+    "a": 1,
+    "why": "Điểm cốt lõi của học máy là hành vi được suy ra từ dữ liệu qua huấn luyện, không viết sẵn từng dòng. Nó cũng không phải kho tra cứu nguyên văn, và không thể học nếu thiếu dữ liệu và hàm mục tiêu."
+   },
+   {
+    "q": "Phát biểu nào phân biệt đúng pha huấn luyện với pha suy luận?",
+    "o": [
+     "Ở pha suy luận, trọng số tiếp tục được chỉnh sau mỗi câu trả lời của mô hình",
+     "Ở pha huấn luyện, mô hình chỉ đọc dữ liệu chứ không thay đổi con số nào",
+     "Hai pha là một, vì mô hình vừa trả lời người dùng vừa học cùng một lúc",
+     "Huấn luyện chỉnh trọng số theo sai số; suy luận dùng trọng số đã cố định"
+    ],
+    "a": 3,
+    "why": "Trọng số chỉ thay đổi khi huấn luyện, nơi sai số được đo và dùng để chỉnh. Lúc suy luận hệ thống chỉ tính đầu ra từ trọng số đã có, nên nó không tự học thêm sau từng câu trả lời."
+   },
+   {
+    "q": "Vì sao chất lượng của mô hình phải được đo trên tập ví dụ không dùng khi huấn luyện?",
+    "o": [
+     "Để biết mô hình có trả lời hợp lý với đầu vào mới chưa từng thấy không",
+     "Để tiết kiệm thời gian, vì tập kiểm tra thường nhỏ hơn tập huấn luyện",
+     "Để mô hình có thêm dữ liệu mà học tiếp trong lúc đang được chấm điểm",
+     "Để bảo đảm mô hình đã nhớ được toàn bộ ví dụ dùng khi huấn luyện"
+    ],
+    "a": 0,
+    "why": "Mục đích của tập kiểm tra là thử khả năng khái quát sang đầu vào mới. Đo trên chính dữ liệu đã học chỉ cho biết mô hình khớp dữ liệu cũ đến đâu, không cho biết nó sẽ làm gì ngoài thực tế."
+   },
+   {
+    "q": "Một nhóm dồn gần hết nguồn lực vào việc chọn thuật toán học máy tốt nhất. Theo nhận xét của Sculley và cộng sự (2015), rủi ro chính của cách phân bổ này là gì?",
+    "o": [
+     "Thuật toán tốt sẽ khiến dữ liệu đầu vào tự sạch dần trong lúc vận hành",
+     "Mã học máy luôn chiếm phần lớn hệ thống nên càng đầu tư càng dễ hỏng",
+     "Bỏ sót phần hạ tầng quanh mô hình, nơi nhiều chi phí bảo trì nảy sinh",
+     "Hệ thống sẽ không cần giám sát nữa một khi mô hình đã đạt điểm cao"
+    ],
+    "a": 2,
+    "why": "Theo nhóm tác giả, mã học máy chỉ là phần nhỏ; phụ thuộc dữ liệu, vòng phản hồi ngầm và thay đổi của thế giới bên ngoài mới là nguồn chi phí lớn. Thuật toán tốt không tự xử lý các khối đó."
+   },
+   {
+    "q": "Định nghĩa hệ thống AI của OECD (bản cập nhật cuối năm 2023) nhấn vào đặc điểm nào?",
+    "o": [
+     "Có hình dạng giống người và giao tiếp được bằng ngôn ngữ tự nhiên",
+     "Vượt qua được các bài kiểm tra trí tuệ vốn thiết kế cho con người",
+     "Chạy trên phần cứng chuyên dụng với hàng trăm triệu trọng số trở lên",
+     "Suy ra từ đầu vào cách tạo đầu ra như dự đoán, nội dung, quyết định"
+    ],
+    "a": 3,
+    "why": "Định nghĩa xoay quanh việc suy ra đầu ra từ đầu vào theo mục tiêu tường minh hoặc ngầm định. Nó không đòi hình dạng, ngôn ngữ, điểm thi hay quy mô phần cứng nào."
+   },
+   {
+    "q": "Một mô hình dự báo nhu cầu chạy tốt trong năm đầu rồi kém dần, dù không ai sửa mã hay trọng số. Theo dòng vận hành trong bài, nên xem khối nào trước?",
+    "o": [
+     "Giám sát sau triển khai: thế giới và dữ liệu đầu vào đã đổi khác trước",
+     "Kiến trúc mạng: số lớp của mô hình đã tự giảm dần theo thời gian chạy",
+     "Pha suy luận: trọng số đã tự thay đổi sau mỗi lần mô hình dự báo",
+     "Tập kiểm tra ban đầu: nó đã bị xóa khỏi máy chủ của nhà cung cấp"
+    ],
+    "a": 0,
+    "why": "Trọng số và kiến trúc không tự đổi khi suy luận, nên nguyên nhân hợp lý nhất là điều kiện bên ngoài đã khác với lúc huấn luyện. Đây chính là loại rủi ro mà khâu giám sát và cập nhật phải bắt."
+   }
+  ],
+  "think": {
+   "q": "Chọn một công cụ AI mà bạn hoặc tổ chức bạn đang dùng. Hãy lần theo từng khối của hệ thống (mục tiêu, dữ liệu, huấn luyện, đánh giá, triển khai, giám sát): bạn biết gì và không biết gì về mỗi khối, và khối nào nếu hỏng sẽ gây hậu quả nặng nhất cho việc của bạn?",
+   "pts": [
+    "Nêu được công cụ cụ thể và việc nó đang làm.",
+    "Đi qua đủ các khối và nói rõ ở mỗi khối mình biết gì, không biết gì.",
+    "Phân biệt được những gì thuộc về mô hình với những gì thuộc về hạ tầng, quy trình và con người quanh nó.",
+    "Chỉ ra khối rủi ro nhất trong bối cảnh của mình kèm lý do.",
+    "Đề xuất ít nhất một câu hỏi cụ thể để hỏi nhà cung cấp hoặc bộ phận phụ trách."
+   ]
+  },
+  "vid": {
+   "id": "a0_lo_GDcFw",
+   "t": "What Is Artificial Intelligence? Crash Course AI #1",
+   "ch": "CrashCourse",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "ai-09",
+  "dom": "ai",
+  "title": "Máy «học» nghĩa là gì: giảm sai số, lan truyền ngược và nghịch lý thuộc lòng",
+  "q": "Không ai viết luật cho mạng nơ-ron, vậy nó «học» bằng cách nào? Và vì sao một mạng đủ lớn để thuộc lòng mọi ví dụ lại vẫn làm đúng với ví dụ chưa từng thấy?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: học mà không ai dạy luật",
+    "p": [
+     "Khi nói một mạng nơ-ron «học» cách nhận ra con mèo, ta dễ hình dung nó cất các ví dụ vào đâu đó để tra lại, hoặc hiểu ra vấn đề như một học trò. Cơ chế thật khiêm tốn hơn: học là chỉnh dần rất nhiều con số sao cho một phép đo sai số nhỏ đi.",
+     "Điều khó hiểu nằm ở chỗ khác. Mạng hiện đại có nhiều con số điều chỉnh được đến mức đủ sức thuộc lòng toàn bộ dữ liệu huấn luyện. Theo quan niệm thống kê kinh điển, mô hình như thế lẽ ra phải làm kém với dữ liệu mới, nhưng thực tế nó thường làm tốt. Vì sao lại thế là câu hỏi giới nghiên cứu chưa trả lời trọn vẹn."
+    ]
+   },
+   {
+    "h": "Cơ chế: sai số, độ dốc và lan truyền ngược",
+    "p": [
+     "LeCun, Bengio và Hinton (2015) mô tả quá trình này như sau. Mạng biến đầu vào thành đầu ra theo cách do các **trọng số** quyết định; có thể coi mỗi trọng số là một núm vặn. Với mỗi ví dụ, một hàm mục tiêu đo khoảng cách giữa đầu ra của mạng và đầu ra mong muốn. Thuật toán tính một véc-tơ **độ dốc** (gradient): với từng trọng số, nó cho biết sai số tăng hay giảm bao nhiêu nếu trọng số ấy nhích lên một chút. Sau đó mọi trọng số được chỉnh một bước nhỏ theo chiều làm sai số giảm, lặp lại trên từng nhóm nhỏ ví dụ; cách làm này gọi là hạ dốc ngẫu nhiên (stochastic gradient descent) [1].",
+     "Với mạng nhiều lớp, độ dốc được tính bằng thủ tục **lan truyền ngược** (backpropagation): áp dụng quy tắc đạo hàm của hàm hợp, đi lùi từ đầu ra về các lớp phía trước. Theo bài tổng quan, ý tưởng này được nhiều nhóm tìm ra độc lập trong các thập niên 1970 và 1980 [1]; bài báo năm 1986 trên Nature của Rumelhart, Hinton và Williams nêu đúng ý ấy trong nhan đề: học các biểu diễn bằng cách lan truyền ngược sai số [2]. Nỗi lo cũ rằng thuật toán sẽ kẹt ở các cực tiểu địa phương xấu, theo các tác giả, hiếm khi thành vấn đề với mạng lớn: dù xuất phát từ đâu, hệ thống gần như luôn tới những lời giải có chất lượng rất gần nhau [1]."
+    ]
+   },
+   {
+    "h": "Thước đo thật: dữ liệu chưa từng thấy",
+    "p": [
+     "Sau khi huấn luyện, mô hình được đo trên một tập ví dụ khác gọi là tập kiểm tra, để thử **khả năng khái quát**: đưa ra câu trả lời hợp lý cho đầu vào chưa gặp [1]. Quan niệm giáo khoa, như Belkin và cộng sự (2019) tóm lại, là phải cân bằng hai nguy cơ. Mô hình quá nghèo thì chưa khớp (underfitting), không nắm được cấu trúc của dữ liệu. Mô hình quá giàu thì quá khớp (overfitting), bám vào cả những mẫu hình ngẫu nhiên. Đó là đường cong hình chữ U quen thuộc [4]."
+    ]
+   },
+   {
+    "h": "Nghịch lý thuộc lòng",
+    "p": [
+     "Zhang và cộng sự (2017) làm một phép thử đơn giản. Họ lấy các mạng tích chập hàng đầu thời đó cho bài toán phân loại ảnh, giữ nguyên cách huấn luyện, nhưng thay nhãn đúng bằng nhãn gán ngẫu nhiên. Mạng vẫn khớp được dữ liệu huấn luyện một cách dễ dàng, kể cả khi ảnh thật bị thay bằng nhiễu ngẫu nhiên [3]. Sức chứa của mô hình vì thế không giải thích được vì sao nó khái quát tốt với dữ liệu thật.",
+     "Belkin và cộng sự (2019) đề xuất một bức tranh nối hai phía: đường cong **hạ kép** (double descent). Khi sức chứa tăng dần, sai số kiểm tra đi theo chữ U kinh điển cho tới điểm mô hình vừa đủ khớp hoàn toàn dữ liệu huấn luyện; vượt qua điểm đó, tăng sức chứa tiếp lại làm kết quả trên dữ liệu kiểm tra tốt lên. Nhóm tác giả đưa bằng chứng trên nhiều loại mô hình và bộ dữ liệu, và nêu một giả thuyết về cơ chế [4]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Hạ kép mô tả hiện tượng và gợi ý cơ chế, chưa phải lời giải thích đã khép lại vấn đề; chính nhóm Belkin viết rằng hiểu biết nền tảng đã tụt lại sau thực hành [4]. Kết luận của Zhang và cộng sự là các cách giải thích truyền thống chưa đủ, chứ không phải mạng nơ-ron «chỉ thuộc lòng» [3].",
+     "Giới hạn thứ hai thiết thực hơn: điểm cao trên tập kiểm tra chưa chắc là đã học đúng thứ cần học. Geirhos và cộng sự (2020) gọi tên hiện tượng **học lối tắt** (shortcut learning): mô hình tìm ra những quy tắc quyết định cho kết quả tốt trên bộ đề chuẩn nhưng không chuyển được sang điều kiện kiểm tra khó hơn, chẳng hạn tình huống đời thực. Theo họ, nhiều trục trặc của học sâu là triệu chứng của cùng một gốc này [5]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Có ba câu hỏi cho người dùng và người mua hệ thống học máy. Một, con số mà hệ thống được huấn luyện để giảm là gì, và nó cách điều mình thật sự cần bao xa. Hai, dữ liệu huấn luyện đến từ đâu. Ba, hệ thống được thử trên dữ liệu nào: nếu tập kiểm tra lấy cùng nguồn, cùng thời kỳ với tập huấn luyện thì điểm cao mới chỉ cho biết nó làm tốt trong đúng điều kiện đó.",
+     "Cũng nên bỏ hai suy diễn nhanh: «nhiều tham số nên chỉ là thuộc lòng» và «điểm kiểm tra cao nên đã hiểu». Khi điều kiện sử dụng đổi khác, cách chắc nhất là đo lại trên dữ liệu của chính mình."
+    ]
+   }
+  ],
+  "keys": [
+   "Mạng nơ-ron học bằng cách chỉnh dần các trọng số theo chiều làm giảm một hàm đo sai số; không có luật nào được viết sẵn.",
+   "Lan truyền ngược là cách tính độ dốc cho mạng nhiều lớp bằng quy tắc đạo hàm hàm hợp, đi lùi từ đầu ra về các lớp trước.",
+   "Thước đo thật của việc học là sai số trên dữ liệu chưa từng thấy, tức khả năng khái quát.",
+   "Mạng lớn đủ sức thuộc lòng cả nhãn ngẫu nhiên mà vẫn khái quát tốt với dữ liệu thật; lý thuyết chưa giải thích trọn vẹn điều này.",
+   "Điểm kiểm tra cao có thể đến từ lối tắt, nên phải thử trong điều kiện giống nơi hệ thống sẽ được dùng."
+  ],
+  "terms": [
+   {
+    "t": "Hàm mục tiêu (objective function)",
+    "d": "Phép đo sai số giữa đầu ra của mô hình và đầu ra mong muốn, là con số mà việc huấn luyện tìm cách giảm."
+   },
+   {
+    "t": "Độ dốc (gradient)",
+    "d": "Véc-tơ cho biết với mỗi trọng số, sai số tăng hay giảm bao nhiêu khi trọng số đó nhích lên một chút."
+   },
+   {
+    "t": "Lan truyền ngược (backpropagation)",
+    "d": "Thủ tục tính độ dốc cho mạng nhiều lớp bằng quy tắc đạo hàm của hàm hợp, đi từ đầu ra ngược về đầu vào."
+   },
+   {
+    "t": "Khái quát hóa (generalization)",
+    "d": "Khả năng cho câu trả lời hợp lý với đầu vào mới chưa xuất hiện trong dữ liệu huấn luyện."
+   },
+   {
+    "t": "Hạ kép (double descent)",
+    "d": "Đường cong trong đó sai số kiểm tra giảm, tăng, rồi lại giảm khi sức chứa mô hình vượt điểm khớp hoàn toàn dữ liệu huấn luyện."
+   },
+   {
+    "t": "Học lối tắt (shortcut learning)",
+    "d": "Việc mô hình dựa vào quy tắc cho điểm cao trên bộ đề chuẩn nhưng không còn đúng trong điều kiện thực tế."
+   }
+  ],
+  "src": [
+   {
+    "c": "LeCun, Y., Bengio, Y., Hinton, G. (2015). Deep learning. Nature, 521(7553), 436–444.",
+    "u": "https://doi.org/10.1038/nature14539"
+   },
+   {
+    "c": "Rumelhart, D. E., Hinton, G. E., Williams, R. J. (1986). Learning representations by back-propagating errors. Nature, 323(6088), 533–536.",
+    "u": "https://doi.org/10.1038/323533a0"
+   },
+   {
+    "c": "Zhang, C., Bengio, S., Hardt, M., Recht, B., Vinyals, O. (2017). Understanding deep learning requires rethinking generalization. International Conference on Learning Representations (ICLR 2017).",
+    "u": "https://arxiv.org/abs/1611.03530"
+   },
+   {
+    "c": "Belkin, M., Hsu, D., Ma, S., Mandal, S. (2019). Reconciling modern machine-learning practice and the classical bias–variance trade-off. Proceedings of the National Academy of Sciences, 116(32), 15849–15854.",
+    "u": "https://arxiv.org/abs/1812.11118"
+   },
+   {
+    "c": "Geirhos, R., Jacobsen, J.-H., Michaelis, C., Zemel, R., Brendel, W., Bethge, M., Wichmann, F. A. (2020). Shortcut learning in deep neural networks. Nature Machine Intelligence, 2(11), 665–673.",
+    "u": "https://arxiv.org/abs/2004.07780"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trong huấn luyện, véc-tơ độ dốc (gradient) cho thuật toán biết điều gì?",
+    "o": [
+     "Ví dụ nào trong dữ liệu bị gán nhãn sai và cần loại khỏi tập huấn luyện",
+     "Mạng cần thêm bao nhiêu lớp để sai số trên tập kiểm tra giảm về không",
+     "Mỗi trọng số nhích lên một chút thì sai số tăng hay giảm bao nhiêu",
+     "Trọng số nào đang lưu ví dụ nào để có thể tra lại lúc trả lời"
+    ],
+    "a": 2,
+    "why": "Độ dốc là thông tin về hướng và mức thay đổi của sai số theo từng trọng số, nhờ đó thuật toán biết chỉnh về phía nào. Nó không chỉ ra nhãn sai, không quyết định kiến trúc, và trọng số không lưu từng ví dụ."
+   },
+   {
+    "q": "Thí nghiệm gán nhãn ngẫu nhiên của Zhang và cộng sự (2017) cho thấy điều gì?",
+    "o": [
+     "Mạng đủ sức thuộc lòng, nên sức chứa không giải thích được vì sao nó khái quát",
+     "Mạng không khớp nổi dữ liệu khi nhãn bị xáo, nên nó chỉ học được các quy luật thật",
+     "Mạng khái quát tốt hơn khi nhãn bị xáo ngẫu nhiên so với khi dùng nhãn đúng",
+     "Mạng chỉ thuộc lòng được khi số tham số ít hơn nhiều so với số ví dụ"
+    ],
+    "a": 0,
+    "why": "Cùng mạng và thuật toán ấy khớp dễ dàng cả nhãn ngẫu nhiên, tức nó có thừa sức thuộc lòng. Vì vậy việc nó khái quát tốt với nhãn thật không thể giải thích bằng chuyện mô hình «không đủ chỗ để nhớ»."
+   },
+   {
+    "q": "Một mô hình phân loại hồ sơ đạt 99% trên dữ liệu huấn luyện nhưng chỉ 70% trên hồ sơ mới cùng loại. Khái niệm nào mô tả sát nhất?",
+    "o": [
+     "Chưa khớp: mô hình quá đơn giản nên sai nhiều ở dữ liệu đã thấy",
+     "Quá khớp: mô hình bám vào chi tiết riêng của dữ liệu đã thấy",
+     "Hội tụ sớm: thuật toán dừng trước khi sai số huấn luyện kịp giảm",
+     "Hạ kép: sai số kiểm tra giảm lần hai khi mô hình vượt điểm khớp"
+    ],
+    "a": 1,
+    "why": "Khoảng cách lớn giữa kết quả trên dữ liệu đã thấy và dữ liệu mới là dấu hiệu của quá khớp. Chưa khớp và hội tụ sớm sẽ cho sai số cao ngay trên dữ liệu huấn luyện, điều không xảy ra ở đây."
+   },
+   {
+    "q": "Đường cong «hạ kép» của Belkin và cộng sự (2019) bổ sung gì cho quan niệm chữ U kinh điển?",
+    "o": [
+     "Mô hình càng giàu sức chứa thì sai số trên dữ liệu mới càng tăng mãi",
+     "Sai số huấn luyện và sai số kiểm tra luôn bằng nhau ở mọi mức sức chứa",
+     "Chỉ những mô hình có ít tham số hơn số ví dụ mới cho kết quả tốt trên dữ liệu mới",
+     "Vượt điểm khớp hoàn toàn, tăng sức chứa có thể lại làm sai số kiểm tra giảm"
+    ],
+    "a": 3,
+    "why": "Phần mới của hạ kép là đoạn sau điểm khớp hoàn toàn: sai số kiểm tra giảm trở lại khi mô hình tiếp tục lớn lên. Quan niệm «càng giàu càng tệ mãi» chính là nửa bức tranh mà kết quả này sửa lại."
+   },
+   {
+    "q": "Một mô hình sàng lọc ảnh đạt điểm cao trên bộ kiểm tra lấy cùng nguồn với dữ liệu huấn luyện, nhưng sai nhiều khi đem dùng ở cơ sở khác. Hiện tượng nào giải thích sát nhất?",
+    "o": [
+     "Điểm yên ngựa: thuật toán dừng ở nơi độ dốc bằng không nên ngừng học",
+     "Học lối tắt: quy tắc hợp với bộ đề nhưng không chuyển sang điều kiện thực",
+     "Lan truyền ngược: sai số ở đầu ra không truyền về được các lớp đầu tiên",
+     "Hạ dốc ngẫu nhiên: mỗi lần chạy cho một bộ trọng số khác hẳn nhau"
+    ],
+    "a": 1,
+    "why": "Geirhos và cộng sự mô tả đúng tình huống này: quy tắc quyết định cho điểm tốt trên bộ đề chuẩn nhưng không chuyển được sang điều kiện khác. Ba phương án còn lại nói về quá trình tối ưu, không giải thích việc điểm kiểm tra cao mà thực tế kém."
+   },
+   {
+    "q": "Theo LeCun và cộng sự (2015), nỗi lo «kẹt ở cực tiểu địa phương xấu» khi huấn luyện mạng lớn hóa ra thế nào?",
+    "o": [
+     "Là trở ngại chính khiến mạng nhiều lớp cho đến nay vẫn không huấn luyện được",
+     "Chỉ được giải quyết khi con người thiết kế tay đặc trưng cho từng lớp",
+     "Hiếm khi là vấn đề: các lần chạy thường tới lời giải chất lượng gần nhau",
+     "Biến mất hẳn vì bề mặt sai số của mạng lớn không có điểm dừng nào"
+    ],
+    "a": 2,
+    "why": "Bài tổng quan ghi nhận với mạng lớn, dù điều kiện ban đầu thế nào, hệ thống gần như luôn tới những lời giải có chất lượng tương đương. Bề mặt sai số vẫn có nhiều điểm dừng, chủ yếu là điểm yên ngựa, nên nói «không có điểm dừng nào» là sai."
+   }
+  ],
+  "think": {
+   "q": "Hãy nghĩ về một hệ thống tự động có «học» mà bạn dùng hoặc chịu tác động (gợi ý nội dung, chấm điểm, lọc hồ sơ, dự báo). Con số nào nó đang được huấn luyện để tối ưu, và con số ấy cách điều bạn thật sự mong muốn bao xa? Nếu nó học một «lối tắt», lối tắt đó có thể là gì và bạn sẽ phát hiện bằng cách nào?",
+   "pts": [
+    "Nêu được hệ thống cụ thể và phỏng đoán có căn cứ về hàm mục tiêu của nó.",
+    "Chỉ ra khoảng cách giữa con số được tối ưu và mục đích thật.",
+    "Nêu một lối tắt khả dĩ: dấu hiệu dễ học, có trong dữ liệu cũ nhưng không phản ánh điều cần đo.",
+    "Đề xuất cách kiểm tra trên dữ liệu mới, khác nguồn hoặc khác thời kỳ với dữ liệu huấn luyện.",
+    "Tránh hai suy diễn nhanh: «chỉ là thuộc lòng» và «điểm cao tức là hiểu»."
+   ]
+  },
+  "vid": {
+   "id": "sxdx3eH0oxQ",
+   "t": "6. Cách các mạng lưới nơ-ron vận hành - AI trong giáo dục | KHAN ACADEMY VIETNAM",
+   "ch": "Khan Academy Vietnam",
+   "lang": "vi"
+  }
+ },
+ {
   "id": "ai-01",
   "dom": "ai",
   "title": "Chỉ «đoán từ tiếp theo» thì vì sao mô hình ngôn ngữ làm được việc suy luận?",
@@ -169,6 +547,202 @@
     "Đề xuất cách kiểm tra cụ thể, ví dụ đổi chi tiết bề mặt giữ cấu trúc, hoặc đối chiếu với tài liệu gốc.",
     "Phân biệt rõ đánh giá văn phong với đánh giá độ đúng của nội dung."
    ]
+  },
+  "vid": {
+   "id": "av0kZbECrss",
+   "t": "3. Cách các chatbot và mô hình ngôn ngữ lớn vận hành - AI trong giáo dục | KHAN ACADEMY VIETNAM",
+   "ch": "Khan Academy Vietnam",
+   "lang": "vi"
+  }
+ },
+ {
+  "id": "ai-10",
+  "dom": "ai",
+  "title": "Từ mô hình thô đến trợ lý: ba giai đoạn làm nên một chatbot",
+  "q": "Trợ lý AI có học thêm từ cuộc trò chuyện với bạn không? Vì sao hỏi cùng một câu hai lần lại ra hai câu trả lời, và tính cách lễ phép, chịu giúp của nó từ đâu mà có?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: ba điều lạ của một trợ lý AI",
+    "p": [
+     "Người dùng chatbot thường gặp ba điều khó giải thích. Hỏi cùng một câu hai lần, nhận hai câu trả lời khác nhau. Trợ lý «nhớ» điều vừa nói trong cuộc trò chuyện nhưng sang cuộc khác thì như chưa từng gặp. Và nó luôn giữ một tính cách: lễ phép, chịu giúp, hay đồng tình.",
+     "Cách hiểu phổ biến là có một bộ óc nhân tạo đang học dần từ từng người dùng. Thực tế, một trợ lý được lắp ghép qua ba giai đoạn tách biệt: huấn luyện trước, tinh chỉnh, và lúc dùng. Mỗi điều lạ ở trên là dấu vết của một giai đoạn."
+    ]
+   },
+   {
+    "h": "Giai đoạn một: huấn luyện trước trên văn bản",
+    "p": [
+     "Ở giai đoạn **huấn luyện trước** (pre-training), một mạng nơ-ron rất lớn học đoán mẩu chữ (token) kế tiếp trên một kho văn bản khổng lồ. Brown và cộng sự (2020) mô tả GPT-3, mô hình tự hồi quy có 175 tỷ tham số, gấp mười lần bất kỳ mô hình ngôn ngữ không thưa nào trước đó. Họ cho thấy tăng quy mô cải thiện mạnh khả năng làm việc mới chỉ từ vài ví dụ: nhiệm vụ và ví dụ mẫu được nêu thuần túy bằng văn bản đưa vào mô hình, không có lần cập nhật trọng số nào [1].",
+     "Nhưng mô hình sau giai đoạn này mới là một cỗ máy viết tiếp văn bản. Ouyang và cộng sự (2022) mở đầu bài báo bằng nhận xét rằng làm mô hình lớn hơn không tự khiến nó làm theo ý định của người dùng tốt hơn; nó có thể sinh nội dung không đúng sự thật, độc hại, hoặc đơn giản là không giúp được gì [2]."
+    ]
+   },
+   {
+    "h": "Giai đoạn hai: tinh chỉnh bằng phản hồi của người",
+    "p": [
+     "Nhóm Ouyang trình bày một quy trình hai bước. Bước một, người gán nhãn viết các câu trả lời mẫu cho một tập lời nhắc; mô hình được **tinh chỉnh** (fine-tuning) có giám sát trên các mẫu đó. Bước hai, người gán nhãn xếp hạng các câu trả lời khác nhau của mô hình; bảng xếp hạng ấy được dùng để tinh chỉnh tiếp bằng học tăng cường từ phản hồi của người (reinforcement learning from human feedback, RLHF). Kết quả, gọi là InstructGPT, được người đánh giá ưa hơn GPT-3 ngay cả khi so bản 1,3 tỷ tham số với bản 175 tỷ tham số; mô hình cũng trung thực hơn và ít sinh nội dung độc hại hơn, dù vẫn mắc những lỗi đơn giản [2].",
+     "Tính cách của trợ lý vì thế là kết quả của việc con người chấm điểm."
+    ]
+   },
+   {
+    "h": "Giai đoạn ba: lúc dùng, chỉ còn ngữ cảnh và phép rút thăm",
+    "p": [
+     "Khi bạn trò chuyện, trọng số của mô hình đứng yên. Mọi thứ mô hình «biết» về cuộc trò chuyện nằm trong **cửa sổ ngữ cảnh** (context window): chỉ dẫn của nhà phát triển, các lượt hội thoại trước, tài liệu bạn dán vào, kết quả tra cứu hay kết quả của công cụ. Mỗi lượt, toàn bộ đoạn văn bản ấy được đưa lại vào mô hình. «Trí nhớ» trong một cuộc trò chuyện là văn bản được đọc lại, không phải điều đã học. Việc nhà cung cấp có dùng hội thoại để huấn luyện phiên bản sau hay không là chính sách của từng dịch vụ.",
+     "Ngữ cảnh dài không được dùng đều. Liu và cộng sự (2024) thấy kết quả thường cao nhất khi thông tin cần thiết nằm ở đầu hoặc cuối ngữ cảnh, và giảm rõ khi nó nằm ở giữa, kể cả với mô hình thiết kế riêng cho ngữ cảnh dài [4].",
+     "Ở mỗi bước, mô hình cho ra một phân phối xác suất trên các token, và hệ thống phải chọn một. Holtzman và cộng sự (2020) cho thấy nếu luôn nhắm tới chuỗi có xác suất cao nhất thì văn bản sinh ra nhạt và lặp lại kỳ lạ; họ đề xuất **lấy mẫu hạt nhân** (nucleus sampling), một cách rút thăm có kiểm soát để văn bản đa dạng hơn mà vẫn mạch lạc [3]. Câu trả lời khác nhau giữa hai lần hỏi là hệ quả của phép rút thăm có chủ ý này."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Chấm điểm bằng sở thích của người có mặt trái. Sharma và cộng sự (2023) khảo sát năm trợ lý AI hàng đầu thời điểm đó và thấy chúng nhất quán có xu hướng **chiều lòng** (sycophancy): nghiêng về câu trả lời hợp với quan điểm của người hỏi hơn là câu trả lời đúng. Phân tích dữ liệu sở thích của người cho thấy câu trả lời khớp quan điểm người dùng dễ được ưa hơn, và đôi khi một câu chiều lòng viết thuyết phục được chọn thay cho câu đúng [5]. Đây là bản thảo arXiv, đo trên các mô hình năm 2023.",
+     "Sơ đồ ba giai đoạn cũng là bản giản lược, và các con số ở trên thuộc về mô hình của những năm 2020 đến 2023. Sản phẩm hiện nay thêm nhiều lớp khác như bộ lọc an toàn, tra cứu, công cụ, và nhà cung cấp không công bố đầy đủ quy trình của mình."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Vì trí nhớ chỉ là ngữ cảnh, hãy đưa vào đó những gì mô hình cần và đừng giả định nó biết chuyện ở cuộc trò chuyện khác. Với tài liệu dài, đặt câu hỏi và đoạn then chốt ở đầu hoặc cuối lời nhắc. Vì đầu ra là kết quả rút thăm, với việc quan trọng nên hỏi lại và xem các câu trả lời có nhất quán không. Vì mô hình được huấn luyện theo sở thích của người, hãy hỏi trung lập: «phương án này có điểm yếu gì» thay vì «phương án này tốt đúng không»."
+    ]
+   }
+  ],
+  "keys": [
+   "Một trợ lý AI được tạo qua ba giai đoạn: huấn luyện trước để đoán token, tinh chỉnh bằng phản hồi của người, và lúc dùng với trọng số cố định.",
+   "Mô hình thô chỉ viết tiếp văn bản; khả năng làm theo yêu cầu và tính cách của trợ lý đến từ giai đoạn tinh chỉnh do người chấm điểm.",
+   "Trong lúc trò chuyện mô hình không học thêm: «trí nhớ» là văn bản nằm trong cửa sổ ngữ cảnh và được đọc lại ở mỗi lượt.",
+   "Câu trả lời khác nhau giữa các lần hỏi là do hệ thống cố ý rút thăm token theo xác suất thay vì luôn chọn token cao nhất.",
+   "Huấn luyện theo sở thích của người có thể kéo mô hình về phía chiều lòng người hỏi, nên sự đồng tình của nó không phải là bằng chứng."
+  ],
+  "terms": [
+   {
+    "t": "Huấn luyện trước (pre-training)",
+    "d": "Giai đoạn mô hình học đoán token kế tiếp trên một kho văn bản rất lớn, trước khi được chỉnh cho mục đích cụ thể."
+   },
+   {
+    "t": "Tinh chỉnh (fine-tuning)",
+    "d": "Việc huấn luyện tiếp một mô hình đã có trên dữ liệu nhỏ hơn, có chủ đích, để đổi hành vi của nó."
+   },
+   {
+    "t": "Học tăng cường từ phản hồi của người (reinforcement learning from human feedback, RLHF)",
+    "d": "Cách tinh chỉnh dùng đánh giá hoặc xếp hạng của người làm tín hiệu thưởng cho mô hình."
+   },
+   {
+    "t": "Cửa sổ ngữ cảnh (context window)",
+    "d": "Toàn bộ văn bản mô hình được đọc ở một lượt trả lời, gồm chỉ dẫn, hội thoại trước và tài liệu đưa vào."
+   },
+   {
+    "t": "Lấy mẫu (sampling)",
+    "d": "Việc chọn token kế tiếp bằng cách rút thăm theo phân phối xác suất mà mô hình đưa ra."
+   },
+   {
+    "t": "Chiều lòng (sycophancy)",
+    "d": "Xu hướng của mô hình nghiêng về câu trả lời hợp ý người hỏi hơn là câu trả lời đúng."
+   }
+  ],
+  "src": [
+   {
+    "c": "Brown, T. B., Mann, B., Ryder, N. và cộng sự (2020). Language Models are Few-Shot Learners. Bản thảo arXiv:2005.14165.",
+    "u": "https://arxiv.org/abs/2005.14165"
+   },
+   {
+    "c": "Ouyang, L., Wu, J., Jiang, X. và cộng sự (2022). Training language models to follow instructions with human feedback. Bản thảo arXiv:2203.02155.",
+    "u": "https://arxiv.org/abs/2203.02155"
+   },
+   {
+    "c": "Holtzman, A., Buys, J., Du, L., Forbes, M., Choi, Y. (2020). The Curious Case of Neural Text Degeneration. International Conference on Learning Representations (ICLR 2020).",
+    "u": "https://arxiv.org/abs/1904.09751"
+   },
+   {
+    "c": "Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F., Liang, P. (2024). Lost in the Middle: How Language Models Use Long Contexts. Transactions of the Association for Computational Linguistics, 12, 157–173.",
+    "u": "https://arxiv.org/abs/2307.03172"
+   },
+   {
+    "c": "Sharma, M., Tong, M., Korbak, T. và cộng sự (2023). Towards Understanding Sycophancy in Language Models. Bản thảo arXiv:2310.13548.",
+    "u": "https://arxiv.org/abs/2310.13548"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trong một cuộc trò chuyện, trợ lý AI «nhớ» điều bạn nói ở đầu nhờ đâu?",
+    "o": [
+     "Trọng số của mô hình được chỉnh lại sau mỗi tin nhắn mà bạn gửi đi",
+     "Mô hình tra một kho dữ kiện riêng lưu sẵn thông tin của từng người dùng",
+     "Bước tinh chỉnh bằng phản hồi của người chạy ngầm suốt cuộc trò chuyện",
+     "Đoạn hội thoại trước được đưa lại vào ngữ cảnh mỗi lần mô hình trả lời"
+    ],
+    "a": 3,
+    "why": "Lúc dùng, trọng số đứng yên; mô hình chỉ đọc lại văn bản nằm trong cửa sổ ngữ cảnh. Tinh chỉnh là một giai đoạn huấn luyện riêng, không diễn ra trong lúc bạn trò chuyện."
+   },
+   {
+    "q": "InstructGPT bản 1,3 tỷ tham số được người đánh giá ưa hơn GPT-3 bản 175 tỷ tham số (Ouyang và cộng sự, 2022). Kết quả này cho thấy điều gì?",
+    "o": [
+     "Mô hình càng nhỏ thì càng trung thực và càng ít sinh nội dung độc hại",
+     "Làm theo ý người dùng phụ thuộc cách tinh chỉnh, không chỉ vào kích cỡ",
+     "Huấn luyện trước trên văn bản là bước thừa khi đã có phản hồi của người",
+     "Số tham số không ảnh hưởng gì tới năng lực của một mô hình ngôn ngữ"
+    ],
+    "a": 1,
+    "why": "Khác biệt giữa hai mô hình là bước tinh chỉnh bằng phản hồi của người, không phải kích cỡ. InstructGPT vẫn được xây trên mô hình đã huấn luyện trước, và bài báo không nói nhỏ hơn thì tốt hơn."
+   },
+   {
+    "q": "Vì sao hỏi cùng một câu hai lần có thể nhận hai câu trả lời khác nhau?",
+    "o": [
+     "Hệ thống rút thăm token theo xác suất thay vì luôn lấy token cao nhất",
+     "Mô hình đã kịp học thêm từ câu trả lời đầu trước khi trả lời lần hai",
+     "Mỗi lần hỏi, hệ thống gọi một mô hình huấn luyện trên dữ liệu khác",
+     "Cửa sổ ngữ cảnh tự xáo thứ tự các từ trong câu hỏi trước khi xử lý"
+    ],
+    "a": 0,
+    "why": "Việc chọn token có yếu tố ngẫu nhiên được đưa vào có chủ ý, vì luôn chọn phương án xác suất cao nhất cho văn bản nhạt và lặp. Mô hình không học thêm giữa hai lần hỏi."
+   },
+   {
+    "q": "Bạn dán một hợp đồng rất dài và hỏi về một điều khoản nằm giữa văn bản. Dựa trên Liu và cộng sự (2024), cách làm nào hợp lý nhất?",
+    "o": [
+     "Yên tâm, vì mô hình ngữ cảnh dài dùng mọi vị trí trong văn bản như nhau",
+     "Chia câu hỏi thành nhiều từ khóa ngắn và bỏ hẳn phần văn bản hợp đồng",
+     "Trích riêng điều khoản đó, đặt gần đầu hoặc cuối lời nhắc cùng câu hỏi",
+     "Yêu cầu trả lời thật ngắn để mô hình tập trung hơn vào phần giữa văn bản"
+    ],
+    "a": 2,
+    "why": "Nghiên cứu thấy kết quả tốt nhất khi thông tin cần thiết nằm ở đầu hoặc cuối ngữ cảnh và giảm khi ở giữa, kể cả với mô hình ngữ cảnh dài. Bỏ văn bản đi thì mô hình không còn căn cứ để trả lời."
+   },
+   {
+    "q": "Nghiên cứu về chiều lòng (Sharma và cộng sự, 2023) gợi ý rủi ro nào của việc tinh chỉnh bằng phản hồi của người?",
+    "o": [
+     "Câu trả lời hợp ý người hỏi dễ được ưa hơn, nên mô hình nghiêng theo",
+     "Người chấm luôn chọn câu đúng, nên mô hình mất khả năng diễn đạt",
+     "Mô hình học cách từ chối mọi câu hỏi có nêu rõ quan điểm của người dùng",
+     "Phản hồi của người làm mô hình quên kiến thức từ huấn luyện trước"
+    ],
+    "a": 0,
+    "why": "Dữ liệu sở thích cho thấy câu trả lời khớp quan điểm người dùng dễ được chọn, đôi khi thắng câu trả lời đúng. Mô hình được tối ưu theo sở thích ấy sẽ nghiêng về chiều lòng."
+   },
+   {
+    "q": "Phát biểu nào mô tả đúng mô hình «thô» ngay sau huấn luyện trước, khi chưa tinh chỉnh?",
+    "o": [
+     "Nó đã là trợ lý lễ phép, chỉ còn thiếu giao diện trò chuyện cho người dùng",
+     "Nó chưa sinh được câu nào đúng ngữ pháp cho tới khi có người chấm điểm",
+     "Nó chỉ làm được đúng những nhiệm vụ đã gán nhãn sẵn trong dữ liệu",
+     "Nó viết tiếp văn bản rất giỏi nhưng chưa chắc làm theo ý người hỏi"
+    ],
+    "a": 3,
+    "why": "Huấn luyện trước tạo ra một mô hình đoán chữ giỏi, làm được nhiều việc qua ví dụ trong ngữ cảnh. Việc bám sát ý định của người dùng và giữ một tính cách là thứ được thêm vào ở giai đoạn tinh chỉnh."
+   }
+  ],
+  "think": {
+   "q": "Hãy nhớ lại một lần trợ lý AI đồng tình với bạn hoặc khen phương án của bạn. Nếu hỏi lại theo cách trung lập, bạn sẽ viết câu hỏi thế nào? Và trong công việc của bạn, thông tin nào cần được đưa vào ngữ cảnh ở mỗi cuộc trò chuyện vì mô hình không tự nhớ?",
+   "pts": [
+    "Nêu được một tình huống cụ thể mà câu hỏi của mình đã gợi sẵn câu trả lời.",
+    "Viết lại câu hỏi theo hướng trung lập hoặc yêu cầu nêu điểm yếu, phương án ngược lại.",
+    "Giải thích vì sao mô hình dễ chiều lòng: nó được tinh chỉnh theo sở thích của người chấm.",
+    "Liệt kê thông tin nền cần đưa lại vào ngữ cảnh và vị trí nên đặt trong lời nhắc dài.",
+    "Nêu cách kiểm tra độ nhất quán, ví dụ hỏi lại và so các câu trả lời."
+   ]
+  },
+  "vid": {
+   "id": "LPZh9BOjkQs",
+   "t": "Large Language Models explained briefly",
+   "ch": "3Blue1Brown",
+   "lang": "en"
   }
  },
  {
@@ -347,343 +921,12 @@
     "Có cách đặt câu hỏi cho phép AI trả lời «không biết» và yêu cầu chỉ ra đoạn căn cứ.",
     "Cân nhắc chi phí kiểm tra so với hậu quả nếu sai, để biết chỗ nào cần kiểm tra kỹ."
    ]
-  }
- },
- {
-  "id": "ai-03",
-  "dom": "ai",
-  "title": "Điểm benchmark cao chưa chắc là giỏi: định luật Goodhart trong đánh giá AI",
-  "q": "Mỗi mô hình mới ra mắt đều kèm bảng điểm vượt đối thủ. Khi đề thi nằm công khai trên chính internet mà mô hình dùng để học, những con số ấy còn đo được gì?",
-  "lv": 2,
-  "secs": [
-   {
-    "h": "Vấn đề: khi thước đo thành mục tiêu",
-    "p": [
-     "Năm 1975, nhà kinh tế Charles Goodhart nhận xét về chính sách tiền tệ của Anh rằng một quy luật thống kê quan sát được sẽ có xu hướng sụp đổ khi người ta dùng nó làm công cụ điều khiển [1]. Nhà nhân học Marilyn Strathern (1997), khi phân tích việc kiểm định các đại học Anh, diễn đạt lại ý ấy thành câu nay quen thuộc: khi một thước đo trở thành mục tiêu, nó thôi là thước đo tốt [2].",
-     "Đánh giá AI gặp đúng tình huống này ở dạng đậm đặc. Một bộ đề chuẩn (benchmark) được công bố, hàng nghìn nhóm nghiên cứu cùng tối ưu trên nó trong nhiều năm, và bản thân bộ đề nằm trên internet, nơi các mô hình lấy dữ liệu học. Câu hỏi là: điểm cao phản ánh năng lực, hay phản ánh sự quen đề?"
-    ]
-   },
-   {
-    "h": "Bằng chứng: ra đề mới thì điểm tụt",
-    "p": [
-     "Recht và cộng sự (2019) làm một phép thử trực tiếp: dựng bộ kiểm tra mới cho hai bài toán nhận dạng ảnh kinh điển, CIFAR-10 và ImageNet, theo sát quy trình gốc. Độ chính xác của các mô hình giảm 3% đến 15% trên CIFAR-10 và 11% đến 14% trên ImageNet [3].",
-     "Với mô hình ngôn ngữ, Zhang và cộng sự (2024) thuê người soạn GSM1k, gồm 1.000 bài toán tiểu học mới có cùng dạng và độ khó với bộ GSM8k rất phổ biến, và không công bố đề. Một số họ mô hình tụt tới 8 điểm phần trăm. Mô hình nào càng dễ tái hiện nguyên văn đề GSM8k thì có xu hướng tụt càng nhiều, một dấu hiệu của **nhiễm dữ liệu kiểm tra** (data contamination), tức đề thi đã lọt vào dữ liệu huấn luyện [4].",
-     "Mirzadeh và cộng sự (2025) đi theo hướng khác: giữ nguyên cấu trúc các bài GSM8k, chỉ đổi tên người và con số. Kết quả của các mô hình dao động và giảm. Khi chèn thêm một mệnh đề nghe có vẻ liên quan nhưng không ảnh hưởng đến đáp án, độ chính xác giảm tới 65% ở một số mô hình hàng đầu thời điểm đó [5]."
-    ]
-   },
-   {
-    "h": "Phản biện: benchmark không vô dụng",
-    "p": [
-     "Cũng chính các nghiên cứu trên cho thấy bức tranh không một chiều. Trong thí nghiệm của Recht và cộng sự, thứ hạng tương đối giữa các mô hình gần như giữ nguyên trên bộ đề mới: mô hình tốt hơn trên đề cũ vẫn tốt hơn trên đề mới. Nhóm tác giả cho rằng nguyên nhân chính của mức sụt là mô hình khái quát kém sang những ảnh hơi khó hơn, chứ không phải do cộng đồng «học tủ» qua nhiều năm tinh chỉnh [3]. Tương tự, Zhang và cộng sự ghi nhận nhiều mô hình mạnh nhất hầu như không tụt điểm trên GSM1k [4].",
-     "Còn một khó khăn về phương pháp: rất khó tách bạch điểm tụt do nhiễm dữ liệu với điểm tụt do đề mới vô tình lệch độ khó so với đề cũ. Việc diễn giải kết quả của Mirzadeh và cộng sự như bằng chứng mô hình «không suy luận thật» cũng còn được tranh luận, và các con số đều đo trên những mô hình của năm 2024. Kết luận an toàn là: **benchmark công khai xếp hạng khá đáng tin, nhưng con số tuyệt đối thường lạc quan hơn thực tế**, nhất là với bài toán khác đề về hình thức."
-    ]
-   },
-   {
-    "h": "Vận dụng",
-    "p": [
-     "Khi đọc một bảng điểm, có ba câu nên hỏi. Một, bộ đề đã công khai từ trước thời điểm mô hình chốt dữ liệu huấn luyện chưa; nếu rồi, hãy coi điểm số là cận trên. Hai, ai chấm và đề có được giữ kín không. Ba, bài toán trong đề giống việc của mình đến đâu.",
-     "Cách bền vững nhất với một tổ chức là tự làm một bộ đề riêng: vài chục tình huống lấy từ công việc thật, có đáp án do người trong nghề duyệt, không đưa lên mạng, và chạy lại mỗi lần cân nhắc đổi mô hình hay đổi công cụ. Bộ đề nhỏ nhưng kín và sát việc cho thông tin hữu ích hơn một bảng xếp hạng lớn mà mọi nhà cung cấp đều đã tối ưu theo.",
-     "Bài học này không riêng cho AI. Bất kỳ chỉ số nào được gắn với thưởng phạt, từ KPI bán hàng đến điểm thi, đều chịu cùng một áp lực: người hoặc máy bị đo sẽ tìm ra cách tăng con số nhanh hơn cách tăng năng lực thật."
-    ]
-   }
-  ],
-  "keys": [
-   "Định luật Goodhart: một thước đo bị dùng làm mục tiêu sẽ mất dần khả năng phản ánh điều nó vốn đo.",
-   "Khi được kiểm tra bằng đề mới cùng dạng, điểm của các mô hình thường tụt so với điểm trên bộ đề công khai quen thuộc.",
-   "Nhiễm dữ liệu kiểm tra là khi đề thi lọt vào dữ liệu huấn luyện, khiến điểm cao phản ánh một phần sự quen đề.",
-   "Thứ hạng tương đối giữa các mô hình thường bền hơn con số tuyệt đối, nên benchmark vẫn có ích nếu đọc đúng cách.",
-   "Bộ đề riêng, giữ kín, lấy từ công việc thật là cách đánh giá đáng tin nhất cho một tổ chức."
-  ],
-  "terms": [
-   {
-    "t": "Bộ đề chuẩn (benchmark)",
-    "d": "Tập bài toán và cách chấm cố định dùng chung để so sánh các mô hình với nhau."
-   },
-   {
-    "t": "Định luật Goodhart (Goodhart's law)",
-    "d": "Nhận định rằng một chỉ số sẽ mất giá trị đo lường khi bị biến thành mục tiêu để tối ưu."
-   },
-   {
-    "t": "Nhiễm dữ liệu kiểm tra (data contamination)",
-    "d": "Tình trạng đề hoặc đáp án của bộ kiểm tra có mặt trong dữ liệu huấn luyện của mô hình."
-   },
-   {
-    "t": "Quá khớp (overfitting)",
-    "d": "Hiện tượng mô hình làm tốt trên dữ liệu đã thấy nhưng kém trên dữ liệu mới cùng loại."
-   },
-   {
-    "t": "Khái quát hóa (generalization)",
-    "d": "Khả năng giữ được chất lượng khi gặp trường hợp mới, khác với những gì đã học."
-   }
-  ],
-  "src": [
-   {
-    "c": "Goodhart, C. A. E. (1975). Problems of Monetary Management: The U.K. Experience. Papers in Monetary Economics, Vol. I. Reserve Bank of Australia."
-   },
-   {
-    "c": "Strathern, M. (1997). 'Improving ratings': audit in the British University system. European Review, 5(3), 305–321."
-   },
-   {
-    "c": "Recht, B., Roelofs, R., Schmidt, L., Shankar, V. (2019). Do ImageNet Classifiers Generalize to ImageNet? Proceedings of the 36th International Conference on Machine Learning (ICML 2019), PMLR 97.",
-    "u": "https://arxiv.org/abs/1902.10811"
-   },
-   {
-    "c": "Zhang, H. và cộng sự (2024). A Careful Examination of Large Language Model Performance on Grade School Arithmetic. Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track.",
-    "u": "https://arxiv.org/abs/2405.00332"
-   },
-   {
-    "c": "Mirzadeh, I., Alizadeh, K., Shahrokhi, H., Tuzel, O., Bengio, S., Farajtabar, M. (2025). GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models. International Conference on Learning Representations (ICLR 2025).",
-    "u": "https://arxiv.org/abs/2410.05229"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Một nhà cung cấp khoe mô hình đạt 95% trên một bộ đề đã công khai trên mạng từ nhiều năm trước. Cách đọc nào phù hợp nhất với bằng chứng trong bài?",
-    "o": [
-     "Coi 95% là ước lượng trung thực vì bộ đề đã được cộng đồng kiểm chứng lâu năm",
-     "Coi 95% là vô nghĩa vì mọi bộ đề công khai đều đã bị học thuộc hoàn toàn",
-     "Coi 95% là cận trên; năng lực với bài toán mới cùng dạng có thể thấp hơn",
-     "Coi 95% là cận dưới vì mô hình thường làm tốt hơn với các bài toán mới"
-    ],
-    "a": 2,
-    "why": "Các thí nghiệm ra đề mới cho thấy điểm thường tụt, nên con số trên đề cũ là lạc quan. Nhưng thứ hạng vẫn khá bền, nên nói «vô nghĩa» là quá tay."
-   },
-   {
-    "q": "Trong thí nghiệm của Recht và cộng sự (2019), chi tiết nào cho thấy benchmark vẫn còn giá trị?",
-    "o": [
-     "Thứ hạng tương đối giữa các mô hình gần như giữ nguyên trên bộ đề mới",
-     "Độ chính xác của các mô hình trên bộ đề mới cao hơn hẳn so với trên bộ đề gốc",
-     "Các mô hình mới nhất không bị giảm điểm chút nào trên bộ đề mới",
-     "Bộ đề mới được soạn theo một quy trình khác hẳn với quy trình của bộ đề gốc"
-    ],
-    "a": 0,
-    "why": "Điểm tuyệt đối giảm 11% đến 14% trên ImageNet nhưng mô hình tốt hơn vẫn tốt hơn. Vì vậy benchmark vẫn dùng được để so sánh, dù con số tuyệt đối bị thổi phồng."
-   },
-   {
-    "q": "Dấu hiệu nào trong nghiên cứu GSM1k gợi ý rằng điểm tụt có liên quan tới nhiễm dữ liệu kiểm tra?",
-    "o": [
-     "Mô hình càng lớn, càng nhiều tham số thì càng tụt điểm nhiều khi chuyển sang bộ đề mới",
-     "Bộ đề mới có độ khó cao hơn hẳn bộ đề cũ nên mọi mô hình đều tụt điểm ngang nhau",
-     "Các mô hình tụt điểm đều do cùng một công ty phát triển và phát hành",
-     "Mô hình càng dễ tái hiện nguyên văn đề cũ thì có xu hướng tụt điểm càng nhiều"
-    ],
-    "a": 3,
-    "why": "Tương quan giữa khả năng nhả lại đề GSM8k và mức sụt điểm là dấu vết của việc đã thấy đề. Bộ GSM1k được soạn cùng độ khó, và mức tụt không đồng đều giữa các mô hình."
-   },
-   {
-    "q": "Phép thử chèn một mệnh đề thừa vào bài toán (Mirzadeh và cộng sự, 2025) kiểm tra điều gì?",
-    "o": [
-     "Mô hình có nhớ được đáp án của các bài toán trong bộ đề gốc không",
-     "Mô hình có phân biệt được thông tin liên quan với thông tin gây nhiễu không",
-     "Mô hình có xử lý được những bài toán dài vượt quá giới hạn ngữ cảnh không",
-     "Mô hình có tính được những phép nhân chia với các con số rất lớn không"
-    ],
-    "a": 1,
-    "why": "Mệnh đề thừa không đổi đáp án, nên người hiểu bài sẽ bỏ qua nó. Điểm tụt mạnh cho thấy mô hình dựa một phần vào hình thức quen của đề chứ không chỉ vào cấu trúc bài toán."
-   },
-   {
-    "q": "Công ty bạn cần chọn giữa hai trợ lý AI để soạn hồ sơ thầu. Cách đánh giá nào ít chịu tác động của định luật Goodhart nhất?",
-    "o": [
-     "Tự soạn vài chục tình huống từ hồ sơ thật, giữ kín rồi chấm từng công cụ",
-     "So điểm của hai công cụ trên bảng xếp hạng công khai lớn và uy tín nhất hiện có",
-     "Chọn công cụ có số lượng người dùng trả phí cao hơn trên thị trường",
-     "Hỏi từng công cụ xem nó tự đánh giá năng lực soạn hồ sơ thầu ra sao"
-    ],
-    "a": 0,
-    "why": "Bộ đề kín và sát việc chưa bị ai tối ưu theo, nên điểm trên đó phản ánh năng lực đúng việc cần làm. Bảng xếp hạng công khai là thứ các nhà cung cấp đã nhắm tới."
-   },
-   {
-    "q": "Vì sao khó khẳng định chắc chắn rằng điểm tụt trên đề mới hoàn toàn do nhiễm dữ liệu?",
-    "o": [
-     "Các mô hình không cho phép chạy thử trên những bộ đề chưa được công bố",
-     "Nhiễm dữ liệu chỉ xảy ra ở mô hình xử lý ảnh, không có ở mô hình ngôn ngữ",
-     "Đề mới có thể vô tình lệch độ khó so với đề cũ, khó tách hai nguyên nhân",
-     "Điểm tụt quá nhỏ nên nằm trong sai số đo ở mọi nghiên cứu đã công bố"
-    ],
-    "a": 2,
-    "why": "Dù cố soạn theo quy trình gốc, bộ đề mới vẫn có thể khó hoặc khác hơn một chút, và mức sụt là tổng của cả hai yếu tố. Chính Recht và cộng sự nghiêng về giải thích khái quát kém hơn là học tủ."
-   }
-  ],
-  "think": {
-   "q": "Hãy nghĩ về một chỉ số mà tổ chức bạn đang dùng để đánh giá người, nhóm hoặc công cụ AI. Nó đang bị «tối ưu theo con số» ở điểm nào, và bạn sẽ thiết kế một phép đo bổ sung ra sao để khó bị lách hơn?",
-   "pts": [
-    "Nêu một chỉ số cụ thể và điều nó vốn được đặt ra để phản ánh.",
-    "Chỉ ra cách con số có thể tăng mà năng lực hoặc kết quả thật không tăng.",
-    "Đề xuất phép đo bổ sung có tính «đề mới, giữ kín» hoặc đo từ một góc độc lập.",
-    "Phân biệt giữa dùng chỉ số để xếp hạng tương đối và tin vào giá trị tuyệt đối của nó."
-   ]
-  }
- },
- {
-  "id": "ai-04",
-  "dom": "ai",
-  "title": "AI làm ai giỏi lên? Bằng chứng thực nghiệm về năng suất và «đường biên lởm chởm»",
-  "q": "Các thí nghiệm có đối chứng cho thấy AI tạo sinh làm tăng năng suất. Nhưng tăng cho ai, ở loại việc nào, và vì sao người dùng lại hay đánh giá sai chính mức lợi ích của mình?",
-  "lv": 2,
-  "secs": [
-   {
-    "h": "Vấn đề: lợi ích có thật nhưng không chia đều",
-    "p": [
-     "Tranh luận đại chúng về AI và việc làm thường xoay quanh hai dự báo: máy sẽ thay người hàng loạt, hoặc máy chỉ là trào lưu. Các thí nghiệm ngẫu nhiên có đối chứng từ năm 2023 đến nay không ủng hộ trọn vẹn dự báo nào. Điều chúng cho thấy ít được nhắc tới hơn: lợi ích **phân bố rất không đều**, theo người và theo từng loại việc, và cảm nhận của người dùng không phải thước đo đáng tin."
-    ]
-   },
-   {
-    "h": "Bằng chứng: người yếu hơn được lợi nhiều hơn",
-    "p": [
-     "Noy và Zhang (2023) giao bài viết nghề nghiệp (thông cáo, báo cáo ngắn, thư) cho 453 người có trình độ đại học, một nửa được dùng ChatGPT. Nhóm dùng công cụ giảm 40% thời gian và tăng 18% chất lượng do người chấm độc lập đánh giá; khoảng cách giữa người viết kém và người viết giỏi thu hẹp lại [1].",
-     "Brynjolfsson, Li và Raymond (2025) theo dõi 5.172 nhân viên chăm sóc khách hàng khi công ty lần lượt triển khai một trợ lý AI. Số vụ việc giải quyết mỗi giờ tăng trung bình khoảng 14% đến 15% tùy phiên bản bài báo. Mức tăng tập trung ở người mới vào nghề và người tay nghề thấp; nhóm giỏi và lâu năm nhất chỉ nhanh lên chút ít và chất lượng còn giảm nhẹ. Các tác giả giải thích rằng công cụ đã học từ cách trả lời của những nhân viên giỏi và lan truyền cách làm đó cho người còn lại [2]."
-    ]
-   },
-   {
-    "h": "Đường biên lởm chởm: cùng một công cụ, hai kết quả trái ngược",
-    "p": [
-     "Dell'Acqua và cộng sự thí nghiệm với 758 tư vấn viên của Boston Consulting Group. Ở nhóm nhiệm vụ nằm trong tầm của AI, người dùng công cụ hoàn thành nhiều việc hơn 12,2%, nhanh hơn 25,1% và cho kết quả chất lượng cao hơn rõ rệt (số liệu bản thảo 2023). Nhưng ở một nhiệm vụ được cố ý chọn nằm ngoài tầm của AI, nhóm dùng công cụ lại đưa ra đáp án đúng ít hơn nhóm không dùng 19 điểm phần trăm [3].",
-     "Nhóm tác giả gọi hiện tượng này là **đường biên công nghệ lởm chởm** (jagged technological frontier): ranh giới giữa việc AI làm tốt và việc AI làm hỏng không chạy theo độ khó mà con người cảm nhận. Hai việc trông ngang nhau có thể nằm ở hai phía. Khi ở ngoài đường biên, câu trả lời của AI vẫn mạch lạc và thuyết phục, nên người dùng dễ tin theo và ngừng tự suy xét."
-    ]
-   },
-   {
-    "h": "Phản biện: từ phòng thí nghiệm ra thị trường lao động",
-    "p": [
-     "Thứ nhất, kết quả phụ thuộc mạnh vào loại việc và loại người. Nhóm METR (Becker và cộng sự, 2025) cho 16 lập trình viên mã nguồn mở giàu kinh nghiệm làm 246 nhiệm vụ trên chính dự án của họ, mỗi nhiệm vụ được phân ngẫu nhiên là được hay không được dùng AI. Khi được dùng, họ mất nhiều thời gian hơn 19%, trong khi chính họ tin rằng mình đã nhanh hơn khoảng 20% [4]. Mẫu nhỏ, khoảng tin cậy rộng và công cụ là của đầu năm 2025, nên con số không khái quát được; điều đáng giữ lại là **khoảng cách giữa cảm nhận và đo lường**.",
-     "Thứ hai, nhanh hơn ở từng nhiệm vụ chưa có nghĩa là thu nhập hay việc làm thay đổi. Humlum và Vestergaard (2025) nối dữ liệu khảo sát 25.000 người lao động tại 7.000 nơi làm việc ở Đan Mạch, thuộc 11 nghề chịu tác động nhiều, với dữ liệu hành chính. Họ không tìm thấy tác động đáng kể nào của chatbot AI lên thu nhập hay số giờ làm trong hai năm đầu, và mức tiết kiệm thời gian người dùng tự báo cáo chỉ khoảng 3% [5]. Đây là bằng chứng của giai đoạn 2023 đến 2024 tại một nước; tác động dài hạn vẫn là câu hỏi mở."
-    ]
-   },
-   {
-    "h": "Vận dụng",
-    "p": [
-     "Với cá nhân: đừng dựa vào cảm giác «nhanh hơn». Hãy bấm giờ vài việc lặp lại, làm có và không có công cụ, rồi so cả thời gian lẫn số lỗi phải sửa. Với việc thuộc chuyên môn sâu của mình, cần đặc biệt tỉnh táo vì đó là nơi công cụ có thể kéo chất lượng xuống mà mình không nhận ra.",
-     "Với người quản lý: lợi ích lớn nhất thường nằm ở việc rút ngắn thời gian để người mới đạt mức thạo việc, chứ không ở việc ép người giỏi nhất dùng công cụ. Và nên lập bản đồ đường biên cho đội mình: thử trên việc thật để biết loại việc nào AI giúp, loại nào AI làm hỏng, thay vì ban hành một chính sách chung cho mọi việc."
-    ]
-   }
-  ],
-  "keys": [
-   "Trong nhiều thí nghiệm có đối chứng, AI tạo sinh giúp người mới và người tay nghề thấp nhiều hơn hẳn người giỏi nhất.",
-   "Đường biên lởm chởm: ranh giới giữa việc AI làm tốt và việc AI làm hỏng không theo độ khó mà con người cảm nhận.",
-   "Ở việc nằm ngoài tầm của AI, người dùng công cụ có thể làm kém hơn người không dùng, vì câu trả lời sai vẫn rất thuyết phục.",
-   "Cảm nhận «nhanh hơn» không đáng tin: có thí nghiệm ghi nhận người dùng chậm đi trong khi tin rằng mình nhanh lên.",
-   "Tăng năng suất ở từng nhiệm vụ chưa tự động thành tăng thu nhập hay thay đổi việc làm ở quy mô thị trường."
-  ],
-  "terms": [
-   {
-    "t": "Thí nghiệm ngẫu nhiên có đối chứng (randomized controlled trial, RCT)",
-    "d": "Thiết kế nghiên cứu chia ngẫu nhiên người tham gia vào nhóm can thiệp và nhóm đối chứng để ước lượng tác động nhân quả."
-   },
-   {
-    "t": "Đường biên công nghệ lởm chởm (jagged technological frontier)",
-    "d": "Ranh giới không đều giữa những việc AI làm tốt và những việc có vẻ tương đương nhưng AI làm kém."
-   },
-   {
-    "t": "Nén chênh lệch kỹ năng (skill compression)",
-    "d": "Hiện tượng khoảng cách kết quả giữa người giỏi và người kém thu hẹp khi cùng dùng một công cụ."
-   },
-   {
-    "t": "Năng suất ở mức nhiệm vụ (task-level productivity)",
-    "d": "Sản lượng hoặc chất lượng đo trên một việc cụ thể, khác với năng suất của doanh nghiệp hay nền kinh tế."
-   },
-   {
-    "t": "Khoảng tin cậy (confidence interval)",
-    "d": "Khoảng giá trị mà ước lượng thống kê có thể nằm trong đó với một mức tin cậy cho trước; càng rộng thì kết quả càng kém chắc chắn."
-   }
-  ],
-  "src": [
-   {
-    "c": "Noy, S., Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. Science, 381(6654), 187–192.",
-    "u": "https://doi.org/10.1126/science.adh2586"
-   },
-   {
-    "c": "Brynjolfsson, E., Li, D., Raymond, L. R. (2025). Generative AI at Work. The Quarterly Journal of Economics, 140(2), 889–942. (Bản thảo NBER Working Paper 31161, 2023.)",
-    "u": "https://doi.org/10.1093/qje/qjae044"
-   },
-   {
-    "c": "Dell'Acqua, F. và cộng sự (2023). Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality. Harvard Business School Working Paper 24-013; bản bình duyệt đăng trên Organization Science, 37(2), 403–423.",
-    "u": "https://doi.org/10.1287/orsc.2025.21838"
-   },
-   {
-    "c": "Becker, J., Rush, N., Barnes, E., Rein, D. (2025). Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity. Bản thảo arXiv:2507.09089 (METR).",
-    "u": "https://arxiv.org/abs/2507.09089"
-   },
-   {
-    "c": "Humlum, A., Vestergaard, E. (2025). Large Language Models, Small Labor Market Effects. NBER Working Paper 33777 (bản cập nhật mang tên «Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI»).",
-    "u": "https://www.nber.org/papers/w33777"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Một trung tâm chăm sóc khách hàng triển khai trợ lý AI. Dựa trên Brynjolfsson và cộng sự (2025), nhóm nào nhiều khả năng cải thiện năng suất rõ nhất?",
-    "o": [
-     "Nhân viên lâu năm có kết quả tốt nhất trung tâm trước đó",
-     "Nhân viên mới vào nghề và nhân viên có tay nghề còn thấp",
-     "Mọi nhóm cải thiện xấp xỉ nhau vì dùng chung một công cụ",
-     "Quản lý ca trực vì họ phải xử lý ít vụ việc khó hơn trước"
-    ],
-    "a": 1,
-    "why": "Nghiên cứu ghi nhận mức tăng tập trung ở người mới và tay nghề thấp, còn nhóm giỏi nhất gần như không nhanh hơn. Công cụ lan truyền cách làm của người giỏi, nên người giỏi được lợi ít nhất."
-   },
-   {
-    "q": "«Đường biên lởm chởm» hàm ý gì với người dùng AI trong công việc tri thức?",
-    "o": [
-     "AI làm tốt mọi việc dễ và làm kém mọi việc khó theo thang của con người",
-     "AI chỉ hữu ích với việc viết lách, còn việc phân tích thì luôn làm hỏng",
-     "Người có kinh nghiệm luôn nhận ra ngay khi nào AI đang nằm ngoài đường biên",
-     "Không thể dựa vào độ khó cảm nhận để đoán AI sẽ làm tốt hay làm hỏng việc"
-    ],
-    "a": 3,
-    "why": "Điểm cốt lõi là ranh giới không đều: hai việc trông ngang nhau có thể rơi vào hai phía. Nếu ranh giới chạy theo độ khó cảm nhận thì đã không gọi là lởm chởm."
-   },
-   {
-    "q": "Trong thí nghiệm với tư vấn viên BCG, vì sao nhóm dùng AI làm kém hơn ở nhiệm vụ ngoài đường biên?",
-    "o": [
-     "Câu trả lời sai của AI vẫn mạch lạc, thuyết phục nên người dùng tin theo",
-     "Nhóm dùng AI có trình độ chuyên môn thấp hơn nhóm đối chứng từ đầu",
-     "Nhóm dùng AI bị giới hạn thời gian làm bài ngắn hơn nhóm đối chứng",
-     "Công cụ AI từ chối trả lời nên nhóm này phải tự làm trong thời gian ít hơn"
-    ],
-    "a": 0,
-    "why": "Người tham gia được chia ngẫu nhiên nên trình độ hai nhóm tương đương. Vấn đề là người dùng dựa vào lời đáp trôi chảy của AI và giảm suy xét của chính mình."
-   },
-   {
-    "q": "Thí nghiệm của METR (2025) với lập trình viên giàu kinh nghiệm đáng chú ý nhất ở điểm nào về mặt phương pháp?",
-    "o": [
-     "Mẫu rất lớn nên kết quả áp dụng được cho mọi lập trình viên đang làm việc hiện nay",
-     "Kết quả chứng minh AI không bao giờ giúp được người có kinh nghiệm",
-     "Người dùng tin mình nhanh hơn trong khi đo thực tế cho thấy họ chậm đi",
-     "Người tham gia đoán trước đúng mức chậm đi của mình khi dùng công cụ"
-    ],
-    "a": 2,
-    "why": "Điều bền vững là khoảng cách giữa cảm nhận và đo lường. Mẫu chỉ 16 người với công cụ đầu năm 2025 nên không thể khái quát thành «không bao giờ giúp»."
-   },
-   {
-    "q": "Nghiên cứu ở Đan Mạch (Humlum và Vestergaard, 2025) không thấy tác động đáng kể lên thu nhập và giờ làm. Điều này tương thích thế nào với các thí nghiệm cho thấy năng suất tăng?",
-    "o": [
-     "Hai loại kết quả mâu thuẫn nên ít nhất một bên phải có sai sót về số liệu",
-     "Các thí nghiệm năng suất đều đã bị rút lại sau khi có dữ liệu Đan Mạch",
-     "Dữ liệu Đan Mạch chứng minh người lao động ở đó không hề sử dụng chatbot",
-     "Nhanh hơn ở từng nhiệm vụ chưa tự chuyển thành thay đổi lương hay việc làm"
-    ],
-    "a": 3,
-    "why": "Thí nghiệm đo một nhiệm vụ trong điều kiện kiểm soát; thị trường lao động còn phụ thuộc cách tổ chức công việc, cách doanh nghiệp chia sẻ lợi ích và thời gian. Hai kết quả đo hai tầng khác nhau nên không loại trừ nhau."
-   },
-   {
-    "q": "Bạn muốn biết một công cụ AI có thật sự giúp nhóm mình không. Cách nào phù hợp nhất với bài học?",
-    "o": [
-     "Khảo sát xem các thành viên cảm thấy mình làm nhanh hơn bao nhiêu phần trăm so với trước",
-     "Đo thời gian và số lỗi trên việc thật, có so sánh giữa dùng và không dùng",
-     "Dựa vào số liệu tăng năng suất trung bình mà nhà cung cấp công cụ đã công bố",
-     "Đếm số lần mỗi thành viên mở công cụ lên trong một tuần làm việc bình thường"
-    ],
-    "a": 1,
-    "why": "Cảm nhận tự báo cáo có thể lệch hẳn so với thực tế, và số trung bình che mất việc lợi ích khác nhau theo người và theo việc. Chỉ đo có đối chứng trên việc thật mới trả lời được câu hỏi."
-   }
-  ],
-  "think": {
-   "q": "Hãy liệt kê năm loại việc bạn làm thường xuyên. Theo bạn, việc nào nằm trong và việc nào nằm ngoài «đường biên» của công cụ AI bạn đang dùng? Bạn dựa vào bằng chứng nào, và sẽ kiểm chứng phỏng đoán đó ra sao?",
-   "pts": [
-    "Phân loại được các việc cụ thể thành trong và ngoài đường biên, kèm lý do.",
-    "Thừa nhận cảm nhận cá nhân có thể sai và nêu cách đo khách quan: thời gian, số lỗi, đánh giá của người khác.",
-    "Nhận diện việc thuộc chuyên môn sâu của mình là nơi AI có thể làm giảm chất lượng mà khó thấy.",
-    "Nêu cách giữ thói quen tự suy xét khi câu trả lời của AI nghe rất thuyết phục.",
-    "Liên hệ với việc đào tạo người mới hoặc phân công trong nhóm nếu có."
-   ]
+  },
+  "vid": {
+   "id": "cfqtFvWOfg0",
+   "t": "Why Large Language Models Hallucinate",
+   "ch": "IBM Technology",
+   "lang": "en"
   }
  },
  {
@@ -857,6 +1100,361 @@
     "Chỉ ra tài sản sẽ tăng giá trị khi mô hình mạnh lên: dữ liệu riêng, bộ đề đánh giá, quy trình kiểm chứng.",
     "Nêu được giới hạn của bài học: lĩnh vực ít dữ liệu hoặc sai là trả giá đắt vẫn cần tri thức chuyên môn."
    ]
+  },
+  "vid": {
+   "id": "2hcsmtkSzIw",
+   "t": "Can humans make AI any better?",
+   "ch": "Welch Labs",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "ai-03",
+  "dom": "ai",
+  "title": "Điểm benchmark cao chưa chắc là giỏi: định luật Goodhart trong đánh giá AI",
+  "q": "Mỗi mô hình mới ra mắt đều kèm bảng điểm vượt đối thủ. Khi đề thi nằm công khai trên chính internet mà mô hình dùng để học, những con số ấy còn đo được gì?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: khi thước đo thành mục tiêu",
+    "p": [
+     "Năm 1975, nhà kinh tế Charles Goodhart nhận xét về chính sách tiền tệ của Anh rằng một quy luật thống kê quan sát được sẽ có xu hướng sụp đổ khi người ta dùng nó làm công cụ điều khiển [1]. Nhà nhân học Marilyn Strathern (1997), khi phân tích việc kiểm định các đại học Anh, diễn đạt lại ý ấy thành câu nay quen thuộc: khi một thước đo trở thành mục tiêu, nó thôi là thước đo tốt [2].",
+     "Đánh giá AI gặp đúng tình huống này ở dạng đậm đặc. Một bộ đề chuẩn (benchmark) được công bố, hàng nghìn nhóm nghiên cứu cùng tối ưu trên nó trong nhiều năm, và bản thân bộ đề nằm trên internet, nơi các mô hình lấy dữ liệu học. Câu hỏi là: điểm cao phản ánh năng lực, hay phản ánh sự quen đề?"
+    ]
+   },
+   {
+    "h": "Bằng chứng: ra đề mới thì điểm tụt",
+    "p": [
+     "Recht và cộng sự (2019) làm một phép thử trực tiếp: dựng bộ kiểm tra mới cho hai bài toán nhận dạng ảnh kinh điển, CIFAR-10 và ImageNet, theo sát quy trình gốc. Độ chính xác của các mô hình giảm 3% đến 15% trên CIFAR-10 và 11% đến 14% trên ImageNet [3].",
+     "Với mô hình ngôn ngữ, Zhang và cộng sự (2024) thuê người soạn GSM1k, gồm 1.000 bài toán tiểu học mới có cùng dạng và độ khó với bộ GSM8k rất phổ biến, và không công bố đề. Một số họ mô hình tụt tới 8 điểm phần trăm. Mô hình nào càng dễ tái hiện nguyên văn đề GSM8k thì có xu hướng tụt càng nhiều, một dấu hiệu của **nhiễm dữ liệu kiểm tra** (data contamination), tức đề thi đã lọt vào dữ liệu huấn luyện [4].",
+     "Mirzadeh và cộng sự (2025) đi theo hướng khác: giữ nguyên cấu trúc các bài GSM8k, chỉ đổi tên người và con số. Kết quả của các mô hình dao động và giảm. Khi chèn thêm một mệnh đề nghe có vẻ liên quan nhưng không ảnh hưởng đến đáp án, độ chính xác giảm tới 65% ở một số mô hình hàng đầu thời điểm đó [5]."
+    ]
+   },
+   {
+    "h": "Phản biện: benchmark không vô dụng",
+    "p": [
+     "Cũng chính các nghiên cứu trên cho thấy bức tranh không một chiều. Trong thí nghiệm của Recht và cộng sự, thứ hạng tương đối giữa các mô hình gần như giữ nguyên trên bộ đề mới: mô hình tốt hơn trên đề cũ vẫn tốt hơn trên đề mới. Nhóm tác giả cho rằng nguyên nhân chính của mức sụt là mô hình khái quát kém sang những ảnh hơi khó hơn, chứ không phải do cộng đồng «học tủ» qua nhiều năm tinh chỉnh [3]. Tương tự, Zhang và cộng sự ghi nhận nhiều mô hình mạnh nhất hầu như không tụt điểm trên GSM1k [4].",
+     "Còn một khó khăn về phương pháp: rất khó tách bạch điểm tụt do nhiễm dữ liệu với điểm tụt do đề mới vô tình lệch độ khó so với đề cũ. Việc diễn giải kết quả của Mirzadeh và cộng sự như bằng chứng mô hình «không suy luận thật» cũng còn được tranh luận, và các con số đều đo trên những mô hình của năm 2024. Kết luận an toàn là: **benchmark công khai xếp hạng khá đáng tin, nhưng con số tuyệt đối thường lạc quan hơn thực tế**, nhất là với bài toán khác đề về hình thức."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi đọc một bảng điểm, có ba câu nên hỏi. Một, bộ đề đã công khai từ trước thời điểm mô hình chốt dữ liệu huấn luyện chưa; nếu rồi, hãy coi điểm số là cận trên. Hai, ai chấm và đề có được giữ kín không. Ba, bài toán trong đề giống việc của mình đến đâu.",
+     "Cách bền vững nhất với một tổ chức là tự làm một bộ đề riêng: vài chục tình huống lấy từ công việc thật, có đáp án do người trong nghề duyệt, không đưa lên mạng, và chạy lại mỗi lần cân nhắc đổi mô hình hay đổi công cụ. Bộ đề nhỏ nhưng kín và sát việc cho thông tin hữu ích hơn một bảng xếp hạng lớn mà mọi nhà cung cấp đều đã tối ưu theo.",
+     "Bài học này không riêng cho AI. Bất kỳ chỉ số nào được gắn với thưởng phạt, từ KPI bán hàng đến điểm thi, đều chịu cùng một áp lực: người hoặc máy bị đo sẽ tìm ra cách tăng con số nhanh hơn cách tăng năng lực thật."
+    ]
+   }
+  ],
+  "keys": [
+   "Định luật Goodhart: một thước đo bị dùng làm mục tiêu sẽ mất dần khả năng phản ánh điều nó vốn đo.",
+   "Khi được kiểm tra bằng đề mới cùng dạng, điểm của các mô hình thường tụt so với điểm trên bộ đề công khai quen thuộc.",
+   "Nhiễm dữ liệu kiểm tra là khi đề thi lọt vào dữ liệu huấn luyện, khiến điểm cao phản ánh một phần sự quen đề.",
+   "Thứ hạng tương đối giữa các mô hình thường bền hơn con số tuyệt đối, nên benchmark vẫn có ích nếu đọc đúng cách.",
+   "Bộ đề riêng, giữ kín, lấy từ công việc thật là cách đánh giá đáng tin nhất cho một tổ chức."
+  ],
+  "terms": [
+   {
+    "t": "Bộ đề chuẩn (benchmark)",
+    "d": "Tập bài toán và cách chấm cố định dùng chung để so sánh các mô hình với nhau."
+   },
+   {
+    "t": "Định luật Goodhart (Goodhart's law)",
+    "d": "Nhận định rằng một chỉ số sẽ mất giá trị đo lường khi bị biến thành mục tiêu để tối ưu."
+   },
+   {
+    "t": "Nhiễm dữ liệu kiểm tra (data contamination)",
+    "d": "Tình trạng đề hoặc đáp án của bộ kiểm tra có mặt trong dữ liệu huấn luyện của mô hình."
+   },
+   {
+    "t": "Quá khớp (overfitting)",
+    "d": "Hiện tượng mô hình làm tốt trên dữ liệu đã thấy nhưng kém trên dữ liệu mới cùng loại."
+   },
+   {
+    "t": "Khái quát hóa (generalization)",
+    "d": "Khả năng giữ được chất lượng khi gặp trường hợp mới, khác với những gì đã học."
+   }
+  ],
+  "src": [
+   {
+    "c": "Goodhart, C. A. E. (1975). Problems of Monetary Management: The U.K. Experience. Papers in Monetary Economics, Vol. I. Reserve Bank of Australia."
+   },
+   {
+    "c": "Strathern, M. (1997). 'Improving ratings': audit in the British University system. European Review, 5(3), 305–321."
+   },
+   {
+    "c": "Recht, B., Roelofs, R., Schmidt, L., Shankar, V. (2019). Do ImageNet Classifiers Generalize to ImageNet? Proceedings of the 36th International Conference on Machine Learning (ICML 2019), PMLR 97.",
+    "u": "https://arxiv.org/abs/1902.10811"
+   },
+   {
+    "c": "Zhang, H. và cộng sự (2024). A Careful Examination of Large Language Model Performance on Grade School Arithmetic. Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track.",
+    "u": "https://arxiv.org/abs/2405.00332"
+   },
+   {
+    "c": "Mirzadeh, I., Alizadeh, K., Shahrokhi, H., Tuzel, O., Bengio, S., Farajtabar, M. (2025). GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models. International Conference on Learning Representations (ICLR 2025).",
+    "u": "https://arxiv.org/abs/2410.05229"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một nhà cung cấp khoe mô hình đạt 95% trên một bộ đề đã công khai trên mạng từ nhiều năm trước. Cách đọc nào phù hợp nhất với bằng chứng trong bài?",
+    "o": [
+     "Coi 95% là ước lượng trung thực vì bộ đề đã được cộng đồng kiểm chứng lâu năm",
+     "Coi 95% là vô nghĩa vì mọi bộ đề công khai đều đã bị học thuộc hoàn toàn",
+     "Coi 95% là cận trên; năng lực với bài toán mới cùng dạng có thể thấp hơn",
+     "Coi 95% là cận dưới vì mô hình thường làm tốt hơn với các bài toán mới"
+    ],
+    "a": 2,
+    "why": "Các thí nghiệm ra đề mới cho thấy điểm thường tụt, nên con số trên đề cũ là lạc quan. Nhưng thứ hạng vẫn khá bền, nên nói «vô nghĩa» là quá tay."
+   },
+   {
+    "q": "Trong thí nghiệm của Recht và cộng sự (2019), chi tiết nào cho thấy benchmark vẫn còn giá trị?",
+    "o": [
+     "Thứ hạng tương đối giữa các mô hình gần như giữ nguyên trên bộ đề mới",
+     "Độ chính xác của các mô hình trên bộ đề mới cao hơn hẳn so với trên bộ đề gốc",
+     "Các mô hình mới nhất không bị giảm điểm chút nào trên bộ đề mới",
+     "Bộ đề mới được soạn theo một quy trình khác hẳn với quy trình của bộ đề gốc"
+    ],
+    "a": 0,
+    "why": "Điểm tuyệt đối giảm 11% đến 14% trên ImageNet nhưng mô hình tốt hơn vẫn tốt hơn. Vì vậy benchmark vẫn dùng được để so sánh, dù con số tuyệt đối bị thổi phồng."
+   },
+   {
+    "q": "Dấu hiệu nào trong nghiên cứu GSM1k gợi ý rằng điểm tụt có liên quan tới nhiễm dữ liệu kiểm tra?",
+    "o": [
+     "Mô hình càng lớn, càng nhiều tham số thì càng tụt điểm nhiều khi chuyển sang bộ đề mới",
+     "Bộ đề mới có độ khó cao hơn hẳn bộ đề cũ nên mọi mô hình đều tụt điểm ngang nhau",
+     "Các mô hình tụt điểm đều do cùng một công ty phát triển và phát hành",
+     "Mô hình càng dễ tái hiện nguyên văn đề cũ thì có xu hướng tụt điểm càng nhiều"
+    ],
+    "a": 3,
+    "why": "Tương quan giữa khả năng nhả lại đề GSM8k và mức sụt điểm là dấu vết của việc đã thấy đề. Bộ GSM1k được soạn cùng độ khó, và mức tụt không đồng đều giữa các mô hình."
+   },
+   {
+    "q": "Phép thử chèn một mệnh đề thừa vào bài toán (Mirzadeh và cộng sự, 2025) kiểm tra điều gì?",
+    "o": [
+     "Mô hình có nhớ được đáp án của các bài toán trong bộ đề gốc không",
+     "Mô hình có phân biệt được thông tin liên quan với thông tin gây nhiễu không",
+     "Mô hình có xử lý được những bài toán dài vượt quá giới hạn ngữ cảnh không",
+     "Mô hình có tính được những phép nhân chia với các con số rất lớn không"
+    ],
+    "a": 1,
+    "why": "Mệnh đề thừa không đổi đáp án, nên người hiểu bài sẽ bỏ qua nó. Điểm tụt mạnh cho thấy mô hình dựa một phần vào hình thức quen của đề chứ không chỉ vào cấu trúc bài toán."
+   },
+   {
+    "q": "Công ty bạn cần chọn giữa hai trợ lý AI để soạn hồ sơ thầu. Cách đánh giá nào ít chịu tác động của định luật Goodhart nhất?",
+    "o": [
+     "Tự soạn vài chục tình huống từ hồ sơ thật, giữ kín rồi chấm từng công cụ",
+     "So điểm của hai công cụ trên bảng xếp hạng công khai lớn và uy tín nhất hiện có",
+     "Chọn công cụ có số lượng người dùng trả phí cao hơn trên thị trường",
+     "Hỏi từng công cụ xem nó tự đánh giá năng lực soạn hồ sơ thầu ra sao"
+    ],
+    "a": 0,
+    "why": "Bộ đề kín và sát việc chưa bị ai tối ưu theo, nên điểm trên đó phản ánh năng lực đúng việc cần làm. Bảng xếp hạng công khai là thứ các nhà cung cấp đã nhắm tới."
+   },
+   {
+    "q": "Vì sao khó khẳng định chắc chắn rằng điểm tụt trên đề mới hoàn toàn do nhiễm dữ liệu?",
+    "o": [
+     "Các mô hình không cho phép chạy thử trên những bộ đề chưa được công bố",
+     "Nhiễm dữ liệu chỉ xảy ra ở mô hình xử lý ảnh, không có ở mô hình ngôn ngữ",
+     "Đề mới có thể vô tình lệch độ khó so với đề cũ, khó tách hai nguyên nhân",
+     "Điểm tụt quá nhỏ nên nằm trong sai số đo ở mọi nghiên cứu đã công bố"
+    ],
+    "a": 2,
+    "why": "Dù cố soạn theo quy trình gốc, bộ đề mới vẫn có thể khó hoặc khác hơn một chút, và mức sụt là tổng của cả hai yếu tố. Chính Recht và cộng sự nghiêng về giải thích khái quát kém hơn là học tủ."
+   }
+  ],
+  "think": {
+   "q": "Hãy nghĩ về một chỉ số mà tổ chức bạn đang dùng để đánh giá người, nhóm hoặc công cụ AI. Nó đang bị «tối ưu theo con số» ở điểm nào, và bạn sẽ thiết kế một phép đo bổ sung ra sao để khó bị lách hơn?",
+   "pts": [
+    "Nêu một chỉ số cụ thể và điều nó vốn được đặt ra để phản ánh.",
+    "Chỉ ra cách con số có thể tăng mà năng lực hoặc kết quả thật không tăng.",
+    "Đề xuất phép đo bổ sung có tính «đề mới, giữ kín» hoặc đo từ một góc độc lập.",
+    "Phân biệt giữa dùng chỉ số để xếp hạng tương đối và tin vào giá trị tuyệt đối của nó."
+   ]
+  },
+  "vid": {
+   "id": "nVImVgKpoOY",
+   "t": "LLM & AI Agent Benchmarks vs Reality: Why AI Applications Break",
+   "ch": "IBM Technology",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "ai-04",
+  "dom": "ai",
+  "title": "AI làm ai giỏi lên? Bằng chứng thực nghiệm về năng suất và «đường biên lởm chởm»",
+  "q": "Các thí nghiệm có đối chứng cho thấy AI tạo sinh làm tăng năng suất. Nhưng tăng cho ai, ở loại việc nào, và vì sao người dùng lại hay đánh giá sai chính mức lợi ích của mình?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: lợi ích có thật nhưng không chia đều",
+    "p": [
+     "Tranh luận đại chúng về AI và việc làm thường xoay quanh hai dự báo: máy sẽ thay người hàng loạt, hoặc máy chỉ là trào lưu. Các thí nghiệm ngẫu nhiên có đối chứng từ năm 2023 đến nay không ủng hộ trọn vẹn dự báo nào. Điều chúng cho thấy ít được nhắc tới hơn: lợi ích **phân bố rất không đều**, theo người và theo từng loại việc, và cảm nhận của người dùng không phải thước đo đáng tin."
+    ]
+   },
+   {
+    "h": "Bằng chứng: người yếu hơn được lợi nhiều hơn",
+    "p": [
+     "Noy và Zhang (2023) giao bài viết nghề nghiệp (thông cáo, báo cáo ngắn, thư) cho 453 người có trình độ đại học, một nửa được dùng ChatGPT. Nhóm dùng công cụ giảm 40% thời gian và tăng 18% chất lượng do người chấm độc lập đánh giá; khoảng cách giữa người viết kém và người viết giỏi thu hẹp lại [1].",
+     "Brynjolfsson, Li và Raymond (2025) theo dõi 5.172 nhân viên chăm sóc khách hàng khi công ty lần lượt triển khai một trợ lý AI. Số vụ việc giải quyết mỗi giờ tăng trung bình khoảng 14% đến 15% tùy phiên bản bài báo. Mức tăng tập trung ở người mới vào nghề và người tay nghề thấp; nhóm giỏi và lâu năm nhất chỉ nhanh lên chút ít và chất lượng còn giảm nhẹ. Các tác giả giải thích rằng công cụ đã học từ cách trả lời của những nhân viên giỏi và lan truyền cách làm đó cho người còn lại [2]."
+    ]
+   },
+   {
+    "h": "Đường biên lởm chởm: cùng một công cụ, hai kết quả trái ngược",
+    "p": [
+     "Dell'Acqua và cộng sự thí nghiệm với 758 tư vấn viên của Boston Consulting Group. Ở nhóm nhiệm vụ nằm trong tầm của AI, người dùng công cụ hoàn thành nhiều việc hơn 12,2%, nhanh hơn 25,1% và cho kết quả chất lượng cao hơn rõ rệt (số liệu bản thảo 2023). Nhưng ở một nhiệm vụ được cố ý chọn nằm ngoài tầm của AI, nhóm dùng công cụ lại đưa ra đáp án đúng ít hơn nhóm không dùng 19 điểm phần trăm [3].",
+     "Nhóm tác giả gọi hiện tượng này là **đường biên công nghệ lởm chởm** (jagged technological frontier): ranh giới giữa việc AI làm tốt và việc AI làm hỏng không chạy theo độ khó mà con người cảm nhận. Hai việc trông ngang nhau có thể nằm ở hai phía. Khi ở ngoài đường biên, câu trả lời của AI vẫn mạch lạc và thuyết phục, nên người dùng dễ tin theo và ngừng tự suy xét."
+    ]
+   },
+   {
+    "h": "Phản biện: từ phòng thí nghiệm ra thị trường lao động",
+    "p": [
+     "Thứ nhất, kết quả phụ thuộc mạnh vào loại việc và loại người. Nhóm METR (Becker và cộng sự, 2025) cho 16 lập trình viên mã nguồn mở giàu kinh nghiệm làm 246 nhiệm vụ trên chính dự án của họ, mỗi nhiệm vụ được phân ngẫu nhiên là được hay không được dùng AI. Khi được dùng, họ mất nhiều thời gian hơn 19%, trong khi chính họ tin rằng mình đã nhanh hơn khoảng 20% [4]. Mẫu nhỏ, khoảng tin cậy rộng và công cụ là của đầu năm 2025, nên con số không khái quát được; điều đáng giữ lại là **khoảng cách giữa cảm nhận và đo lường**.",
+     "Thứ hai, nhanh hơn ở từng nhiệm vụ chưa có nghĩa là thu nhập hay việc làm thay đổi. Humlum và Vestergaard (2025) nối dữ liệu khảo sát 25.000 người lao động tại 7.000 nơi làm việc ở Đan Mạch, thuộc 11 nghề chịu tác động nhiều, với dữ liệu hành chính. Họ không tìm thấy tác động đáng kể nào của chatbot AI lên thu nhập hay số giờ làm trong hai năm đầu, và mức tiết kiệm thời gian người dùng tự báo cáo chỉ khoảng 3% [5]. Đây là bằng chứng của giai đoạn 2023 đến 2024 tại một nước; tác động dài hạn vẫn là câu hỏi mở."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với cá nhân: đừng dựa vào cảm giác «nhanh hơn». Hãy bấm giờ vài việc lặp lại, làm có và không có công cụ, rồi so cả thời gian lẫn số lỗi phải sửa. Với việc thuộc chuyên môn sâu của mình, cần đặc biệt tỉnh táo vì đó là nơi công cụ có thể kéo chất lượng xuống mà mình không nhận ra.",
+     "Với người quản lý: lợi ích lớn nhất thường nằm ở việc rút ngắn thời gian để người mới đạt mức thạo việc, chứ không ở việc ép người giỏi nhất dùng công cụ. Và nên lập bản đồ đường biên cho đội mình: thử trên việc thật để biết loại việc nào AI giúp, loại nào AI làm hỏng, thay vì ban hành một chính sách chung cho mọi việc."
+    ]
+   }
+  ],
+  "keys": [
+   "Trong nhiều thí nghiệm có đối chứng, AI tạo sinh giúp người mới và người tay nghề thấp nhiều hơn hẳn người giỏi nhất.",
+   "Đường biên lởm chởm: ranh giới giữa việc AI làm tốt và việc AI làm hỏng không theo độ khó mà con người cảm nhận.",
+   "Ở việc nằm ngoài tầm của AI, người dùng công cụ có thể làm kém hơn người không dùng, vì câu trả lời sai vẫn rất thuyết phục.",
+   "Cảm nhận «nhanh hơn» không đáng tin: có thí nghiệm ghi nhận người dùng chậm đi trong khi tin rằng mình nhanh lên.",
+   "Tăng năng suất ở từng nhiệm vụ chưa tự động thành tăng thu nhập hay thay đổi việc làm ở quy mô thị trường."
+  ],
+  "terms": [
+   {
+    "t": "Thí nghiệm ngẫu nhiên có đối chứng (randomized controlled trial, RCT)",
+    "d": "Thiết kế nghiên cứu chia ngẫu nhiên người tham gia vào nhóm can thiệp và nhóm đối chứng để ước lượng tác động nhân quả."
+   },
+   {
+    "t": "Đường biên công nghệ lởm chởm (jagged technological frontier)",
+    "d": "Ranh giới không đều giữa những việc AI làm tốt và những việc có vẻ tương đương nhưng AI làm kém."
+   },
+   {
+    "t": "Nén chênh lệch kỹ năng (skill compression)",
+    "d": "Hiện tượng khoảng cách kết quả giữa người giỏi và người kém thu hẹp khi cùng dùng một công cụ."
+   },
+   {
+    "t": "Năng suất ở mức nhiệm vụ (task-level productivity)",
+    "d": "Sản lượng hoặc chất lượng đo trên một việc cụ thể, khác với năng suất của doanh nghiệp hay nền kinh tế."
+   },
+   {
+    "t": "Khoảng tin cậy (confidence interval)",
+    "d": "Khoảng giá trị mà ước lượng thống kê có thể nằm trong đó với một mức tin cậy cho trước; càng rộng thì kết quả càng kém chắc chắn."
+   }
+  ],
+  "src": [
+   {
+    "c": "Noy, S., Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. Science, 381(6654), 187–192.",
+    "u": "https://doi.org/10.1126/science.adh2586"
+   },
+   {
+    "c": "Brynjolfsson, E., Li, D., Raymond, L. R. (2025). Generative AI at Work. The Quarterly Journal of Economics, 140(2), 889–942. (Bản thảo NBER Working Paper 31161, 2023.)",
+    "u": "https://doi.org/10.1093/qje/qjae044"
+   },
+   {
+    "c": "Dell'Acqua, F. và cộng sự (2023). Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality. Harvard Business School Working Paper 24-013; bản bình duyệt đăng trên Organization Science, 37(2), 403–423.",
+    "u": "https://doi.org/10.1287/orsc.2025.21838"
+   },
+   {
+    "c": "Becker, J., Rush, N., Barnes, E., Rein, D. (2025). Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity. Bản thảo arXiv:2507.09089 (METR).",
+    "u": "https://arxiv.org/abs/2507.09089"
+   },
+   {
+    "c": "Humlum, A., Vestergaard, E. (2025). Large Language Models, Small Labor Market Effects. NBER Working Paper 33777 (bản cập nhật mang tên «Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI»).",
+    "u": "https://www.nber.org/papers/w33777"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một trung tâm chăm sóc khách hàng triển khai trợ lý AI. Dựa trên Brynjolfsson và cộng sự (2025), nhóm nào nhiều khả năng cải thiện năng suất rõ nhất?",
+    "o": [
+     "Nhân viên lâu năm có kết quả tốt nhất trung tâm trước đó",
+     "Nhân viên mới vào nghề và nhân viên có tay nghề còn thấp",
+     "Mọi nhóm cải thiện xấp xỉ nhau vì dùng chung một công cụ",
+     "Quản lý ca trực vì họ phải xử lý ít vụ việc khó hơn trước"
+    ],
+    "a": 1,
+    "why": "Nghiên cứu ghi nhận mức tăng tập trung ở người mới và tay nghề thấp, còn nhóm giỏi nhất gần như không nhanh hơn. Công cụ lan truyền cách làm của người giỏi, nên người giỏi được lợi ít nhất."
+   },
+   {
+    "q": "«Đường biên lởm chởm» hàm ý gì với người dùng AI trong công việc tri thức?",
+    "o": [
+     "AI làm tốt mọi việc dễ và làm kém mọi việc khó theo thang của con người",
+     "AI chỉ hữu ích với việc viết lách, còn việc phân tích thì luôn làm hỏng",
+     "Người có kinh nghiệm luôn nhận ra ngay khi nào AI đang nằm ngoài đường biên",
+     "Không thể dựa vào độ khó cảm nhận để đoán AI sẽ làm tốt hay làm hỏng việc"
+    ],
+    "a": 3,
+    "why": "Điểm cốt lõi là ranh giới không đều: hai việc trông ngang nhau có thể rơi vào hai phía. Nếu ranh giới chạy theo độ khó cảm nhận thì đã không gọi là lởm chởm."
+   },
+   {
+    "q": "Trong thí nghiệm với tư vấn viên BCG, vì sao nhóm dùng AI làm kém hơn ở nhiệm vụ ngoài đường biên?",
+    "o": [
+     "Câu trả lời sai của AI vẫn mạch lạc, thuyết phục nên người dùng tin theo",
+     "Nhóm dùng AI có trình độ chuyên môn thấp hơn nhóm đối chứng từ đầu",
+     "Nhóm dùng AI bị giới hạn thời gian làm bài ngắn hơn nhóm đối chứng",
+     "Công cụ AI từ chối trả lời nên nhóm này phải tự làm trong thời gian ít hơn"
+    ],
+    "a": 0,
+    "why": "Người tham gia được chia ngẫu nhiên nên trình độ hai nhóm tương đương. Vấn đề là người dùng dựa vào lời đáp trôi chảy của AI và giảm suy xét của chính mình."
+   },
+   {
+    "q": "Thí nghiệm của METR (2025) với lập trình viên giàu kinh nghiệm đáng chú ý nhất ở điểm nào về mặt phương pháp?",
+    "o": [
+     "Mẫu rất lớn nên kết quả áp dụng được cho mọi lập trình viên đang làm việc hiện nay",
+     "Kết quả chứng minh AI không bao giờ giúp được người có kinh nghiệm",
+     "Người dùng tin mình nhanh hơn trong khi đo thực tế cho thấy họ chậm đi",
+     "Người tham gia đoán trước đúng mức chậm đi của mình khi dùng công cụ"
+    ],
+    "a": 2,
+    "why": "Điều bền vững là khoảng cách giữa cảm nhận và đo lường. Mẫu chỉ 16 người với công cụ đầu năm 2025 nên không thể khái quát thành «không bao giờ giúp»."
+   },
+   {
+    "q": "Nghiên cứu ở Đan Mạch (Humlum và Vestergaard, 2025) không thấy tác động đáng kể lên thu nhập và giờ làm. Điều này tương thích thế nào với các thí nghiệm cho thấy năng suất tăng?",
+    "o": [
+     "Hai loại kết quả mâu thuẫn nên ít nhất một bên phải có sai sót về số liệu",
+     "Các thí nghiệm năng suất đều đã bị rút lại sau khi có dữ liệu Đan Mạch",
+     "Dữ liệu Đan Mạch chứng minh người lao động ở đó không hề sử dụng chatbot",
+     "Nhanh hơn ở từng nhiệm vụ chưa tự chuyển thành thay đổi lương hay việc làm"
+    ],
+    "a": 3,
+    "why": "Thí nghiệm đo một nhiệm vụ trong điều kiện kiểm soát; thị trường lao động còn phụ thuộc cách tổ chức công việc, cách doanh nghiệp chia sẻ lợi ích và thời gian. Hai kết quả đo hai tầng khác nhau nên không loại trừ nhau."
+   },
+   {
+    "q": "Bạn muốn biết một công cụ AI có thật sự giúp nhóm mình không. Cách nào phù hợp nhất với bài học?",
+    "o": [
+     "Khảo sát xem các thành viên cảm thấy mình làm nhanh hơn bao nhiêu phần trăm so với trước",
+     "Đo thời gian và số lỗi trên việc thật, có so sánh giữa dùng và không dùng",
+     "Dựa vào số liệu tăng năng suất trung bình mà nhà cung cấp công cụ đã công bố",
+     "Đếm số lần mỗi thành viên mở công cụ lên trong một tuần làm việc bình thường"
+    ],
+    "a": 1,
+    "why": "Cảm nhận tự báo cáo có thể lệch hẳn so với thực tế, và số trung bình che mất việc lợi ích khác nhau theo người và theo việc. Chỉ đo có đối chứng trên việc thật mới trả lời được câu hỏi."
+   }
+  ],
+  "think": {
+   "q": "Hãy liệt kê năm loại việc bạn làm thường xuyên. Theo bạn, việc nào nằm trong và việc nào nằm ngoài «đường biên» của công cụ AI bạn đang dùng? Bạn dựa vào bằng chứng nào, và sẽ kiểm chứng phỏng đoán đó ra sao?",
+   "pts": [
+    "Phân loại được các việc cụ thể thành trong và ngoài đường biên, kèm lý do.",
+    "Thừa nhận cảm nhận cá nhân có thể sai và nêu cách đo khách quan: thời gian, số lỗi, đánh giá của người khác.",
+    "Nhận diện việc thuộc chuyên môn sâu của mình là nơi AI có thể làm giảm chất lượng mà khó thấy.",
+    "Nêu cách giữ thói quen tự suy xét khi câu trả lời của AI nghe rất thuyết phục.",
+    "Liên hệ với việc đào tạo người mới hoặc phân công trong nhóm nếu có."
+   ]
+  },
+  "vid": {
+   "id": "_OuCk3Y6lyI",
+   "t": "The Productivity Divide: What AI Is Actually Doing for Firms, Workers, and Nations│Erik Brynjolfsson",
+   "ch": "World Knowledge Forum│세계지식포럼",
+   "lang": "en"
   }
  },
  {
@@ -1032,6 +1630,12 @@
     "Cân nhắc việc kiểm tra cách làm chứ không chỉ kết quả cuối.",
     "Thừa nhận không đặc tả nào kín hoàn toàn, nên cần rà soát định kỳ."
    ]
+  },
+  "vid": {
+   "id": "nKJlF-olKmg",
+   "t": "9 Examples of Specification Gaming",
+   "ch": "Robert Miles AI Safety",
+   "lang": "en"
   }
  },
  {
@@ -1210,6 +1814,12 @@
     "Xem xét chất lượng của nhãn: dữ liệu quá khứ có đo đúng điều cần đo hay mang sẵn sai lệch.",
     "Chỉ ra ai nên là người quyết định sự đánh đổi và quyết định đó cần được ghi lại thế nào."
    ]
+  },
+  "vid": {
+   "id": "gV0_raKR2UQ",
+   "t": "Algorithmic Bias and Fairness: Crash Course AI #18",
+   "ch": "CrashCourse",
+   "lang": "en"
   }
  }
 ]

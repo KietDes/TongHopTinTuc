@@ -1,5 +1,384 @@
 [
  {
+  "id": "thue-08",
+  "dom": "thue",
+  "title": "Bản đồ hệ thống thuế: ba cơ sở đánh thuế và dòng chảy từ giao dịch đến ngân sách",
+  "q": "Một người chưa bao giờ cầm tờ khai thuế có thật là chưa nộp thuế không, và các sắc thuế khác nhau đến thế thì dựa vào đâu để nhìn chúng như một hệ thống duy nhất?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: nộp thuế mỗi ngày mà không biết",
+    "p": [
+     "Nhiều người nghĩ thuế là chuyện của chủ doanh nghiệp và người lương cao. Nhưng một nhân viên văn phòng đổ xăng, mua cà phê, nhận lương đã đi qua ít nhất ba sắc thuế trong một buổi sáng: thuế nằm sẵn trong giá hàng, và thuế bị nơi trả lương giữ lại trước khi tiền về tài khoản. Phần lớn tiền thuế không do «người chịu» tự tay nộp.",
+     "Bài này đưa ra một bản đồ: thuế đánh vào **cái gì**, một sắc thuế gồm những **bộ phận** nào, và tiền đi **đường nào** vào ngân sách."
+    ]
+   },
+   {
+    "h": "Ba cơ sở đánh thuế",
+    "p": [
+     "Giáo trình tài chính công chia thuế theo thứ bị đánh thuế, gọi là **cơ sở thuế** (tax base). Nhóm thứ nhất là thu nhập: thuế thu nhập cá nhân (TNCN) và thuế thu nhập doanh nghiệp (TNDN) [2][3]. Nhóm thứ hai là tiêu dùng: thuế giá trị gia tăng (GTGT), thuế tiêu thụ đặc biệt, thuế xuất khẩu, nhập khẩu và thuế bảo vệ môi trường [3]. Nhóm thứ ba là tài sản và tài nguyên: thuế sử dụng đất và thuế tài nguyên.",
+     "Cách chia thứ hai dựa vào đường đi của tiền. **Thuế trực thu** do chính người mà luật nhắm tới nộp, như TNCN và TNDN. **Thuế gián thu** được tính vào giá: người bán nộp, người mua trả, như GTGT. Theo tường thuật của Thời báo Tài chính Việt Nam, Sách Trắng Thuế Việt Nam 2026 của Cục Thuế cũng trình bày hệ thống theo ba khối: thuế trực thu, thuế gián thu và các sắc thuế đặc thù [4]."
+    ]
+   },
+   {
+    "h": "Năm bộ phận của một sắc thuế",
+    "p": [
+     "Dù tên gọi khác nhau, mọi luật thuế đều trả lời cùng một bộ câu hỏi. Điều 1 Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 liệt kê đúng bộ khung đó: người nộp thuế, thu nhập chịu thuế, thu nhập được miễn thuế, căn cứ tính thuế, phương pháp tính thuế và ưu đãi thuế [2]. Gom lại thành năm câu hỏi: ai nộp; đánh vào cái gì; tính trên con số nào; thuế suất bao nhiêu; được miễn, giảm, khấu trừ những gì.",
+     "Công thức chung là số thuế bằng **căn cứ tính thuế nhân với thuế suất** [2]. Phần lớn tranh luận về thuế thật ra xoay quanh căn cứ: khoản chi nào được trừ, mức giảm trừ gia cảnh bao nhiêu, doanh thu dưới ngưỡng nào thì không phải nộp."
+    ]
+   },
+   {
+    "h": "Dòng chảy: từ giao dịch đến ngân sách",
+    "p": [
+     "Phần «động» của hệ thống nằm trong Luật Quản lý thuế số 108/2025/QH15, có hiệu lực từ ngày 1/7/2026. Điều 5 liệt kê chuỗi công việc: đăng ký; khai, tính, khấu trừ; nộp; ấn định; hoàn, miễn, giảm; kiểm tra; cưỡng chế; xử lý vi phạm và giải quyết khiếu nại. Điều 6 đặt nguyên tắc nền: người nộp thuế **tự xác định nghĩa vụ, tự kê khai, tự nộp** [1].",
+     "Tiền vào ngân sách theo ba đường. Một, người nộp thuế tự khai, tự nộp, như doanh nghiệp với thuế TNDN. Hai, bên thứ ba giữ lại rồi nộp thay, như nơi trả lương khấu trừ thuế TNCN hay sàn thương mại điện tử khấu trừ thuế của người bán. Ba, thuế đi theo giá hàng qua chuỗi hóa đơn, như thuế GTGT. Theo số liệu Sách Trắng do Thời báo Tài chính Việt Nam dẫn lại, giai đoạn 2021 đến 2025 tổng thu ngân sách nhà nước khoảng 9.922 nghìn tỷ đồng, trong đó cơ quan thuế quản lý khoảng 8.569 nghìn tỷ đồng, tức 86,4% [4]."
+    ]
+   },
+   {
+    "h": "Vì sao hệ thống có hình dạng này",
+    "p": [
+     "Adam Smith (1776) nêu bốn chuẩn mực của một sắc thuế tốt: đóng góp tương xứng với khả năng, nghĩa vụ rõ ràng và chắc chắn, nộp theo cách thuận tiện cho người nộp, và chi phí thu thấp [5]. Khấu trừ tại nguồn và thuế nằm trong giá đáp ứng hai chuẩn mực sau: người chịu thuế gần như không phải làm gì, còn nhà nước chỉ làm việc với một số ít đầu mối.",
+     "Besley và Persson (2014) ghi nhận các nước thu nhập thấp thường chỉ thu thuế được 10 đến 20% GDP, còn các nước thu nhập cao thu trung bình khoảng 40%; họ giải thích khoảng cách này bằng cấu trúc kinh tế, thể chế yếu và chuẩn mực tuân thủ thấp [6]. Một nước thu được thuế gì phụ thuộc nhiều vào việc nước đó **quan sát** được giao dịch gì. Vì thế hóa đơn điện tử và dữ liệu nền tảng số xuất hiện dày đặc trong các luật thuế mới."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Các cách phân loại trên là công cụ sắp xếp, không phải ranh giới tự nhiên. «Trực thu» hay «gián thu» nói về ai nộp theo luật, không nói ai thật sự chịu thiệt: người bán có thể phải giảm giá để gánh một phần thuế GTGT, còn thuế TNDN có thể chuyển một phần sang tiền lương.",
+     "Về số liệu: bài này không mở được bản gốc Sách Trắng nên chỉ dẫn hai con số tổng qua tờ báo của Bộ Tài chính, không nêu tỷ trọng từng sắc thuế. Kết quả của Besley và Persson là so sánh giữa các nước, không đánh giá riêng Việt Nam."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Gặp một quy định thuế mới, hãy đặt năm câu hỏi trên trước khi đọc chi tiết; thường chỉ một trong năm bộ phận thay đổi. Với mỗi khoản tiền nhận hoặc chi, hãy xác định mình đứng ở đâu trong dòng chảy: người tự khai, người bị khấu trừ, người khấu trừ thay, hay người trả thuế trong giá.",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Thuế đánh vào ba cơ sở chính: thu nhập, tiêu dùng, tài sản và tài nguyên; mỗi sắc thuế Việt Nam thuộc một trong ba nhóm đó.",
+   "Mọi sắc thuế đều gồm năm bộ phận: người nộp, đối tượng chịu thuế, căn cứ tính thuế, thuế suất, và các khoản miễn, giảm, khấu trừ.",
+   "Số thuế bằng căn cứ tính thuế nhân với thuế suất, nên thay đổi căn cứ có thể quan trọng không kém thay đổi thuế suất.",
+   "Tiền thuế vào ngân sách qua ba đường: tự khai tự nộp, bên thứ ba khấu trừ nộp thay, và thuế đi theo giá qua chuỗi hóa đơn.",
+   "Người nộp thuế theo luật chưa chắc là người gánh thuế về kinh tế, nên «trực thu» và «gián thu» chỉ là cách phân loại theo người nộp."
+  ],
+  "terms": [
+   {
+    "t": "Cơ sở thuế (tax base)",
+    "d": "Thứ bị đánh thuế, như thu nhập, tiêu dùng hay tài sản; cũng dùng để chỉ tổng giá trị chịu thuế."
+   },
+   {
+    "t": "Thuế trực thu",
+    "d": "Thuế mà người có nghĩa vụ nộp theo luật cũng là người luật nhắm tới, như thuế thu nhập cá nhân và thuế thu nhập doanh nghiệp."
+   },
+   {
+    "t": "Thuế gián thu",
+    "d": "Thuế tính trong giá hàng hóa, dịch vụ, do người bán nộp và người mua trả trong giá, như thuế giá trị gia tăng."
+   },
+   {
+    "t": "Căn cứ tính thuế",
+    "d": "Các yếu tố dùng để tính ra số thuế, thường gồm một giá trị tính thuế và một thuế suất."
+   },
+   {
+    "t": "Quản lý thuế",
+    "d": "Chuỗi công việc từ đăng ký, khai, nộp, hoàn thuế đến kiểm tra, ấn định, cưỡng chế và giải quyết khiếu nại."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2025). Luật Quản lý thuế số 108/2025/QH15, thông qua ngày 10/12/2025, có hiệu lực từ 1/7/2026 (Điều 5 về nội dung quản lý thuế, Điều 6 về nguyên tắc quản lý thuế)."
+   },
+   {
+    "c": "Văn phòng Quốc hội (2026). Văn bản hợp nhất số 191/2026/VBHN-LQ-VPQH ngày 21/12/2026: Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 và các luật sửa đổi, bổ sung (Điều 1, Điều 6).",
+    "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/191-vbhn-vpqh.signed.pdf"
+   },
+   {
+    "c": "Quốc hội. Luật Thuế giá trị gia tăng số 48/2024/QH15 ngày 26/11/2024; Luật Thuế tiêu thụ đặc biệt số 66/2025/QH15; Luật Thuế thu nhập cá nhân số 109/2025/QH15 ngày 10/12/2025; cùng các luật về thuế xuất khẩu, thuế nhập khẩu, thuế bảo vệ môi trường, thuế tài nguyên và thuế sử dụng đất."
+   },
+   {
+    "c": "Cục Thuế, Bộ Tài chính (2026). Sách Trắng Thuế Việt Nam 2026, xuất bản lần thứ nhất. Số liệu dẫn theo: Văn Tuấn (13/5/2026), «Sách Trắng Thuế Việt Nam 2026: bức tranh tổng thể về kết quả thu ngân sách và hiện đại hóa quản lý thuế», Thời báo Tài chính Việt Nam.",
+    "u": "https://thoibaotaichinhvietnam.vn/sach-trang-thue-viet-nam-2026-buc-tranh-tong-the-ve-ket-qua-thu-ngan-sach-va-hien-dai-hoa-quan-ly-thue-197231.html"
+   },
+   {
+    "c": "Smith, A. (1776). An Inquiry into the Nature and Causes of the Wealth of Nations, Quyển V, Chương II, Phần II («Of Taxes»): bốn chuẩn mực về thuế.",
+    "u": "https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_V/Chapter_2"
+   },
+   {
+    "c": "Besley, T., & Persson, T. (2014). Why Do Developing Countries Tax So Little? Journal of Economic Perspectives, 28(4), 99–120.",
+    "u": "https://doi.org/10.1257/jep.28.4.99"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Chị Hà là nhân viên văn phòng, chưa từng tự nộp một tờ khai thuế nào. Nhận định nào mô tả đúng nhất vị trí của chị trong hệ thống thuế?",
+    "o": [
+     "Chị nằm ngoài hệ thống thuế cho đến khi tự mở doanh nghiệp",
+     "Chị chỉ nộp thuế khi lương vượt bậc cao nhất của biểu thuế",
+     "Chị nộp qua khấu trừ lương và qua thuế nằm trong giá hàng",
+     "Chị được miễn mọi loại thuế vì chưa có mã số thuế cá nhân"
+    ],
+    "a": 2,
+    "why": "Thuế TNCN được nơi trả lương khấu trừ, còn thuế GTGT và các thuế tiêu dùng khác nằm sẵn trong giá. Không tự tay nộp không có nghĩa là không chịu thuế."
+   },
+   {
+    "q": "Thuế giá trị gia tăng và thuế tiêu thụ đặc biệt được xếp chung một nhóm cơ sở thuế vì lý do nào?",
+    "o": [
+     "Vì đều đánh vào tiêu dùng và được tính trong giá bán",
+     "Vì đều do người có thu nhập cao trực tiếp kê khai",
+     "Vì đều tính trên lợi nhuận sau khi trừ các chi phí",
+     "Vì đều chỉ áp dụng với hàng hóa nhập qua biên giới"
+    ],
+    "a": 0,
+    "why": "Cả hai sắc thuế đánh vào việc tiêu dùng hàng hóa, dịch vụ và là thuế gián thu tính trong giá. Thuế tính trên lợi nhuận là thuế thu nhập; thuế đánh vào hàng qua biên giới là thuế xuất khẩu, nhập khẩu."
+   },
+   {
+    "q": "Một bài báo viết: «Thuế suất giữ nguyên nên gánh nặng thuế không đổi». Theo bài học, phản biện nào xác đáng nhất?",
+    "o": [
+     "Thuế suất là bộ phận duy nhất quyết định số thuế",
+     "Gánh nặng thuế chỉ đổi khi có thêm sắc thuế mới",
+     "Số thuế chỉ phụ thuộc vào cách thức nộp tiền thuế",
+     "Căn cứ tính thuế đổi thì số thuế vẫn có thể đổi"
+    ],
+    "a": 3,
+    "why": "Số thuế bằng căn cứ tính thuế nhân với thuế suất. Thay đổi mức giảm trừ, khoản chi được trừ hay ngưỡng doanh thu làm đổi căn cứ, do đó đổi số thuế dù thuế suất giữ nguyên."
+   },
+   {
+    "q": "Trong ba con đường đưa tiền thuế vào ngân sách, việc sàn thương mại điện tử giữ lại thuế trên từng đơn hàng của người bán thuộc con đường nào?",
+    "o": [
+     "Người nộp thuế tự khai và tự nộp theo kỳ",
+     "Bên thứ ba khấu trừ rồi nộp thay người khác",
+     "Thuế đi theo giá hàng qua chuỗi hóa đơn",
+     "Cơ quan thuế ấn định vì không có sổ sách"
+    ],
+    "a": 1,
+    "why": "Sàn không phải người có thu nhập nhưng nắm dòng tiền nên được giao giữ lại và nộp thay, giống nơi trả lương khấu trừ thuế TNCN. Ấn định thuế là biện pháp xử lý khi người nộp thuế không khai hoặc khai không trung thực."
+   },
+   {
+    "q": "Theo Besley và Persson (2014), vì sao các nước thu nhập thấp thường thu được thuế trên GDP thấp hơn nhiều so với nước thu nhập cao?",
+    "o": [
+     "Vì cấu trúc kinh tế, thể chế, chuẩn mực tuân thủ còn yếu",
+     "Vì luật của các nước này quy định thuế suất thấp hơn hẳn",
+     "Vì người dân các nước này không có thu nhập để chịu thuế",
+     "Vì các nước này chủ động bỏ thuế để thu hút vốn đầu tư"
+    ],
+    "a": 0,
+    "why": "Hai tác giả quy khoảng cách về cấu trúc kinh tế, thể chế và chuẩn mực tuân thủ chứ không phải về thuế suất ghi trong luật. Thuế suất danh nghĩa cao cũng không thu được nhiều nếu nhà nước không quan sát được giao dịch."
+   },
+   {
+    "q": "Vì sao cách gọi «thuế trực thu» và «thuế gián thu» không đủ để kết luận ai thật sự gánh một sắc thuế?",
+    "o": [
+     "Vì hai tên gọi này chỉ có trong sách, luật không hề dùng tới",
+     "Vì chúng nói về người nộp theo luật, không nói ai chịu thiệt",
+     "Vì thuế gián thu luôn do người bán gánh trọn qua lợi nhuận",
+     "Vì thuế trực thu chỉ áp dụng cho doanh nghiệp vốn nước ngoài"
+    ],
+    "a": 1,
+    "why": "Phân loại này dựa trên ai có nghĩa vụ nộp. Gánh nặng kinh tế có thể dịch chuyển qua giá bán hoặc tiền lương, nên phải phân tích riêng; nói người bán «luôn» gánh trọn cũng sai như nói người mua luôn gánh trọn."
+   }
+  ],
+  "think": {
+   "q": "Lấy một ngày bình thường của bạn và liệt kê mọi khoản tiền nhận vào, chi ra. Mỗi khoản dính tới sắc thuế nào, thuộc cơ sở thuế nào, và tiền thuế đi vào ngân sách theo con đường nào trong ba con đường của bài? Ở khoản nào bạn là người phải tự làm một việc gì đó?",
+   "pts": [
+    "Nhận diện đúng sắc thuế và xếp vào một trong ba cơ sở thuế: thu nhập, tiêu dùng, tài sản và tài nguyên.",
+    "Chỉ ra con đường thu của từng khoản: tự khai tự nộp, bên thứ ba khấu trừ, hay thuế nằm trong giá qua hóa đơn.",
+    "Phân biệt người nộp theo luật với người chịu thuế trong ít nhất một ví dụ của chính mình.",
+    "Nêu việc bản thân phải tự làm ở từng vị trí: giữ chứng từ, quyết toán, kê khai hoặc lập hóa đơn."
+   ]
+  },
+  "vid": {
+   "id": "7Qtr_vA3Prw",
+   "t": "Taxes: Crash Course Economics #31",
+   "ch": "CrashCourse",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "thue-10",
+  "dom": "thue",
+  "title": "Tự khai, tự nộp: vì sao cơ quan thuế tin tờ khai của bạn trước rồi mới kiểm tra sau",
+  "q": "Nếu nhà nước để người nộp thuế tự tính số thuế của chính mình và chỉ xem lại một phần hồ sơ, điều gì giữ cho hệ thống không sụp đổ, và người khai sai phải trả giá thế nào?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: một hệ thống dựa trên lời khai của chính người nộp",
+    "p": [
+     "Cơ quan thuế không tính thuế cho từng người. Doanh nghiệp tự xác định doanh thu, chi phí, tự điền tờ khai và tự chuyển tiền; cơ quan thuế nhận hồ sơ và chỉ quay lại xem xét một phần trong số đó. Thoạt nhìn đây là một thiết kế ngây thơ: nếu khả năng bị kiểm tra thấp, vì sao không phải ai cũng khai thấp đi?"
+    ]
+   },
+   {
+    "h": "Cơ chế: quyền tự khai đi kèm trách nhiệm",
+    "p": [
+     "Luật Quản lý thuế số 108/2025/QH15 gồm 9 chương, 53 điều, có hiệu lực từ ngày 1/7/2026 [2]. Khoản 2 Điều 6 quy định người nộp thuế tự xác định nghĩa vụ thuế, tự kê khai và tự nộp vào ngân sách, trừ trường hợp cơ quan quản lý thuế tính thuế, thông báo thuế [1].",
+     "Tự khai có nghĩa là rủi ro khai sai thuộc về người khai. Luật có ba cơ chế chính buộc trách nhiệm đó. Một là **tiền chậm nộp**: 0,03% mỗi ngày trên số tiền chậm nộp theo Điều 16, áp dụng cả khi số thuế thiếu lộ ra qua khai bổ sung hay qua kiểm tra [1]. Nợ 100 triệu đồng trong 60 ngày phát sinh 1,8 triệu đồng; tính đơn giản theo năm, mức này tương đương khoảng 11%. Hai là **ấn định thuế**: theo Điều 24, khi người nộp thuế không đăng ký, không khai, sổ kế toán không trung thực, dùng hóa đơn không hợp pháp, hay ghi giá khác giá thị trường để giảm thuế, cơ quan thuế tự xác định số thuế thay cho họ [1]. Ba là xử phạt vi phạm hành chính và cưỡng chế.",
+     "Luật cũng để một lối sửa sai. Theo tài liệu giới thiệu luật của Bộ Tài chính, thời hạn khai bổ sung hồ sơ khai thuế được rút từ 10 năm xuống 5 năm, bằng với thời hiệu xử lý vi phạm hành chính về thuế là 5 năm kể từ ngày xảy ra hành vi [2]."
+    ]
+   },
+   {
+    "h": "Bằng chứng: điều gì thật sự làm người ta khai đúng",
+    "p": [
+     "Mô hình kinh điển của Allingham và Sandmo (1972) coi việc khai thuế như một lựa chọn có rủi ro: người nộp thuế cân giữa số tiền giữ lại được nếu khai thấp với xác suất bị kiểm tra và mức phạt [3]. Nhưng khi chỉ một phần hồ sơ bị kiểm tra, vì sao phần lớn thu nhập vẫn được khai?",
+     "Thí nghiệm kiểm tra thuế ngẫu nhiên của Kleven và cộng sự (2011) ở Đan Mạch cho một lời giải. Với thu nhập đã được bên thứ ba báo cáo cho cơ quan thuế, như tiền lương, tỷ lệ khai thiếu gần bằng không; với thu nhập tự khai, tỷ lệ khai thiếu cao hơn hẳn [4]. Người làm công khai đúng vì cơ quan thuế **đã có sẵn thông tin** để đối chiếu. Bài tổng quan của Slemrod (2019) xếp các công cụ bảo đảm tuân thủ thành ba nhóm: kiểm tra, báo cáo thông tin của bên thứ ba, và cơ chế giao cho một bên khác nộp tiền thuế [5]. Khấu trừ thuế từ lương, chuỗi hóa đơn GTGT và việc sàn nộp thay thuộc hai nhóm sau."
+    ]
+   },
+   {
+    "h": "Từ kiểm tra dàn trải sang quản lý theo rủi ro",
+    "p": [
+     "Vì thông tin quyết định khả năng phát hiện, luật mới tổ chức việc giám sát quanh dữ liệu. Điều 3 cho cơ quan thuế phân nhóm người nộp thuế theo ngành nghề, loại hình pháp lý, quy mô doanh thu, mức độ và lịch sử tuân thủ. Khoản 4 Điều 6 nêu các nguyên tắc: bản chất của giao dịch quyết định nghĩa vụ thuế, quản lý theo mức độ rủi ro và theo mức độ tuân thủ [1]. Bộ Tài chính mô tả đây là bước chuyển từ quản lý thủ công, dàn trải sang quản lý theo rủi ro, theo khuyến nghị của OECD [2].",
+     "Hệ quả: hồ sơ không được xem xét đều nhau, nguồn lực kiểm tra dồn vào nhóm có dấu hiệu rủi ro. Một tờ khai không bị hỏi lại trong năm nay chưa phải là tờ khai đã được chấp nhận."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Mô hình răn đe chỉ xét xác suất kiểm tra và mức phạt, nên không giải thích được vì sao mức tuân thủ khác nhau giữa các loại thu nhập. Bằng chứng về thông tin bên thứ ba lại đến từ Đan Mạch, nơi dữ liệu của cơ quan thuế rất đầy đủ; bài này không có số liệu để đánh giá mức độ đúng với Việt Nam.",
+     "Luật có hiệu lực từ giữa năm 2026 nên chưa có đánh giá độc lập về kết quả. Nhiều chi tiết quan trọng, như thời hạn nộp hồ sơ khai thuế và các trường hợp không tính tiền chậm nộp, do Chính phủ quy định [1][2]; cần tra tại nghị định hướng dẫn là Nghị định 252/2026/NĐ-CP, văn bản mà bài này chưa đối chiếu trực tiếp."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Một, coi mỗi tờ khai là cam kết của chính mình, kể cả khi người khác lập hộ. Hai, phát hiện sai thì sửa sớm, vì tiền chậm nộp chạy theo từng ngày. Ba, giữ hóa đơn, hợp đồng, chứng từ thanh toán cho hết thời gian hồ sơ còn có thể bị xem xét lại. Bốn, với mỗi khoản thu nhập, tự hỏi cơ quan thuế đã biết về nó qua ai: nơi trả lương, ngân hàng, sàn, hay chưa ai cả. Khoản «chưa ai báo» là khoản mình phải tự khai, và cũng là nơi dễ sai sót nhất.",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Người nộp thuế tự xác định nghĩa vụ, tự kê khai, tự nộp; cơ quan thuế nhận hồ sơ trước và kiểm tra sau theo mức độ rủi ro.",
+   "Khai sai hoặc nộp chậm phải trả tiền chậm nộp 0,03% mỗi ngày, có thể bị ấn định thuế, xử phạt và cưỡng chế.",
+   "Thu nhập được bên thứ ba báo cáo hầu như không bị khai thiếu; tuân thủ cao chủ yếu nhờ thông tin, không chỉ nhờ kiểm tra và phạt.",
+   "Theo tài liệu của Bộ Tài chính, thời hạn khai bổ sung theo Luật Quản lý thuế 2025 là 5 năm, bằng thời hiệu xử lý vi phạm hành chính về thuế.",
+   "Tờ khai không bị hỏi lại chưa phải là tờ khai đã được chấp nhận, nên cần giữ chứng từ và sửa sai sớm."
+  ],
+  "terms": [
+   {
+    "t": "Cơ chế tự khai, tự nộp (self-assessment)",
+    "d": "Cách tổ chức thu thuế trong đó người nộp thuế tự xác định, tự kê khai và tự nộp số thuế, còn cơ quan thuế kiểm tra sau."
+   },
+   {
+    "t": "Tiền chậm nộp",
+    "d": "Khoản tiền tính theo ngày trên số thuế nộp chậm hoặc nộp thiếu, hiện là 0,03% mỗi ngày theo Luật Quản lý thuế 2025."
+   },
+   {
+    "t": "Ấn định thuế",
+    "d": "Việc cơ quan thuế tự xác định số thuế phải nộp khi người nộp thuế không khai hoặc khai không đủ căn cứ, không trung thực."
+   },
+   {
+    "t": "Khai bổ sung",
+    "d": "Việc người nộp thuế tự sửa hồ sơ khai thuế đã nộp khi phát hiện sai sót, trong thời hạn luật cho phép."
+   },
+   {
+    "t": "Quản lý rủi ro về thuế",
+    "d": "Cách phân bổ nguồn lực giám sát, kiểm tra theo mức độ rủi ro và lịch sử tuân thủ của từng nhóm người nộp thuế."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2025). Luật Quản lý thuế số 108/2025/QH15, thông qua ngày 10/12/2025, có hiệu lực từ 1/7/2026 (Điều 3, 6, 16, 24)."
+   },
+   {
+    "c": "Bộ Tài chính (2026). Tài liệu giới thiệu về Luật Quản lý thuế số 108/2025/QH15 (phụ lục kèm công văn của Bộ Tài chính tháng 1/2026), đăng trên Cổng Thông tin điện tử phổ biến, giáo dục pháp luật quốc gia.",
+    "u": "https://pbgdpl.gov.vn/noidung/tintuc/Lists/TLDCGioiThieu/Attachments/442/Gioi%20thieu%20Luat%20QLT.pdf"
+   },
+   {
+    "c": "Allingham, M. G., & Sandmo, A. (1972). Income tax evasion: a theoretical analysis. Journal of Public Economics, 1(3–4), 323–338.",
+    "u": "https://doi.org/10.1016/0047-2727(72)90010-2"
+   },
+   {
+    "c": "Kleven, H. J., Knudsen, M. B., Kreiner, C. T., Pedersen, S., & Saez, E. (2011). Unwilling or Unable to Cheat? Evidence From a Tax Audit Experiment in Denmark. Econometrica, 79(3), 651–692.",
+    "u": "https://doi.org/10.3982/ECTA9113"
+   },
+   {
+    "c": "Slemrod, J. (2019). Tax Compliance and Enforcement. Journal of Economic Literature, 57(4), 904–954.",
+    "u": "https://doi.org/10.1257/jel.20181437"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Công ty A phát hiện đã khai thiếu 200 triệu đồng tiền thuế và nộp bổ sung chậm 90 ngày so với hạn. Với mức 0,03% mỗi ngày, tiền chậm nộp là bao nhiêu?",
+    "o": [
+     "0,06 triệu đồng, vì chỉ tính 0,03% một lần trên số thuế",
+     "5,4 triệu đồng, vì 200 triệu nhân 0,03% nhân 90 ngày",
+     "18 triệu đồng, vì mức 0,03% được tính theo từng giờ",
+     "Không phát sinh, vì công ty đã tự giác khai bổ sung"
+    ],
+    "a": 1,
+    "why": "200 triệu × 0,03% × 90 ngày = 5,4 triệu đồng. Theo Điều 16, khai bổ sung làm tăng số thuế phải nộp vẫn phải nộp tiền chậm nộp; tự giác sửa không xóa khoản này."
+   },
+   {
+    "q": "Thí nghiệm của Kleven và cộng sự (2011) giải thích thế nào việc tiền lương hầu như không bị khai thiếu dù người làm công ít khi bị kiểm tra?",
+    "o": [
+     "Người hưởng lương có đạo đức thuế cao hơn nhóm khác",
+     "Mức phạt với tiền lương nặng hơn các thu nhập khác",
+     "Tiền lương chịu thuế suất thấp nên không đáng để giấu",
+     "Cơ quan thuế đã có số liệu do nơi trả lương báo cáo"
+    ],
+    "a": 3,
+    "why": "Khai thiếu gần bằng không ở thu nhập do bên thứ ba báo cáo và cao hơn hẳn ở thu nhập tự khai, kể cả với cùng một người. Yếu tố quyết định là thông tin cơ quan thuế có sẵn, không phải đạo đức hay mức phạt riêng."
+   },
+   {
+    "q": "Trường hợp nào sau đây thuộc diện cơ quan thuế có thể ấn định thuế theo Điều 24 Luật Quản lý thuế 2025?",
+    "o": [
+     "Sổ kế toán không trung thực nên không xác định được số thuế",
+     "Doanh nghiệp nộp tờ khai đúng hạn nhưng có số thuế bằng không",
+     "Người nộp thuế đề nghị hoàn số thuế đã nộp thừa năm trước",
+     "Doanh nghiệp chọn năm tài chính khác với năm dương lịch"
+    ],
+    "a": 0,
+    "why": "Ấn định thuế áp dụng khi không đăng ký, không khai, hoặc hồ sơ, sổ sách không đủ căn cứ, không trung thực. Tờ khai có số thuế bằng không, đề nghị hoàn thuế hay chọn năm tài chính đều là việc hợp pháp."
+   },
+   {
+    "q": "Tờ khai năm ngoái của anh Bình không bị cơ quan thuế hỏi lại. Theo bài học, kết luận nào hợp lý nhất?",
+    "o": [
+     "Tờ khai đã được cơ quan thuế xác nhận là đúng hoàn toàn",
+     "Anh không còn phải lưu giữ chứng từ của năm đó nữa",
+     "Hồ sơ chỉ chưa được chọn xem xét, vẫn có thể bị kiểm tra",
+     "Cơ quan thuế đã hết quyền xử lý sai sót của tờ khai đó"
+    ],
+    "a": 2,
+    "why": "Trong cơ chế tự khai và quản lý theo rủi ro, phần lớn hồ sơ không được xem ngay. Im lặng không phải là chấp nhận; sai sót vẫn có thể bị phát hiện trong thời hiệu luật định."
+   },
+   {
+    "q": "Trong các nhóm công cụ bảo đảm tuân thủ mà Slemrod (2019) tổng kết, việc công ty khấu trừ thuế từ lương rồi nộp cho nhân viên thuộc nhóm nào?",
+    "o": [
+     "Kiểm tra trực tiếp hồ sơ của từng người nộp thuế",
+     "Tăng mức phạt đối với hành vi khai thiếu thu nhập",
+     "Giao cho một bên khác báo cáo và nộp tiền thuế",
+     "Rút ngắn thời hạn được khai bổ sung hồ sơ thuế"
+    ],
+    "a": 2,
+    "why": "Khấu trừ tại nguồn vừa tạo ra báo cáo của bên thứ ba vừa chuyển việc nộp tiền sang nơi trả thu nhập. Nó không dựa vào việc kiểm tra từng người hay tăng mức phạt."
+   },
+   {
+    "q": "Vì sao mô hình của Allingham và Sandmo (1972) tự nó chưa giải thích được mức tuân thủ thuế quan sát thấy trong thực tế?",
+    "o": [
+     "Vì nó chỉ xét xác suất kiểm tra và mức phạt, bỏ qua thông tin",
+     "Vì nó giả định cơ quan thuế kiểm tra toàn bộ hồ sơ mỗi năm",
+     "Vì nó chỉ áp dụng được cho thuế gián thu tính trong giá bán",
+     "Vì nó cho rằng người nộp thuế không bao giờ muốn khai thiếu"
+    ],
+    "a": 0,
+    "why": "Mô hình coi quyết định khai thuế là phép cân giữa lợi ích khai thấp với xác suất bị kiểm tra và mức phạt. Nó không tính đến việc cơ quan thuế đã có dữ liệu từ bên thứ ba, yếu tố mà bằng chứng Đan Mạch cho thấy là then chốt."
+   }
+  ],
+  "think": {
+   "q": "Liệt kê các khoản thu nhập hoặc doanh thu của bạn (hay của nơi bạn làm việc) trong năm nay. Với từng khoản, cơ quan thuế biết về nó qua ai? Khoản nào hoàn toàn dựa vào lời khai của bạn, và bạn đang có những chứng từ gì để bảo vệ con số mình khai nếu bị hỏi sau ba, bốn năm nữa?",
+   "pts": [
+    "Phân loại từng khoản theo nguồn thông tin: bên thứ ba báo cáo hoặc khấu trừ, hay tự khai.",
+    "Chỉ ra khoản tự khai là nơi rủi ro sai sót cao nhất và vì sao.",
+    "Nêu hệ quả của khai thiếu hoặc nộp chậm: tiền chậm nộp theo ngày, ấn định thuế, xử phạt.",
+    "Nêu chứng từ cần giữ và thời gian giữ gắn với thời hạn khai bổ sung, thời hiệu xử lý vi phạm.",
+    "Nêu cách xử lý khi tự phát hiện sai: khai bổ sung sớm thay vì chờ bị kiểm tra."
+   ]
+  },
+  "vid": {
+   "id": "eXd1XhVH4LM",
+   "t": "Luật Quản lý thuế (sửa đổi): Minh bạch hơn, thuận lợi hơn cho doanh nghiệp tư nhân | VOV",
+   "ch": "Báo Điện tử Tiếng nói Việt Nam (VOV)",
+   "lang": "vi"
+  }
+ },
+ {
   "id": "thue-01",
   "dom": "thue",
   "title": "Lên bậc thuế có làm lương thực nhận giảm? Thuế suất biên và thuế suất trung bình",
@@ -171,6 +550,12 @@
     "Dùng thuế suất biên cho quyết định về khoản tăng thêm và giải thích vì sao thuế suất trung bình cho kết quả sai.",
     "Rà xem bản thân có đang đứng gần một ngưỡng điều kiện kiểu bậc thềm nào không (ví dụ điều kiện người phụ thuộc)."
    ]
+  },
+  "vid": {
+   "id": "5g13LxlnM-0",
+   "t": "Cách tính thuế thu nhập cá nhân, điều kiện giảm trừ gia cảnh năm 2026",
+   "ch": "Báo Tuổi Trẻ",
+   "lang": "vi"
   }
  },
  {
@@ -341,6 +726,12 @@
     "Nêu các chứng từ cần giữ: chứng từ khấu trừ thuế của từng nơi, hồ sơ người phụ thuộc, hóa đơn cho các khoản giảm trừ.",
     "Xác định thời hạn quyết toán và hệ quả của việc không quyết toán trong từng trường hợp."
    ]
+  },
+  "vid": {
+   "id": "Cj1o-zIcprM",
+   "t": "Giải đáp băn khoăn về Quyết toán thuế thu nhập cá nhân | VTVMoney",
+   "ch": "VTV Index",
+   "lang": "vi"
   }
  },
  {
@@ -510,6 +901,12 @@
     "Phân biệt ngắn hạn (giá dính, hợp đồng đã ký) với dài hạn (cạnh tranh điều chỉnh giá).",
     "Nêu rõ giới hạn: dự đoán dựa trên bằng chứng nước ngoài, cần số liệu giá thực tế để kiểm chứng."
    ]
+  },
+  "vid": {
+   "id": "1H5uU_6Ax_4",
+   "t": "Who Pays the Tax?",
+   "ch": "Marginal Revolution University",
+   "lang": "en"
   }
  },
  {
@@ -683,6 +1080,199 @@
     "Giải thích rủi ro của người mua khi bên bán dùng hóa đơn không hợp pháp và nghĩa vụ khai bổ sung.",
     "Chỉ ra vai trò của người tiêu dùng cuối như mắt xích yếu trong chuỗi tự cưỡng chế."
    ]
+  },
+  "vid": {
+   "id": "ypxRFSmQZ-0",
+   "t": "What is VAT? | Back to Basics",
+   "ch": "IMF",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "thue-09",
+  "dom": "thue",
+  "title": "Lãi trên sổ, lãi tính thuế: thuế thu nhập doanh nghiệp vận hành ra sao và ai gánh",
+  "q": "Vì sao một doanh nghiệp báo lãi 1 tỷ đồng có thể bị tính thuế trên 1,3 tỷ đồng, và khi «doanh nghiệp nộp thuế» thì rốt cuộc con người nào chịu khoản thuế đó?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: hai con số lợi nhuận",
+    "p": [
+     "Chủ một công ty nhỏ thấy báo cáo kết quả kinh doanh ghi lãi trước thuế 1 tỷ đồng, nhân 20% và dự trù 200 triệu đồng tiền thuế. Khi quyết toán, số thuế lại cao hơn. Lý do: lợi nhuận kế toán và thu nhập để tính thuế do hai bộ quy tắc khác nhau tạo ra. Kế toán nhằm phản ánh tình hình kinh doanh; luật thuế nhằm xác định một căn cứ khó bị bóp méo.",
+     "Câu hỏi thứ hai ít được đặt ra hơn: doanh nghiệp là pháp nhân, nó chuyển tiền nộp thuế nhưng gánh nặng cuối cùng phải rơi vào con người. Vào ai?"
+    ]
+   },
+   {
+    "h": "Cơ chế: từ doanh thu đến số thuế",
+    "p": [
+     "Luật Thuế thu nhập doanh nghiệp (TNDN) số 67/2025/QH15 có hiệu lực từ ngày 1/10/2025. Theo Điều 7, thu nhập chịu thuế bằng doanh thu trừ các khoản chi được trừ, cộng thu nhập khác; thu nhập tính thuế bằng thu nhập chịu thuế trừ thu nhập được miễn thuế và các khoản lỗ được kết chuyển. Số thuế bằng thu nhập tính thuế nhân với thuế suất (Điều 11) [1].",
+     "Chỗ hai con số lợi nhuận tách nhau là **chi phí được trừ**. Điều 9 đặt điều kiện: khoản chi phải thực tế phát sinh, liên quan đến sản xuất, kinh doanh, và có đủ hóa đơn, chứng từ thanh toán không dùng tiền mặt theo quy định [1]. Theo các bản tóm tắt Nghị định 320/2025/NĐ-CP, yêu cầu thanh toán không dùng tiền mặt áp dụng với khoản chi từ 5 triệu đồng trở lên mỗi lần [2]. Luật cũng liệt kê những khoản không được trừ dù đã chi thật, như tiền phạt vi phạm hành chính, khấu hao vượt mức quy định, tiền lương của chủ doanh nghiệp tư nhân [1].",
+     "Trở lại ví dụ. Trong chi phí của công ty có 200 triệu đồng không đủ hóa đơn và 100 triệu đồng tiền phạt hành chính. Thu nhập chịu thuế là 1.000 + 200 + 100 = 1.300 triệu đồng, thuế ở mức 20% là 260 triệu đồng. Nếu công ty còn 300 triệu đồng lỗ của năm trước, thu nhập tính thuế còn 1.000 triệu và thuế là 200 triệu đồng. Điều 16 cho chuyển lỗ sang các năm sau, liên tục không quá 5 năm kể từ năm tiếp theo năm phát sinh lỗ [1]."
+    ]
+   },
+   {
+    "h": "Thuế suất và ưu đãi",
+    "p": [
+     "Thuế suất phổ thông là 20%. Doanh nghiệp có tổng doanh thu năm không quá 3 tỷ đồng chịu 15%; từ trên 3 tỷ đến không quá 50 tỷ đồng chịu 17%, căn cứ vào tổng doanh thu của kỳ tính thuế trước liền kề (Điều 10) [1].",
+     "Phía ngược lại là ưu đãi theo ngành nghề và địa bàn. Điều 13 và Điều 14 quy định các gói như thuế suất 10% trong 15 năm hoặc 17% trong 10 năm; nhóm ưu đãi cao nhất còn được miễn thuế tối đa 4 năm và giảm 50% trong tối đa 9 năm tiếp theo [1]. Vì vậy **thuế suất thực tế**, tức thuế thực nộp chia cho lợi nhuận, của hai doanh nghiệp cùng mức lãi có thể rất khác nhau."
+    ]
+   },
+   {
+    "h": "Bằng chứng: ai gánh thuế của doanh nghiệp",
+    "p": [
+     "Harberger (1962) đặt nền cho câu hỏi này bằng mô hình cân bằng tổng quát: vốn rời khu vực bị đánh thuế sang khu vực khác cho đến khi lợi suất sau thuế cân bằng, nên gánh nặng lan sang chủ vốn của cả nền kinh tế chứ không chỉ cổ đông của công ty bị đánh thuế [3].",
+     "Hai nghiên cứu thực nghiệm đo phần đó. Suárez Serrato và Zidar (2016), dùng khác biệt thuế doanh nghiệp giữa các bang của Mỹ, ước tính chủ doanh nghiệp gánh khoảng 40%, người lao động 30 đến 35%, chủ đất 25 đến 30% [4]. Fuest, Peichl và Siegloch (2018), dùng dữ liệu 20 năm với khoảng 6.800 lần thay đổi thuế ở các đô thị Đức, ước tính người lao động gánh khoảng một nửa, trong đó lao động kỹ năng thấp, lao động trẻ và nữ gánh phần lớn hơn [5]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Hai ước lượng trên đến từ thuế cấp địa phương ở Mỹ và Đức, nơi doanh nghiệp dễ dời sang bang hay thành phố bên cạnh; với thuế cấp quốc gia, phần người lao động gánh có thể khác. Hai kết quả cũng không trùng nhau, và bài này không tìm thấy nghiên cứu có bình duyệt ước lượng câu hỏi này cho Việt Nam.",
+     "Về cơ chế: điều kiện chứng từ chặt giúp ngăn chi phí khống, nhưng cũng loại cả khoản chi có thật mà thiếu giấy tờ, khiến doanh nghiệp mua hàng của người bán không xuất hóa đơn phải chịu thuế trên phần lãi mình không có. Luật số 33/2026/QH16 tiếp tục sửa một số điều từ ngày 1/1/2027 [1]; cần xem bản hợp nhất mới nhất."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi ước thuế cho doanh nghiệp của mình, đừng lấy lãi trên sổ nhân thuế suất: hãy rà các khoản chi thiếu hóa đơn, chi tiền mặt vượt ngưỡng, tiền phạt, rồi mới tính. Theo dõi doanh thu so với mốc 3 tỷ và 50 tỷ đồng, vì thuế suất năm nay xét theo doanh thu năm trước.",
+     "Khi đọc tin «doanh nghiệp X nộp thuế rất ít», hãy hỏi: thu nhập tính thuế của họ thấp vì lỗ chuyển sang, vì chi phí, hay vì đang trong thời gian ưu đãi.",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Thu nhập tính thuế khác lợi nhuận kế toán vì luật thuế chỉ cho trừ khoản chi có thật, liên quan đến kinh doanh và đủ hóa đơn, chứng từ thanh toán.",
+   "Thuế TNDN bằng thu nhập tính thuế nhân thuế suất; lỗ được chuyển sang các năm sau, liên tục không quá 5 năm.",
+   "Theo Luật 67/2025/QH15, thuế suất phổ thông là 20%; doanh thu năm không quá 3 tỷ đồng chịu 15%, trên 3 tỷ đến 50 tỷ đồng chịu 17%, xét theo doanh thu kỳ trước.",
+   "Ưu đãi về thuế suất và miễn, giảm có thời hạn khiến thuế suất thực tế thấp hơn thuế suất ghi trong luật.",
+   "Doanh nghiệp nộp thuế nhưng gánh nặng chia giữa chủ vốn, người lao động và các bên khác; các ước lượng thực nghiệm chưa thống nhất tỷ lệ."
+  ],
+  "terms": [
+   {
+    "t": "Thu nhập chịu thuế",
+    "d": "Doanh thu trừ các khoản chi được trừ, cộng các khoản thu nhập khác của doanh nghiệp trong kỳ tính thuế."
+   },
+   {
+    "t": "Thu nhập tính thuế",
+    "d": "Thu nhập chịu thuế sau khi trừ thu nhập được miễn thuế và các khoản lỗ được kết chuyển; là con số nhân với thuế suất."
+   },
+   {
+    "t": "Chi phí được trừ",
+    "d": "Khoản chi thực tế phát sinh, liên quan đến sản xuất, kinh doanh, có đủ hóa đơn và chứng từ thanh toán theo quy định."
+   },
+   {
+    "t": "Chuyển lỗ",
+    "d": "Việc lấy khoản lỗ của một năm trừ vào thu nhập chịu thuế của các năm sau trong thời hạn luật cho phép."
+   },
+   {
+    "t": "Thuế suất thực tế (effective tax rate)",
+    "d": "Tỷ lệ giữa số thuế thu nhập thực nộp và lợi nhuận, thường khác thuế suất danh nghĩa ghi trong luật."
+   }
+  ],
+  "src": [
+   {
+    "c": "Văn phòng Quốc hội (2026). Văn bản hợp nhất số 191/2026/VBHN-LQ-VPQH ngày 21/12/2026: Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 ngày 14/6/2025 (hiệu lực từ 1/10/2025) và các luật sửa đổi, bổ sung đến Luật số 33/2026/QH16 (Điều 7, 9, 10, 11, 13, 14, 16).",
+    "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/191-vbhn-vpqh.signed.pdf"
+   },
+   {
+    "c": "Chính phủ (2025). Nghị định số 320/2025/NĐ-CP ngày 15/12/2025 quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp."
+   },
+   {
+    "c": "Harberger, A. C. (1962). The Incidence of the Corporation Income Tax. Journal of Political Economy, 70(3), 215–240.",
+    "u": "https://doi.org/10.1086/258636"
+   },
+   {
+    "c": "Suárez Serrato, J. C., & Zidar, O. (2016). Who Benefits from State Corporate Tax Cuts? A Local Labor Markets Approach with Heterogeneous Firms. American Economic Review, 106(9), 2582–2624.",
+    "u": "https://doi.org/10.1257/aer.20141702"
+   },
+   {
+    "c": "Fuest, C., Peichl, A., & Siegloch, S. (2018). Do Higher Corporate Taxes Reduce Wages? Micro Evidence from Germany. American Economic Review, 108(2), 393–418.",
+    "u": "https://doi.org/10.1257/aer.20130570"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Công ty B có lãi kế toán 500 triệu đồng; trong chi phí có 50 triệu đồng tiền phạt hành chính và 150 triệu đồng không đủ hóa đơn. Không có lỗ chuyển sang, thuế suất 20%. Số thuế TNDN là bao nhiêu?",
+    "o": [
+     "100 triệu đồng, vì thuế tính trên 500 triệu lãi kế toán",
+     "110 triệu đồng, vì chỉ cộng lại 50 triệu tiền phạt",
+     "140 triệu đồng, vì thu nhập tính thuế là 700 triệu",
+     "60 triệu đồng, vì được trừ thêm 200 triệu chi phí"
+    ],
+    "a": 2,
+    "why": "Hai khoản chi không được trừ phải cộng trở lại: 500 + 50 + 150 = 700 triệu, nhân 20% là 140 triệu đồng. Lấy lãi kế toán nhân thuế suất là lỗi ước tính phổ biến nhất."
+   },
+   {
+    "q": "Để biết doanh nghiệp được áp dụng thuế suất 15%, 17% hay 20% cho kỳ tính thuế này, Điều 10 Luật 67/2025/QH15 lấy con số nào làm căn cứ?",
+    "o": [
+     "Tổng doanh thu của kỳ tính thuế trước liền kề",
+     "Lợi nhuận trước thuế của chính kỳ tính thuế này",
+     "Vốn điều lệ ghi trên giấy đăng ký doanh nghiệp",
+     "Số lao động bình quân tham gia bảo hiểm xã hội"
+    ],
+    "a": 0,
+    "why": "Luật xét theo tổng doanh thu của kỳ tính thuế trước liền kề: không quá 3 tỷ đồng thì 15%, trên 3 tỷ đến 50 tỷ đồng thì 17%. Cách xác định chi tiết do Chính phủ quy định; lợi nhuận, vốn hay số lao động không phải tiêu chí."
+   },
+   {
+    "q": "Công ty D lỗ 400 triệu đồng trong năm 2025. Theo Điều 16 Luật 67/2025/QH15, khoản lỗ này được xử lý thế nào?",
+    "o": [
+     "Được hoàn bằng tiền từ số thuế đã nộp các năm trước",
+     "Được trừ vào thu nhập không giới hạn số năm về sau",
+     "Mất hẳn nếu sang năm 2026 công ty vẫn tiếp tục lỗ",
+     "Được trừ vào thu nhập các năm sau, không quá 5 năm"
+    ],
+    "a": 3,
+    "why": "Lỗ được chuyển sang năm sau và trừ vào thu nhập chịu thuế, liên tục không quá 5 năm kể từ năm tiếp theo năm phát sinh lỗ. Luật không cho hoàn ngược thuế đã nộp và cũng không cho chuyển vô thời hạn."
+   },
+   {
+    "q": "Vì sao câu «doanh nghiệp nộp thuế» chưa trả lời được câu hỏi «ai chịu thuế»?",
+    "o": [
+     "Vì doanh nghiệp luôn chuyển trọn thuế vào giá bán cho khách",
+     "Vì gánh nặng rốt cuộc chia cho chủ vốn, lao động và bên khác",
+     "Vì thuế TNDN thực chất do cơ quan thuế tự tính và thu hộ",
+     "Vì cổ đông được hoàn lại toàn bộ thuế khi nhận cổ tức"
+    ],
+    "a": 1,
+    "why": "Doanh nghiệp là pháp nhân nên gánh nặng kinh tế phải rơi vào con người. Bằng chứng thực nghiệm cho thấy nó chia giữa chủ vốn, người lao động và chủ đất theo tỷ lệ khác nhau, không dồn trọn về một phía."
+   },
+   {
+    "q": "Fuest, Peichl và Siegloch (2018) ước tính người lao động Đức gánh khoảng một nửa thuế doanh nghiệp cấp địa phương. Vì sao không nên áp nguyên con số này cho thuế TNDN ở Việt Nam?",
+    "o": [
+     "Vì thuế địa phương dễ né bằng cách dời chỗ hơn thuế quốc gia",
+     "Vì nghiên cứu này chỉ khảo sát các doanh nghiệp nhà nước",
+     "Vì ở Việt Nam người lao động không chịu tác động của thuế",
+     "Vì kết quả đã bị các nghiên cứu sau bác bỏ hoàn toàn"
+    ],
+    "a": 0,
+    "why": "Giữa các đô thị trong một nước, vốn và doanh nghiệp di chuyển dễ nên thuế dồn nhiều hơn sang yếu tố kém di động như lao động. Với thuế cấp quốc gia và thị trường lao động khác, tỷ lệ có thể khác; chưa có ước lượng riêng cho Việt Nam."
+   },
+   {
+    "q": "Khoản chi nào sau đây KHÔNG được trừ khi xác định thu nhập chịu thuế theo Điều 9 Luật 67/2025/QH15, dù doanh nghiệp đã chi thật?",
+    "o": [
+     "Tiền lương trả cho nhân viên, có hợp đồng và chứng từ",
+     "Tiền thuê văn phòng, có hóa đơn và trả qua ngân hàng",
+     "Tiền phạt do vi phạm hành chính trong lĩnh vực thuế",
+     "Chi phí đào tạo nghề cho người lao động của công ty"
+    ],
+    "a": 2,
+    "why": "Khoản tiền phạt do vi phạm hành chính được Điều 9 liệt kê trong nhóm không được trừ. Ba khoản còn lại là chi phí thực tế liên quan đến kinh doanh và có chứng từ, nên được trừ."
+   }
+  ],
+  "think": {
+   "q": "Lấy báo cáo kết quả kinh doanh gần nhất của doanh nghiệp bạn làm việc hoặc sở hữu (hoặc của một công ty niêm yết bạn quan tâm). Từ lợi nhuận kế toán trước thuế, những khoản điều chỉnh nào khiến thu nhập tính thuế khác đi, và thuế suất thực tế của doanh nghiệp là bao nhiêu so với thuế suất ghi trong luật?",
+   "pts": [
+    "Nêu công thức: thu nhập chịu thuế, thu nhập tính thuế và vị trí của chi phí được trừ, thu nhập miễn thuế, lỗ chuyển sang.",
+    "Chỉ ra ít nhất hai khoản chi có nguy cơ không được trừ và lý do (thiếu hóa đơn, chi tiền mặt vượt ngưỡng, tiền phạt, vượt định mức).",
+    "Xác định thuế suất áp dụng theo doanh thu kỳ trước hoặc theo diện ưu đãi, và tính thuế suất thực tế.",
+    "Giải thích chênh lệch giữa thuế suất thực tế và thuế suất danh nghĩa bằng ưu đãi, chuyển lỗ hoặc chi phí không được trừ.",
+    "Nêu ai có thể chịu tác động nếu thuế suất thay đổi: chủ sở hữu, người lao động, các bên khác."
+   ]
+  },
+  "vid": {
+   "id": "8FtnwbVAj1E",
+   "t": "Corporate tax in 5 1/2 minutes",
+   "ch": "KPMG",
+   "lang": "en"
   }
  },
  {
@@ -856,6 +1446,12 @@
     "So với lợi nhuận tăng thêm từ phần doanh thu vượt để kết luận.",
     "Nêu rõ cần tra văn bản hiện hành và không dùng cách ghi sai thời điểm, tách hộ để né ngưỡng."
    ]
+  },
+  "vid": {
+   "id": "BWA85LceJBU",
+   "t": "Nâng ngưỡng doanh thu chịu thuế lên 1 tỷ đồng: Tiếp sức cho cá nhân, hộ kinh doanh | VTV24",
+   "ch": "VTV24",
+   "lang": "vi"
   }
  },
  {
@@ -1029,6 +1625,12 @@
     "Nêu chứng từ cần lưu: báo cáo đối soát, chứng từ khấu trừ, sao kê.",
     "Nêu thủ tục cuối năm để bù trừ hoặc đề nghị hoàn nếu nộp thừa, hoặc nộp thêm nếu thiếu."
    ]
+  },
+  "vid": {
+   "id": "Jg4tzn_jYEM",
+   "t": "Vướng mắc khi sàn thương mại điện tử nộp thuế thay người bán | VTV24",
+   "ch": "VTV24",
+   "lang": "vi"
   }
  },
  {
@@ -1208,6 +1810,12 @@
     "Phân biệt rõ tình huống là tránh thuế hợp lệ về hình thức hay có dấu hiệu khai sai, và nêu nghĩa vụ kê khai, lập hồ sơ.",
     "Nếu thuộc tập đoàn lớn, nêu tác động của mức sàn 15% đến giá trị của ưu đãi thuế đang hưởng."
    ]
+  },
+  "vid": {
+   "id": "tIDU2DjzZm4",
+   "t": "Khẩn trương thích ứng với thuế tối thiểu toàn cầu | VTV24",
+   "ch": "VTV24",
+   "lang": "vi"
   }
  }
 ]

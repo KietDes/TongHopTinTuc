@@ -162,7 +162,9 @@
     L.keys = Array.isArray(L.keys) ? L.keys.filter(x => typeof x === 'string') : []; L.terms = Array.isArray(L.terms) ? L.terms.filter(t => t && t.t && t.d) : [];
     L.src = Array.isArray(L.src) ? L.src.filter(s => s && typeof s.c === 'string') : []; L.q = typeof L.q === 'string' ? L.q : '';
     if (!L.think || typeof L.think.q !== 'string') L.think = null; else L.think.pts = Array.isArray(L.think.pts) ? L.think.pts.filter(x => typeof x === 'string') : [];
+    L.vid = L.vid && /^[\w-]{11}$/.test(L.vid.id || '') && !ai ? { id: L.vid.id, t: String(L.vid.t || ''), ch: String(L.vid.ch || ''), lang: L.vid.lang === 'vi' ? 'vi' : 'en' } : null;
     if (ai) L.ai = true;
+    L.ord = (D.byDom[L.dom] || []).length; /* thứ tự trong tệp = thứ tự học: từ nền đến nâng cao */
     D.lessons.push(L); D.byId[L.id] = L; (D.byDom[L.dom] ||= []).push(L); return true;
   }
   D.ready = (async () => {
@@ -173,6 +175,9 @@
   })();
   /** Bài AI soạn vừa nhận từ máy khác (đồng bộ): đưa vào thư viện ngay, không cần tải lại trang. */
   const reloadAiLessons = () => { let n = 0; for (const L of S.aiLessons || []) if (!D.byId[L.id] && addLesson(structuredClone(L), true)) n++; return n; };
+  /** Sơ đồ tư duy của một lĩnh vực (data/maps/<id>.json). Không có hoặc hỏng thì trả null: trang vẫn chạy. */
+  const maps = {};
+  const loadMap = id => maps[id] ||= getJSON(`data/maps/${id}.json?v=${VER}`, 2).then(m => m && Array.isArray(m.branches) ? m : null).catch(() => { delete maps[id]; return null; });
   const lessonWords = L => L.secs.reduce((n, s) => n + s.p.join(' ').split(/\s+/).length, 0);
 
   /* ---------- Ôn tập ngắt quãng: FSRS-5, trọng số mặc định, mục tiêu nhớ 90% ----------
@@ -312,7 +317,7 @@
   const App = window.App = Object.assign(window.App || {}, {
     $, $$, esc, shuffle, sleep, pad, dateKey, dayNum, fmt, md, ago, safeUrl, VER, DOMS, DOM, KEY,
     S, save, adopt, mergeState, migrateDoc, replaceAll, forget, backups, snapshot,
-    D, validLesson, addLesson, reloadAiLessons, lessonWords, fsrs, grade, dueCards, mastery, retr,
+    D, validLesson, addLesson, reloadAiLessons, loadMap, lessonWords, fsrs, grade, dueCards, mastery, retr,
     studied, streakAlive, paintStreak, act, addTime, markSession,
     toast, modal, closeModal, mcq, beep, pages, go, applyTheme, page: '', arg: '',
     get restored() { return restored; },

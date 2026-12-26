@@ -52,6 +52,28 @@
   };
 
   /* ---------- 📈 Tiến độ ---------- */
+  /* Nhắc học qua mail, đặt ngay tại trang Tiến độ: bật/tắt và chọn giờ. Lịch chạy trên GitHub (kho dữ liệu riêng), không cần máy nào đang mở. */
+  function mailCard(box) {
+    if (!box) return;
+    const sy = A.sync, head = '<h3>📧 Nhắc học qua mail</h3>';
+    if (!sy?.on) { box.innerHTML = head + `<p class="muted">Hôm nào chưa học, GitHub gửi một thư nhắc tới mail của bạn. Cần bật đồng bộ trước (một lần).</p><button class="btn" id="pm-sync">☁️ Bật đồng bộ</button>`; $('#pm-sync').onclick = () => sy?.open(); return; }
+    const times = sy.mailTimes();
+    box.innerHTML = head + `<p class="muted">Hôm nào đến giờ nhắc mà chưa học buổi nào, GitHub gửi thư tới địa chỉ mail của tài khoản GitHub của bạn. Đã học rồi thì không gửi.</p>
+      <div class="row pm-row"><label>Giờ nhắc 1 <input class="input" type="time" id="pm-t1" value="${esc(times[0] || '12:30')}"></label><label>Giờ nhắc 2 <input class="input" type="time" id="pm-t2" value="${esc(times[1] || '')}"></label></div>
+      <div class="row"><button class="btn" id="pm-on" disabled>…</button><button class="btn ghost" id="pm-off" hidden>Tắt nhắc</button><span id="pm-st" class="muted small">đang kiểm tra…</span></div><p class="small" id="pm-msg"></p>`;
+    const on = $('#pm-on'), off = $('#pm-off'), st = $('#pm-st'), msg = $('#pm-msg');
+    const draw = v => { st.innerHTML = v ? '<span class="good">● đang bật</span>' : 'chưa bật'; on.textContent = v ? '💾 Lưu giờ nhắc' : '📧 Bật nhắc học'; on.disabled = false; off.hidden = !v; };
+    sy.mailOn().then(draw, () => draw(sy.mailFlag));
+    const run = async want => {
+      const ts = [$('#pm-t1').value, $('#pm-t2').value].filter(Boolean);
+      if (want && !ts.length) { msg.innerHTML = '<span class="bad">Chọn ít nhất một giờ nhắc.</span>'; return; }
+      on.disabled = off.disabled = true; msg.textContent = 'Đang ghi lịch nhắc lên GitHub…';
+      try { if (want) { S.remind = ts; save(); } draw(await sy.mail(want)); msg.innerHTML = want ? `✅ Đã đặt: nhắc lúc ${sy.mailTimes().join(' và ')} (giờ Việt Nam; GitHub có thể trễ 5–30 phút). Chưa thấy thư: xem hộp Spam, và trên GitHub vào Settings → Notifications bật Email.` : 'Đã tắt nhắc học.'; }
+      catch (e) { msg.innerHTML = `<span class="bad">❌ ${esc(String(e.message).slice(0, 300))}</span>`; on.disabled = false; }
+      off.disabled = false;
+    };
+    on.onclick = () => run(true); off.onclick = () => run(false);
+  }
   A.pages.progress = {
     title: 'Tiến độ',
     render(view) {
@@ -66,11 +88,13 @@
           <div class="card stat"><b>${mins >= 120 ? (mins / 60).toFixed(1) + ' giờ' : mins + '′'}</b><span>tổng thời gian học</span></div>
           <div class="card stat"><b>${solid}<small>/${cards.length}</small></b><span>câu đã nhớ bền (≥ 3 tuần)</span></div>
         </div>
+        <section class="card pad" id="pg-mail"></section>
         <section class="card pad"><h3>28 ngày gần đây</h3><div class="dots wide">${dots(28)}</div><p class="small muted">Xanh: học xong một buổi. Vàng: có học (≥ 10 phút hoặc ≥ 10 câu). Xám: nghỉ.</p></section>
         <section class="card pad"><h3>Câu đến hạn ôn trong 7 ngày tới</h3><div class="bars">${fc.map((n, i) => `<div><i style="height:${Math.round(n / mx * 100)}%"></i><b>${n}</b><small>${i === 0 ? 'Nay' : i === 1 ? 'Mai' : '+' + i}</small></div>`).join('')}</div></section>
         <section class="card pad"><h3>13 lĩnh vực</h3>${DOMS.map(d => { const st = A.domStat(d); return `<a class="rbar dom" href="#lib/${d.id}"><span>${d.icon} ${esc(d.name)}</span><div><i style="width:${st.n ? st.done / st.n * 100 : 0}%;background:${d.color}"></i></div><b>${st.done}/${st.n}</b></a>`; }).join('')}<p class="small muted">Thanh: số bài đã học trong lĩnh vực.</p></section>
         <section class="card pad"><h3>Lịch sử buổi học</h3>${H.length ? `<div class="tbl"><table class="hist"><tr><th>Ngày</th><th>Điểm</th><th>Phút</th><th>Bài</th></tr>${[...H].reverse().slice(0, 40).map(h => `<tr data-h="${esc(h.id)}"><td>${esc(h.date.split('-').reverse().slice(0, 2).join('/'))}</td><td><b class="${h.overall >= 85 ? 'good' : h.overall >= 70 ? '' : 'bad'}">${h.overall}</b></td><td>${h.min}</td><td class="small">${h.ids.map(id => D.byId[id] ? DOM[D.byId[id].dom].icon : '').join(' ')} ${esc(h.ids.map(id => D.byId[id]?.title).filter(Boolean)[0] || '')}…</td></tr>`).join('')}</table></div>` : '<p class="muted">Chưa có buổi học nào. Bắt đầu ở trang Hôm nay.</p>'}</section>`;
       $$('[data-h]').forEach(r => r.onclick = () => A.go('report', r.dataset.h));
+      mailCard($('#pg-mail'));
     },
   };
 

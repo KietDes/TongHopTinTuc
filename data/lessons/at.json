@@ -1,5 +1,383 @@
 [
  {
+  "id": "at-08",
+  "dom": "at",
+  "title": "Bức tranh toàn cảnh: an toàn thông tin là quản trị rủi ro, không chỉ là chống tin tặc",
+  "q": "Sự cố làm treo hàng triệu máy tính năm 2024 không do kẻ tấn công nào gây ra. Vậy an toàn thông tin thật ra bảo vệ cái gì, trước cái gì, và các phần của nó ghép lại thành một hệ thống ra sao?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Một sự cố lớn không có kẻ tấn công",
+    "p": [
+     "Tháng 7/2024, một bản cập nhật cấu hình bị lỗi của phần mềm bảo mật CrowdStrike Falcon khiến máy tính Windows ở nhiều nước treo ở màn hình xanh. Microsoft ước tính 8,5 triệu thiết bị bị ảnh hưởng, chưa đến 1% tổng số máy Windows [1]. CrowdStrike nêu rõ sự cố không phải là kết quả của một cuộc tấn công mạng và cũng không liên quan đến tấn công mạng [2].",
+     "Nếu an toàn thông tin chỉ là «chống tin tặc» thì sự cố này nằm ngoài phạm vi. Nhưng với nơi có máy không khởi động được, hậu quả không khác một vụ tấn công. Vậy lĩnh vực này bảo vệ cái gì, trước cái gì, và các phần của nó nối với nhau thế nào?"
+    ]
+   },
+   {
+    "h": "Ba thuộc tính cần giữ",
+    "p": [
+     "Câu trả lời kinh điển là ba thuộc tính của thông tin. Theo bảng thuật ngữ của Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ (NIST), **tính bảo mật** (confidentiality) là giữ đúng các giới hạn được phép về việc truy cập và tiết lộ thông tin; **tính toàn vẹn** (integrity) là chống lại việc thông tin bị sửa đổi hay hủy hoại không đúng cách; **tính sẵn sàng** (availability) là bảo đảm truy cập và sử dụng được thông tin kịp thời, tin cậy [3]. Cách chia này có từ rất sớm: Saltzer và Schroeder (1975) đã xếp các vi phạm thành ba loại là tiết lộ trái phép, sửa đổi trái phép và ngăn người có quyền sử dụng [4].",
+     "Ba thuộc tính giúp gọi đúng tên từng loại sự cố. Dữ liệu khách hàng bị lộ là mất bảo mật. Số tài khoản nhận tiền trên hóa đơn bị sửa là mất toàn vẹn. Mã độc tống tiền khóa dữ liệu, hay bản cập nhật lỗi nói trên, là mất sẵn sàng. Mỗi loại cần biện pháp riêng."
+    ]
+   },
+   {
+    "h": "Rủi ro: phép tính nối mọi thứ lại",
+    "p": [
+     "Không ai đủ nguồn lực để bảo vệ mọi thứ ở mức cao nhất, nên lĩnh vực này vận hành bằng khái niệm **rủi ro**. NIST định nghĩa mối đe dọa (threat) là bất kỳ hoàn cảnh hay sự kiện nào có khả năng gây tác động bất lợi; điểm yếu (vulnerability) là chỗ sơ hở mà nguồn đe dọa có thể khai thác hoặc kích hoạt; còn rủi ro thường là hàm của hai đại lượng: tác động nếu sự việc xảy ra và khả năng nó xảy ra [3].",
+     "Đáng chú ý, định nghĩa nguồn đe dọa của NIST gồm cả ý đồ khai thác có chủ đích lẫn tình huống **vô tình** kích hoạt một điểm yếu [3]. Bản cập nhật lỗi, nhân viên xóa nhầm, ổ cứng hỏng vì thế đều thuộc phạm vi của an toàn thông tin, bên cạnh kẻ tấn công. Chuỗi suy luận chung: có tài sản gì, điều gì có thể xảy ra, qua chỗ sơ hở nào, hậu quả lớn đến đâu, rồi mới chọn biện pháp."
+    ]
+   },
+   {
+    "h": "Sáu chức năng của một hệ thống phòng thủ",
+    "p": [
+     "Khung An ninh mạng của NIST (Cybersecurity Framework, bản 2.0 công bố ngày 26/2/2024) xếp mọi hoạt động vào sáu chức năng [5]. **Quản trị** (Govern): đặt chiến lược, chính sách, vai trò và trách nhiệm. **Nhận diện** (Identify): hiểu tài sản và rủi ro hiện có. **Bảo vệ** (Protect): dùng biện pháp che chắn như xác thực, kiểm soát truy cập, đào tạo. **Phát hiện** (Detect): tìm và phân tích dấu hiệu bị tấn công. **Ứng phó** (Respond): hành động khi có sự cố. **Khôi phục** (Recover): đưa tài sản và hoạt động trở lại bình thường.",
+     "Khung vẽ sáu chức năng thành vòng tròn với Quản trị ở tâm và nhấn mạnh chúng diễn ra đồng thời chứ không lần lượt [5]. Có hẳn ba chức năng sau vì phải tính đến lúc lớp che chắn bị thủng. Cùng tinh thần đó, NIST mô tả **phòng thủ nhiều lớp** (defense in depth) là chiến lược kết hợp con người, công nghệ và vận hành để dựng rào chắn ở nhiều tầng của tổ chức [3]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Khung của NIST là bảng phân loại kết quả cần đạt, không phải danh sách việc phải làm: văn bản nói rõ nó không quy định cách đạt kết quả [5]. Đây là tài liệu của một cơ quan Mỹ; tổ chức ở Việt Nam trước hết phải theo pháp luật và tiêu chuẩn đang ràng buộc mình.",
+     "Bộ ba thuộc tính cũng không bao hết mọi thứ: chính định nghĩa tính toàn vẹn của NIST phải gộp thêm tính xác thực và chống chối bỏ [3]. Rủi ro lại khó đo: tác động và khả năng xảy ra đều là ước lượng, nên hai nơi giống nhau có thể xếp ưu tiên khác nhau. Sự cố tháng 7/2024 chỉ là một minh họa; nó không chứng minh lỗi vận hành gây thiệt hại nhiều hơn tấn công có chủ đích."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Có thể dùng khung trên như một bảng câu hỏi. Liệt kê năm đến mười tài sản thông tin quan trọng nhất (hộp thư chính, tài khoản ngân hàng, sổ kế toán, dữ liệu khách hàng). Với từng thứ, hỏi ba câu: nếu lộ thì sao, nếu bị sửa sai thì sao, nếu không dùng được trong ba ngày thì sao. Câu nào có hậu quả nặng nhất thì dồn sức vào đó trước.",
+     "Sau đó đi một vòng sáu chức năng: ai chịu trách nhiệm; ta có những gì; đang che chắn bằng gì; nếu bị xâm nhập thì bao lâu mới biết; khi xảy ra thì ai làm gì; khôi phục từ đâu và mất bao lâu. Các bài sau của lĩnh vực này lần lượt đi vào từng ô đó."
+    ]
+   }
+  ],
+  "keys": [
+   "An toàn thông tin bảo vệ ba thuộc tính: bảo mật, toàn vẹn và sẵn sàng; mỗi loại sự cố đánh vào một thuộc tính khác nhau.",
+   "Rủi ro là hàm của tác động và khả năng xảy ra; nguồn đe dọa gồm cả kẻ tấn công lẫn sai sót vô tình.",
+   "NIST CSF 2.0 chia công việc thành sáu chức năng diễn ra đồng thời: quản trị, nhận diện, bảo vệ, phát hiện, ứng phó, khôi phục.",
+   "Vì lớp bảo vệ nào cũng có thể thủng, hệ thống tốt phải có nhiều lớp và chuẩn bị sẵn cho việc phát hiện, ứng phó, khôi phục."
+  ],
+  "terms": [
+   {
+    "t": "Tính bảo mật (confidentiality)",
+    "d": "Việc giữ đúng các giới hạn được phép về truy cập và tiết lộ thông tin."
+   },
+   {
+    "t": "Tính toàn vẹn (integrity)",
+    "d": "Việc bảo vệ thông tin khỏi bị sửa đổi hoặc hủy hoại không đúng cách."
+   },
+   {
+    "t": "Tính sẵn sàng (availability)",
+    "d": "Việc bảo đảm người có quyền truy cập và dùng được thông tin kịp thời, tin cậy."
+   },
+   {
+    "t": "Rủi ro (risk)",
+    "d": "Mức độ một tổ chức bị đe dọa bởi một sự kiện, xét theo tác động và khả năng xảy ra."
+   },
+   {
+    "t": "Điểm yếu (vulnerability)",
+    "d": "Chỗ sơ hở trong hệ thống, quy trình hay cách triển khai mà nguồn đe dọa có thể khai thác hoặc vô tình kích hoạt."
+   },
+   {
+    "t": "Phòng thủ nhiều lớp (defense in depth)",
+    "d": "Chiến lược đặt nhiều rào chắn khác loại để lớp này thủng thì còn lớp khác."
+   }
+  ],
+  "src": [
+   {
+    "c": "Weston, D. (2024). Helping our customers through the CrowdStrike outage. Official Microsoft Blog, 20/7/2024.",
+    "u": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/"
+   },
+   {
+    "c": "CrowdStrike (2024). Bài kỹ thuật về bản cập nhật Falcon cho máy Windows (Falcon update for Windows hosts: technical details). CrowdStrike Blog, 20/7/2024.",
+    "u": "https://www.crowdstrike.com/en-us/blog/falcon-update-for-windows-hosts-technical-details/"
+   },
+   {
+    "c": "National Institute of Standards and Technology. Computer Security Resource Center Glossary, các mục: confidentiality, integrity, availability, threat, threat source, vulnerability, risk, defense-in-depth (tra cứu tháng 12/2026).",
+    "u": "https://csrc.nist.gov/glossary/term/risk"
+   },
+   {
+    "c": "Saltzer, J. H., & Schroeder, M. D. (1975). The Protection of Information in Computer Systems. Proceedings of the IEEE, 63(9), 1278–1308.",
+    "u": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html"
+   },
+   {
+    "c": "National Institute of Standards and Technology (2024). The NIST Cybersecurity Framework (CSF) 2.0. NIST Cybersecurity White Paper (CSWP) 29, 26/2/2024.",
+    "u": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một phòng khám bị mã độc khóa toàn bộ hồ sơ bệnh án; không có dấu hiệu dữ liệu bị lấy ra ngoài hay bị sửa. Thuộc tính nào của thông tin bị vi phạm trước hết?",
+    "o": [
+     "Tính bảo mật, vì hồ sơ bệnh án là loại dữ liệu rất nhạy cảm",
+     "Tính toàn vẹn, vì nội dung hồ sơ đã bị người lạ sửa sai",
+     "Tính sẵn sàng, vì người có quyền không dùng được dữ liệu",
+     "Tính xác thực, vì không rõ ai là người tạo ra các hồ sơ"
+    ],
+    "a": 2,
+    "why": "Dữ liệu còn nguyên và chưa lộ nhưng người có quyền không truy cập được, tức là mất tính sẵn sàng. Dữ liệu nhạy cảm không tự động có nghĩa là sự cố thuộc loại lộ bí mật."
+   },
+   {
+    "q": "Theo định nghĩa của NIST được nêu trong bài, vì sao một bản cập nhật phần mềm bị lỗi làm treo máy vẫn thuộc phạm vi an toàn thông tin?",
+    "o": [
+     "Vì nguồn đe dọa gồm cả tình huống vô tình kích hoạt điểm yếu",
+     "Vì mọi bản cập nhật lỗi đều do kẻ tấn công cài sẵn vào từ trước",
+     "Vì hãng phần mềm bảo mật luôn bị xem là một nguồn đe dọa",
+     "Vì sự cố nào làm lộ dữ liệu cũng được tính là tấn công mạng"
+    ],
+    "a": 0,
+    "why": "NIST định nghĩa nguồn đe dọa gồm cả ý đồ cố ý lẫn tình huống vô tình kích hoạt điểm yếu, và sự cố này làm mất tính sẵn sàng. Nó không liên quan đến kẻ tấn công hay lộ dữ liệu."
+   },
+   {
+    "q": "Một công ty 20 người có ngân sách hạn chế. Cách phân bổ nào đúng với lối suy nghĩ theo rủi ro?",
+    "o": [
+     "Chia đều ngân sách cho mọi máy tính và mọi loại dữ liệu",
+     "Dồn hết vào tường lửa vì tấn công luôn đến từ bên ngoài",
+     "Bảo vệ trước thứ mới mua vì thiết bị mới thường đắt nhất",
+     "Ưu tiên tài sản mà sự cố có tác động và khả năng xảy ra cao"
+    ],
+    "a": 3,
+    "why": "Rủi ro là hàm của tác động và khả năng xảy ra, nên nguồn lực đi theo hai đại lượng đó chứ không chia đều. Giá mua thiết bị không phản ánh hậu quả khi mất dữ liệu trên nó."
+   },
+   {
+    "q": "Vì sao khung CSF 2.0 có hẳn ba chức năng Phát hiện, Ứng phó, Khôi phục bên cạnh chức năng Bảo vệ?",
+    "o": [
+     "Vì ba chức năng này rẻ hơn nên được dùng để thay cho bảo vệ",
+     "Vì lớp bảo vệ có thể thủng nên phải sẵn sàng cho lúc có sự cố",
+     "Vì chúng chỉ cần được thực hiện sau khi đã làm xong phần bảo vệ",
+     "Vì pháp luật mọi nước đều buộc tổ chức có đủ sáu chức năng"
+    ],
+    "a": 1,
+    "why": "Phòng thủ phải tính đến lúc lớp che chắn bị thủng, và khung này yêu cầu các chức năng diễn ra đồng thời. Chúng không thay cho bảo vệ, và khung này không phải luật chung của mọi nước."
+   },
+   {
+    "q": "Giám đốc nói: «Ta đã làm theo đủ sáu chức năng của NIST nên chắc chắn an toàn». Nhận xét nào sát với nội dung của khung này nhất?",
+    "o": [
+     "Khung chỉ nêu kết quả cần đạt, không quy định cách làm cụ thể",
+     "Khung là luật bắt buộc nên làm đủ là được miễn mọi trách nhiệm",
+     "Khung chỉ dành cho hạ tầng trọng yếu, không dùng cho công ty nhỏ",
+     "Khung yêu cầu làm tuần tự, xong chức năng này mới sang cái kế"
+    ],
+    "a": 0,
+    "why": "CSF 2.0 là bảng phân loại kết quả, không quy định cách đạt và không bảo đảm an toàn; làm tốt đến đâu tùy từng tổ chức. Khung cũng yêu cầu các chức năng diễn ra đồng thời chứ không tuần tự."
+   },
+   {
+    "q": "Kế toán phát hiện số tài khoản nhận tiền trong tệp danh sách nhà cung cấp đã bị ai đó đổi. Xét theo ba thuộc tính và sáu chức năng, mô tả nào đúng nhất?",
+    "o": [
+     "Mất tính sẵn sàng; việc cần làm ngay thuộc chức năng Nhận diện",
+     "Mất tính bảo mật; việc cần làm ngay thuộc chức năng Quản trị",
+     "Mất tính bảo mật; việc cần làm ngay thuộc chức năng Bảo vệ",
+     "Mất tính toàn vẹn; việc cần làm ngay thuộc chức năng Ứng phó"
+    ],
+    "a": 3,
+    "why": "Dữ liệu bị sửa trái phép là mất toàn vẹn, và khi sự cố đã được phát hiện thì việc trước mắt là ứng phó: ngăn thiệt hại, tìm phạm vi. Nhận diện và bảo vệ là việc phải làm từ trước đó."
+   }
+  ],
+  "think": {
+   "q": "Chọn ba tài sản thông tin quan trọng nhất của bạn hoặc của nơi bạn làm việc. Với mỗi tài sản, thuộc tính nào (bảo mật, toàn vẹn, sẵn sàng) quan trọng nhất, và trong sáu chức năng thì chức năng nào đang bị bỏ trống?",
+   "pts": [
+    "Nêu cụ thể tài sản và hậu quả khi mất từng thuộc tính.",
+    "Xét cả nguồn đe dọa cố ý lẫn vô tình, kèm ước lượng tác động và khả năng xảy ra.",
+    "Đi qua đủ sáu chức năng và chỉ ra chức năng yếu nhất, thường là phát hiện, ứng phó hoặc khôi phục.",
+    "Nêu ai là người chịu trách nhiệm cho từng tài sản.",
+    "Thừa nhận giới hạn: ước lượng rủi ro mang tính chủ quan và cần xem lại định kỳ."
+   ]
+  },
+  "vid": {
+   "id": "IeFPntzoInk",
+   "t": "24. An ninh mạng và tội phạm mạng - An toàn Internet | Khan Academy Vietnam",
+   "ch": "Khan Academy Vietnam",
+   "lang": "vi"
+  }
+ },
+ {
+  "id": "at-09",
+  "dom": "at",
+  "title": "Xác thực chưa phải là phân quyền: ba câu hỏi ở mọi cánh cửa số",
+  "q": "Đăng nhập đúng mật khẩu, đúng mã xác thực rồi thì hệ thống đã an toàn chưa? Vì sao loại lỗi đứng đầu bảng rủi ro của ứng dụng web lại nằm ở bước sau khi đăng nhập?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Lỗi đứng đầu bảng nằm sau bước đăng nhập",
+    "p": [
+     "Khi nói đến bảo vệ tài khoản, phần lớn sự chú ý dồn vào mật khẩu và mã xác thực, tức là vào cánh cổng. Bảng xếp hạng mười rủi ro bảo mật ứng dụng web của tổ chức OWASP lại cho một bức tranh khác. Ở bản 2021, hạng mục «kiểm soát truy cập bị hỏng» (Broken Access Control) từ vị trí thứ năm lên đứng đầu danh sách, với hơn 318 nghìn lần xuất hiện trong dữ liệu đóng góp [1]. Ở bản 2025, hạng mục này vẫn đứng đầu, còn nhóm lỗi xác thực đứng thứ bảy [2].",
+     "Nói cách khác, chỗ hỏng thường gặp không phải là kẻ lạ lọt qua cổng, mà là người đã qua cổng rồi làm được việc lẽ ra không được làm. Muốn hiểu vì sao, cần tách ba câu hỏi mọi hệ thống phải trả lời."
+    ]
+   },
+   {
+    "h": "Ba câu hỏi: ai, có đúng không, được làm gì",
+    "p": [
+     "**Định danh** (identification) là lời tự xưng: tên đăng nhập, số điện thoại, địa chỉ thư. **Xác thực** (authentication) là kiểm chứng lời tự xưng ấy. **Phân quyền** (authorization) là quyết định người đã được xác thực được làm gì với tài nguyên nào. Saltzer và Schroeder (1975) đã tách hai khái niệm sau: xác thực là các kỹ thuật kiểm chứng danh tính của người đưa ra yêu cầu, còn phân quyền là trao cho người dùng quyền truy cập một đối tượng [3].",
+     "Xác thực dựa trên ba loại yếu tố: thứ bạn biết (mật khẩu), thứ bạn có (điện thoại, khóa bảo mật) và thứ bạn là (sinh trắc học). Hướng dẫn SP 800-63B-4 của NIST (2025) quy định sinh trắc học chỉ được dùng như một phần của xác thực đa yếu tố, đi kèm một thiết bị xác thực vật lý, vì đặc điểm sinh trắc không phải là bí mật và phép so khớp mang tính xác suất [4]."
+    ]
+   },
+   {
+    "h": "Phân quyền: mặc định từ chối, quyền vừa đủ",
+    "p": [
+     "Saltzer và Schroeder nêu tám nguyên tắc thiết kế, trong đó bốn nguyên tắc chi phối việc phân quyền đến tận hôm nay [3]. **Mặc định an toàn** (fail-safe defaults): quyết định truy cập dựa trên sự cho phép chứ không dựa trên danh sách cấm, tức là chưa được cấp thì coi như bị từ chối. **Quyền tối thiểu** (least privilege): mỗi chương trình và mỗi người dùng chỉ nên có tập quyền nhỏ nhất đủ để xong việc. **Kiểm tra trọn vẹn** (complete mediation): mọi lần truy cập vào mọi đối tượng đều phải được kiểm tra quyền. **Tách đặc quyền** (separation of privilege): cơ chế cần hai chìa mới mở thì vững hơn cơ chế một chìa.",
+     "Logic chung là giới hạn thiệt hại: tài khoản nào cũng có thể bị chiếm hoặc bị dùng nhầm, quyền càng hẹp thì hậu quả càng nhỏ. OWASP mô tả kiểm soát truy cập là việc thực thi chính sách sao cho người dùng không thể hành động ngoài phạm vi quyền dự định, và khuyến nghị từ chối theo mặc định với mọi tài nguyên không công khai [1]. Ví dụ quen thuộc của lỗi này: đổi một con số trên thanh địa chỉ là xem được đơn hàng của người khác, vì hệ thống chỉ kiểm tra «đã đăng nhập chưa» mà không kiểm tra «đơn này có phải của bạn không»."
+    ]
+   },
+   {
+    "h": "Không tin chỉ vì ở trong mạng nội bộ",
+    "p": [
+     "Mô hình cũ coi mạng nội bộ là vùng tin cậy: đã vào trong tường lửa thì được đi lại tự do. Tài liệu SP 800-207 của NIST (tháng 8/2020) mô tả hướng ngược lại, gọi là **kiến trúc không tin cậy mặc định** (zero trust): không có sự tin cậy ngầm định nào dành cho thiết bị hay tài khoản chỉ dựa trên vị trí vật lý hoặc vị trí mạng; xác thực và phân quyền là hai chức năng tách rời, được thực hiện trước khi mở một phiên tới tài nguyên; trọng tâm là bảo vệ tài nguyên chứ không phải bảo vệ đoạn mạng [5]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Số liệu của OWASP lấy từ dữ liệu kiểm thử do các tổ chức đóng góp, không phải mẫu ngẫu nhiên, và chỉ nói về ứng dụng web. Con số hay bị trích sai là 94%: đó là tỷ lệ ứng dụng được kiểm tra về loại lỗi này, còn tỷ lệ phát hiện trung bình là 3,81% [1].",
+     "Quyền tối thiểu có cái giá vận hành. Quyền quá hẹp khiến công việc tắc, và người dùng tìm đường vòng: dùng chung tài khoản, xin quyền rộng cho tiện. Chính Saltzer và Schroeder đặt nguyên tắc thứ tám là giao diện phải dễ dùng thì cơ chế bảo vệ mới được áp dụng đúng [3]. Tám nguyên tắc này là kinh nghiệm thiết kế được đúc kết, không phải kết quả đo lường."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Cá nhân: xem lại danh sách ứng dụng bên thứ ba đang được nối vào tài khoản thư và mạng xã hội, quyền của các ứng dụng trên điện thoại, và những thư mục đang chia sẻ theo kiểu «ai có đường dẫn cũng xem được». Thu hồi thứ không còn dùng. Trên máy tính, làm việc hằng ngày bằng tài khoản thường, chỉ dùng tài khoản quản trị khi cài đặt.",
+     "Tổ chức nhỏ: lập một bảng ai có quyền gì trên hệ thống nào và rà lại mỗi quý. Mỗi người một tài khoản, không dùng chung. Thu hồi quyền ngay khi nhân viên nghỉ hoặc chuyển vị trí. Việc hệ trọng như chuyển tiền hay xóa dữ liệu cần hai người."
+    ]
+   }
+  ],
+  "keys": [
+   "Định danh, xác thực và phân quyền là ba bước khác nhau; qua được xác thực chưa nói lên người đó được làm gì.",
+   "Trong bảng xếp hạng OWASP 2021 và 2025, lỗi kiểm soát truy cập đứng đầu, trên nhóm lỗi xác thực.",
+   "Bốn nguyên tắc phân quyền từ năm 1975 vẫn dùng: mặc định từ chối, quyền tối thiểu, kiểm tra mọi lần truy cập, việc hệ trọng cần hai chìa.",
+   "Zero trust (NIST SP 800-207) bỏ sự tin cậy ngầm định theo vị trí mạng và kiểm tra trước mỗi phiên truy cập.",
+   "Quyền quá hẹp hoặc khó dùng sẽ bị người dùng lách, nên phân quyền phải đi cùng sự thuận tiện."
+  ],
+  "terms": [
+   {
+    "t": "Xác thực (authentication)",
+    "d": "Việc kiểm chứng danh tính mà một người hay thiết bị tự xưng."
+   },
+   {
+    "t": "Phân quyền (authorization)",
+    "d": "Việc quyết định một chủ thể đã được xác thực được làm gì với tài nguyên nào."
+   },
+   {
+    "t": "Quyền tối thiểu (least privilege)",
+    "d": "Nguyên tắc chỉ cấp tập quyền nhỏ nhất đủ để hoàn thành công việc."
+   },
+   {
+    "t": "Mặc định từ chối (deny by default)",
+    "d": "Cách thiết kế coi mọi truy cập chưa được cho phép rõ ràng là bị cấm."
+   },
+   {
+    "t": "Kiến trúc không tin cậy mặc định (zero trust)",
+    "d": "Cách tiếp cận không cấp tin cậy theo vị trí mạng mà kiểm tra danh tính và quyền trước mỗi phiên truy cập tài nguyên."
+   },
+   {
+    "t": "Kiểm soát truy cập bị hỏng (broken access control)",
+    "d": "Loại lỗi khiến người dùng làm được việc nằm ngoài phạm vi quyền dự định."
+   }
+  ],
+  "src": [
+   {
+    "c": "OWASP Foundation (2021). OWASP Top 10:2021, mục A01:2021 Broken Access Control.",
+    "u": "https://top10.owasp.org/2021/A01_2021-Broken_Access_Control"
+   },
+   {
+    "c": "OWASP Foundation (2025). OWASP Top 10:2025 (danh sách mười hạng mục).",
+    "u": "https://top10.owasp.org/2025"
+   },
+   {
+    "c": "Saltzer, J. H., & Schroeder, M. D. (1975). The Protection of Information in Computer Systems. Proceedings of the IEEE, 63(9), 1278–1308.",
+    "u": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html"
+   },
+   {
+    "c": "Temoshok, D. và cộng sự (2025). Digital Identity Guidelines: Authentication and Authenticator Management. NIST Special Publication 800-63B-4. National Institute of Standards and Technology.",
+    "u": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+   },
+   {
+    "c": "Rose, S., Borchert, O., Mitchell, S., & Connelly, S. (2020). Zero Trust Architecture. NIST Special Publication 800-207. National Institute of Standards and Technology, tháng 8/2020.",
+    "u": "https://csrc.nist.gov/pubs/sp/800/207/final"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một trang bán hàng yêu cầu mật khẩu mạnh và mã xác thực hai lớp. Sau khi đăng nhập, khách đổi con số trong địa chỉ trang là xem được đơn hàng của người khác. Lỗi nằm ở khâu nào?",
+    "o": [
+     "Định danh, vì hệ thống nhận nhầm tên đăng nhập của khách",
+     "Phân quyền, vì hệ thống không kiểm tra đơn hàng thuộc về ai",
+     "Xác thực, vì mã hai lớp qua tin nhắn có thể bị kẻ gian lừa lấy mất",
+     "Mã hóa, vì đường truyền giữa khách và máy chủ bị nghe lén"
+    ],
+    "a": 1,
+    "why": "Người dùng đã được xác thực đúng; hệ thống hỏng ở chỗ không kiểm tra người đó có quyền với đơn hàng cụ thể hay không. Xác thực mạnh đến đâu cũng không bù được khâu phân quyền."
+   },
+   {
+    "q": "Con số «94%» trong tài liệu OWASP 2021 về kiểm soát truy cập bị hỏng nên được hiểu thế nào?",
+    "o": [
+     "Là tỷ lệ ứng dụng web chắc chắn đang mắc phải loại lỗi này",
+     "Là tỷ lệ vụ lộ dữ liệu trên thế giới do chính loại lỗi này gây ra",
+     "Là tỷ lệ người dùng từng bị chiếm tài khoản vì loại lỗi này",
+     "Là tỷ lệ ứng dụng trong bộ dữ liệu được kiểm tra loại lỗi này"
+    ],
+    "a": 3,
+    "why": "OWASP ghi 94% ứng dụng được kiểm tra về loại lỗi này, với tỷ lệ phát hiện trung bình 3,81%. Đọc con số thành tỷ lệ mắc lỗi hay tỷ lệ vụ lộ dữ liệu là suy diễn quá dữ liệu."
+   },
+   {
+    "q": "Thư mục dùng chung của công ty được đặt quyền «mọi nhân viên đều sửa được, trừ những người trong danh sách cấm». Thiết kế này trái với nguyên tắc nào?",
+    "o": [
+     "Mặc định an toàn: quyền phải dựa trên cho phép, không dựa trên cấm",
+     "Tách đặc quyền: mọi thư mục dùng chung đều phải cần đến hai mật khẩu",
+     "Kiểm tra trọn vẹn: mỗi tệp phải được quét mã độc trước khi mở",
+     "Dễ dùng: danh sách cấm làm nhân viên mất thêm thời gian thao tác"
+    ],
+    "a": 0,
+    "why": "Nguyên tắc mặc định an toàn yêu cầu chưa được cấp thì coi như bị từ chối; danh sách cấm thì ngược lại, ai chưa bị liệt kê đều có quyền. Người mới hay tài khoản bị bỏ sót vì thế tự động có quyền sửa."
+   },
+   {
+    "q": "Vì sao NIST chỉ cho dùng sinh trắc học như một phần của xác thực đa yếu tố, kèm một thiết bị xác thực vật lý?",
+    "o": [
+     "Vì cảm biến vân tay và khuôn mặt hiện nay vẫn còn quá đắt đỏ để dùng",
+     "Vì pháp luật cấm lưu dữ liệu sinh trắc học trên mọi máy chủ",
+     "Vì đặc điểm sinh trắc không bí mật và so khớp mang tính xác suất",
+     "Vì sinh trắc học chỉ dùng được trên điện thoại đời mới nhất"
+    ],
+    "a": 2,
+    "why": "SP 800-63B-4 nêu hai lý do: đặc điểm sinh trắc không phải là bí mật và phép so khớp là xác suất chứ không tất định. Giá cảm biến hay đời máy không phải lý do được nêu."
+   },
+   {
+    "q": "Một nhân viên làm việc từ xa đăng nhập qua mạng riêng ảo của công ty. Theo cách tiếp cận zero trust của SP 800-207, điều nào đúng?",
+    "o": [
+     "Đã vào được mạng nội bộ thì được truy cập mọi máy chủ trong đó",
+     "Chỉ cần xác thực một lần mỗi tháng nếu dùng máy tính của công ty",
+     "Thiết bị do công ty cấp thì được miễn kiểm tra quyền khi truy cập",
+     "Vị trí mạng không tạo ra tin cậy; mỗi phiên vẫn phải kiểm tra quyền"
+    ],
+    "a": 3,
+    "why": "Zero trust không cấp tin cậy ngầm định theo vị trí mạng; xác thực và phân quyền được thực hiện trước mỗi phiên tới tài nguyên. Ba lựa chọn còn lại đều là kiểu tin cậy theo vị trí hoặc theo thiết bị."
+   },
+   {
+    "q": "Trưởng phòng muốn siết quyền thật chặt: mỗi nhân viên chỉ mở được đúng ba thư mục, muốn thêm phải làm đơn chờ một tuần. Rủi ro nào được bài nêu ra?",
+    "o": [
+     "Quyền hẹp làm hệ thống chạy chậm đi vì phải kiểm tra nhiều lần hơn",
+     "Quy trình khó dùng khiến nhân viên lách bằng cách dùng chung tài khoản",
+     "Quyền tối thiểu trái với khuyến nghị từ chối theo mặc định của OWASP",
+     "Nhân viên sẽ quên mật khẩu thường xuyên hơn vì ít khi phải đăng nhập"
+    ],
+    "a": 1,
+    "why": "Cơ chế bảo vệ khó dùng sẽ bị lách, chẳng hạn bằng cách dùng chung tài khoản. Saltzer và Schroeder vì thế coi tính dễ dùng là một nguyên tắc thiết kế; quyền tối thiểu không mâu thuẫn với mặc định từ chối."
+   }
+  ],
+  "think": {
+   "q": "Chọn một hệ thống bạn đang dùng ở nơi làm việc hoặc ở nhà (thư mục chia sẻ, phần mềm kế toán, tài khoản mạng xã hội của cửa hàng). Ai đang có quyền gì trên đó, quyền nào thừa so với việc họ thật sự làm, và bạn sẽ thu hẹp thế nào mà không làm tắc công việc?",
+   "pts": [
+    "Liệt kê cụ thể người dùng, tài khoản dùng chung và ứng dụng bên thứ ba đang có quyền.",
+    "Phân biệt vấn đề ở khâu xác thực với vấn đề ở khâu phân quyền.",
+    "Áp dụng mặc định từ chối và quyền tối thiểu; nêu việc nào cần hai người.",
+    "Tính đến chi phí vận hành và cách giữ cho quy trình dễ dùng để không bị lách.",
+    "Nêu cách rà soát định kỳ và thu hồi quyền khi có người nghỉ hoặc đổi vị trí."
+   ]
+  },
+  "vid": {
+   "id": "bPVaOlJ6ln0",
+   "t": "Cybersecurity: Crash Course Computer Science #31",
+   "ch": "CrashCourse",
+   "lang": "en"
+  }
+ },
+ {
   "id": "at-01",
   "dom": "at",
   "title": "Vì sao chính NIST bỏ quy tắc «mật khẩu phức tạp, đổi 90 ngày»",
@@ -168,6 +546,12 @@
     "Xét ràng buộc thực tế: tiêu chuẩn ngành hoặc quy định nội bộ đang bắt buộc điều gì.",
     "Đề cập việc dùng lại mật khẩu và vai trò của trình quản lý mật khẩu."
    ]
+  },
+  "vid": {
+   "id": "3NjQ9b3pgIg",
+   "t": "How to Choose a Password - Computerphile",
+   "ch": "Computerphile",
+   "lang": "en"
   }
  },
  {
@@ -335,6 +719,12 @@
     "Nêu kế hoạch nâng cấp có tính đến chi phí và phương án dự phòng khi mất thiết bị.",
     "Thừa nhận giới hạn: dịch vụ không hỗ trợ khóa bảo mật thì SMS vẫn tốt hơn không có."
    ]
+  },
+  "vid": {
+   "id": "ZXFYT-BG2So",
+   "t": "2FA: Two Factor Authentication - Computerphile",
+   "ch": "Computerphile",
+   "lang": "en"
   }
  },
  {
@@ -506,6 +896,205 @@
     "Nêu biện pháp kỹ thuật hỗ trợ và cách báo cáo không bị trách phạt.",
     "Thừa nhận chi phí: quy trình chậm hơn, và cách giữ cho nó vẫn được tuân thủ."
    ]
+  },
+  "vid": {
+   "id": "a-2D9Wb4dI8",
+   "t": "Thật – Giả, Kiểm chứng: Kẻ lừa đảo thao túng bạn như thế nào? | VTV24",
+   "ch": "VTV24",
+   "lang": "vi"
+  }
+ },
+ {
+  "id": "at-10",
+  "dom": "at",
+  "title": "Mật mã nền tảng: ổ khóa trên trình duyệt bảo đảm gì và không bảo đảm gì",
+  "q": "Gần như mọi trang lừa đảo ngày nay đều hiện biểu tượng ổ khóa. Vậy mã hóa cam kết chính xác điều gì, bằng cơ chế nào, và vì sao nó không nói được một trang web có đáng tin hay không?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Biểu tượng ổ khóa mà ít người hiểu đúng",
+    "p": [
+     "Nhiều người được dạy: thấy ổ khóa trên thanh địa chỉ thì yên tâm. Tháng 5/2023, nhóm phát triển trình duyệt Chrome của Google thông báo sẽ thay biểu tượng này bằng một biểu tượng trung tính kể từ bản Chrome 117. Lý do họ nêu: trong nghiên cứu năm 2021 của họ, chỉ 11% người tham gia hiểu đúng ý nghĩa chính xác của ổ khóa; trong khi đó hơn 95% lượt tải trang bằng Chrome trên Windows đã đi qua HTTPS, và gần như mọi trang lừa đảo cũng dùng HTTPS nên cũng hiện ổ khóa [1].",
+     "Ổ khóa không nói dối; nó chỉ cam kết một điều hẹp hơn nhiều so với điều người dùng tưởng. Để biết đó là điều gì, cần hiểu bốn viên gạch của mật mã học."
+    ]
+   },
+   {
+    "h": "Hai loại khóa và bài toán trao khóa",
+    "p": [
+     "**Mã hóa đối xứng** dùng cùng một khóa để khóa và mở dữ liệu. Chuẩn phổ biến là AES, được NIST công bố năm 2001 trong tiêu chuẩn FIPS 197: xử lý dữ liệu theo khối 128 bit với khóa dài 128, 192 hoặc 256 bit [2]. Loại này nhanh, nhưng để lại một câu hỏi khó: hai bên chưa từng gặp nhau, chỉ nối qua một đường truyền ai cũng nghe được, thì làm sao có chung một khóa bí mật?",
+     "Năm 1976, Whitfield Diffie và Martin Hellman công bố bài «New Directions in Cryptography», mở ra hướng giải: **mật mã khóa công khai**, trong đó mỗi bên có một cặp khóa liên hệ toán học với nhau, một khóa công bố cho mọi người và một khóa giữ kín [3]. Năm 1978, Rivest, Shamir và Adleman đưa ra một phương pháp cụ thể, về sau gọi là RSA, vừa dùng để mã hóa vừa dùng để tạo **chữ ký số** [4]. Thứ được khóa bằng khóa công khai chỉ mở được bằng khóa bí mật; ngược lại, thứ được ký bằng khóa bí mật thì ai có khóa công khai cũng kiểm được."
+    ]
+   },
+   {
+    "h": "Băm và chữ ký: toàn vẹn và nguồn gốc",
+    "p": [
+     "Viên gạch thứ ba là **hàm băm** (hash function): biến dữ liệu dài bất kỳ thành một chuỗi ngắn có độ dài cố định, giống một dấu vân tay. Đổi một ký tự trong dữ liệu thì dấu vân tay đổi hẳn, và từ dấu vân tay không suy ngược ra được dữ liệu. Vì thế hệ thống làm đúng cách không lưu mật khẩu mà lưu bản băm của mật khẩu. Viên gạch thứ tư, chữ ký số, ghép hai thứ lại: người gửi băm văn bản rồi ký lên bản băm bằng khóa bí mật. Người nhận kiểm được hai điều cùng lúc: văn bản chưa bị sửa, và nó đến từ người giữ khóa bí mật ấy."
+    ]
+   },
+   {
+    "h": "Ghép lại: điều gì xảy ra sau chữ https",
+    "p": [
+     "Giao thức TLS, lớp bảo mật đứng sau HTTPS, dùng đủ bốn viên gạch. Theo đặc tả TLS 1.3 (RFC 8446, tháng 8/2018), trước hết hai bên «bắt tay»: xác minh danh tính, thỏa thuận tham số và tạo ra khóa chung; sau đó toàn bộ dữ liệu được bảo vệ bằng mã hóa đối xứng với các khóa vừa tạo [5]. Kênh truyền thu được có ba tính chất: **xác thực** (phía máy chủ luôn được xác thực, phía người dùng thì tùy chọn), **bảo mật** (chỉ hai đầu thấy dữ liệu) và **toàn vẹn** (dữ liệu không thể bị sửa mà không bị phát hiện) [5].",
+     "Máy chủ chứng minh danh tính bằng **chứng thư số**: một tệp do bên cấp chứng thư ký, xác nhận khóa công khai này thuộc về tên miền này. Đây chính là giới hạn của ổ khóa. Nó cho biết bạn đang nối an toàn tới đúng tên miền ghi trên thanh địa chỉ. Nó không cho biết chủ của tên miền ấy là ai hay có lương thiện không. Kẻ lừa đảo đăng ký một tên miền na ná tên ngân hàng vẫn có thể xin chứng thư hợp lệ cho tên miền đó, và nhóm Chrome viết rõ ổ khóa không cho thấy trang web đáng tin [1]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Độ an toàn của mật mã khóa công khai dựa vào những bài toán mà máy tính thông thường giải rất chậm, không phải bảo đảm vĩnh viễn. NIST cho biết một máy tính lượng tử đủ mạnh có thể giải nhanh các bài toán ấy, và ngày 13/8/2024 đã công bố ba tiêu chuẩn mật mã hậu lượng tử đầu tiên (FIPS 203, 204, 205), kèm khuyến nghị bắt đầu chuyển đổi càng sớm càng tốt. Thời điểm xuất hiện một máy như vậy còn bất định: theo NIST, một số chuyên gia dự đoán có thể trong vòng một thập kỷ [6].",
+     "Mật mã cũng chỉ bảo vệ dữ liệu trên đường đi và khi nằm yên; ở hai đầu, dữ liệu vẫn hiện ra ở dạng đọc được. Ai giữ khóa thì người đó quyết định: lộ khóa bí mật là mất hết, mất khóa là mất luôn dữ liệu. Con số 11% đến từ nghiên cứu của chính Google, bài thông báo không mô tả mẫu khảo sát, nên chỉ là một chỉ dấu [1]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Đọc tên miền, đừng nhìn ổ khóa: trước khi nhập mật khẩu hay số thẻ, xem tên miền trên thanh địa chỉ có đúng là của tổ chức mình định vào không. Trang không có HTTPS thì không nhập gì. Trình duyệt cảnh báo chứng thư không hợp lệ thì dừng lại.",
+     "Với dữ liệu của mình: bật mã hóa ổ đĩa có sẵn trên điện thoại và máy tính xách tay để máy mất thì dữ liệu không lộ theo. Với tổ chức: khi mua phần mềm hay dịch vụ, hỏi họ dùng thuật toán chuẩn công khai nào và ai giữ khóa."
+    ]
+   }
+  ],
+  "keys": [
+   "Mã hóa đối xứng dùng chung một khóa và nhanh; mật mã khóa công khai dùng cặp khóa để giải bài toán trao khóa và để ký.",
+   "Hàm băm cho dấu vân tay của dữ liệu; chữ ký số chứng minh dữ liệu không bị sửa và đến từ người giữ khóa bí mật.",
+   "HTTPS (TLS) bảo đảm kênh truyền được xác thực, bảo mật và toàn vẹn tới đúng tên miền, không bảo đảm chủ tên miền đáng tin.",
+   "Gần như mọi trang lừa đảo đều có ổ khóa, nên phải đọc tên miền chứ không dựa vào biểu tượng.",
+   "Mật mã không bảo vệ hai đầu cuối, phụ thuộc vào việc giữ khóa, và đang phải chuyển sang các chuẩn chống được máy tính lượng tử."
+  ],
+  "terms": [
+   {
+    "t": "Mã hóa đối xứng (symmetric encryption)",
+    "d": "Cách mã hóa dùng cùng một khóa bí mật cho cả việc mã hóa và giải mã."
+   },
+   {
+    "t": "Mật mã khóa công khai (public-key cryptography)",
+    "d": "Cách dùng một cặp khóa liên hệ với nhau, một khóa công bố và một khóa giữ kín, để mã hóa và ký."
+   },
+   {
+    "t": "Hàm băm (hash function)",
+    "d": "Hàm biến dữ liệu bất kỳ thành chuỗi ngắn độ dài cố định, không suy ngược lại được dữ liệu gốc."
+   },
+   {
+    "t": "Chữ ký số (digital signature)",
+    "d": "Giá trị tạo bằng khóa bí mật, cho phép người khác dùng khóa công khai kiểm tra nguồn gốc và tính toàn vẹn của dữ liệu."
+   },
+   {
+    "t": "Chứng thư số (digital certificate)",
+    "d": "Tệp do bên cấp chứng thư ký, xác nhận một khóa công khai thuộc về một tên miền hay chủ thể."
+   },
+   {
+    "t": "TLS (Transport Layer Security)",
+    "d": "Giao thức tạo kênh truyền được xác thực, bảo mật và toàn vẹn giữa hai máy, là nền của HTTPS."
+   }
+  ],
+  "src": [
+   {
+    "c": "Chromium Blog (2023). An Update on the Lock Icon. Google, 2/5/2023.",
+    "u": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html"
+   },
+   {
+    "c": "National Institute of Standards and Technology (2001, cập nhật 9/5/2023). Advanced Encryption Standard (AES). Federal Information Processing Standards Publication 197.",
+    "u": "https://csrc.nist.gov/pubs/fips/197/final"
+   },
+   {
+    "c": "Diffie, W., & Hellman, M. E. (1976). New Directions in Cryptography. IEEE Transactions on Information Theory, 22(6), 644–654.",
+    "u": "https://doi.org/10.1109/TIT.1976.1055638"
+   },
+   {
+    "c": "Rivest, R. L., Shamir, A., & Adleman, L. (1978). A Method for Obtaining Digital Signatures and Public-Key Cryptosystems. Communications of the ACM, 21(2), 120–126.",
+    "u": "https://doi.org/10.1145/359340.359342"
+   },
+   {
+    "c": "Rescorla, E. (2018). The Transport Layer Security (TLS) Protocol Version 1.3. RFC 8446. Internet Engineering Task Force, tháng 8/2018.",
+    "u": "https://www.rfc-editor.org/rfc/rfc8446"
+   },
+   {
+    "c": "National Institute of Standards and Technology (2024). NIST Releases First 3 Finalized Post-Quantum Encryption Standards. Thông cáo ngày 13/8/2024.",
+    "u": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Bạn nhận tin nhắn dẫn tới một trang có tên miền gần giống tên ngân hàng của mình, có https và ổ khóa. Ổ khóa ấy cho bạn biết điều gì?",
+    "o": [
+     "Kết nối tới đúng tên miền đang hiện được mã hóa, không hơn",
+     "Trang này đã được ngân hàng của bạn kiểm duyệt nội dung",
+     "Chủ tên miền đã được cơ quan nhà nước xác minh lương thiện",
+     "Mật khẩu bạn nhập sẽ không ai ở trang đó đọc được"
+    ],
+    "a": 0,
+    "why": "Chứng thư chỉ xác nhận khóa công khai thuộc về tên miền đang hiện, và kênh truyền tới đó được bảo vệ. Chủ trang giả vẫn nhận nguyên mật khẩu bạn gõ vì họ chính là đầu bên kia của kênh."
+   },
+   {
+    "q": "Vì sao một kết nối HTTPS dùng mật mã khóa công khai lúc bắt tay rồi chuyển sang mã hóa đối xứng cho dữ liệu?",
+    "o": [
+     "Vì mã hóa đối xứng an toàn hơn nên khóa công khai chỉ để trang trí",
+     "Vì pháp luật buộc mọi trang web phải dùng đủ hai loại mã hóa",
+     "Vì khóa công khai giải bài toán trao khóa, còn đối xứng thì nhanh",
+     "Vì khóa công khai chỉ mã hóa được chữ, không mã hóa được hình ảnh"
+    ],
+    "a": 2,
+    "why": "Hai bên chưa có khóa chung nên cần mật mã khóa công khai để xác minh danh tính và tạo khóa chung qua đường truyền công khai; sau đó mã hóa đối xứng nhanh hơn lo phần dữ liệu."
+   },
+   {
+    "q": "Một công ty lưu mật khẩu của khách dưới dạng bản băm thay vì lưu nguyên văn. Tính chất nào của hàm băm khiến cách làm này có ích?",
+    "o": [
+     "Bản băm dài hơn mật khẩu nên kẻ trộm khó chép hết được",
+     "Bản băm tự đổi mỗi ngày nên dữ liệu bị lộ sẽ sớm hết hạn",
+     "Bản băm mở lại được bằng khóa công khai của khách hàng",
+     "Từ bản băm không suy ngược ra được mật khẩu ban đầu"
+    ],
+    "a": 3,
+    "why": "Hàm băm là hàm một chiều: kho dữ liệu có lộ thì kẻ trộm cũng không đọc thẳng ra mật khẩu mà phải đoán thử từng cái. Bản băm không tự đổi và không có khóa nào để mở lại."
+   },
+   {
+    "q": "Bạn nhận một hợp đồng điện tử có chữ ký số hợp lệ của đối tác. Chữ ký ấy chứng minh được điều gì?",
+    "o": [
+     "Nội dung hợp đồng có lợi và đúng pháp luật cho hai bên",
+     "Văn bản chưa bị sửa và được ký bằng khóa bí mật của đối tác",
+     "Không ai ngoài hai bên từng đọc được nội dung của hợp đồng",
+     "Đối tác chắc chắn là người trực tiếp ngồi bấm nút ký văn bản"
+    ],
+    "a": 1,
+    "why": "Chữ ký số bảo đảm tính toàn vẹn và nguồn gốc theo khóa, không bảo đảm bí mật nội dung. Nếu khóa bí mật của đối tác bị người khác lấy được thì chữ ký vẫn hợp lệ, nên nó không chứng minh ai là người bấm ký."
+   },
+   {
+    "q": "NIST đã công bố ba chuẩn mật mã hậu lượng tử đầu tiên vào năm 2024. Cách hiểu nào đúng với nội dung bài?",
+    "o": [
+     "Máy tính lượng tử đã phá được HTTPS nên mạng hiện không còn an toàn",
+     "Mã hóa đối xứng như AES sẽ bị cấm sử dụng kể từ năm 2024 trở đi",
+     "Rủi ro là có thật nhưng thời điểm còn bất định, nên chuyển đổi sớm",
+     "Chuẩn mới chỉ cần cho quân đội, người dùng thường không liên quan"
+    ],
+    "a": 2,
+    "why": "NIST nêu một máy tính lượng tử đủ mạnh có thể phá mật mã khóa công khai hiện nay và khuyến nghị bắt đầu chuyển đổi sớm, nhưng thời điểm máy ấy xuất hiện vẫn là dự đoán. Bài không nói HTTPS đã bị phá hay AES bị cấm."
+   },
+   {
+    "q": "Một hãng phần mềm quảng cáo dữ liệu khách hàng «được mã hóa bằng AES-256 nên tuyệt đối an toàn». Câu hỏi nào quan trọng nhất cần đặt lại cho hãng?",
+    "o": [
+     "Khóa giải mã do ai giữ và được cất ở đâu so với dữ liệu",
+     "Vì sao không dùng khóa dài 512 bit để an toàn gấp đôi",
+     "Màn hình đăng nhập có hiện biểu tượng ổ khóa hay không",
+     "Dữ liệu sau khi mã hóa có chiếm nhiều dung lượng hơn không"
+    ],
+    "a": 0,
+    "why": "Thuật toán chuẩn đã đủ mạnh; chỗ quyết định là ai giữ khóa và khóa có nằm ngay cạnh dữ liệu hay không, vì lộ khóa là mất hết. Độ dài khóa, biểu tượng hay dung lượng không phải điểm yếu ở đây."
+   }
+  ],
+  "think": {
+   "q": "Hãy lần theo một việc bạn làm hằng ngày qua mạng (đăng nhập ngân hàng, gửi hợp đồng, lưu ảnh lên đám mây). Ở từng chặng, dữ liệu được bảo vệ bằng viên gạch mật mã nào, ai giữ khóa, và chặng nào không được mật mã che chắn?",
+   "pts": [
+    "Phân biệt được các chặng: trên đường truyền, trên máy chủ của nhà cung cấp, trên thiết bị của mình.",
+    "Chỉ ra vai trò của mã hóa, băm, chữ ký hoặc chứng thư ở từng chặng.",
+    "Nêu ai giữ khóa ở mỗi chặng và hậu quả khi khóa lộ hoặc mất.",
+    "Nhận ra điều mật mã không bảo đảm: độ tin cậy của bên kia, an toàn ở hai đầu cuối.",
+    "Đề xuất một thay đổi cụ thể, ví dụ kiểm tra tên miền hoặc bật mã hóa ổ đĩa."
+   ]
+  },
+  "vid": {
+   "id": "Cv9jVbLnI9Q",
+   "t": "27. Mã hóa và mã hóa công khai - An toàn Internet | Khan Academy Vietnam",
+   "ch": "Khan Academy Vietnam",
+   "lang": "vi"
   }
  },
  {
@@ -673,6 +1262,12 @@
     "Xét tài khoản quản lý sao lưu có tách khỏi tài khoản dùng hằng ngày không.",
     "Nhận diện phần sao lưu không giải quyết được: dữ liệu nhạy cảm bị lấy ra ngoài."
    ]
+  },
+  "vid": {
+   "id": "J1VdcxSfMrk",
+   "t": "Ransomware - Mã Độc Tống Tiền: Nhận Diện Cách Thức Tấn Công Và Rủi Ro Dữ Liệu",
+   "ch": "QPVN - Truyền Hình Quốc Phòng Việt Nam",
+   "lang": "vi"
   }
  },
  {
@@ -839,6 +1434,12 @@
     "Phân biệt rủi ro mà mã hóa giải quyết với rủi ro phải giải quyết bằng quy định và thói quen.",
     "Đề xuất một thay đổi cụ thể, khả thi."
    ]
+  },
+  "vid": {
+   "id": "jkV1KEJGKRA",
+   "t": "End to End Encryption (E2EE) - Computerphile",
+   "ch": "Computerphile",
+   "lang": "en"
   }
  },
  {
@@ -1014,6 +1615,12 @@
     "Đề xuất biện pháp giảm rủi ro và cái giá về độ chính xác hay tiện lợi.",
     "Liên hệ nghĩa vụ theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15."
    ]
+  },
+  "vid": {
+   "id": "pT19VwBAqKA",
+   "t": "Protecting Privacy with MATH (Collab with the Census)",
+   "ch": "minutephysics",
+   "lang": "en"
   }
  },
  {

@@ -78,12 +78,14 @@
   /* ---------- Nhắc học qua mail: một lịch chạy trên GitHub trong kho dữ liệu, không cần máy nào đang mở.
      Tệp lịch có tên riêng (khác tệp của app Tiếng Trung) và chỉ đọc trithuc.json. Cần token có quyền Workflows. ---------- */
   const WF = '.github/workflows/nhac-hoc-tri-thuc.yml';
+  /* Giờ nhắc (giờ Việt Nam), người học tự chọn ở trang Tiến độ; lưu trong S.remind nên đi theo đồng bộ. */
+  const MAIL_DEF = ['12:30', '20:30'], okTime = t => /^([01]\d|2[0-3]):[0-5]\d$/.test(t);
+  const mailTimes = () => { const a = (Array.isArray(S.remind) ? S.remind : []).filter(okTime); return [...new Set(a.length ? a : MAIL_DEF)].sort().slice(0, 3); };
   const wfText = () => [
     'name: Nhac hoc Tri Thuc 50',
     'on:',
     '  schedule:',
-    "    - cron: '30 5 * * *'   # 12:30 gio Viet Nam",
-    "    - cron: '30 13 * * *'  # 20:30 gio Viet Nam",
+    ...mailTimes().map(t => { const [h, m] = t.split(':').map(Number); return `    - cron: '${m} ${(h + 17) % 24} * * *'   # ${t} gio Viet Nam`; }),
     '  workflow_dispatch:',
     'permissions:',
     '  contents: read',
@@ -300,7 +302,7 @@
         <div class="gs-add"><b>🤖 Khóa AI dùng chung</b> · ${aiKeyed(S.ai) ? '<span class="good">máy này đã có</span>' : '<span class="muted">chưa máy nào nhập</span>'}
           <div class="small muted">Nhập khóa AI ở <b>một</b> máy (⚙️ Cài đặt → AI), các máy khác tự có sau lần đồng bộ tới.</div></div>
         <div class="gs-add"><b>📧 Nhắc học qua mail</b> · <span id="gs-mail-st" class="muted">đang kiểm tra…</span>
-          <div class="small muted">12:30 và 20:30, nếu hôm đó chưa học thì GitHub gửi mail nhắc tới địa chỉ mail của tài khoản GitHub. Không cần mở máy nào.</div>
+          <div class="small muted">${mailTimes().join(' và ')}, nếu hôm đó chưa học thì GitHub gửi mail nhắc tới địa chỉ mail của tài khoản GitHub. Không cần mở máy nào.</div>
           <div class="row"><button class="btn ghost sm" id="gs-mail" disabled>…</button></div><div class="small" id="gs-mail-msg"></div></div>
         <p class="small muted">Ghi chú lỗi (💬 → 📝 Lỗi) tự lên kho này, trong tệp ${FILE}.</p>`
         : `${sib ? `<div class="gs-add"><b>⚡ Máy này đã bật đồng bộ cho app Tiếng Trung</b><div class="small muted">Dùng luôn kết nối đó (kho <code>${esc(sib.repo)}</code>). Dữ liệu app này nằm ở tệp riêng ${FILE}, không đụng tới dữ liệu tiếng Trung.</div><div class="row"><button class="btn big" id="gs-sib">☁️ Dùng kết nối sẵn có</button></div></div>` : ''}
@@ -320,7 +322,7 @@
       const mb = box.querySelector('#gs-mail'), ms = box.querySelector('#gs-mail-st'), mm = box.querySelector('#gs-mail-msg');
       const drawMail = v => { ms.innerHTML = v ? '<span class="good">đang bật</span>' : '<span class="muted">chưa bật</span>'; mb.textContent = v ? 'Tắt nhắc học qua mail' : '📧 Bật nhắc học qua mail'; mb.disabled = false; };
       mailOn().then(drawMail, () => { ms.textContent = 'chưa kiểm tra được'; mb.textContent = 'Thử lại'; mb.disabled = false; });
-      mb.onclick = async () => { const want = !cfg.mail; mb.disabled = true; mm.textContent = 'Đang ghi lịch nhắc lên GitHub…'; try { drawMail(await mail(want)); mm.innerHTML = want ? 'Đã đặt lịch. Thư đầu tiên đến vào 12:30 hoặc 20:30 của ngày chưa học. Chưa thấy thư: xem hộp Spam, và GitHub → Settings → Notifications phải bật Email.' : 'Đã tắt.'; } catch (e) { mm.innerHTML = `<span class="bad">❌ ${esc(String(e.message).slice(0, 300))}</span>`; mb.disabled = false; } };
+      mb.onclick = async () => { const want = !cfg.mail; mb.disabled = true; mm.textContent = 'Đang ghi lịch nhắc lên GitHub…'; try { drawMail(await mail(want)); mm.innerHTML = want ? 'Đã đặt lịch. Thư đến vào giờ nhắc của ngày chưa học (đổi giờ ở trang Tiến độ). Chưa thấy thư: xem hộp Spam, và GitHub → Settings → Notifications phải bật Email.' : 'Đã tắt.'; } catch (e) { mm.innerHTML = `<span class="bad">❌ ${esc(String(e.message).slice(0, 300))}</span>`; mb.disabled = false; } };
     }
     box.querySelector('#gs-now')?.addEventListener('click', async () => { retryAt = 0; await sync({ force: true }); if (state === 'ok') A.toast('✅ Đã đồng bộ.', 2000); });
     box.querySelector('#gs-off')?.addEventListener('click', () => { if (!confirm('Ngắt đồng bộ ở máy này?\n\nDữ liệu trong máy và trên GitHub đều được giữ nguyên.')) return; disconnect(); open(); });
@@ -359,7 +361,7 @@
   A.sync = {
     get on() { return on(); }, get repo() { return cfg.repo || ''; }, get state() { return state; },
     has: t => on() && t <= (cfg.okAt || 0),
-    touch, flush, now: () => { retryAt = 0; return sync({ force: true }); }, open, homeCard, connect, disconnect, mail, get link() { return on() ? linkOf() : ''; }, _wf: wfText,
+    touch, flush, now: () => { retryAt = 0; return sync({ force: true }); }, open, homeCard, connect, disconnect, mail, mailOn, mailTimes, get mailFlag() { return !!cfg.mail; }, get link() { return on() ? linkOf() : ''; }, _wf: wfText,
     /** Khôi phục / nhập / xóa toàn bộ (A.replaceAll gọi TRƯỚC khi ghi). Có dữ liệu → bản này thay bản trên GitHub ở lần đồng bộ tới. Xóa trắng → ngắt đồng bộ ở máy này, GitHub giữ nguyên. */
     onReplace(d) { if (!on()) return; if (d && d.v) { d.epoch = Date.now(); cfg.replace = 1; saveCfg(); } else disconnect(); },
     _merge: merge, _strip: strip, _pickAi: pickAi, _slimAi: slimAi, _sig: sig,

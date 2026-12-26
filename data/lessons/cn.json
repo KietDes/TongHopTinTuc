@@ -1,5 +1,577 @@
 [
  {
+  "id": "cn-08",
+  "dom": "cn",
+  "title": "Một cú chạm màn hình đi qua bao nhiêu tầng công nghệ?",
+  "q": "Bạn chạm vào màn hình và nửa giây sau một đoạn video bắt đầu phát. Giữa hai thời điểm ấy, những khối công nghệ nào đã vào việc, và vì sao chúng khớp được với nhau dù do hàng nghìn tổ chức khác nhau làm ra?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: một hệ thống không ai hiểu trọn vẹn",
+    "p": [
+     "Theo Liên minh Viễn thông Quốc tế (ITU), năm 2025 gần ba phần tư dân số thế giới đã dùng Internet, và vẫn còn khoảng 2,2 tỷ người chưa kết nối [1]. Điều ít ai nghĩ tới là không một cá nhân hay công ty nào nắm trọn hệ thống đứng sau mỗi cú chạm màn hình. Người thiết kế chip không biết ứng dụng nào sẽ chạy trên chip; người viết ứng dụng không biết tín hiệu đi qua tuyến cáp nào.",
+     "Vậy điều gì khiến những mảnh ghép do hàng nghìn tổ chức làm riêng rẽ lại khớp được với nhau? Câu trả lời nằm ở cách cả lĩnh vực được xếp thành **các tầng**, và cấu trúc tầng ấy cũng là bản đồ của toàn bộ lĩnh vực."
+    ]
+   },
+   {
+    "h": "Sáu khối xếp chồng lên nhau",
+    "p": [
+     "Có thể hình dung lĩnh vực này như sáu khối, khối trên dựa vào khối dưới. Dưới cùng là **năng lượng**: mọi phép tính đều tiêu thụ điện và tỏa nhiệt. Kế đó là **bán dẫn và phần cứng**: chip, bộ nhớ, ổ lưu trữ nằm trong điện thoại cũng như trong máy chủ. Khối thứ ba là **mạng**: cáp quang, trạm phát sóng, bộ định tuyến và các quy ước chung giữa các máy.",
+     "Khối thứ tư là **trung tâm dữ liệu và đám mây**. Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) định nghĩa điện toán đám mây là mô hình cho phép truy cập qua mạng, theo nhu cầu, tới một kho tài nguyên tính toán dùng chung, có thể cấp phát và thu hồi nhanh [2]. Nói gọn, đám mây là máy tính đặt ở nơi khác, thuê theo lượng dùng. Khối thứ năm là **phần mềm**: hệ điều hành quản lý phần cứng, các thư viện dùng chung, rồi ứng dụng. Trên cùng là **dữ liệu và dịch vụ** mà người dùng nhìn thấy. Bao quanh là con người và tổ chức sử dụng chúng."
+    ]
+   },
+   {
+    "h": "Cơ chế vận hành: che chi tiết, giữ giao diện",
+    "p": [
+     "Năm 1968, Edsger Dijkstra mô tả hệ điều hành THE được dựng thành sáu mức xếp chồng; mỗi mức chỉ dùng những gì mức dưới cung cấp và che đi chi tiết của mức dưới. Nhờ vậy nhóm của ông kiểm thử được từng mức trước khi thêm mức kế tiếp, vì số tình huống phải xét ở mỗi bước đủ nhỏ [3]. Kỹ thuật ấy gọi là **trừu tượng hóa** (abstraction).",
+     "Mạng Internet theo cùng lối. Tài liệu RFC 1122 (1989) chia bộ giao thức Internet thành bốn tầng: liên kết, Internet, giao vận và ứng dụng [4]. Mỗi tầng chỉ cam kết với tầng trên một **giao diện** hẹp. Chừng nào giao diện được giữ nguyên, bên trong mỗi tầng có thể thay đổi tùy ý: nhà mạng đổi từ cáp đồng sang cáp quang mà không ứng dụng nào phải viết lại. Nhờ vậy mỗi tầng tiến bộ theo tốc độ riêng.",
+     "Một câu hỏi đi kèm là đặt chức năng ở tầng nào. Jerome Saltzer, David Reed và David Clark (1984) nêu **lập luận đầu-cuối** (end-to-end argument): chức năng nào chỉ làm được đúng và đủ nhờ hiểu biết của ứng dụng ở hai đầu thì không nên đặt vào tầng truyền thông bên dưới. Ví dụ của họ là chép một tệp qua mạng: tệp có thể hỏng ở ổ đĩa hay bộ nhớ chứ không riêng trên đường truyền, nên chỉ phép kiểm tra ở hai đầu mới bảo đảm được [5]. Hệ quả là phần giữa của mạng được giữ đơn giản, còn sự tinh vi dồn về hai đầu.",
+     "Ghép lại, một cú chạm đi như sau: ứng dụng gọi hệ điều hành, hệ điều hành điều khiển chip và bộ thu phát, tín hiệu qua sóng vô tuyến và cáp quang tới một trung tâm dữ liệu, rồi đi ngược lên các tầng phần mềm trên máy chủ; dữ liệu trả về theo đường tương tự."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn: tầng nào cũng rò",
+    "p": [
+     "Trừu tượng hóa không hoàn hảo. Lập trình viên Joel Spolsky (2002) gọi đó là «luật trừu tượng rò rỉ»: mọi trừu tượng không tầm thường đều rò ở một mức nào đó. Ví dụ của ông: giao thức TCP hứa truyền dữ liệu tin cậy trên nền IP không tin cậy, nhưng khi cáp đứt thì lời hứa ấy không giữ được [6]. Đây là đúc kết kinh nghiệm nghề, không phải nghiên cứu có bình duyệt.",
+     "Hệ quả là sự cố ở tầng dưới vẫn trồi lên tầng trên: thiếu điện, đứt cáp hay lỗi trong một thư viện đều có thể làm ứng dụng ngừng chạy. Tầng che chi tiết thì cũng che luôn sự phụ thuộc, nên người ở tầng trên thường không biết mình đang dựa vào cái gì. Sơ đồ sáu khối cũng chỉ là một cách giản lược để định hướng, ranh giới thật mờ hơn; còn số liệu của ITU là ước tính ở cấp toàn cầu [1]."
+    ]
+   },
+   {
+    "h": "Vận dụng: tấm bản đồ để đọc các bài sau",
+    "p": [
+     "Hai bài kế tiếp giải thích hai khối nền là chip và Internet. Sau đó là những vấn đề nảy sinh ở mỗi khối: cáp biển mỏng manh, điện cho trung tâm dữ liệu, giới hạn vật lý của chip, thư viện nguồn mở thiếu người bảo trì, quy luật giảm chi phí, dự án phần mềm trễ hạn, và nghịch lý năng suất.",
+     "Trong công việc, bản đồ này cho hai câu hỏi dùng được ngay. Khi một hệ thống trục trặc: lỗi nằm ở tầng nào, điện, thiết bị, đường truyền, máy chủ, phần mềm hay dữ liệu? Khi mua hoặc xây một dịch vụ số: nó dựa vào những tầng nào do người khác kiểm soát, và tầng ấy hỏng thì việc nào của mình dừng theo?"
+    ]
+   }
+  ],
+  "keys": [
+   "Hạ tầng số có thể hình dung thành sáu khối xếp chồng: năng lượng, bán dẫn và phần cứng, mạng, trung tâm dữ liệu và đám mây, phần mềm, dữ liệu và dịch vụ.",
+   "Các khối phối hợp được nhờ trừu tượng hóa: mỗi tầng che chi tiết bên trong và chỉ cam kết một giao diện hẹp với tầng trên.",
+   "Giữ nguyên giao diện thì mỗi tầng thay đổi độc lập được, nên hàng nghìn tổ chức cải tiến phần của mình mà không cần phối hợp trực tiếp.",
+   "Lập luận đầu-cuối giải thích vì sao phần giữa của mạng được giữ đơn giản còn sự tinh vi dồn về ứng dụng ở hai đầu.",
+   "Trừu tượng nào cũng rò: sự cố và giới hạn của tầng dưới vẫn trồi lên tầng trên, nên cần biết mình phụ thuộc vào tầng nào."
+  ],
+  "terms": [
+   {
+    "t": "Trừu tượng hóa (abstraction)",
+    "d": "Cách che đi chi tiết bên trong của một thành phần, chỉ để lộ những gì thành phần khác cần dùng."
+   },
+   {
+    "t": "Giao diện (interface)",
+    "d": "Tập quy ước mà một tầng cam kết với tầng khác về cách yêu cầu và nhận dịch vụ."
+   },
+   {
+    "t": "Giao thức (protocol)",
+    "d": "Bộ quy tắc chung về khuôn dạng và trình tự trao đổi để các máy hiểu được nhau."
+   },
+   {
+    "t": "Điện toán đám mây (cloud computing)",
+    "d": "Mô hình truy cập qua mạng, theo nhu cầu, tới kho tài nguyên tính toán dùng chung có thể cấp phát và thu hồi nhanh."
+   },
+   {
+    "t": "Hệ điều hành (operating system)",
+    "d": "Lớp phần mềm quản lý phần cứng và chia tài nguyên của máy cho các ứng dụng."
+   },
+   {
+    "t": "Lập luận đầu-cuối (end-to-end argument)",
+    "d": "Nguyên tắc đặt chức năng ở ứng dụng hai đầu khi chỉ ở đó mới làm được đúng và đủ."
+   }
+  ],
+  "src": [
+   {
+    "c": "International Telecommunication Union (2025). Measuring digital development: Facts and Figures 2025. ITU Telecommunication Development Sector (ITU-D).",
+    "u": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/"
+   },
+   {
+    "c": "Mell, P., & Grance, T. (2011). The NIST Definition of Cloud Computing. NIST Special Publication 800-145. National Institute of Standards and Technology, 9/2011.",
+    "u": "https://csrc.nist.gov/pubs/sp/800/145/final"
+   },
+   {
+    "c": "Dijkstra, E. W. (1968). The structure of the «THE»-multiprogramming system. Communications of the ACM, 11(5), 341–346.",
+    "u": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD01xx/EWD196.html"
+   },
+   {
+    "c": "Braden, R. (Ed.) (1989). Requirements for Internet Hosts: Communication Layers. RFC 1122, 10/1989.",
+    "u": "https://www.rfc-editor.org/rfc/rfc1122"
+   },
+   {
+    "c": "Saltzer, J. H., Reed, D. P., & Clark, D. D. (1984). End-to-end arguments in system design. ACM Transactions on Computer Systems, 2(4), 277–288.",
+    "u": "https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.txt"
+   },
+   {
+    "c": "Spolsky, J. (2002). The Law of Leaky Abstractions. Joel on Software, 11/11/2002.",
+    "u": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một nhà mạng thay toàn bộ cáp đồng bằng cáp quang, và các ứng dụng trên điện thoại của khách hàng vẫn chạy mà không cần cập nhật. Điều gì trong bài giải thích việc này?",
+    "o": [
+     "Ứng dụng trên điện thoại tự nhận biết loại cáp rồi điều chỉnh cho phù hợp",
+     "Giao diện giữa các tầng được giữ nguyên dù bên trong một tầng đã đổi",
+     "Cáp quang và cáp đồng truyền tín hiệu theo cùng một nguyên lý vật lý",
+     "Nhà mạng đã gửi bản cập nhật ngầm cho từng ứng dụng trước khi đổi cáp"
+    ],
+    "a": 1,
+    "why": "Ứng dụng chỉ dựa vào giao diện mà tầng dưới cam kết, không dựa vào cách tầng dưới thực hiện. Ứng dụng không hề biết loại cáp, và đó chính là mục đích của việc phân tầng."
+   },
+   {
+    "q": "Theo lập luận đầu-cuối của Saltzer, Reed và Clark, việc kiểm tra một tệp có được chép nguyên vẹn qua mạng hay không nên do ai đảm nhận?",
+    "o": [
+     "Các bộ định tuyến ở giữa mạng, vì chúng nhìn thấy mọi gói tin đi qua",
+     "Nhà sản xuất cáp quang, vì lỗi truyền dẫn phát sinh trên đường dây",
+     "Hệ điều hành của máy gửi, vì nó kiểm soát việc đọc tệp từ ổ đĩa",
+     "Ứng dụng ở hai đầu, vì chỉ ở đó mới biết tệp đã đúng và đủ hay chưa"
+    ],
+    "a": 3,
+    "why": "Tệp có thể hỏng ở ổ đĩa, bộ nhớ hoặc trên đường truyền, nên chỉ phép kiểm tra ở hai đầu mới bao quát được. Việc mạng tự kiểm tra thêm chỉ giúp giảm số lần phải gửi lại, không thay được kiểm tra đầu-cuối."
+   },
+   {
+    "q": "Vì sao theo Dijkstra, dựng hệ điều hành thành các mức xếp chồng lại giúp kiểm thử được hệ thống?",
+    "o": [
+     "Vì mỗi mức che chi tiết bên dưới nên số tình huống phải xét đủ nhỏ",
+     "Vì mỗi mức do một nhóm riêng viết nên lỗi được phát hiện chéo cho nhau",
+     "Vì các mức chạy trên những máy khác nhau nên lỗi không lan sang nhau",
+     "Vì mức trên cùng tự động sửa những lỗi phát sinh ở các mức bên dưới"
+    ],
+    "a": 0,
+    "why": "Mỗi mức được kiểm thử xong trước khi thêm mức kế tiếp, và vì chi tiết bên dưới đã được che đi nên số trạng thái cần xét ở mỗi bước nhỏ. Bài không nói các mức do nhóm khác nhau viết hay chạy trên máy khác nhau."
+   },
+   {
+    "q": "Một công ty dùng dịch vụ lưu trữ đám mây và cho rằng «dữ liệu ở trên mây nên không liên quan gì đến phần cứng». Theo bài, nhận định này sai ở đâu?",
+    "o": [
+     "Đám mây chỉ lưu được dữ liệu dạng văn bản, không lưu được hình ảnh",
+     "Đám mây là phần mềm thuần túy nên không cần đến điện hay thiết bị",
+     "Đám mây vẫn là máy chủ thật, cần điện, chip và đường truyền mạng",
+     "Đám mây do nhà nước vận hành nên doanh nghiệp không thuê trực tiếp"
+    ],
+    "a": 2,
+    "why": "Theo định nghĩa của NIST, đám mây là cách truy cập qua mạng tới một kho tài nguyên tính toán dùng chung. Kho ấy là máy chủ thật trong trung tâm dữ liệu, nên vẫn chịu giới hạn của các tầng điện, phần cứng và mạng."
+   },
+   {
+    "q": "«Luật trừu tượng rò rỉ» của Spolsky hàm ý điều gì với người chỉ làm việc ở tầng ứng dụng?",
+    "o": [
+     "Vẫn cần hiểu tầng dưới, vì sự cố ở đó có lúc sẽ trồi lên tầng trên",
+     "Không cần biết gì về tầng dưới, vì trừu tượng đã che hết chi tiết",
+     "Nên tự viết lại mọi tầng bên dưới để khỏi phụ thuộc vào người khác",
+     "Nên tránh dùng trừu tượng, vì chúng luôn làm hệ thống chạy chậm hơn"
+    ],
+    "a": 0,
+    "why": "Trừu tượng giúp bớt việc nhưng không xóa được tầng dưới: khi nó rò, người ở tầng trên phải hiểu tầng dưới mới xử lý được. Bài không khuyên bỏ trừu tượng hay tự làm lại mọi thứ."
+   },
+   {
+    "q": "Ứng dụng đặt xe của bạn báo không tải được bản đồ. Dùng sơ đồ sáu khối trong bài, cách khoanh vùng nào hợp lý nhất?",
+    "o": [
+     "Cài lại ứng dụng ngay, vì lỗi hiển thị luôn nằm ở tầng ứng dụng",
+     "Đổi sang điện thoại đời mới hơn, vì chip cũ không xử lý được bản đồ",
+     "Lần theo từng tầng: thiết bị, đường truyền, máy chủ, rồi phần mềm",
+     "Chờ nhà mạng sửa, vì mọi lỗi tải dữ liệu đều do đứt cáp quang biển"
+    ],
+    "a": 2,
+    "why": "Triệu chứng hiện ở tầng trên cùng nhưng nguyên nhân có thể nằm ở bất kỳ tầng nào bên dưới. Kiểm tra lần lượt từng tầng giúp tránh kết luận vội về một nguyên nhân duy nhất."
+   }
+  ],
+  "think": {
+   "q": "Chọn một dịch vụ số mà công việc của bạn dùng hằng ngày (thư điện tử, phần mềm kế toán, ứng dụng bán hàng). Hãy phác sáu khối của bài cho dịch vụ đó: mỗi khối do ai cung cấp, và khối nào nếu hỏng thì bạn chưa có phương án thay thế?",
+   "pts": [
+    "Kể được thành phần cụ thể ở ít nhất bốn trong sáu khối, từ thiết bị, đường truyền đến máy chủ và phần mềm.",
+    "Chỉ ra khối nào do tổ chức mình kiểm soát và khối nào do bên ngoài kiểm soát.",
+    "Nêu được một ví dụ trừu tượng «rò»: một lần sự cố ở tầng dưới làm gián đoạn công việc ở tầng trên.",
+    "Xác định được ít nhất một điểm phụ thuộc chưa có dự phòng và đề xuất cách giảm rủi ro."
+   ]
+  },
+  "vid": {
+   "id": "xnyFYiK2rSY",
+   "t": "How Computers Work: Hardware and Software",
+   "ch": "CodeAI",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "cn-09",
+  "dom": "cn",
+  "title": "Chip chỉ biết bật và tắt: từ công tắc đến mười sáu tỷ transistor",
+  "q": "Bên trong con chip không có chữ, hình hay âm thanh, chỉ có những công tắc bật và tắt. Làm sao những công tắc ấy tính toán được, và vì sao chế tạo chúng lại khó đến mức cả thế giới phụ thuộc vào vài nhà máy?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: cỗ máy chỉ có hai trạng thái",
+    "p": [
+     "Ảnh, bài hát, bảng lương hay bản đồ, khi vào máy tính, đều trở thành những dãy **bit**, tức những giá trị chỉ có thể là 0 hoặc 1. Bên trong con chip không có chữ cái hay màu sắc nào, chỉ có những công tắc tí hon đang bật hoặc tắt. Điều nghe có vẻ nghèo nàn này lại là nguồn gốc sức mạnh của máy tính: vì mọi thứ quy về cùng một dạng, một loại máy duy nhất xử lý được mọi loại thông tin.",
+     "Nhưng vì sao bật và tắt lại đủ để tính toán? Và nếu nguyên lý đơn giản vậy, vì sao chỉ rất ít nơi trên thế giới chế tạo được chip tiên tiến?"
+    ]
+   },
+   {
+    "h": "Từ công tắc đến logic",
+    "p": [
+     "Mắt xích then chốt được Claude Shannon chỉ ra trong bài báo năm 1938: đại số hai giá trị của George Boole, vốn dùng để phân tích các mệnh đề đúng và sai, có thể dùng để phân tích và thiết kế mạch công tắc điện [1]. Hai công tắc mắc nối tiếp cho dòng điện qua khi cái này VÀ cái kia cùng đóng; mắc song song thì chỉ cần cái này HOẶC cái kia đóng.",
+     "Từ vài kiểu ghép cơ bản ấy, gọi là **cổng logic**, người ta dựng mạch cộng hai số, mạch ghi nhớ một bit, rồi cả một bộ xử lý: một mạch đọc lần lượt từng lệnh của chương trình trong bộ nhớ và thực hiện nó. Hệ quả: linh kiện nào làm được công tắc điều khiển bằng điện đều dựng được máy tính, và cuộc đua công nghệ quy về câu hỏi công tắc nào nhỏ, nhanh và ít tốn điện nhất."
+    ]
+   },
+   {
+    "h": "Transistor và mạch tích hợp",
+    "p": [
+     "Theo tư liệu của Bảo tàng Lịch sử Máy tính (Mỹ), tháng 12/1947 John Bardeen và Walter Brattain tại Bell Labs tạo ra chiếc **transistor** đầu tiên: hai tiếp điểm vàng đặt sát nhau trên một miếng germanium, khuếch đại được tín hiệu điện [2]. Transistor là công tắc làm từ vật liệu bán dẫn, không có bộ phận chuyển động, nên thu nhỏ được tới mức mà rơ-le cơ khí không thể đạt.",
+     "Bước nhảy thứ hai là cách lắp ráp. Năm 1958, Jack Kilby ở hãng Texas Instruments dựng một mạch mà mọi linh kiện đều làm từ vật liệu bán dẫn, nhưng vẫn nối với nhau bằng những sợi dây vàng. Năm 1959, Robert Noyce ở hãng Fairchild nộp bằng sáng chế cho cách nối các linh kiện bằng đường kim loại phủ ngay trên bề mặt một mảnh silicon [2]. Đó là **mạch tích hợp**: cả mạch được tạo ra cùng lúc, giống in một trang sách thay vì chép tay từng chữ. Vì là «in», làm linh kiện nhỏ đi đồng nghĩa với việc đặt được nhiều linh kiện hơn trên cùng một mảnh. Con chip M1 mà Apple giới thiệu năm 2020 chứa 16 tỷ transistor [3]."
+    ]
+   },
+   {
+    "h": "Vì sao khó chế tạo: in bằng ánh sáng",
+    "p": [
+     "Kỹ thuật «in» ấy gọi là **quang khắc** (photolithography): chiếu ánh sáng qua một khuôn mẫu để vẽ hình mạch lên tấm silicon, lặp lại qua nhiều lớp. Theo hãng ASML (Hà Lan), máy quang khắc cực tím (EUV) của họ dùng ánh sáng bước sóng 13,5 nm, tạo ra bằng cách bắn laser vào những giọt thiếc tới 50.000 lần mỗi giây, và phải dùng hệ gương nhiều lớp thay cho thấu kính. Hãng cho biết đã chi hơn 6 tỷ euro nghiên cứu trong 17 năm cho công nghệ này [4].",
+     "Chi phí và độ khó như vậy đẩy ngành bán dẫn tới chuyên môn hóa cực độ. Báo cáo của Boston Consulting Group và Hiệp hội Công nghiệp Bán dẫn Mỹ (2021) ghi nhận 92% năng lực sản xuất chip logic tiên tiến nhất (dưới 10 nm) nằm ở Đài Loan, phần còn lại ở Hàn Quốc; trên toàn chuỗi có hơn 50 khâu mà một khu vực nắm trên 65% thị phần. Báo cáo ước tính nếu mỗi khu vực tự dựng một chuỗi khép kín thì cần ít nhất khoảng 1 nghìn tỷ USD đầu tư ban đầu và giá chip sẽ tăng 35–65% [5]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, con số «nm» trên quảng cáo không còn là kích thước thật. Theo bài của Samuel K. Moore trên IEEE Spectrum (2020), tên tiến trình đã tách khỏi kích thước vật lý khoảng hai thập kỷ: ở tiến trình «22 nm» của Intel năm 2011, chiều dài cổng transistor là 26 nm, và phần lớn chi tiết quan trọng của một transistor «7 nm» lớn hơn 7 nm đáng kể [6]. So sánh hai hãng chỉ bằng con số này vì thế dễ sai.",
+     "Thứ hai, số liệu về chuỗi cung ứng là ảnh chụp tại thời điểm báo cáo (2021), do một hiệp hội ngành cùng soạn và kèm khuyến nghị chính sách; phân bố nhà máy có thể đã dịch chuyển từ đó [5]. Số liệu về máy EUV do chính hãng sản xuất tự công bố [4]. Thứ ba, nhiều transistor hơn không tự động có nghĩa là máy nhanh hơn; đó là chủ đề của một bài sau."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi đọc tin về một con chip mới, nên tách ba câu hỏi. Con số «nm» là tên thương mại của tiến trình, vậy mật độ transistor thực tăng bao nhiêu? Hiệu năng trên đúng loại việc mình cần tăng bao nhiêu? Và con chip ấy được làm ở đâu, bằng thiết bị của ai? Với doanh nghiệp, câu hỏi thứ ba là câu hỏi về rủi ro: thiết bị và dịch vụ mình dùng phụ thuộc vào chip tiên tiến đến mức nào, khi nguồn cung tập trung ở rất ít nơi."
+    ]
+   }
+  ],
+  "keys": [
+   "Mọi thông tin trong máy tính được ghi bằng bit; chip là tập hợp những công tắc bật và tắt.",
+   "Shannon (1938) cho thấy đại số Boole mô tả được mạch công tắc, nên ghép công tắc thành cổng logic là đủ để tính toán.",
+   "Transistor là công tắc bán dẫn không có bộ phận chuyển động; mạch tích hợp tạo ra cả mạch cùng lúc trên một mảnh silicon.",
+   "Chế tạo chip tiên tiến đòi hỏi quang khắc cực kỳ tinh vi, nên năng lực sản xuất tập trung ở rất ít nơi.",
+   "Tên tiến trình như «7 nm» là tên gọi thương mại, không còn là kích thước thật của transistor."
+  ],
+  "terms": [
+   {
+    "t": "Bit",
+    "d": "Đơn vị thông tin nhỏ nhất, chỉ nhận một trong hai giá trị 0 hoặc 1."
+   },
+   {
+    "t": "Transistor",
+    "d": "Linh kiện bán dẫn hoạt động như một công tắc hoặc bộ khuếch đại điều khiển bằng điện."
+   },
+   {
+    "t": "Cổng logic (logic gate)",
+    "d": "Mạch nhỏ thực hiện một phép toán logic cơ bản như VÀ, HOẶC, KHÔNG trên các bit."
+   },
+   {
+    "t": "Mạch tích hợp (integrated circuit)",
+    "d": "Mạch điện tử có nhiều linh kiện và đường nối được chế tạo cùng lúc trên một mảnh bán dẫn."
+   },
+   {
+    "t": "Quang khắc (photolithography)",
+    "d": "Kỹ thuật dùng ánh sáng chiếu qua khuôn mẫu để tạo hình mạch trên tấm silicon."
+   },
+   {
+    "t": "Tiến trình (process node)",
+    "d": "Tên gọi một thế hệ công nghệ chế tạo chip, thường ghi bằng nanomet nhưng không còn là kích thước thật."
+   }
+  ],
+  "src": [
+   {
+    "c": "Shannon, C. E. (1938). A symbolic analysis of relay and switching circuits. Transactions of the American Institute of Electrical Engineers, 57(12), 713–723."
+   },
+   {
+    "c": "Computer History Museum. The Silicon Engine: dòng thời gian bán dẫn, các mục năm 1947 (transistor tiếp điểm), 1958 (mạch bán dẫn của Kilby) và 1959 (mạch tích hợp nguyên khối của Noyce).",
+    "u": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+   },
+   {
+    "c": "Apple (2020). Apple unleashes M1. Apple Newsroom, 10/11/2020.",
+    "u": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/"
+   },
+   {
+    "c": "ASML. EUV lithography systems (trang giới thiệu công nghệ của hãng, truy cập tháng 12/2026).",
+    "u": "https://www.asml.com/en/products/euv-lithography-systems"
+   },
+   {
+    "c": "Varas, A., Varadarajan, R., Palma, R., Goodrich, J., & Yinug, F. (2021). Strengthening the Global Semiconductor Supply Chain in an Uncertain Era. Boston Consulting Group và Semiconductor Industry Association, 4/2021.",
+    "u": "https://www.bcg.com/publications/2021/strengthening-the-global-semiconductor-supply-chain"
+   },
+   {
+    "c": "Moore, S. K. (2020). A better way to measure progress in semiconductors. IEEE Spectrum, 21/7/2020.",
+    "u": "https://spectrum.ieee.org/a-better-way-to-measure-progress-in-semiconductors"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao việc mọi dữ liệu đều quy về bit lại được bài coi là nguồn gốc sức mạnh của máy tính?",
+    "o": [
+     "Vì bit chiếm ít chỗ hơn hẳn so với chữ viết và hình ảnh nguyên gốc",
+     "Vì bit không bao giờ bị lỗi trong quá trình lưu trữ hay truyền đi",
+     "Vì một loại máy duy nhất xử lý được mọi loại thông tin khác nhau",
+     "Vì bit giúp con người đọc trực tiếp được nội dung bên trong chip"
+    ],
+    "a": 2,
+    "why": "Khi chữ, ảnh, âm thanh đều thành cùng một dạng, cùng một cỗ máy xử lý được hết. Bài không nói bit tiết kiệm chỗ hay không bao giờ lỗi."
+   },
+   {
+    "q": "Đóng góp của Shannon năm 1938 nối hai lĩnh vực nào với nhau?",
+    "o": [
+     "Đại số logic của Boole và việc thiết kế mạch công tắc điện",
+     "Vật lý chất bán dẫn và kỹ thuật chế tạo transistor đầu tiên",
+     "Lý thuyết xác suất và việc truyền tín hiệu qua đường dây dài",
+     "Quang học cực tím và kỹ thuật in hình mạch lên tấm silicon"
+    ],
+    "a": 0,
+    "why": "Shannon chỉ ra đại số hai giá trị của Boole dùng được để phân tích và thiết kế mạch công tắc. Transistor ra đời sau đó gần một thập kỷ, còn quang khắc cực tím là chuyện của thế kỷ này."
+   },
+   {
+    "q": "Điểm khác nhau chính giữa mạch của Kilby (1958) và ý tưởng của Noyce (1959) theo bài là gì?",
+    "o": [
+     "Kilby dùng bóng chân không, còn Noyce là người đầu tiên dùng transistor",
+     "Kilby làm mạch cho máy tính, còn Noyce làm mạch cho điện thoại di động",
+     "Kilby dùng silicon tinh khiết, còn Noyce dùng germanium pha tạp chất",
+     "Kilby còn nối linh kiện bằng dây, Noyce nối bằng kim loại phủ trên chip"
+    ],
+    "a": 3,
+    "why": "Kilby cho thấy mọi linh kiện đều làm được từ vật liệu bán dẫn nhưng vẫn nối bằng dây; Noyce giải bài toán nối chúng ngay trên bề mặt mảnh silicon, nhờ đó cả mạch được «in» cùng lúc."
+   },
+   {
+    "q": "Một quảng cáo viết: «Chip 3 nm của hãng A chắc chắn tốt hơn chip 4 nm của hãng B vì transistor nhỏ hơn». Theo bài, lập luận này yếu ở đâu?",
+    "o": [
+     "Transistor càng nhỏ thì càng chậm nên con số nhỏ hơn là kém hơn",
+     "Con số nm là tên tiến trình, không còn đo kích thước thật của transistor",
+     "Hai hãng buộc phải dùng chung một nhà máy nên chip giống hệt nhau",
+     "Kích thước transistor không liên quan gì đến số transistor trên chip"
+    ],
+    "a": 1,
+    "why": "Theo IEEE Spectrum, tên tiến trình đã tách khỏi kích thước vật lý khoảng hai thập kỷ, nên so hai hãng bằng con số này dễ sai. Cần xem mật độ transistor và hiệu năng trên công việc cụ thể."
+   },
+   {
+    "q": "Vì sao năng lực sản xuất chip tiên tiến nhất lại tập trung ở rất ít nơi, theo cách giải thích của bài?",
+    "o": [
+     "Vì nguyên liệu silicon chỉ khai thác được ở một vài vùng trên thế giới",
+     "Vì các nước khác bị luật quốc tế cấm xây nhà máy sản xuất chip",
+     "Vì nguyên lý hoạt động của transistor được giữ bí mật tuyệt đối",
+     "Vì chi phí và độ khó của khâu chế tạo đẩy ngành tới chuyên môn hóa"
+    ],
+    "a": 3,
+    "why": "Nguyên lý của transistor và mạch tích hợp đã công khai từ lâu; cái khó là khâu chế tạo, với thiết bị quang khắc tốn nhiều năm và nhiều tỷ euro phát triển. Chi phí ấy khiến mỗi khâu dồn về số ít nơi làm tốt nhất."
+   },
+   {
+    "q": "Báo cáo năm 2021 ước tính chuỗi cung ứng bán dẫn tự chủ theo từng khu vực sẽ làm giá chip tăng 35–65%. Nên đọc con số này với lưu ý nào?",
+    "o": [
+     "Đây là số đo giá chip thực tế sau khi các nước đã tự chủ xong",
+     "Đây là ước tính do một hiệp hội ngành cùng soạn, kèm khuyến nghị",
+     "Đây là kết quả thí nghiệm có đối chứng trên nhiều nhà máy chip",
+     "Đây là mức thuế nhập khẩu chip do các chính phủ thống nhất đặt ra"
+    ],
+    "a": 1,
+    "why": "Con số là ước tính cho một kịch bản giả định, do hãng tư vấn và hiệp hội ngành bán dẫn cùng soạn tại thời điểm 2021. Nó không phải số đo thực tế hay một mức thuế."
+   }
+  ],
+  "think": {
+   "q": "Hãy chọn ba thiết bị hoặc dịch vụ quan trọng nhất với công việc của bạn. Chúng phụ thuộc vào chip tiên tiến đến mức nào, và nếu nguồn cung chip bị gián đoạn một năm thì việc nào của bạn bị ảnh hưởng trước?",
+   "pts": [
+    "Phân biệt được thiết bị cần chip tiên tiến nhất với thiết bị chạy tốt trên chip đời cũ hơn.",
+    "Nêu được vì sao nguồn cung tập trung: chi phí và độ khó của khâu chế tạo, không phải do thiếu nguyên liệu.",
+    "Liên hệ được với một quyết định cụ thể, chẳng hạn kéo dài vòng đời thiết bị hoặc dự trữ thiết bị thay thế.",
+    "Nhận ra giới hạn của thông tin mình có: tên tiến trình là tên thương mại, số liệu chuỗi cung ứng thay đổi theo năm."
+   ]
+  },
+  "vid": {
+   "id": "IkRXpFIRUl4",
+   "t": "How are microchips made? - George Zaidan and Sajan Saini",
+   "ch": "TED-Ed",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "cn-10",
+  "dom": "cn",
+  "title": "Internet không có tổng đài: gói tin tự tìm đường thế nào?",
+  "q": "Không công ty hay cơ quan nào điều khiển đường đi của dữ liệu trên Internet. Vậy làm sao một tin nhắn tìm được đúng máy nhận, và vì sao một lỗi cấu hình ở một nơi lại có thể làm một dịch vụ biến mất khỏi toàn cầu?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: mạng của các mạng, không ai làm chủ",
+    "p": [
+     "Mạng điện thoại thế kỷ trước hoạt động quanh các tổng đài: muốn gọi, tổng đài dành riêng một đường dây nối hai đầu suốt cuộc gọi. Internet làm ngược lại: không có tổng đài trung tâm, không dành riêng đường nào cho ai, không thuộc về công ty hay chính phủ nào. Nó là rất nhiều mạng riêng của nhà mạng, công ty, trường học tự nguyện nối với nhau.",
+     "Vậy làm sao một tin nhắn tìm được đúng người nhận, và vì sao một hệ thống không ai chỉ huy lại vừa bền bỉ, vừa có lúc để một dịch vụ lớn biến mất trong vài giờ?"
+    ]
+   },
+   {
+    "h": "Chuyển mạch gói: cắt nhỏ, mỗi mảnh tự tìm đường",
+    "p": [
+     "Trong một bản ghi nhớ của Viện RAND năm 1964, Paul Baran so sánh mạng tập trung với mạng phân tán dạng lưới: mạng tập trung tê liệt khi nút trung tâm bị phá, còn mạng lưới vẫn giữ được liên lạc giữa phần lớn các trạm còn lại. Ông đề xuất cắt thông tin thành những «khối tin» có khuôn dạng chuẩn, mỗi khối mang kèm địa chỉ; mỗi nút nhận khối rồi chuyển tiếp theo tình trạng mạng lúc đó, không cần bộ điều khiển trung tâm. Theo tính toán của ông, chỉ cần số đường nối gấp ba đến bốn lần mức tối thiểu là mạng đã rất khó bị chia cắt, kể cả khi từng đường nối rẻ và kém tin cậy [1].",
+     "Ngày nay các khối ấy được gọi là **gói tin** (packet), và cách làm này gọi là chuyển mạch gói. Một bức ảnh được cắt thành nhiều gói, có thể đi những đường khác nhau rồi ghép lại ở nơi nhận."
+    ]
+   },
+   {
+    "h": "Ba quy ước giữ cho mạng chạy",
+    "p": [
+     "**Địa chỉ và độ tin cậy.** RFC 1122 (1989) mô tả giao thức IP là dịch vụ chuyển gói không kết nối, không bảo đảm gói đến nơi; việc bảo đảm thuộc về tầng trên, tiêu biểu là giao thức TCP ở hai máy đầu cuối: máy nhận báo lại những gì đã tới, máy gửi gửi lại phần bị mất [2]. Phần giữa của mạng nhờ vậy rất đơn giản: chỉ cần chuyển gói đi tiếp.",
+     "**Tên.** Con người nhớ tên, máy dùng địa chỉ số. Theo RFC 1034 (1987), ban đầu bảng tra tên nằm trong một tệp duy nhất do một trung tâm duy trì và mọi máy phải chép về; khi mạng lớn lên, cách này quá tải. Hệ thống tên miền (DNS) thay nó bằng một cây tên phân cấp, mỗi tổ chức tự quản phần của mình. Ở gốc cây là 13 tên máy chủ gốc do 12 tổ chức vận hành, thực chất là hàng trăm máy đặt ở nhiều nước [3].",
+     "**Đường đi.** Mỗi mạng thành viên được gọi là một **hệ tự trị** (autonomous system). Theo RFC 4271 (2006), chức năng chính của giao thức BGP là để các hệ tự trị trao đổi với nhau thông tin về việc đi tới được những mạng nào [4]. Mỗi mạng thông báo các dải địa chỉ của mình cho láng giềng; láng giềng tin và truyền lời đi tiếp. Bản đồ đường đi toàn cầu hình thành từ những lời truyền ấy."
+    ]
+   },
+   {
+    "h": "Bằng chứng: khi lời thông báo sai",
+    "p": [
+     "Theo phân tích của RIPE NCC, ngày 24/2/2008, hãng Pakistan Telecom, khi tìm cách chặn YouTube trong nước, đã thông báo ra ngoài một dải địa chỉ của YouTube. Nhà mạng cấp trên chuyển tiếp thông báo ấy, và lưu lượng tới YouTube bị hút về Pakistan trong hơn hai giờ [5].",
+     "Ngày 4/10/2021, theo tường trình của Meta, một lệnh bảo trì đã vô tình ngắt toàn bộ mạng trục của Facebook. Các máy chủ DNS của hãng, khi mất liên lạc với trung tâm dữ liệu, tự rút thông báo BGP. Máy chủ vẫn chạy nhưng không ai tìm được đường tới chúng. Số đo của Cloudflare cho thấy tên facebook.com ngừng phân giải từ khoảng 15:50 đến khoảng 21:20 giờ quốc tế, tức khoảng năm tiếng rưỡi. Khôi phục chậm vì kỹ sư phải đến tận nơi, và sự cố DNS làm hỏng luôn nhiều công cụ nội bộ dùng để sửa lỗi [6]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Hai sự cố trên là nghiên cứu tình huống, không cho biết tần suất chung; bản tường trình năm 2021 lại do chính công ty gây ra sự cố viết [6]. Trong vụ Facebook, phần còn lại của Internet vẫn chạy, đúng như Baran hình dung. Nhưng «không có trung tâm» là đặc điểm của mạng, không phải của dịch vụ: khi người dùng dồn về vài nền tảng, một lỗi ở một công ty vẫn chạm tới rất nhiều người.",
+     "RIPE NCC nêu các biện pháp hạn chế thông báo sai, như đăng ký định tuyến và chứng thực bằng chứng thư số, nhưng hiệu quả phụ thuộc vào việc từng nhà mạng tự áp dụng [5]. Cuối cùng, bản ghi nhớ của Baran là một đề xuất lý thuyết; Internet thực tế hình thành từ đóng góp của nhiều nhóm khác."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi «mất mạng», bốn khả năng ứng với bốn chỗ khác nhau: đường truyền vật lý, đường đi giữa các mạng, việc tra tên, hoặc chính dịch vụ ở đầu kia. Một trang không mở được trong khi các trang khác vẫn chạy thì lỗi nhiều khả năng nằm ở tên miền hoặc ở dịch vụ đó, không phải ở nhà mạng. Với doanh nghiệp, tên miền và DNS là điểm dễ bị quên: cấu hình sai thì trang web, thư điện tử cùng biến mất dù máy chủ vẫn chạy. Vụ năm 2021 còn cho một bài học vận hành: đừng để công cụ dùng lúc khẩn cấp phụ thuộc vào chính hệ thống mà nó phải cứu."
+    ]
+   }
+  ],
+  "keys": [
+   "Internet là mạng của nhiều mạng riêng nối với nhau bằng quy ước chung, không có trung tâm điều khiển.",
+   "Chuyển mạch gói cắt dữ liệu thành gói có địa chỉ, mỗi gói được chuyển tiếp qua từng nút, nên mạng vẫn chạy khi một phần bị hỏng.",
+   "IP chỉ chuyển gói và không bảo đảm; độ tin cậy do TCP ở hai máy đầu cuối lo, nhờ đó phần giữa của mạng rất đơn giản.",
+   "DNS đổi tên thành địa chỉ, BGP cho các mạng báo cho nhau đường đi; hai cơ chế này đều phân tán và dựa trên lòng tin.",
+   "Mạng không có trung tâm nhưng dịch vụ thì tập trung: một lỗi cấu hình ở một công ty có thể làm dịch vụ biến mất toàn cầu."
+  ],
+  "terms": [
+   {
+    "t": "Gói tin (packet)",
+    "d": "Mảnh dữ liệu nhỏ mang kèm địa chỉ nơi gửi và nơi nhận, được chuyển riêng rẽ qua mạng."
+   },
+   {
+    "t": "Giao thức IP (Internet Protocol)",
+    "d": "Quy ước đánh địa chỉ và chuyển gói tin giữa các mạng, không bảo đảm gói đến nơi."
+   },
+   {
+    "t": "Giao thức TCP (Transmission Control Protocol)",
+    "d": "Quy ước chạy ở hai máy đầu cuối để phát hiện gói mất và gửi lại, tạo ra kết nối tin cậy."
+   },
+   {
+    "t": "Hệ thống tên miền (Domain Name System, DNS)",
+    "d": "Hệ thống phân cấp, phân tán dùng để đổi tên miền thành địa chỉ số của máy."
+   },
+   {
+    "t": "Hệ tự trị (autonomous system)",
+    "d": "Một mạng thành viên của Internet, gồm các bộ định tuyến dưới cùng một quản trị kỹ thuật."
+   },
+   {
+    "t": "Giao thức BGP (Border Gateway Protocol)",
+    "d": "Quy ước để các hệ tự trị thông báo cho nhau những dải địa chỉ mà mình đi tới được."
+   }
+  ],
+  "src": [
+   {
+    "c": "Baran, P. (1964). On Distributed Communications: I. Introduction to Distributed Communications Networks. RAND Corporation, Memorandum RM-3420-PR.",
+    "u": "https://www.rand.org/pubs/research_memoranda/RM3420.html"
+   },
+   {
+    "c": "Braden, R. (Ed.) (1989). Requirements for Internet Hosts: Communication Layers. RFC 1122, 10/1989.",
+    "u": "https://www.rfc-editor.org/rfc/rfc1122"
+   },
+   {
+    "c": "Mockapetris, P. (1987). Domain Names: Concepts and Facilities. RFC 1034, 11/1987; và Internet Assigned Numbers Authority (IANA), Root Servers (danh sách máy chủ gốc, truy cập tháng 12/2026).",
+    "u": "https://www.rfc-editor.org/rfc/rfc1034"
+   },
+   {
+    "c": "Rekhter, Y., Li, T., & Hares, S. (Eds.) (2006). A Border Gateway Protocol 4 (BGP-4). RFC 4271, 1/2006.",
+    "u": "https://www.rfc-editor.org/rfc/rfc4271"
+   },
+   {
+    "c": "RIPE NCC (2008). YouTube Hijacking: A RIPE NCC RIS case study. RIPE Network Coordination Centre, 17/3/2008.",
+    "u": "https://www.ripe.net/about-us/news/youtube-hijacking-a-ripe-ncc-ris-case-study/"
+   },
+   {
+    "c": "Janardhan, S. (2021). More details about the October 4 outage. Engineering at Meta, 5/10/2021; và Cloudflare (2021). Understanding how Facebook disappeared from the Internet. The Cloudflare Blog, 4/10/2021.",
+    "u": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao theo phân tích của Baran, mạng phân tán dạng lưới bền hơn mạng tập trung?",
+    "o": [
+     "Vì mỗi đường nối trong mạng lưới được chế tạo chắc chắn hơn hẳn",
+     "Vì mạng lưới dùng ít đường nối hơn nên ít chỗ có thể hỏng hơn",
+     "Vì mạng lưới có một trung tâm dự phòng luôn sẵn sàng thay thế",
+     "Vì khi một nút hỏng, khối tin vẫn còn đường khác để đi vòng qua"
+    ],
+    "a": 3,
+    "why": "Độ bền đến từ số đường thay thế, không phải từ chất lượng từng đường: Baran cho thấy mạng lưới vẫn bền dù từng đường nối rẻ và kém tin cậy. Mạng lưới dùng nhiều đường nối hơn chứ không ít hơn."
+   },
+   {
+    "q": "Bạn gửi một tệp lớn và vài gói tin bị mất dọc đường, nhưng tệp nhận được vẫn nguyên vẹn. Theo bài, cơ chế nào làm được điều đó?",
+    "o": [
+     "Các bộ định tuyến ở giữa mạng giữ bản sao và tự gửi lại gói mất",
+     "Giao thức TCP ở hai máy đầu cuối phát hiện gói mất và gửi lại",
+     "Giao thức IP bảo đảm mọi gói tin đều đến nơi theo đúng thứ tự",
+     "Hệ thống DNS ghi nhớ nội dung các gói tin và khôi phục khi cần"
+    ],
+    "a": 1,
+    "why": "IP không bảo đảm gói đến nơi; độ tin cậy do TCP ở hai đầu lo. Phần giữa của mạng chỉ chuyển gói đi tiếp, còn DNS chỉ làm việc tra tên."
+   },
+   {
+    "q": "Trong sự cố ngày 4/10/2021, máy chủ của Facebook vẫn chạy. Vì sao người dùng trên thế giới vẫn không truy cập được?",
+    "o": [
+     "Vì đường tới máy chủ DNS của hãng bị rút khỏi bản đồ định tuyến",
+     "Vì các tuyến cáp quang biển nối tới trung tâm dữ liệu bị đứt",
+     "Vì 13 máy chủ gốc của hệ thống tên miền toàn cầu ngừng hoạt động",
+     "Vì các nhà mạng trên thế giới đồng loạt chặn địa chỉ của hãng"
+    ],
+    "a": 0,
+    "why": "Máy chủ DNS của hãng tự rút thông báo BGP khi mất liên lạc với trung tâm dữ liệu, nên phần còn lại của Internet không còn biết đường tới chúng. Cáp biển và máy chủ gốc không liên quan."
+   },
+   {
+    "q": "Vụ YouTube năm 2008 phơi bày điểm yếu nào trong cách các mạng báo đường đi cho nhau?",
+    "o": [
+     "Giao thức BGP quá chậm nên thông báo mất nhiều ngày mới lan ra",
+     "Giao thức BGP chỉ cho phép mỗi quốc gia có một nhà mạng duy nhất",
+     "Các mạng tin lời thông báo của nhau mà không kiểm chứng gì thêm",
+     "Các mạng buộc phải xin phép một cơ quan trung tâm trước khi báo"
+    ],
+    "a": 2,
+    "why": "Thông báo sai của một nhà mạng được nhà mạng cấp trên tin và truyền tiếp ra toàn cầu chỉ trong ít phút. Không có cơ quan trung tâm nào duyệt, đó vừa là điểm mạnh vừa là điểm yếu."
+   },
+   {
+    "q": "Trang web công ty bạn không mở được, trong khi mọi trang web khác vẫn vào bình thường từ cùng máy tính. Theo bài, nên nghi ngờ chỗ nào trước?",
+    "o": [
+     "Đường truyền Wi-Fi hoặc dây cáp nối máy tính với bộ phát",
+     "Tên miền, DNS hoặc máy chủ của chính trang web công ty",
+     "Tuyến cáp quang biển quốc tế mà nhà mạng đang sử dụng",
+     "Giao thức IP trên máy tính đã bị hỏng và cần cài đặt lại"
+    ],
+    "a": 1,
+    "why": "Các trang khác vẫn vào được chứng tỏ đường truyền và máy tính còn tốt. Lỗi riêng một trang thường nằm ở tên miền, DNS hoặc máy chủ của trang đó."
+   },
+   {
+    "q": "Nhận định nào phản ánh đúng nhất ý «mạng không có trung tâm nhưng dịch vụ thì tập trung»?",
+    "o": [
+     "Internet do một tổ chức quốc tế điều hành nên hiếm khi gặp sự cố lớn",
+     "Mỗi dịch vụ lớn có mạng Internet riêng, tách biệt với phần còn lại",
+     "Internet sẽ ngừng hoạt động nếu một nền tảng lớn gặp lỗi cấu hình",
+     "Internet vẫn chạy khi một hãng lỗi, nhưng người dùng hãng đó mất dịch vụ"
+    ],
+    "a": 3,
+    "why": "Trong vụ năm 2021, phần còn lại của Internet vẫn hoạt động, chỉ các dịch vụ của một công ty biến mất. Độ bền của mạng không tự động thành độ bền của từng dịch vụ."
+   }
+  ],
+  "think": {
+   "q": "Hãy kể ra những tên miền mà công việc của bạn phụ thuộc (trang web, thư điện tử, phần mềm trực tuyến). Ai đang quản lý tên miền và DNS của tổ chức bạn, khi nào chúng hết hạn, và nếu chúng ngừng phân giải trong sáu giờ thì việc gì dừng lại?",
+   "pts": [
+    "Phân biệt được bốn chỗ có thể hỏng: đường truyền vật lý, định tuyến giữa các mạng, tra tên, và dịch vụ ở đầu kia.",
+    "Xác định được người hoặc nhà cung cấp đang giữ tên miền và DNS của tổ chức, cùng thời hạn gia hạn.",
+    "Nêu được những việc phụ thuộc vào một tên miền duy nhất, ví dụ thư điện tử và trang bán hàng.",
+    "Đề xuất được một biện pháp cụ thể: kênh liên lạc dự phòng không dùng chung tên miền, hoặc lịch nhắc gia hạn."
+   ]
+  },
+  "vid": {
+   "id": "AYdF7b3nMto",
+   "t": "The Internet: Packets, Routing & Reliability",
+   "ch": "CodeAI",
+   "lang": "en"
+  }
+ },
+ {
   "id": "cn-01",
   "dom": "cn",
   "title": "Internet «trên mây» thực ra nằm dưới đáy biển",
@@ -161,6 +733,12 @@
     "Nêu được ít nhất một biện pháp dự phòng cụ thể, chẳng hạn bản sao dữ liệu cục bộ hoặc đường truyền thứ hai độc lập về tuyến.",
     "Nhận ra giới hạn của biện pháp đó, ví dụ hai nhà mạng vẫn có thể dùng chung một tuyến cáp."
    ]
+  },
+  "vid": {
+   "id": "Ve810FHZ1CQ",
+   "t": "Thin underwater cables hold the internet. See a map of them all.",
+   "ch": "Vox",
+   "lang": "en"
   }
  },
  {
@@ -328,6 +906,12 @@
     "Đánh giá được đây là dội một phần hay phản tác dụng hoàn toàn, có số liệu hoặc ước lượng đi kèm.",
     "Đề xuất được một chỉ tiêu tổng lượng để theo dõi song song với chỉ tiêu hiệu suất."
    ]
+  },
+  "vid": {
+   "id": "ouuGH8UgrKg",
+   "t": "Các trung tâm dữ liệu tiêu tốn lượng điện, nước khổng lồ  VTV24",
+   "ch": "VTV24",
+   "lang": "vi"
   }
  },
  {
@@ -500,6 +1084,191 @@
     "Cân nhắc chi phí công kỹ sư để tối ưu so với chi phí mua thêm phần cứng.",
     "Nêu được điều kiện để phần cứng chuyên dụng là đáng đầu tư: bài toán đủ lớn, ổn định và song song hóa được."
    ]
+  },
+  "vid": {
+   "id": "6-tKOHICqrI",
+   "t": "Integrated Circuits & Moore's Law: Crash Course Computer Science #17",
+   "ch": "CrashCourse",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "cn-05",
+  "dom": "cn",
+  "title": "Hạ tầng số nghìn tỷ đô do vài người làm ngoài giờ bảo trì",
+  "q": "Phần lớn phần mềm trên thế giới được dựng trên những thư viện mã nguồn mở miễn phí. Ai đang trả công cho những người giữ các thư viện ấy chạy ổn định, và điều gì xảy ra khi không ai trả?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: con đường ai cũng đi mà không ai trả phí",
+    "p": [
+     "Một ứng dụng ngân hàng, một trang thương mại điện tử hay phần mềm trong ô tô hiếm khi được viết từ con số không. Chúng được lắp ghép từ hàng trăm thư viện **mã nguồn mở** (open source) mà ai cũng được dùng miễn phí. Trong báo cáo «Roads and Bridges» do Quỹ Ford xuất bản (2016), Nadia Eghbal ví các thư viện này với đường sá và cầu cống: mọi hoạt động kinh tế đều chạy trên đó, nhưng khác với đường thật, hầu như không có cơ chế chung nào trả tiền duy tu [1].",
+     "Nghiên cứu của Manuel Hoffmann, Frank Nagle và Yanuo Zhou tại Trường Kinh doanh Harvard (2024) thử định lượng khoảng chênh ấy. Chi phí để viết lại một lần toàn bộ số phần mềm nguồn mở được dùng rộng rãi ước khoảng 4,15 tỷ USD. Nhưng nếu mỗi doanh nghiệp đang dùng phải tự viết lấy cho mình, tổng chi phí sẽ vào khoảng 8,8 nghìn tỷ USD; doanh nghiệp sẽ phải chi cho phần mềm gấp khoảng 3,5 lần hiện nay. Nghiên cứu cũng cho thấy phần lớn giá trị này, trên 90%, do khoảng 5% số lập trình viên nguồn mở tạo ra [2]."
+    ]
+   },
+   {
+    "h": "Bằng chứng: ba sự cố, một cấu trúc",
+    "p": [
+     "Năm 2014, lỗi Heartbleed được phát hiện trong OpenSSL, thư viện mã hóa được phần lớn máy chủ web khi đó sử dụng. Theo tường thuật của Eghbal, vào thời điểm ấy dự án chỉ có một người làm toàn thời gian và nhận khoảng 2.000 USD tiền quyên góp mỗi năm [1].",
+     "Tháng 12/2021, một lỗ hổng nghiêm trọng được công bố trong Log4j, thư viện ghi nhật ký của Java do tình nguyện viên duy trì. Hội đồng Rà soát An toàn Không gian mạng của Mỹ (CSRB, 2022) gọi đây là «lỗ hổng lưu cữu», dự báo các bản chưa vá sẽ còn tồn tại trong hệ thống nhiều năm, có thể một thập kỷ hoặc hơn, và nhận xét rằng người phát triển nguồn mở thường không được trả công để bảo trì [3].",
+     "Tháng 3/2024, kỹ sư Andres Freund tình cờ phát hiện một cửa hậu trong xz, công cụ nén có mặt trên hầu hết bản Linux, khi tìm hiểu vì sao một thao tác đăng nhập chậm đi khoảng nửa giây. Theo dòng thời gian do Russ Cox tổng hợp, một tài khoản tên «Jia Tan» đã kiên trì đóng góp cho dự án từ cuối năm 2021, dần được người bảo trì duy nhất, vốn đang quá tải, trao quyền phát hành, rồi cài mã độc vào tháng 2/2024 [4]. Ở cả ba trường hợp, một thành phần mà rất nhiều hệ thống phụ thuộc lại dựa trên sức của một vài người."
+    ]
+   },
+   {
+    "h": "Lập luận: vì sao thị trường không tự sửa",
+    "p": [
+     "Eghbal mô tả đây là bài toán **hàng hóa công**: vì ai cũng dùng được miễn phí, từng doanh nghiệp có lý do để chờ người khác đóng góp. Viết tính năng mới mang lại danh tiếng cho người viết, còn việc bảo trì âm thầm như rà lỗi, trả lời câu hỏi, cập nhật thì ít ai nhìn thấy [1]. Khảo sát của công ty Tidelift (2024) ghi nhận khoảng 60% người bảo trì trả lời rằng họ không được trả công cho việc này [5].",
+     "Niềm tin trấn an thường được viện dẫn là điều Eric Raymond gọi là «định luật Linus»: có đủ nhiều con mắt thì mọi lỗi đều lộ ra [6]. Các sự cố trên cho thấy điều kiện «đủ nhiều con mắt» không tự động được thỏa mãn: số người dùng một thư viện rất lớn, nhưng số người thực sự đọc mã của nó có thể rất nhỏ."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Con số 8,8 nghìn tỷ USD là chi phí thay thế dưới giả định mỗi doanh nghiệp tự viết lại toàn bộ, không phải giá trị thị trường hay doanh thu bị mất; các tác giả trình bày nó như một ước tính theo phương pháp đó [2]. Khảo sát của Tidelift do một công ty kinh doanh chính dịch vụ trả tiền cho người bảo trì thực hiện, với mẫu là người tự nguyện trả lời, nên không đại diện cho toàn bộ giới nguồn mở [5].",
+     "Cũng có bằng chứng theo chiều ngược lại. Cửa hậu xz bị phát hiện trước khi lan tới các bản Linux phổ biến dùng cho máy chủ, chính nhờ mã nguồn và lịch sử thay đổi công khai để người ngoài kiểm tra [4]; với phần mềm đóng, việc truy vết tương tự khó hơn nhiều. Ba sự cố nổi tiếng cũng không cho biết tỷ lệ rủi ro chung, vì các dự án vận hành ổn định không lên báo."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "CSRB khuyến nghị các tổ chức lập và duy trì danh mục những thành phần phần mềm mình đang dùng, đồng thời khuyến nghị khu vực công và tư cùng đầu tư cho những dự án nguồn mở trọng yếu [3]. Với một doanh nghiệp, điều đó quy về ba câu hỏi: sản phẩm của mình phụ thuộc vào những thư viện nào, mỗi thư viện có bao nhiêu người bảo trì đang hoạt động, và mình đã đóng góp gì (tiền tài trợ, giờ công kỹ sư, báo lỗi) cho những thư viện mà nếu hỏng thì sản phẩm dừng. «Miễn phí» ở đây là miễn phí bản quyền, không phải miễn chi phí duy trì; chi phí ấy chỉ đang do người khác gánh."
+    ]
+   }
+  ],
+  "keys": [
+   "Phần mềm nguồn mở vận hành như hạ tầng công cộng: mọi người cùng dùng nhưng ít cơ chế chung trả tiền duy tu.",
+   "Ước tính của Hoffmann, Nagle và Zhou (2024): viết lại một lần tốn khoảng 4,15 tỷ USD, nhưng nếu mỗi doanh nghiệp tự viết thì tốn khoảng 8,8 nghìn tỷ USD.",
+   "Heartbleed, Log4j và xz có chung cấu trúc: thành phần được dùng rất rộng nhưng dựa vào một vài người bảo trì.",
+   "Số người dùng đông không có nghĩa là số người đọc và kiểm tra mã đông.",
+   "Miễn phí bản quyền không có nghĩa là không có chi phí duy trì; doanh nghiệp cần biết mình phụ thuộc vào thư viện nào."
+  ],
+  "terms": [
+   {
+    "t": "Mã nguồn mở (open source software)",
+    "d": "Phần mềm có mã nguồn công khai, cho phép mọi người dùng, sửa và phân phối lại theo giấy phép."
+   },
+   {
+    "t": "Hàng hóa công (public good)",
+    "d": "Thứ mà mọi người cùng dùng được và không thể loại ai ra, nên dễ bị dùng mà không đóng góp."
+   },
+   {
+    "t": "Người bảo trì (maintainer)",
+    "d": "Người chịu trách nhiệm duyệt thay đổi, sửa lỗi và phát hành các phiên bản của một dự án phần mềm."
+   },
+   {
+    "t": "Phụ thuộc phần mềm (software dependency)",
+    "d": "Thư viện hoặc thành phần bên ngoài mà một phần mềm cần có để chạy được."
+   },
+   {
+    "t": "Chi phí thay thế (replacement cost)",
+    "d": "Số tiền phải bỏ ra để tự làm lại một tài sản nếu tài sản đó không tồn tại."
+   }
+  ],
+  "src": [
+   {
+    "c": "Eghbal, N. (2016). Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure. New York: Ford Foundation."
+   },
+   {
+    "c": "Hoffmann, M., Nagle, F., & Zhou, Y. (2024). The Value of Open Source Software. Harvard Business School Strategy Unit Working Paper No. 24-038.",
+    "u": "https://ssrn.com/abstract=4693148"
+   },
+   {
+    "c": "Cyber Safety Review Board (2022). Review of the December 2021 Log4j Event. U.S. Department of Homeland Security, 11/7/2022.",
+    "u": "https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf"
+   },
+   {
+    "c": "Cox, R. (2024). Timeline of the xz open source attack. research.swtch.com; lỗ hổng mang mã CVE-2024-3094 trong cơ sở dữ liệu National Vulnerability Database (NIST).",
+    "u": "https://research.swtch.com/xz-timeline"
+   },
+   {
+    "c": "Tidelift (2024). The 2024 Tidelift State of the Open Source Maintainer Report. Tidelift, Inc."
+   },
+   {
+    "c": "Raymond, E. S. (1999). The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary. Sebastopol, CA: O'Reilly."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao Eghbal ví thư viện nguồn mở với đường sá và cầu cống?",
+    "o": [
+     "Vì chúng do nhà nước xây dựng và quản lý hoàn toàn bằng ngân sách công",
+     "Vì chúng chỉ phục vụ các doanh nghiệp trong ngành vận tải và hậu cần",
+     "Vì chúng cũ kỹ và cần được thay bằng hạ tầng thương mại",
+     "Vì mọi hoạt động đều chạy trên đó nhưng ít ai trả tiền duy tu"
+    ],
+    "a": 3,
+    "why": "Phép ví nhấn vào tính hạ tầng dùng chung và sự thiếu cơ chế trả tiền bảo trì. Khác với đường thật, phần lớn thư viện nguồn mở không do nhà nước tài trợ."
+   },
+   {
+    "q": "Con số 8,8 nghìn tỷ USD trong nghiên cứu của Hoffmann, Nagle và Zhou đo điều gì?",
+    "o": [
+     "Doanh thu hằng năm của các công ty kinh doanh phần mềm nguồn mở",
+     "Chi phí nếu mỗi doanh nghiệp đang dùng phải tự viết lại phần mềm",
+     "Thiệt hại do các lỗ hổng trong phần mềm nguồn mở gây ra mỗi năm",
+     "Tổng tiền tài trợ mà các dự án nguồn mở đã nhận được đến nay"
+    ],
+    "a": 1,
+    "why": "Đây là chi phí thay thế phía người dùng: giả định không có nguồn mở và từng doanh nghiệp tự viết. Nó không phải doanh thu, thiệt hại hay tiền tài trợ."
+   },
+   {
+    "q": "Điểm chung về cấu trúc giữa ba sự cố Heartbleed, Log4j và xz là gì?",
+    "o": [
+     "Thành phần dùng rất rộng nhưng dựa vào rất ít người bảo trì",
+     "Ba vụ đều do cùng một nhóm tấn công có tổ chức đứng sau thực hiện",
+     "Ba vụ đều xảy ra với phần mềm đóng của các tập đoàn công nghệ lớn",
+     "Thành phần ít người dùng nên không ai quan tâm kiểm tra mã nguồn"
+    ],
+    "a": 0,
+    "why": "Cả ba là thư viện nguồn mở có mặt trong vô số hệ thống nhưng chỉ có một vài người duy trì. Hai vụ đầu là lỗi vô ý, chỉ vụ xz là cài cắm có chủ đích."
+   },
+   {
+    "q": "Một giám đốc nói: «Thư viện này có hàng triệu lượt tải nên chắc chắn đã có rất nhiều người kiểm tra mã». Bài chỉ ra lỗ hổng nào trong lập luận ấy?",
+    "o": [
+     "Lượt tải nhiều chứng tỏ thư viện đã quá cũ và sắp bị thay thế",
+     "Thư viện càng phổ biến thì càng chắc chắn có mã độc cài sẵn",
+     "Số người dùng lớn không đồng nghĩa với số người đọc mã lớn",
+     "Kiểm tra mã chỉ có giá trị khi do cơ quan nhà nước thực hiện"
+    ],
+    "a": 2,
+    "why": "«Định luật Linus» cần đủ nhiều người thực sự đọc mã. Các sự cố cho thấy thư viện rất phổ biến vẫn có thể chỉ có một vài người xem xét kỹ."
+   },
+   {
+    "q": "Vì sao bài đề nghị thận trọng với con số «60% người bảo trì không được trả công»?",
+    "o": [
+     "Vì khảo sát được thực hiện từ trước khi xảy ra sự cố Heartbleed",
+     "Vì con số chỉ tính những người bảo trì đang làm việc tại nước Mỹ",
+     "Vì các tác giả đã rút lại kết quả sau khi bị phản biện",
+     "Vì khảo sát do công ty có lợi ích liên quan làm, mẫu tự nguyện"
+    ],
+    "a": 3,
+    "why": "Tidelift kinh doanh dịch vụ trả tiền cho người bảo trì và mẫu là người tự nguyện trả lời, nên kết quả có thể không đại diện. Điều này không có nghĩa con số sai, chỉ là cần đọc kèm giới hạn."
+   },
+   {
+    "q": "Vụ xz được bài dùng làm bằng chứng cho cả hai phía của tranh luận. Phía «ủng hộ tính mở» dựa vào chi tiết nào?",
+    "o": [
+     "Kẻ tấn công phải mất hơn hai năm kiên trì mới chiếm được lòng tin của dự án",
+     "Mã và lịch sử thay đổi công khai giúp người ngoài phát hiện và truy vết",
+     "Người bảo trì ban đầu đã từ chối mọi đóng góp đến từ người lạ",
+     "Các bản Linux thương mại đã chặn được cửa hậu nhờ hợp đồng hỗ trợ"
+    ],
+    "a": 1,
+    "why": "Cửa hậu bị một kỹ sư bên ngoài phát hiện và dòng thời gian được dựng lại nhờ mọi thay đổi đều công khai. Chi tiết kẻ tấn công kiên trì hơn hai năm là bằng chứng cho phía rủi ro."
+   }
+  ],
+  "think": {
+   "q": "Sản phẩm, trang web hoặc quy trình làm việc của tổ chức bạn đang dựa vào những phần mềm miễn phí nào? Nếu một trong số đó ngừng được bảo trì vào ngày mai, ai trong tổ chức sẽ biết, và tổ chức đã đóng góp gì cho nó?",
+   "pts": [
+    "Kể tên được ít nhất hai phần mềm hoặc thư viện nguồn mở mà tổ chức phụ thuộc.",
+    "Nhận ra tổ chức có hay chưa có danh mục các thành phần phần mềm đang dùng.",
+    "Phân biệt miễn phí bản quyền với chi phí duy trì do người khác gánh.",
+    "Đề xuất được một hình thức đóng góp khả thi: tài trợ, giờ công kỹ sư, báo lỗi hoặc viết tài liệu."
+   ]
+  },
+  "vid": {
+   "id": "LY8_35a_DEA",
+   "t": "XZ Exploit - Computerphile",
+   "ch": "Computerphile",
+   "lang": "en"
   }
  },
  {
@@ -676,179 +1445,190 @@
     "Nêu được bằng chứng từ số liệu chi phí thực tế của tổ chức thay vì chỉ suy đoán.",
     "Đề xuất được một cách giảm mức tùy biến hoặc chuẩn hóa một phần để đường chi phí dốc hơn."
    ]
+  },
+  "vid": {
+   "id": "sUvaYycoWqI",
+   "t": "How solar energy got so cheap, and why it's not everywhere (yet)",
+   "ch": "DW Planet A",
+   "lang": "en"
   }
  },
  {
-  "id": "cn-05",
+  "id": "cn-07",
   "dom": "cn",
-  "title": "Hạ tầng số nghìn tỷ đô do vài người làm ngoài giờ bảo trì",
-  "q": "Phần lớn phần mềm trên thế giới được dựng trên những thư viện mã nguồn mở miễn phí. Ai đang trả công cho những người giữ các thư viện ấy chạy ổn định, và điều gì xảy ra khi không ai trả?",
-  "lv": 2,
+  "title": "Thêm người vào dự án phần mềm trễ hạn: vì sao càng trễ thêm?",
+  "q": "Xây nhà chậm tiến độ thì thêm thợ. Vì sao cùng cách làm ấy với phần mềm lại thường phản tác dụng, và vì sao những dự án phần mềm lớn hay trượt xa đến vậy?",
+  "lv": 3,
   "secs": [
    {
-    "h": "Vấn đề: con đường ai cũng đi mà không ai trả phí",
+    "h": "Vấn đề: đơn vị «tháng công» đánh lừa người lập kế hoạch",
     "p": [
-     "Một ứng dụng ngân hàng, một trang thương mại điện tử hay phần mềm trong ô tô hiếm khi được viết từ con số không. Chúng được lắp ghép từ hàng trăm thư viện **mã nguồn mở** (open source) mà ai cũng được dùng miễn phí. Trong báo cáo «Roads and Bridges» do Quỹ Ford xuất bản (2016), Nadia Eghbal ví các thư viện này với đường sá và cầu cống: mọi hoạt động kinh tế đều chạy trên đó, nhưng khác với đường thật, hầu như không có cơ chế chung nào trả tiền duy tu [1].",
-     "Nghiên cứu của Manuel Hoffmann, Frank Nagle và Yanuo Zhou tại Trường Kinh doanh Harvard (2024) thử định lượng khoảng chênh ấy. Chi phí để viết lại một lần toàn bộ số phần mềm nguồn mở được dùng rộng rãi ước khoảng 4,15 tỷ USD. Nhưng nếu mỗi doanh nghiệp đang dùng phải tự viết lấy cho mình, tổng chi phí sẽ vào khoảng 8,8 nghìn tỷ USD; doanh nghiệp sẽ phải chi cho phần mềm gấp khoảng 3,5 lần hiện nay. Nghiên cứu cũng cho thấy phần lớn giá trị này, trên 90%, do khoảng 5% số lập trình viên nguồn mở tạo ra [2]."
+     "Khi một dự án chậm, phản xạ quản lý quen thuộc là bổ sung người. Năm 1975, Frederick Brooks, người từng chỉ huy việc phát triển hệ điều hành OS/360 của IBM, đúc kết kinh nghiệm thành một câu về sau mang tên **định luật Brooks**: thêm người vào một dự án phần mềm đang trễ sẽ làm nó trễ hơn [1].",
+     "Lập luận của Brooks nhằm vào đơn vị đo «tháng công» (man-month). Người và tháng chỉ hoán đổi được cho nhau khi công việc chia nhỏ được mà các phần không cần trao đổi với nhau, như hái bông. Phần mềm không như vậy vì ba lý do. Người mới cần thời gian để hiểu hệ thống, và người hướng dẫn chính là những người đang làm việc hiệu quả nhất. Số kênh trao đổi giữa n người là n(n−1)/2, tăng nhanh hơn nhiều so với số người. Và có những việc về bản chất không chia được, như ông ví: mang thai mất chín tháng, bất kể giao cho bao nhiêu người [1]."
     ]
    },
    {
-    "h": "Bằng chứng: ba sự cố, một cấu trúc",
+    "h": "Bằng chứng: rủi ro nằm ở đuôi phân phối",
     "p": [
-     "Năm 2014, lỗi Heartbleed được phát hiện trong OpenSSL, thư viện mã hóa được phần lớn máy chủ web khi đó sử dụng. Theo tường thuật của Eghbal, vào thời điểm ấy dự án chỉ có một người làm toàn thời gian và nhận khoảng 2.000 USD tiền quyên góp mỗi năm [1].",
-     "Tháng 12/2021, một lỗ hổng nghiêm trọng được công bố trong Log4j, thư viện ghi nhật ký của Java do tình nguyện viên duy trì. Hội đồng Rà soát An toàn Không gian mạng của Mỹ (CSRB, 2022) gọi đây là «lỗ hổng lưu cữu», dự báo các bản chưa vá sẽ còn tồn tại trong hệ thống nhiều năm, có thể một thập kỷ hoặc hơn, và nhận xét rằng người phát triển nguồn mở thường không được trả công để bảo trì [3].",
-     "Tháng 3/2024, kỹ sư Andres Freund tình cờ phát hiện một cửa hậu trong xz, công cụ nén có mặt trên hầu hết bản Linux, khi tìm hiểu vì sao một thao tác đăng nhập chậm đi khoảng nửa giây. Theo dòng thời gian do Russ Cox tổng hợp, một tài khoản tên «Jia Tan» đã kiên trì đóng góp cho dự án từ cuối năm 2021, dần được người bảo trì duy nhất, vốn đang quá tải, trao quyền phát hành, rồi cài mã độc vào tháng 2/2024 [4]. Ở cả ba trường hợp, một thành phần mà rất nhiều hệ thống phụ thuộc lại dựa trên sức của một vài người."
+     "Bent Flyvbjerg và Alexander Budzier (2011) phân tích 1.471 dự án công nghệ thông tin. Mức đội vốn trung bình là 27%, không quá tệ so với các loại dự án khác. Nhưng con số trung bình che đi điều đáng sợ: cứ sáu dự án thì có một dự án thuộc nhóm «thiên nga đen», với mức đội vốn bình quân 200% và trễ tiến độ gần 70% [2]. Rủi ro của dự án phần mềm không nằm ở chỗ thường xuyên trượt một ít, mà ở chỗ một phần đáng kể trượt rất xa."
     ]
    },
    {
-    "h": "Lập luận: vì sao thị trường không tự sửa",
+    "h": "Hai cơ chế làm phần mềm chậm dần",
     "p": [
-     "Eghbal mô tả đây là bài toán **hàng hóa công**: vì ai cũng dùng được miễn phí, từng doanh nghiệp có lý do để chờ người khác đóng góp. Viết tính năng mới mang lại danh tiếng cho người viết, còn việc bảo trì âm thầm như rà lỗi, trả lời câu hỏi, cập nhật thì ít ai nhìn thấy [1]. Khảo sát của công ty Tidelift (2024) ghi nhận khoảng 60% người bảo trì trả lời rằng họ không được trả công cho việc này [5].",
-     "Niềm tin trấn an thường được viện dẫn là điều Eric Raymond gọi là «định luật Linus»: có đủ nhiều con mắt thì mọi lỗi đều lộ ra [6]. Các sự cố trên cho thấy điều kiện «đủ nhiều con mắt» không tự động được thỏa mãn: số người dùng một thư viện rất lớn, nhưng số người thực sự đọc mã của nó có thể rất nhỏ."
+     "Cơ chế thứ nhất là **nợ kỹ thuật** (technical debt), ẩn dụ do Ward Cunningham đưa ra năm 1992. Đưa ra một đoạn mã chưa hoàn chỉnh để kịp hạn giống như vay nợ: một khoản nợ nhỏ giúp đi nhanh hơn, miễn là được trả sớm bằng cách viết lại. Nếu không trả, mỗi thay đổi về sau phải trả «lãi» dưới dạng thời gian vòng tránh những chỗ làm tạm, và đến một lúc cả nhóm chỉ còn đủ sức trả lãi [3].",
+     "Cơ chế thứ hai là điều Melvin Conway nêu năm 1968, về sau gọi là **định luật Conway**: tổ chức nào thiết kế hệ thống thì hệ thống ấy sẽ có cấu trúc sao chép cấu trúc giao tiếp của chính tổ chức đó [4]. Alan MacCormack, Carliss Baldwin và John Rusnak (2012) kiểm định giả thuyết này bằng cách so sánh từng cặp phần mềm cùng chức năng, một bên do công ty với đội ngũ gắn kết chặt phát triển, một bên do cộng đồng nguồn mở phân tán phát triển. Ở mọi cặp, sản phẩm của tổ chức phân tán có tính mô-đun cao hơn; chênh lệch về khả năng một thay đổi lan sang các thành phần khác lên tới sáu lần [5].",
+     "Hai cơ chế này giải thích vì sao thêm người càng khó phát huy: hệ thống càng nhiều nợ và càng ràng buộc chằng chịt thì người mới càng lâu hiểu, và càng ít việc có thể chia ra làm độc lập."
     ]
    },
    {
     "h": "Phản biện và giới hạn",
     "p": [
-     "Con số 8,8 nghìn tỷ USD là chi phí thay thế dưới giả định mỗi doanh nghiệp tự viết lại toàn bộ, không phải giá trị thị trường hay doanh thu bị mất; các tác giả trình bày nó như một ước tính theo phương pháp đó [2]. Khảo sát của Tidelift do một công ty kinh doanh chính dịch vụ trả tiền cho người bảo trì thực hiện, với mẫu là người tự nguyện trả lời, nên không đại diện cho toàn bộ giới nguồn mở [5].",
-     "Cũng có bằng chứng theo chiều ngược lại. Cửa hậu xz bị phát hiện trước khi lan tới các bản Linux phổ biến dùng cho máy chủ, chính nhờ mã nguồn và lịch sử thay đổi công khai để người ngoài kiểm tra [4]; với phần mềm đóng, việc truy vết tương tự khó hơn nhiều. Ba sự cố nổi tiếng cũng không cho biết tỷ lệ rủi ro chung, vì các dự án vận hành ổn định không lên báo."
+     "Chính Brooks viết rằng phát biểu của mình là một sự đơn giản hóa quá mức. Trong ấn bản kỷ niệm 20 năm, ông ghi nhận các nghiên cứu mô phỏng về sau cho thấy thêm người vào dự án trễ luôn làm dự án **tốn kém hơn**, nhưng không phải lúc nào cũng làm nó trễ hơn; kết quả phụ thuộc vào thời điểm bổ sung và cách chia việc [1].",
+     "Dữ liệu từ nguồn mở còn đi ngược hẳn. Charles Schweik và cộng sự (2008) phân tích một tập lớn dự án trên SourceForge và thấy dự án có thêm lập trình viên thì xác suất thành công cao hơn [6]. Một cách dung hòa khớp với kết quả của MacCormack và cộng sự: khi kiến trúc đủ mô-đun, công việc chia được và chi phí trao đổi thấp, nên điều kiện của định luật Brooks không còn giữ [5]. Cần lưu ý thêm: mẫu của Flyvbjerg và Budzier gồm chủ yếu các dự án lớn, không đại diện cho dự án nhỏ [2]; còn nợ kỹ thuật là một ẩn dụ, chưa có cách đo thống nhất [3]."
     ]
    },
    {
     "h": "Vận dụng",
     "p": [
-     "CSRB khuyến nghị các tổ chức lập và duy trì danh mục những thành phần phần mềm mình đang dùng, đồng thời khuyến nghị khu vực công và tư cùng đầu tư cho những dự án nguồn mở trọng yếu [3]. Với một doanh nghiệp, điều đó quy về ba câu hỏi: sản phẩm của mình phụ thuộc vào những thư viện nào, mỗi thư viện có bao nhiêu người bảo trì đang hoạt động, và mình đã đóng góp gì (tiền tài trợ, giờ công kỹ sư, báo lỗi) cho những thư viện mà nếu hỏng thì sản phẩm dừng. «Miễn phí» ở đây là miễn phí bản quyền, không phải miễn chi phí duy trì; chi phí ấy chỉ đang do người khác gánh."
+     "Với người quản lý không viết mã, các kết quả trên gợi ra mấy câu hỏi nên đặt khi một dự án phần mềm báo trễ. Việc còn lại có chia được thành các phần độc lập không, hay phụ thuộc lẫn nhau? Nếu bổ sung người, ai sẽ hướng dẫn họ và tiến độ của người đó bị ảnh hưởng thế nào? Thu hẹp phạm vi hoặc lùi hạn có rẻ hơn thêm người không? Vì rủi ro nằm ở đuôi, Flyvbjerg và Budzier khuyên chia dự án lớn thành những phần nhỏ, ngắn, có giá trị độc lập, để một phần trượt không kéo sập cả chương trình [2]. Và khi thiết kế một hệ thống mới, định luật Conway nhắc rằng sơ đồ tổ chức của nhóm cũng là một quyết định kiến trúc."
     ]
    }
   ],
   "keys": [
-   "Phần mềm nguồn mở vận hành như hạ tầng công cộng: mọi người cùng dùng nhưng ít cơ chế chung trả tiền duy tu.",
-   "Ước tính của Hoffmann, Nagle và Zhou (2024): viết lại một lần tốn khoảng 4,15 tỷ USD, nhưng nếu mỗi doanh nghiệp tự viết thì tốn khoảng 8,8 nghìn tỷ USD.",
-   "Heartbleed, Log4j và xz có chung cấu trúc: thành phần được dùng rất rộng nhưng dựa vào một vài người bảo trì.",
-   "Số người dùng đông không có nghĩa là số người đọc và kiểm tra mã đông.",
-   "Miễn phí bản quyền không có nghĩa là không có chi phí duy trì; doanh nghiệp cần biết mình phụ thuộc vào thư viện nào."
+   "Định luật Brooks: thêm người vào dự án phần mềm đang trễ thường làm nó trễ hơn, vì chi phí đào tạo và số kênh trao đổi tăng theo n(n−1)/2.",
+   "Rủi ro dự án công nghệ thông tin nằm ở đuôi: một trong sáu dự án đội vốn bình quân 200% dù mức trung bình chung chỉ là 27%.",
+   "Nợ kỹ thuật: làm tạm để kịp hạn giống vay nợ, không trả sớm thì mỗi thay đổi về sau phải trả lãi.",
+   "Định luật Conway: cấu trúc hệ thống sao chép cấu trúc giao tiếp của tổ chức làm ra nó.",
+   "Định luật Brooks không tuyệt đối: với kiến trúc mô-đun và công việc chia được, thêm người có thể giúp ích."
   ],
   "terms": [
    {
-    "t": "Mã nguồn mở (open source software)",
-    "d": "Phần mềm có mã nguồn công khai, cho phép mọi người dùng, sửa và phân phối lại theo giấy phép."
+    "t": "Định luật Brooks (Brooks's law)",
+    "d": "Nhận định rằng bổ sung nhân lực cho một dự án phần mềm đang trễ sẽ làm dự án trễ thêm."
    },
    {
-    "t": "Hàng hóa công (public good)",
-    "d": "Thứ mà mọi người cùng dùng được và không thể loại ai ra, nên dễ bị dùng mà không đóng góp."
+    "t": "Tháng công (man-month)",
+    "d": "Đơn vị ước lượng khối lượng công việc bằng số người nhân với số tháng, ngầm giả định người và thời gian hoán đổi được cho nhau."
    },
    {
-    "t": "Người bảo trì (maintainer)",
-    "d": "Người chịu trách nhiệm duyệt thay đổi, sửa lỗi và phát hành các phiên bản của một dự án phần mềm."
+    "t": "Nợ kỹ thuật (technical debt)",
+    "d": "Chi phí phải trả về sau do chọn giải pháp nhanh nhưng chưa hoàn chỉnh ở hiện tại."
    },
    {
-    "t": "Phụ thuộc phần mềm (software dependency)",
-    "d": "Thư viện hoặc thành phần bên ngoài mà một phần mềm cần có để chạy được."
+    "t": "Định luật Conway (Conway's law)",
+    "d": "Nhận định rằng thiết kế của một hệ thống phản chiếu cấu trúc giao tiếp của tổ chức tạo ra nó."
    },
    {
-    "t": "Chi phí thay thế (replacement cost)",
-    "d": "Số tiền phải bỏ ra để tự làm lại một tài sản nếu tài sản đó không tồn tại."
+    "t": "Tính mô-đun (modularity)",
+    "d": "Mức độ một hệ thống được chia thành các phần ít phụ thuộc nhau, có thể thay đổi riêng rẽ."
    }
   ],
   "src": [
    {
-    "c": "Eghbal, N. (2016). Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure. New York: Ford Foundation."
+    "c": "Brooks, F. P., Jr. (1995). The Mythical Man-Month: Essays on Software Engineering (Anniversary Edition; bản đầu 1975). Reading, MA: Addison-Wesley."
    },
    {
-    "c": "Hoffmann, M., Nagle, F., & Zhou, Y. (2024). The Value of Open Source Software. Harvard Business School Strategy Unit Working Paper No. 24-038.",
-    "u": "https://ssrn.com/abstract=4693148"
+    "c": "Flyvbjerg, B., & Budzier, A. (2011). Why your IT project may be riskier than you think. Harvard Business Review, 89(9).",
+    "u": "https://arxiv.org/abs/1304.0265"
    },
    {
-    "c": "Cyber Safety Review Board (2022). Review of the December 2021 Log4j Event. U.S. Department of Homeland Security, 11/7/2022.",
-    "u": "https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf"
+    "c": "Cunningham, W. (1992). The WyCash portfolio management system. Addendum to the Proceedings of OOPSLA '92 (Experience Report). ACM."
    },
    {
-    "c": "Cox, R. (2024). Timeline of the xz open source attack. research.swtch.com; lỗ hổng mang mã CVE-2024-3094 trong cơ sở dữ liệu National Vulnerability Database (NIST).",
-    "u": "https://research.swtch.com/xz-timeline"
+    "c": "Conway, M. E. (1968). How do committees invent? Datamation, 14(4), 28–31."
    },
    {
-    "c": "Tidelift (2024). The 2024 Tidelift State of the Open Source Maintainer Report. Tidelift, Inc."
+    "c": "MacCormack, A., Baldwin, C., & Rusnak, J. (2012). Exploring the duality between product and organizational architectures: A test of the «mirroring» hypothesis. Research Policy, 41(8), 1309–1324.",
+    "u": "https://doi.org/10.1016/j.respol.2012.04.011"
    },
    {
-    "c": "Raymond, E. S. (1999). The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary. Sebastopol, CA: O'Reilly."
+    "c": "Schweik, C. M., English, R. C., Kitsing, M., & Haire, S. (2008). Brooks' versus Linus' law: An empirical test of open source projects. Proceedings of the 2008 International Conference on Digital Government Research (dg.o 2008)."
    }
   ],
   "quiz": [
    {
-    "q": "Vì sao Eghbal ví thư viện nguồn mở với đường sá và cầu cống?",
+    "q": "Một nhóm 5 người tăng lên 10 người. Theo công thức Brooks dùng, số kênh trao đổi tiềm năng giữa các thành viên thay đổi thế nào?",
     "o": [
-     "Vì chúng do nhà nước xây dựng và quản lý hoàn toàn bằng ngân sách công",
-     "Vì chúng chỉ phục vụ các doanh nghiệp trong ngành vận tải và hậu cần",
-     "Vì chúng cũ kỹ và cần được thay bằng hạ tầng thương mại",
-     "Vì mọi hoạt động đều chạy trên đó nhưng ít ai trả tiền duy tu"
-    ],
-    "a": 3,
-    "why": "Phép ví nhấn vào tính hạ tầng dùng chung và sự thiếu cơ chế trả tiền bảo trì. Khác với đường thật, phần lớn thư viện nguồn mở không do nhà nước tài trợ."
-   },
-   {
-    "q": "Con số 8,8 nghìn tỷ USD trong nghiên cứu của Hoffmann, Nagle và Zhou đo điều gì?",
-    "o": [
-     "Doanh thu hằng năm của các công ty kinh doanh phần mềm nguồn mở",
-     "Chi phí nếu mỗi doanh nghiệp đang dùng phải tự viết lại phần mềm",
-     "Thiệt hại do các lỗ hổng trong phần mềm nguồn mở gây ra mỗi năm",
-     "Tổng tiền tài trợ mà các dự án nguồn mở đã nhận được đến nay"
-    ],
-    "a": 1,
-    "why": "Đây là chi phí thay thế phía người dùng: giả định không có nguồn mở và từng doanh nghiệp tự viết. Nó không phải doanh thu, thiệt hại hay tiền tài trợ."
-   },
-   {
-    "q": "Điểm chung về cấu trúc giữa ba sự cố Heartbleed, Log4j và xz là gì?",
-    "o": [
-     "Thành phần dùng rất rộng nhưng dựa vào rất ít người bảo trì",
-     "Ba vụ đều do cùng một nhóm tấn công có tổ chức đứng sau thực hiện",
-     "Ba vụ đều xảy ra với phần mềm đóng của các tập đoàn công nghệ lớn",
-     "Thành phần ít người dùng nên không ai quan tâm kiểm tra mã nguồn"
-    ],
-    "a": 0,
-    "why": "Cả ba là thư viện nguồn mở có mặt trong vô số hệ thống nhưng chỉ có một vài người duy trì. Hai vụ đầu là lỗi vô ý, chỉ vụ xz là cài cắm có chủ đích."
-   },
-   {
-    "q": "Một giám đốc nói: «Thư viện này có hàng triệu lượt tải nên chắc chắn đã có rất nhiều người kiểm tra mã». Bài chỉ ra lỗ hổng nào trong lập luận ấy?",
-    "o": [
-     "Lượt tải nhiều chứng tỏ thư viện đã quá cũ và sắp bị thay thế",
-     "Thư viện càng phổ biến thì càng chắc chắn có mã độc cài sẵn",
-     "Số người dùng lớn không đồng nghĩa với số người đọc mã lớn",
-     "Kiểm tra mã chỉ có giá trị khi do cơ quan nhà nước thực hiện"
+     "Tăng từ 5 lên 10 kênh, tức gấp đôi theo số người",
+     "Tăng từ 10 lên 20 kênh, tức gấp đôi so với trước",
+     "Tăng từ 10 lên 45 kênh, tức gấp bốn lần rưỡi",
+     "Tăng từ 25 lên 100 kênh, tức gấp bốn lần trước"
     ],
     "a": 2,
-    "why": "«Định luật Linus» cần đủ nhiều người thực sự đọc mã. Các sự cố cho thấy thư viện rất phổ biến vẫn có thể chỉ có một vài người xem xét kỹ."
+    "why": "n(n−1)/2 cho 5 người là 10 kênh, cho 10 người là 45 kênh. Số người gấp đôi nhưng chi phí phối hợp tiềm năng tăng 4,5 lần, đó là lý do năng lực không tăng tuyến tính."
    },
    {
-    "q": "Vì sao bài đề nghị thận trọng với con số «60% người bảo trì không được trả công»?",
+    "q": "Vì sao theo Brooks, người mới gia nhập dự án trễ lại làm chậm chính những người giỏi nhất?",
     "o": [
-     "Vì khảo sát được thực hiện từ trước khi xảy ra sự cố Heartbleed",
-     "Vì con số chỉ tính những người bảo trì đang làm việc tại nước Mỹ",
-     "Vì các tác giả đã rút lại kết quả sau khi bị phản biện",
-     "Vì khảo sát do công ty có lợi ích liên quan làm, mẫu tự nguyện"
+     "Vì người giỏi phải bỏ việc đang làm để hướng dẫn người mới",
+     "Vì người giỏi thường nghỉ việc khi nhóm có thêm thành viên",
+     "Vì người mới được giao những phần việc quan trọng nhất",
+     "Vì người mới luôn viết mã kém hơn người cũ rất nhiều"
+    ],
+    "a": 0,
+    "why": "Chi phí đào tạo rơi vào những người hiểu hệ thống nhất, làm giảm sản lượng của họ đúng lúc dự án cần nhất. Lập luận không dựa trên việc người mới kém năng lực."
+   },
+   {
+    "q": "Một lãnh đạo nói: «Dự án công nghệ thông tin chỉ đội vốn trung bình 27% nên cứ dự phòng 30% là an toàn». Theo Flyvbjerg và Budzier, điều gì sai trong cách nghĩ này?",
+    "o": [
+     "Mức trung bình thực tế cao hơn 27% rất nhiều ở mọi ngành",
+     "Con số 27% chỉ đúng với các dự án xây dựng hạ tầng",
+     "Dự phòng ngân sách không có tác dụng với dự án phần mềm",
+     "Trung bình che đi nhóm một phần sáu dự án đội vốn cỡ 200%"
     ],
     "a": 3,
-    "why": "Tidelift kinh doanh dịch vụ trả tiền cho người bảo trì và mẫu là người tự nguyện trả lời, nên kết quả có thể không đại diện. Điều này không có nghĩa con số sai, chỉ là cần đọc kèm giới hạn."
+    "why": "Phân phối có đuôi dày: phần lớn dự án trượt ít nhưng một phần sáu trượt rất xa. Dự phòng theo mức trung bình không bảo vệ được trước các trường hợp cực đoan."
    },
    {
-    "q": "Vụ xz được bài dùng làm bằng chứng cho cả hai phía của tranh luận. Phía «ủng hộ tính mở» dựa vào chi tiết nào?",
+    "q": "Tình huống nào là ví dụ đúng nhất về «trả lãi» nợ kỹ thuật theo ẩn dụ của Cunningham?",
     "o": [
-     "Kẻ tấn công phải mất hơn hai năm kiên trì mới chiếm được lòng tin của dự án",
-     "Mã và lịch sử thay đổi công khai giúp người ngoài phát hiện và truy vết",
-     "Người bảo trì ban đầu đã từ chối mọi đóng góp đến từ người lạ",
-     "Các bản Linux thương mại đã chặn được cửa hậu nhờ hợp đồng hỗ trợ"
+     "Nhóm phải mua thêm máy chủ vì số người dùng tăng nhanh",
+     "Mỗi tính năng mới mất thêm thời gian để vòng tránh chỗ làm tạm",
+     "Nhóm dành một tuần viết lại mô-đun đã làm vội trước đó",
+     "Công ty trả phí bản quyền hằng năm cho một thư viện thương mại"
     ],
     "a": 1,
-    "why": "Cửa hậu bị một kỹ sư bên ngoài phát hiện và dòng thời gian được dựng lại nhờ mọi thay đổi đều công khai. Chi tiết kẻ tấn công kiên trì hơn hai năm là bằng chứng cho phía rủi ro."
+    "why": "«Lãi» là chi phí lặp lại ở mỗi thay đổi do giải pháp tạm còn đó. Viết lại mô-đun là «trả gốc», còn mua máy chủ hay phí bản quyền là chi phí vận hành thông thường."
+   },
+   {
+    "q": "Một công ty có ba phòng ban ít trao đổi với nhau cùng xây một hệ thống. Theo định luật Conway, hệ thống nhiều khả năng sẽ có đặc điểm gì?",
+    "o": [
+     "Gồm ba khối lớn với ranh giới trùng ranh giới ba phòng ban",
+     "Gồm một khối thống nhất không có ranh giới bên trong",
+     "Gồm rất nhiều mô-đun nhỏ độc lập hoàn toàn với nhau",
+     "Gồm các phần được chia theo từng ngôn ngữ lập trình được sử dụng"
+    ],
+    "a": 0,
+    "why": "Cấu trúc hệ thống phản chiếu cấu trúc giao tiếp: nơi các nhóm ít trao đổi sẽ thành ranh giới giữa các khối, với giao diện hẹp ở giữa."
+   },
+   {
+    "q": "Kết quả từ dự án nguồn mở (thêm lập trình viên thì xác suất thành công cao hơn) được bài dung hòa với định luật Brooks như thế nào?",
+    "o": [
+     "Lập trình viên nguồn mở có trình độ cao hơn nên không cần đào tạo",
+     "Dự án nguồn mở không có thời hạn nên không thể coi là trễ",
+     "Kiến trúc mô-đun cho phép chia việc và giảm chi phí trao đổi",
+     "Định luật Brooks chỉ đúng với phần mềm viết trước năm 1975"
+    ],
+    "a": 2,
+    "why": "Brooks nêu điều kiện: công việc không chia được và cần trao đổi nhiều. MacCormack và cộng sự cho thấy sản phẩm của tổ chức phân tán có tính mô-đun cao hơn, nên điều kiện ấy yếu đi."
    }
   ],
   "think": {
-   "q": "Sản phẩm, trang web hoặc quy trình làm việc của tổ chức bạn đang dựa vào những phần mềm miễn phí nào? Nếu một trong số đó ngừng được bảo trì vào ngày mai, ai trong tổ chức sẽ biết, và tổ chức đã đóng góp gì cho nó?",
+   "q": "Hãy nhớ lại một dự án (không nhất thiết là phần mềm) mà bạn tham gia đã bị trễ và được bổ sung người. Điều gì đã xảy ra? Nếu được quyết định lại, bạn sẽ chọn thêm người, thu hẹp phạm vi hay lùi hạn, và dựa trên tiêu chí nào?",
    "pts": [
-    "Kể tên được ít nhất hai phần mềm hoặc thư viện nguồn mở mà tổ chức phụ thuộc.",
-    "Nhận ra tổ chức có hay chưa có danh mục các thành phần phần mềm đang dùng.",
-    "Phân biệt miễn phí bản quyền với chi phí duy trì do người khác gánh.",
-    "Đề xuất được một hình thức đóng góp khả thi: tài trợ, giờ công kỹ sư, báo lỗi hoặc viết tài liệu."
+    "Xác định được phần việc còn lại khi đó chia được độc lập hay phụ thuộc lẫn nhau.",
+    "Tính đến chi phí đào tạo người mới và ai phải gánh chi phí đó.",
+    "So sánh được ba lựa chọn: thêm người, giảm phạm vi, lùi hạn, kèm cái giá của từng lựa chọn.",
+    "Liên hệ được cấu trúc nhóm với cấu trúc sản phẩm theo định luật Conway.",
+    "Nêu được cách chia dự án thành phần nhỏ có giá trị độc lập để giảm rủi ro đuôi."
    ]
+  },
+  "vid": {
+   "id": "vuScajG_FuI",
+   "t": "Mythical Man Month - Computerphile",
+   "ch": "Computerphile",
+   "lang": "en"
   }
  },
  {
@@ -1023,178 +1803,12 @@
     "Nêu được các khoản đầu tư vô hình đã có hoặc còn thiếu: đào tạo, thiết kế lại quy trình, dữ liệu.",
     "Đề xuất được một thay đổi về tổ chức có thể giúp công cụ ấy phát huy tác dụng."
    ]
-  }
- },
- {
-  "id": "cn-07",
-  "dom": "cn",
-  "title": "Thêm người vào dự án phần mềm trễ hạn: vì sao càng trễ thêm?",
-  "q": "Xây nhà chậm tiến độ thì thêm thợ. Vì sao cùng cách làm ấy với phần mềm lại thường phản tác dụng, và vì sao những dự án phần mềm lớn hay trượt xa đến vậy?",
-  "lv": 3,
-  "secs": [
-   {
-    "h": "Vấn đề: đơn vị «tháng công» đánh lừa người lập kế hoạch",
-    "p": [
-     "Khi một dự án chậm, phản xạ quản lý quen thuộc là bổ sung người. Năm 1975, Frederick Brooks, người từng chỉ huy việc phát triển hệ điều hành OS/360 của IBM, đúc kết kinh nghiệm thành một câu về sau mang tên **định luật Brooks**: thêm người vào một dự án phần mềm đang trễ sẽ làm nó trễ hơn [1].",
-     "Lập luận của Brooks nhằm vào đơn vị đo «tháng công» (man-month). Người và tháng chỉ hoán đổi được cho nhau khi công việc chia nhỏ được mà các phần không cần trao đổi với nhau, như hái bông. Phần mềm không như vậy vì ba lý do. Người mới cần thời gian để hiểu hệ thống, và người hướng dẫn chính là những người đang làm việc hiệu quả nhất. Số kênh trao đổi giữa n người là n(n−1)/2, tăng nhanh hơn nhiều so với số người. Và có những việc về bản chất không chia được, như ông ví: mang thai mất chín tháng, bất kể giao cho bao nhiêu người [1]."
-    ]
-   },
-   {
-    "h": "Bằng chứng: rủi ro nằm ở đuôi phân phối",
-    "p": [
-     "Bent Flyvbjerg và Alexander Budzier (2011) phân tích 1.471 dự án công nghệ thông tin. Mức đội vốn trung bình là 27%, không quá tệ so với các loại dự án khác. Nhưng con số trung bình che đi điều đáng sợ: cứ sáu dự án thì có một dự án thuộc nhóm «thiên nga đen», với mức đội vốn bình quân 200% và trễ tiến độ gần 70% [2]. Rủi ro của dự án phần mềm không nằm ở chỗ thường xuyên trượt một ít, mà ở chỗ một phần đáng kể trượt rất xa."
-    ]
-   },
-   {
-    "h": "Hai cơ chế làm phần mềm chậm dần",
-    "p": [
-     "Cơ chế thứ nhất là **nợ kỹ thuật** (technical debt), ẩn dụ do Ward Cunningham đưa ra năm 1992. Đưa ra một đoạn mã chưa hoàn chỉnh để kịp hạn giống như vay nợ: một khoản nợ nhỏ giúp đi nhanh hơn, miễn là được trả sớm bằng cách viết lại. Nếu không trả, mỗi thay đổi về sau phải trả «lãi» dưới dạng thời gian vòng tránh những chỗ làm tạm, và đến một lúc cả nhóm chỉ còn đủ sức trả lãi [3].",
-     "Cơ chế thứ hai là điều Melvin Conway nêu năm 1968, về sau gọi là **định luật Conway**: tổ chức nào thiết kế hệ thống thì hệ thống ấy sẽ có cấu trúc sao chép cấu trúc giao tiếp của chính tổ chức đó [4]. Alan MacCormack, Carliss Baldwin và John Rusnak (2012) kiểm định giả thuyết này bằng cách so sánh từng cặp phần mềm cùng chức năng, một bên do công ty với đội ngũ gắn kết chặt phát triển, một bên do cộng đồng nguồn mở phân tán phát triển. Ở mọi cặp, sản phẩm của tổ chức phân tán có tính mô-đun cao hơn; chênh lệch về khả năng một thay đổi lan sang các thành phần khác lên tới sáu lần [5].",
-     "Hai cơ chế này giải thích vì sao thêm người càng khó phát huy: hệ thống càng nhiều nợ và càng ràng buộc chằng chịt thì người mới càng lâu hiểu, và càng ít việc có thể chia ra làm độc lập."
-    ]
-   },
-   {
-    "h": "Phản biện và giới hạn",
-    "p": [
-     "Chính Brooks viết rằng phát biểu của mình là một sự đơn giản hóa quá mức. Trong ấn bản kỷ niệm 20 năm, ông ghi nhận các nghiên cứu mô phỏng về sau cho thấy thêm người vào dự án trễ luôn làm dự án **tốn kém hơn**, nhưng không phải lúc nào cũng làm nó trễ hơn; kết quả phụ thuộc vào thời điểm bổ sung và cách chia việc [1].",
-     "Dữ liệu từ nguồn mở còn đi ngược hẳn. Charles Schweik và cộng sự (2008) phân tích một tập lớn dự án trên SourceForge và thấy dự án có thêm lập trình viên thì xác suất thành công cao hơn [6]. Một cách dung hòa khớp với kết quả của MacCormack và cộng sự: khi kiến trúc đủ mô-đun, công việc chia được và chi phí trao đổi thấp, nên điều kiện của định luật Brooks không còn giữ [5]. Cần lưu ý thêm: mẫu của Flyvbjerg và Budzier gồm chủ yếu các dự án lớn, không đại diện cho dự án nhỏ [2]; còn nợ kỹ thuật là một ẩn dụ, chưa có cách đo thống nhất [3]."
-    ]
-   },
-   {
-    "h": "Vận dụng",
-    "p": [
-     "Với người quản lý không viết mã, các kết quả trên gợi ra mấy câu hỏi nên đặt khi một dự án phần mềm báo trễ. Việc còn lại có chia được thành các phần độc lập không, hay phụ thuộc lẫn nhau? Nếu bổ sung người, ai sẽ hướng dẫn họ và tiến độ của người đó bị ảnh hưởng thế nào? Thu hẹp phạm vi hoặc lùi hạn có rẻ hơn thêm người không? Vì rủi ro nằm ở đuôi, Flyvbjerg và Budzier khuyên chia dự án lớn thành những phần nhỏ, ngắn, có giá trị độc lập, để một phần trượt không kéo sập cả chương trình [2]. Và khi thiết kế một hệ thống mới, định luật Conway nhắc rằng sơ đồ tổ chức của nhóm cũng là một quyết định kiến trúc."
-    ]
-   }
-  ],
-  "keys": [
-   "Định luật Brooks: thêm người vào dự án phần mềm đang trễ thường làm nó trễ hơn, vì chi phí đào tạo và số kênh trao đổi tăng theo n(n−1)/2.",
-   "Rủi ro dự án công nghệ thông tin nằm ở đuôi: một trong sáu dự án đội vốn bình quân 200% dù mức trung bình chung chỉ là 27%.",
-   "Nợ kỹ thuật: làm tạm để kịp hạn giống vay nợ, không trả sớm thì mỗi thay đổi về sau phải trả lãi.",
-   "Định luật Conway: cấu trúc hệ thống sao chép cấu trúc giao tiếp của tổ chức làm ra nó.",
-   "Định luật Brooks không tuyệt đối: với kiến trúc mô-đun và công việc chia được, thêm người có thể giúp ích."
-  ],
-  "terms": [
-   {
-    "t": "Định luật Brooks (Brooks's law)",
-    "d": "Nhận định rằng bổ sung nhân lực cho một dự án phần mềm đang trễ sẽ làm dự án trễ thêm."
-   },
-   {
-    "t": "Tháng công (man-month)",
-    "d": "Đơn vị ước lượng khối lượng công việc bằng số người nhân với số tháng, ngầm giả định người và thời gian hoán đổi được cho nhau."
-   },
-   {
-    "t": "Nợ kỹ thuật (technical debt)",
-    "d": "Chi phí phải trả về sau do chọn giải pháp nhanh nhưng chưa hoàn chỉnh ở hiện tại."
-   },
-   {
-    "t": "Định luật Conway (Conway's law)",
-    "d": "Nhận định rằng thiết kế của một hệ thống phản chiếu cấu trúc giao tiếp của tổ chức tạo ra nó."
-   },
-   {
-    "t": "Tính mô-đun (modularity)",
-    "d": "Mức độ một hệ thống được chia thành các phần ít phụ thuộc nhau, có thể thay đổi riêng rẽ."
-   }
-  ],
-  "src": [
-   {
-    "c": "Brooks, F. P., Jr. (1995). The Mythical Man-Month: Essays on Software Engineering (Anniversary Edition; bản đầu 1975). Reading, MA: Addison-Wesley."
-   },
-   {
-    "c": "Flyvbjerg, B., & Budzier, A. (2011). Why your IT project may be riskier than you think. Harvard Business Review, 89(9).",
-    "u": "https://arxiv.org/abs/1304.0265"
-   },
-   {
-    "c": "Cunningham, W. (1992). The WyCash portfolio management system. Addendum to the Proceedings of OOPSLA '92 (Experience Report). ACM."
-   },
-   {
-    "c": "Conway, M. E. (1968). How do committees invent? Datamation, 14(4), 28–31."
-   },
-   {
-    "c": "MacCormack, A., Baldwin, C., & Rusnak, J. (2012). Exploring the duality between product and organizational architectures: A test of the «mirroring» hypothesis. Research Policy, 41(8), 1309–1324.",
-    "u": "https://doi.org/10.1016/j.respol.2012.04.011"
-   },
-   {
-    "c": "Schweik, C. M., English, R. C., Kitsing, M., & Haire, S. (2008). Brooks' versus Linus' law: An empirical test of open source projects. Proceedings of the 2008 International Conference on Digital Government Research (dg.o 2008)."
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Một nhóm 5 người tăng lên 10 người. Theo công thức Brooks dùng, số kênh trao đổi tiềm năng giữa các thành viên thay đổi thế nào?",
-    "o": [
-     "Tăng từ 5 lên 10 kênh, tức gấp đôi theo số người",
-     "Tăng từ 10 lên 20 kênh, tức gấp đôi so với trước",
-     "Tăng từ 10 lên 45 kênh, tức gấp bốn lần rưỡi",
-     "Tăng từ 25 lên 100 kênh, tức gấp bốn lần trước"
-    ],
-    "a": 2,
-    "why": "n(n−1)/2 cho 5 người là 10 kênh, cho 10 người là 45 kênh. Số người gấp đôi nhưng chi phí phối hợp tiềm năng tăng 4,5 lần, đó là lý do năng lực không tăng tuyến tính."
-   },
-   {
-    "q": "Vì sao theo Brooks, người mới gia nhập dự án trễ lại làm chậm chính những người giỏi nhất?",
-    "o": [
-     "Vì người giỏi phải bỏ việc đang làm để hướng dẫn người mới",
-     "Vì người giỏi thường nghỉ việc khi nhóm có thêm thành viên",
-     "Vì người mới được giao những phần việc quan trọng nhất",
-     "Vì người mới luôn viết mã kém hơn người cũ rất nhiều"
-    ],
-    "a": 0,
-    "why": "Chi phí đào tạo rơi vào những người hiểu hệ thống nhất, làm giảm sản lượng của họ đúng lúc dự án cần nhất. Lập luận không dựa trên việc người mới kém năng lực."
-   },
-   {
-    "q": "Một lãnh đạo nói: «Dự án công nghệ thông tin chỉ đội vốn trung bình 27% nên cứ dự phòng 30% là an toàn». Theo Flyvbjerg và Budzier, điều gì sai trong cách nghĩ này?",
-    "o": [
-     "Mức trung bình thực tế cao hơn 27% rất nhiều ở mọi ngành",
-     "Con số 27% chỉ đúng với các dự án xây dựng hạ tầng",
-     "Dự phòng ngân sách không có tác dụng với dự án phần mềm",
-     "Trung bình che đi nhóm một phần sáu dự án đội vốn cỡ 200%"
-    ],
-    "a": 3,
-    "why": "Phân phối có đuôi dày: phần lớn dự án trượt ít nhưng một phần sáu trượt rất xa. Dự phòng theo mức trung bình không bảo vệ được trước các trường hợp cực đoan."
-   },
-   {
-    "q": "Tình huống nào là ví dụ đúng nhất về «trả lãi» nợ kỹ thuật theo ẩn dụ của Cunningham?",
-    "o": [
-     "Nhóm phải mua thêm máy chủ vì số người dùng tăng nhanh",
-     "Mỗi tính năng mới mất thêm thời gian để vòng tránh chỗ làm tạm",
-     "Nhóm dành một tuần viết lại mô-đun đã làm vội trước đó",
-     "Công ty trả phí bản quyền hằng năm cho một thư viện thương mại"
-    ],
-    "a": 1,
-    "why": "«Lãi» là chi phí lặp lại ở mỗi thay đổi do giải pháp tạm còn đó. Viết lại mô-đun là «trả gốc», còn mua máy chủ hay phí bản quyền là chi phí vận hành thông thường."
-   },
-   {
-    "q": "Một công ty có ba phòng ban ít trao đổi với nhau cùng xây một hệ thống. Theo định luật Conway, hệ thống nhiều khả năng sẽ có đặc điểm gì?",
-    "o": [
-     "Gồm ba khối lớn với ranh giới trùng ranh giới ba phòng ban",
-     "Gồm một khối thống nhất không có ranh giới bên trong",
-     "Gồm rất nhiều mô-đun nhỏ độc lập hoàn toàn với nhau",
-     "Gồm các phần được chia theo từng ngôn ngữ lập trình được sử dụng"
-    ],
-    "a": 0,
-    "why": "Cấu trúc hệ thống phản chiếu cấu trúc giao tiếp: nơi các nhóm ít trao đổi sẽ thành ranh giới giữa các khối, với giao diện hẹp ở giữa."
-   },
-   {
-    "q": "Kết quả từ dự án nguồn mở (thêm lập trình viên thì xác suất thành công cao hơn) được bài dung hòa với định luật Brooks như thế nào?",
-    "o": [
-     "Lập trình viên nguồn mở có trình độ cao hơn nên không cần đào tạo",
-     "Dự án nguồn mở không có thời hạn nên không thể coi là trễ",
-     "Kiến trúc mô-đun cho phép chia việc và giảm chi phí trao đổi",
-     "Định luật Brooks chỉ đúng với phần mềm viết trước năm 1975"
-    ],
-    "a": 2,
-    "why": "Brooks nêu điều kiện: công việc không chia được và cần trao đổi nhiều. MacCormack và cộng sự cho thấy sản phẩm của tổ chức phân tán có tính mô-đun cao hơn, nên điều kiện ấy yếu đi."
-   }
-  ],
-  "think": {
-   "q": "Hãy nhớ lại một dự án (không nhất thiết là phần mềm) mà bạn tham gia đã bị trễ và được bổ sung người. Điều gì đã xảy ra? Nếu được quyết định lại, bạn sẽ chọn thêm người, thu hẹp phạm vi hay lùi hạn, và dựa trên tiêu chí nào?",
-   "pts": [
-    "Xác định được phần việc còn lại khi đó chia được độc lập hay phụ thuộc lẫn nhau.",
-    "Tính đến chi phí đào tạo người mới và ai phải gánh chi phí đó.",
-    "So sánh được ba lựa chọn: thêm người, giảm phạm vi, lùi hạn, kèm cái giá của từng lựa chọn.",
-    "Liên hệ được cấu trúc nhóm với cấu trúc sản phẩm theo định luật Conway.",
-    "Nêu được cách chia dự án thành phần nhỏ có giá trị độc lập để giảm rủi ro đuôi."
-   ]
+  },
+  "vid": {
+   "id": "sod-eJBf9Y0",
+   "t": "Erik Brynjolfsson: The key to growth? Race with the machines",
+   "ch": "TED",
+   "lang": "en"
   }
  }
 ]

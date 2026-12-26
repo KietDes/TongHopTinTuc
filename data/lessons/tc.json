@@ -1,5 +1,379 @@
 [
  {
+  "id": "tc-08",
+  "dom": "tc",
+  "title": "Bản đồ hệ thống tài chính: tiền đi từ người thừa sang người thiếu thế nào",
+  "q": "Ngân hàng, sàn chứng khoán, công ty bảo hiểm, ngân hàng trung ương: mỗi nơi một tên gọi, nhưng cùng giải một bài toán. Bài toán đó là gì, và vì sao không thể để người có tiền tự đi tìm người cần tiền?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: vì sao cần cả một hệ thống",
+    "p": [
+     "Trong mọi nền kinh tế luôn có hai nhóm. Một nhóm thu nhiều hơn chi. Nhóm kia cần vốn lớn hơn số vốn sẵn có: doanh nghiệp mở xưởng, gia đình mua nhà, nhà nước làm đường. Hai nhóm khó gặp nhau trực tiếp vì ba chỗ vướng. Người có tiền không biết ai đáng tin. Số tiền và thời hạn hai bên muốn hiếm khi khớp: người gửi muốn rút bất cứ lúc nào, người xây xưởng cần vốn mười năm. Và không ai muốn dồn hết tiền vào một người vay.",
+     "Hệ thống tài chính là tập hợp định chế, thị trường và quy tắc hình thành để gỡ ba chỗ vướng đó. Điều ít người để ý: tên gọi và hình thức của các định chế thay đổi theo thời gian và theo từng nước, còn những việc chúng làm thì gần như không đổi. Robert Merton (1995) vì thế đề nghị phân tích hệ thống tài chính theo **chức năng** thay vì theo loại tổ chức [1]."
+    ]
+   },
+   {
+    "h": "Bản đồ: hai con đường và hai tầng hỗ trợ",
+    "p": [
+     "**Con đường gián tiếp** đi qua trung gian tài chính. Ngân hàng nhận tiền của người gửi, cho người khác vay và tự đứng ở giữa: người gửi chỉ có quan hệ với ngân hàng. Luật Các tổ chức tín dụng số 32/2024/QH15 định nghĩa hoạt động ngân hàng gồm ba nghiệp vụ: nhận tiền gửi, cấp tín dụng, cung ứng dịch vụ thanh toán qua tài khoản [4]. Công ty bảo hiểm và quỹ đầu tư cũng là trung gian: gom tiền của nhiều người rồi đem đầu tư.",
+     "**Con đường trực tiếp** đi qua thị trường tài chính. Doanh nghiệp hoặc nhà nước phát hành trái phiếu (một khoản vay chia nhỏ) hay cổ phiếu (một phần quyền sở hữu). Người bỏ tiền chịu rủi ro trực tiếp của bên phát hành. Ở thị trường sơ cấp, tiền về tay bên phát hành; ở thị trường thứ cấp, nhà đầu tư mua bán lại với nhau, nhờ đó chứng khoán có giá và dễ đổi ra tiền.",
+     "Bên dưới là **hạ tầng thanh toán**, bên trên là **tầng điều tiết**. Theo Luật Ngân hàng Nhà nước Việt Nam số 46/2010/QH12, Ngân hàng Nhà nước là ngân hàng trung ương, phát hành tiền và làm ngân hàng của các tổ chức tín dụng; hoạt động của cơ quan này nhằm ổn định giá trị đồng tiền, bảo đảm an toàn hệ thống các tổ chức tín dụng và hệ thống thanh toán quốc gia [5]."
+    ]
+   },
+   {
+    "h": "Lập luận: hệ thống thực sự làm những việc gì",
+    "p": [
+     "Ross Levine (2004), trong một bài tổng quan về tài chính và tăng trưởng, quy công việc của hệ thống tài chính về mấy nhóm: tạo thông tin về cơ hội đầu tư và phân bổ vốn; giám sát người dùng vốn; giúp phân tán và quản lý rủi ro; gom các khoản tiết kiệm; và làm việc trao đổi hàng hóa, dịch vụ dễ hơn [2]. Có thể tóm lại thành ba phép chuyển đổi: gom nhiều khoản nhỏ thành khoản lớn (quy mô), biến tiền ngắn hạn thành vốn dài hạn (kỳ hạn), chia một rủi ro lớn cho nhiều người (rủi ro). Thứ điều phối cả dòng chảy là **lãi suất**: giá của việc dùng tiền theo thời gian, cộng phần bù rủi ro.",
+     "Về bằng chứng, Levine kết luận phần lớn nghiên cứu cho thấy cả trung gian lẫn thị trường tài chính đều có ý nghĩa với tăng trưởng, và quan hệ này không chỉ do nhân quả ngược (kinh tế lớn rồi tài chính mới lớn theo) [2]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn: nhiều tài chính hơn có luôn tốt hơn?",
+    "p": [
+     "Chính Levine viết rằng kết luận của ông đi kèm nhiều dè dặt [2]. Arcand, Berkes và Panizza (2015) thấy rằng trong dữ liệu nhiều nước, độ sâu tài chính bắt đầu tác động âm lên tăng trưởng khi tín dụng cho khu vực tư nhân đạt khoảng 100% GDP [3]. Đây là quy luật thống kê trung bình, không phải ngưỡng an toàn của riêng nước nào, nhưng nó cho thấy «càng nhiều càng tốt» là giả định cần kiểm tra.",
+     "Giới hạn thứ hai nằm ngay trong các phép chuyển đổi. Lấy tiền rút được ngay để tài trợ tài sản dài hạn tạo ra rủi ro thanh khoản. Dùng ít vốn tự có để nắm nhiều tài sản tạo ra đòn bẩy, thứ khuếch đại cả lãi lẫn lỗ.",
+     "Với Việt Nam, theo Ngân hàng Nhà nước, tỷ lệ tín dụng trên GDP là 146% năm 2025 và dự kiến khoảng 155% năm 2026; đại diện Vụ Chính sách tiền tệ nhận định thị trường vốn trung và dài hạn chưa đáp ứng nhu cầu nên gánh nặng cung ứng vốn dồn lên tín dụng ngân hàng [6]. Nói theo bản đồ: phần lớn dòng vốn đang đi qua con đường gián tiếp."
+    ]
+   },
+   {
+    "h": "Vận dụng: dùng bản đồ để đọc tin và chọn sản phẩm",
+    "p": [
+     "Trước một sản phẩm tài chính, hãy hỏi: **ai đang giữ rủi ro?** Với tiền gửi, ngân hàng đứng giữa bạn và người vay. Với trái phiếu doanh nghiệp, bạn cho doanh nghiệp vay trực tiếp, kể cả khi mua tại quầy ngân hàng; ngân hàng khi đó chỉ là nơi phân phối. Với chứng chỉ quỹ, bạn cùng nhiều người chịu rủi ro của cả danh mục.",
+     "Trước một bản tin, hãy hỏi nó thuộc phần nào của bản đồ: lãi suất điều hành thuộc tầng điều tiết, nợ xấu thuộc con đường gián tiếp, một đợt phát hành cổ phiếu thuộc thị trường sơ cấp. Các bài tiếp theo đi vào từng phần: bảng cân đối, lãi suất thực, dòng tiền, cách ngân hàng tạo tiền, cách ngân hàng trung ương điều hành, rồi các điểm yếu của hệ thống."
+    ]
+   }
+  ],
+  "keys": [
+   "Hệ thống tài chính tồn tại để đưa vốn từ người thừa sang người thiếu khi hai bên vướng về thông tin, về quy mô, kỳ hạn và về rủi ro.",
+   "Vốn đi theo hai con đường: gián tiếp qua trung gian như ngân hàng, và trực tiếp qua thị trường cổ phiếu, trái phiếu, nơi người bỏ tiền tự chịu rủi ro của bên phát hành.",
+   "Hình thức tổ chức thay đổi nhưng chức năng thì ổn định: tạo thông tin, giám sát, quản lý rủi ro, gom tiết kiệm, thanh toán.",
+   "Chuyển đổi kỳ hạn và đòn bẩy vừa là ích lợi vừa là nguồn gốc rủi ro; nghiên cứu năm 2015 thấy tác động của tín dụng lên tăng trưởng đổi dấu quanh mức 100% GDP.",
+   "Việt Nam dựa nhiều vào kênh ngân hàng: tín dụng trên GDP là 146% năm 2025 theo Ngân hàng Nhà nước."
+  ],
+  "terms": [
+   {
+    "t": "Trung gian tài chính (financial intermediary)",
+    "d": "Tổ chức đứng giữa người có vốn và người cần vốn, nhận tiền của bên này và cấp vốn cho bên kia dưới danh nghĩa của chính mình."
+   },
+   {
+    "t": "Thị trường sơ cấp (primary market)",
+    "d": "Nơi chứng khoán được phát hành lần đầu và tiền của nhà đầu tư về tay bên phát hành."
+   },
+   {
+    "t": "Thị trường thứ cấp (secondary market)",
+    "d": "Nơi nhà đầu tư mua bán lại chứng khoán đã phát hành, tạo ra giá và tính thanh khoản."
+   },
+   {
+    "t": "Chuyển đổi kỳ hạn (maturity transformation)",
+    "d": "Việc dùng nguồn vốn ngắn hạn để tài trợ cho tài sản dài hạn."
+   },
+   {
+    "t": "Độ sâu tài chính (financial depth)",
+    "d": "Quy mô của khu vực tài chính so với nền kinh tế, thường đo bằng tín dụng cho khu vực tư nhân trên GDP."
+   },
+   {
+    "t": "Thông tin bất cân xứng (asymmetric information)",
+    "d": "Tình trạng một bên trong giao dịch biết nhiều hơn bên kia, ví dụ người vay hiểu rủi ro của mình rõ hơn người cho vay."
+   }
+  ],
+  "src": [
+   {
+    "c": "Merton, R. C. (1995). A Functional Perspective of Financial Intermediation. Financial Management, 24(2).",
+    "u": "https://econpapers.repec.org/RePEc:fma:fmanag:merton95"
+   },
+   {
+    "c": "Levine, R. (2004). Finance and Growth: Theory and Evidence. NBER Working Paper No. 10766. National Bureau of Economic Research.",
+    "u": "https://www.nber.org/papers/w10766"
+   },
+   {
+    "c": "Arcand, J.-L., Berkes, E., & Panizza, U. (2015). Too much finance? Journal of Economic Growth, 20(2), 105–148.",
+    "u": "https://econpapers.repec.org/RePEc:kap:jecgro:v:20:y:2015:i:2:p:105-148"
+   },
+   {
+    "c": "Quốc hội (2024). Luật Các tổ chức tín dụng số 32/2024/QH15, ban hành ngày 18/01/2024, hiệu lực từ 01/7/2024 (Điều 4: giải thích từ ngữ)."
+   },
+   {
+    "c": "Quốc hội (2010). Luật Ngân hàng Nhà nước Việt Nam số 46/2010/QH12, ban hành ngày 16/6/2010, hiệu lực từ 01/01/2011 (Điều 2 và Điều 4)."
+   },
+   {
+    "c": "Hoàng Lan (23/12/2026). Tỷ lệ tín dụng so với GDP dự kiến đạt 155% trong năm 2026. VnEconomy (tường thuật họp báo của Ngân hàng Nhà nước Việt Nam).",
+    "u": "https://vneconomy.vn/ty-le-tin-dung-so-voi-gdp-du-kien-dat-155-trong-nam-2026.htm"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Chị Hoa mua trái phiếu của một công ty bất động sản tại quầy giao dịch của một ngân hàng. Nếu công ty đó không trả được nợ, ai là bên chịu khoản lỗ trước tiên?",
+    "o": [
+     "Ngân hàng, vì trái phiếu được bán ngay tại quầy của ngân hàng đó",
+     "Bảo hiểm tiền gửi, vì đây là tiền của khách hàng cá nhân",
+     "Chị Hoa, vì chị đã cho công ty vay trực tiếp qua trái phiếu",
+     "Ngân hàng Nhà nước, vì đây là cơ quan giám sát thị trường"
+    ],
+    "a": 2,
+    "why": "Trái phiếu thuộc con đường trực tiếp: người mua cho bên phát hành vay và tự chịu rủi ro của bên đó. Ngân hàng trong trường hợp này chỉ phân phối, và trái phiếu không phải là tiền gửi."
+   },
+   {
+    "q": "Theo cách nhìn chức năng của Merton (1995), vì sao nên phân tích hệ thống tài chính theo việc nó làm thay vì theo loại tổ chức?",
+    "o": [
+     "Vì chức năng ổn định lâu dài còn hình thức tổ chức thay đổi",
+     "Vì các tổ chức tài chính ở mọi nước đều có cấu trúc giống nhau",
+     "Vì pháp luật không phân biệt ngân hàng với công ty bảo hiểm",
+     "Vì chỉ ngân hàng mới thực hiện được các chức năng tài chính"
+    ],
+    "a": 0,
+    "why": "Cùng một chức năng (ví dụ gom tiết kiệm) có thể do ngân hàng, quỹ hay thị trường đảm nhận tùy nơi, tùy thời. Hình thức tổ chức khác nhau giữa các nước và đổi theo công nghệ, còn chức năng thì ổn định hơn."
+   },
+   {
+    "q": "Một quỹ đầu tư gom tiền của mười nghìn người để mua cổ phiếu của năm mươi công ty. Chức năng nào của hệ thống tài chính được thể hiện rõ nhất?",
+    "o": [
+     "Phát hành tiền và giữ ổn định giá trị của đồng tiền",
+     "Bảo đảm hoàn trả đầy đủ tiền gốc cho mọi người góp vốn",
+     "Ấn định mức lãi suất chung cho toàn bộ nền kinh tế",
+     "Gom tiết kiệm nhỏ và phân tán rủi ro qua nhiều khoản"
+    ],
+    "a": 3,
+    "why": "Quỹ thực hiện chuyển đổi quy mô và chuyển đổi rủi ro. Quỹ không bảo đảm hoàn gốc: người góp vốn vẫn chịu rủi ro của danh mục, chỉ là rủi ro đã được chia nhỏ."
+   },
+   {
+    "q": "Kết quả của Arcand, Berkes và Panizza (2015) về mức tín dụng khoảng 100% GDP nên được hiểu thế nào?",
+    "o": [
+     "Mọi nước vượt mức này chắc chắn sẽ gặp khủng hoảng tài chính",
+     "Là quy luật thống kê trung bình, không phải ngưỡng an toàn từng nước",
+     "Tín dụng ngân hàng không có đóng góp gì cho tăng trưởng kinh tế",
+     "Các nước nên giữ tín dụng thật thấp để tăng trưởng nhanh nhất"
+    ],
+    "a": 1,
+    "why": "Nghiên cứu thấy tác động của độ sâu tài chính lên tăng trưởng đổi dấu quanh mức đó trong dữ liệu nhiều nước. Nó không phủ nhận vai trò của tín dụng ở mức thấp hơn và không dự báo khủng hoảng cho từng nước."
+   },
+   {
+    "q": "Giao dịch nào sau đây đưa vốn mới về cho doanh nghiệp phát hành?",
+    "o": [
+     "Nhà đầu tư mua cổ phiếu trong đợt doanh nghiệp phát hành thêm",
+     "Nhà đầu tư mua lại cổ phiếu của người khác trên sàn giao dịch",
+     "Nhà đầu tư bán cổ phiếu đang giữ khi giá trên sàn tăng mạnh",
+     "Nhà đầu tư chuyển cổ phiếu sang tài khoản ở công ty khác"
+    ],
+    "a": 0,
+    "why": "Chỉ ở thị trường sơ cấp tiền mới về tay bên phát hành. Mua bán trên sàn là thị trường thứ cấp: tiền đi từ nhà đầu tư này sang nhà đầu tư khác."
+   },
+   {
+    "q": "Tỷ lệ tín dụng trên GDP 146% năm 2025 cùng nhận định của Ngân hàng Nhà nước về thị trường vốn cho thấy đặc điểm nào của hệ thống tài chính Việt Nam?",
+    "o": [
+     "Vốn dài hạn chủ yếu đến từ phát hành cổ phiếu và trái phiếu",
+     "Hộ gia đình hầu như không gửi tiền vào hệ thống ngân hàng",
+     "Vốn cho nền kinh tế dựa nhiều vào kênh tín dụng ngân hàng",
+     "Ngân hàng trung ương trực tiếp cho doanh nghiệp vay vốn"
+    ],
+    "a": 2,
+    "why": "Ngân hàng Nhà nước nêu rằng thị trường vốn trung và dài hạn chưa đáp ứng nhu cầu nên gánh nặng dồn lên tín dụng ngân hàng, tức là con đường gián tiếp chiếm ưu thế."
+   }
+  ],
+  "think": {
+   "q": "Hãy liệt kê những nơi tiền của bạn (hoặc của doanh nghiệp bạn) đang nằm và những nơi bạn đang nhận vốn. Mỗi khoản đi theo con đường gián tiếp hay trực tiếp, và ở mỗi khoản ai là người chịu rủi ro nếu bên dùng vốn gặp khó?",
+   "pts": [
+    "Phân loại đúng từng khoản theo con đường gián tiếp (qua trung gian) hoặc trực tiếp (qua thị trường).",
+    "Chỉ ra bên chịu rủi ro ở từng khoản, phân biệt được nơi phân phối với bên phát hành.",
+    "Nhận diện ít nhất một phép chuyển đổi (quy mô, kỳ hạn, rủi ro) mà mình đang hưởng lợi và rủi ro đi kèm.",
+    "Nêu được một điều chỉnh cụ thể nếu thấy rủi ro đang dồn vào một nơi."
+   ]
+  },
+  "vid": {
+   "id": "Dugn51K_6WA",
+   "t": "Money and Finance: Crash Course Economics #11",
+   "ch": "CrashCourse",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "tc-09",
+  "dom": "tc",
+  "title": "Bảng cân đối: vì sao «hết tiền» và «hết vốn» là hai chuyện khác nhau",
+  "q": "Một doanh nghiệp có tài sản gấp đôi số nợ vẫn có thể lỡ hạn trả nợ ngay tháng này. Một doanh nghiệp khác trả nợ đều đặn nhưng thực ra đã mất sạch vốn. Làm sao cùng một trang báo cáo cho thấy được cả hai?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: hai kiểu «hết tiền»",
+    "p": [
+     "Trong lời nói hằng ngày, «hết tiền» chỉ có một nghĩa. Tài chính tách nó làm hai. Kiểu thứ nhất là **thiếu thanh khoản**: tài sản vẫn lớn hơn nợ nhưng không đổi ra tiền kịp lúc nợ đến hạn. Kiểu thứ hai là **hết vốn**: tổng tài sản, nếu ghi đúng giá trị, đã nhỏ hơn tổng nợ, dù hôm nay vẫn còn tiền trả lãi.",
+     "Hai tình trạng đòi hai cách xử lý ngược nhau. Thiếu thanh khoản cần thời gian và một nguồn tiền bắc cầu. Hết vốn thì vay thêm chỉ làm khoản lỗ lớn lên; cần vốn mới, giảm nợ hoặc đóng cửa. Công cụ để phân biệt là bảng cân đối."
+    ]
+   },
+   {
+    "h": "Lập luận: một đẳng thức luôn đúng",
+    "p": [
+     "Chuẩn mực kế toán Việt Nam số 01 định nghĩa tài sản là nguồn lực do doanh nghiệp kiểm soát và có thể thu được lợi ích kinh tế trong tương lai; nợ phải trả là nghĩa vụ hiện tại mà doanh nghiệp phải thanh toán từ các nguồn lực của mình; vốn chủ sở hữu là chênh lệch giữa giá trị tài sản trừ nợ phải trả [1]. Viết lại: **tài sản bằng nợ phải trả cộng vốn chủ sở hữu**. Vế trái cho biết tiền đang nằm ở đâu, vế phải cho biết tiền đó của ai.",
+     "Suy ra hai điều. Vốn chủ sở hữu không phải một két tiền; nó là con số tính ra sau khi trừ nợ. Và vì nợ cố định theo hợp đồng, mọi biến động giá trị tài sản đều dồn vào vốn chủ. Vốn chủ là **tấm đệm**: tài sản mất giá thì chủ sở hữu chịu trước, chủ nợ chịu sau.",
+     "Về tên gọi: theo các bản tổng hợp điểm mới của Thông tư 99/2025/TT-BTC (hiệu lực từ ngày 1 tháng 1 năm 2026, thay Thông tư 200/2014/TT-BTC), báo cáo này được đổi tên thành «Báo cáo tình hình tài chính»; bài chưa đối chiếu được với mẫu biểu gốc [2]."
+    ]
+   },
+   {
+    "h": "Hai phép thử trên cùng một bảng",
+    "p": [
+     "Xét hai công ty giả định. Công ty A có 100 tỷ đồng tài sản: 2 tỷ tiền, 18 tỷ phải thu, 20 tỷ hàng tồn kho, 60 tỷ nhà xưởng. Nợ 50 tỷ, trong đó 30 tỷ đến hạn trong ba tháng. Vốn chủ 50 tỷ. Nhưng trong ba tháng, tiền chỉ có 2 tỷ, phải thu chưa chắc về kịp, tồn kho bán gấp phải giảm giá, nhà xưởng không thể bán nhanh. A thiếu thanh khoản.",
+     "Công ty B có 100 tỷ tài sản theo sổ sách và 80 tỷ nợ, tiền mặt dồi dào vì vừa vay thêm. Nhưng 40 tỷ trong tài sản là khoản phải thu từ một khách hàng đã ngừng hoạt động. Ghi đúng giá trị, tài sản còn 60 tỷ. B đã âm vốn 20 tỷ dù chưa lỡ hạn ngày nào.",
+     "Phép thử thứ nhất so **tài sản ngắn hạn với nợ ngắn hạn**. Phép thử thứ hai so **vốn chủ với tổng tài sản** và hỏi tài sản có đáng giá như sổ sách không. Với A, tài sản giảm giá 10% làm vốn chủ giảm 20%. Với một công ty có vốn chủ chỉ bằng 10% tài sản, cùng mức giảm đó xóa sạch vốn."
+    ]
+   },
+   {
+    "h": "Vì sao phân biệt này chi phối cả chính sách và pháp luật",
+    "p": [
+     "Walter Bagehot, trong cuốn Lombard Street (1873), bàn việc ngân hàng trung ương nên làm gì khi hoảng loạn nổ ra [3]. Nguyên tắc mang tên ông, theo cách tóm tắt mà Brian Madigan của Cục Dự trữ Liên bang Mỹ dẫn lại năm 2009, là cho các tổ chức còn khả năng thanh toán vay, dựa trên tài sản bảo đảm tốt, với lãi suất cao [4]. Lý do: khoản vay khẩn cấp chữa được thiếu thanh khoản, không bù được vốn đã mất.",
+     "Luật Phục hồi, phá sản số 142/2025/QH15, hiệu lực từ ngày 1 tháng 3 năm 2026, định nghĩa doanh nghiệp mất khả năng thanh toán là doanh nghiệp không thực hiện nghĩa vụ thanh toán khoản nợ sau thời hạn 06 tháng kể từ ngày đến hạn; Luật Phá sản 2014 dùng thời hạn 03 tháng [5]. Định nghĩa pháp lý này dựa trên việc không trả nợ đúng hạn, không dựa trên phép so tài sản với nợ, nên không trùng hẳn với nghĩa «hết vốn» trong sách tài chính."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, ranh giới giữa hai kiểu không sắc nét. Madigan chỉ ra rằng thiếu thanh khoản có thể biến thành hết vốn: buộc bán gấp tài sản với giá thấp sẽ ăn mòn vốn. Trong khủng hoảng, đánh giá ai còn khả năng thanh toán đòi hỏi phán đoán, vì thông tin thiếu và giá thị trường có thể không đáng tin [4].",
+     "Thứ hai, con số trên bảng là giá trị ghi sổ: nhiều tài sản ghi theo giá gốc, khác giá bán được hôm nay. Thứ ba, bảng cân đối là ảnh chụp một ngày, nên phải đọc cùng báo cáo kết quả kinh doanh và báo cáo lưu chuyển tiền tệ."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Bạn có thể lập bảng cân đối cho gia đình mình: tài sản ghi theo giá bán được, trừ nợ, ra giá trị ròng. Nếu thu nhập dừng sáu tháng, tài sản nào đổi ra tiền kịp trả các khoản đến hạn? Nếu tài sản lớn nhất giảm giá 20%, giá trị ròng còn bao nhiêu?",
+     "Khi xem báo cáo của một đối tác, hãy đọc ba chỗ: tài sản ngắn hạn so với nợ ngắn hạn, vốn chủ so với tổng tài sản, và chất lượng của phải thu, tồn kho. Và nhớ rằng tiền gửi của bạn nằm ở bên nợ trên bảng cân đối của ngân hàng."
+    ]
+   }
+  ],
+  "keys": [
+   "Tài sản bằng nợ phải trả cộng vốn chủ sở hữu; vốn chủ là phần còn lại sau khi trừ nợ, không phải một két tiền.",
+   "Thiếu thanh khoản là tài sản không đổi ra tiền kịp hạn trả nợ; hết vốn là tài sản đúng giá trị đã nhỏ hơn nợ. Hai tình trạng cần hai cách xử lý khác nhau.",
+   "Vốn chủ là tấm đệm chịu lỗ trước chủ nợ, nên vốn chủ càng mỏng so với tài sản thì một mức giảm giá nhỏ càng dễ xóa sạch vốn.",
+   "Luật Phục hồi, phá sản 142/2025/QH15 (hiệu lực 01/3/2026) xác định mất khả năng thanh toán theo việc không trả nợ sau 06 tháng kể từ ngày đến hạn, không theo phép so tài sản với nợ.",
+   "Bảng cân đối ghi giá trị sổ sách tại một ngày, nên phải đọc cùng báo cáo kết quả kinh doanh và báo cáo lưu chuyển tiền tệ."
+  ],
+  "terms": [
+   {
+    "t": "Bảng cân đối kế toán (balance sheet)",
+    "d": "Báo cáo liệt kê tài sản, nợ phải trả và vốn chủ sở hữu của một đơn vị tại một thời điểm."
+   },
+   {
+    "t": "Vốn chủ sở hữu (equity)",
+    "d": "Phần giá trị tài sản còn lại sau khi trừ toàn bộ nợ phải trả."
+   },
+   {
+    "t": "Thanh khoản (liquidity)",
+    "d": "Khả năng đổi tài sản ra tiền nhanh mà không phải giảm giá đáng kể, hoặc khả năng có tiền để trả nợ đúng hạn."
+   },
+   {
+    "t": "Khả năng thanh toán (solvency)",
+    "d": "Tình trạng tổng tài sản đủ lớn so với tổng nợ, tức vốn chủ sở hữu còn dương."
+   },
+   {
+    "t": "Giá trị ghi sổ (book value)",
+    "d": "Giá trị của một khoản mục theo sổ kế toán, có thể khác giá bán được trên thị trường."
+   },
+   {
+    "t": "Người cho vay cuối cùng (lender of last resort)",
+    "d": "Vai trò của ngân hàng trung ương cấp tiền cho tổ chức tài chính thiếu thanh khoản khi không nơi nào khác cho vay."
+   }
+  ],
+  "src": [
+   {
+    "c": "Bộ Tài chính (2002). Chuẩn mực kế toán Việt Nam số 01 «Chuẩn mực chung», ban hành theo Quyết định số 165/2002/QĐ-BTC ngày 31/12/2002 (đoạn 18)."
+   },
+   {
+    "c": "Bộ Tài chính (2025). Thông tư số 99/2025/TT-BTC ngày 27/10/2025 hướng dẫn Chế độ kế toán doanh nghiệp, hiệu lực từ 01/01/2026, thay thế Thông tư số 200/2014/TT-BTC."
+   },
+   {
+    "c": "Bagehot, W. (1873). Lombard Street: A Description of the Money Market. London."
+   },
+   {
+    "c": "Madigan, B. F. (2009). Bagehot's Dictum in Practice: Formulating and Implementing Policies to Combat the Financial Crisis. Bài phát biểu tại hội nghị kinh tế thường niên của Federal Reserve Bank of Kansas City, Jackson Hole, ngày 21/8/2009.",
+    "u": "https://www.federalreserve.gov/newsevents/speech/madigan20090821a.htm"
+   },
+   {
+    "c": "Quốc hội (2025). Luật Phục hồi, phá sản số 142/2025/QH15, ban hành ngày 11/12/2025, hiệu lực từ 01/3/2026 (Điều 5); Quốc hội (2014). Luật Phá sản số 51/2014/QH13, hiệu lực từ 01/01/2015 (Điều 4)."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một công ty có tài sản ghi sổ 100 tỷ đồng và nợ phải trả 70 tỷ. Một khoản phải thu 20 tỷ được xác định là không thu hồi được. Vốn chủ sở hữu thay đổi thế nào?",
+    "o": [
+     "Vẫn là 30 tỷ, vì khoản phải thu không phải là tiền mặt",
+     "Còn 10 tỷ, vì khoản lỗ trừ vào vốn chủ còn nợ giữ nguyên",
+     "Còn 50 tỷ, vì nợ phải trả cũng giảm theo phần tài sản bị mất",
+     "Vẫn là 30 tỷ, vì vốn chủ là tiền các cổ đông đã góp vào"
+    ],
+    "a": 1,
+    "why": "Tài sản còn 80 tỷ, nợ vẫn 70 tỷ, nên vốn chủ là 10 tỷ. Nợ là con số cố định theo hợp đồng; mọi mất mát tài sản dồn vào vốn chủ."
+   },
+   {
+    "q": "Một doanh nghiệp có vốn chủ lớn, phần lớn tài sản là nhà xưởng, tiền mặt ít, và một khoản vay lớn đến hạn vào tháng sau. Tình trạng này là gì và hướng xử lý nào phù hợp?",
+    "o": [
+     "Âm vốn chủ sở hữu, nên cần xóa bớt nợ cho doanh nghiệp này",
+     "Âm vốn chủ sở hữu, nên cần chủ sở hữu góp thêm vốn mới",
+     "Thiếu thanh khoản, nên cần ghi giảm giá trị của nhà xưởng",
+     "Thiếu thanh khoản, nên cần nguồn tiền bắc cầu hoặc giãn nợ"
+    ],
+    "a": 3,
+    "why": "Tài sản vẫn lớn hơn nợ nên vốn chủ dương; vấn đề là tài sản không đổi ra tiền kịp. Đây là thiếu thanh khoản, xử lý bằng thời gian và nguồn tiền tạm, không phải bằng xóa nợ."
+   },
+   {
+    "q": "Vì sao nguyên tắc Bagehot nhấn mạnh chỉ cho vay khẩn cấp đối với tổ chức còn khả năng thanh toán?",
+    "o": [
+     "Vì khoản vay chữa được thiếu tiền tạm thời, không bù được vốn đã mất",
+     "Vì tổ chức đã âm vốn thì luôn có sẵn tiền mặt để tự trả nợ đến hạn",
+     "Vì ngân hàng trung ương không được phép cho vay trong lúc hoảng loạn",
+     "Vì tài sản bảo đảm tốt giúp ngân hàng trung ương thu lãi suất thấp hơn"
+    ],
+    "a": 0,
+    "why": "Cho vay thêm cung cấp thanh khoản chứ không tạo ra vốn. Với tổ chức đã hết vốn, khoản vay mới chỉ làm tăng nợ và đẩy rủi ro sang người cho vay."
+   },
+   {
+    "q": "Theo Luật Phục hồi, phá sản số 142/2025/QH15, doanh nghiệp «mất khả năng thanh toán» được xác định dựa trên điều gì?",
+    "o": [
+     "Tổng tài sản ghi sổ nhỏ hơn tổng nợ phải trả vào cuối năm tài chính",
+     "Vốn chủ sở hữu giảm xuống dưới mức vốn điều lệ đã đăng ký ban đầu",
+     "Không trả khoản nợ sau 06 tháng kể từ ngày đến hạn thanh toán",
+     "Lợi nhuận sau thuế âm liên tiếp trong ba năm tài chính gần nhất"
+    ],
+    "a": 2,
+    "why": "Luật dùng tiêu chí quan sát được là không thực hiện nghĩa vụ thanh toán sau 06 tháng kể từ ngày đến hạn. Tiêu chí này dựa trên việc trả nợ, không dựa trên phép so tài sản với nợ."
+   },
+   {
+    "q": "Vì sao vốn chủ sở hữu ghi trên bảng cân đối có thể khác xa số tiền chủ sở hữu thực nhận nếu bán hết tài sản hôm nay?",
+    "o": [
+     "Vì vốn chủ sở hữu luôn được ghi theo giá cổ phiếu trên sàn",
+     "Vì nhiều tài sản ghi theo giá gốc, khác giá bán được lúc này",
+     "Vì nợ phải trả không được ghi nhận trên bảng cân đối kế toán",
+     "Vì bảng cân đối chỉ ghi tiền mặt và tiền gửi tại ngân hàng"
+    ],
+    "a": 1,
+    "why": "Bảng cân đối ghi giá trị sổ sách; nhiều khoản mục theo giá gốc nên có thể cao hoặc thấp hơn giá thị trường. Vốn chủ là hiệu số nên mang theo toàn bộ sai lệch đó."
+   },
+   {
+    "q": "Theo Madigan (2009), vì sao ranh giới giữa thiếu thanh khoản và hết vốn trở nên mờ trong khủng hoảng?",
+    "o": [
+     "Vì trong khủng hoảng mọi tổ chức tài chính đều đã âm vốn từ trước",
+     "Vì ngân hàng trung ương ngừng công bố số liệu khi có khủng hoảng",
+     "Vì thiếu thanh khoản không bao giờ ảnh hưởng tới vốn của tổ chức",
+     "Vì bán gấp tài sản với giá thấp có thể ăn mòn chính phần vốn"
+    ],
+    "a": 3,
+    "why": "Một tổ chức lành mạnh bị ép bán tài sản dưới giá sẽ ghi nhận lỗ và mất dần vốn, nên thiếu thanh khoản có thể dẫn tới hết vốn. Thêm vào đó, giá thị trường lúc khủng hoảng khó dùng để định giá tài sản."
+   }
+  ],
+  "think": {
+   "q": "Hãy lập bảng cân đối của gia đình bạn hoặc doanh nghiệp bạn tại ngày hôm nay. Trong hai phép thử (thanh khoản và vốn), bạn yếu ở phép thử nào hơn, và một cú sốc cụ thể nào sẽ làm lộ điểm yếu đó?",
+   "pts": [
+    "Liệt kê được tài sản theo giá bán được (không phải giá mua) và các khoản nợ kèm kỳ hạn.",
+    "Tính được giá trị ròng và tỷ lệ giá trị ròng trên tổng tài sản.",
+    "So được tài sản đổi ra tiền trong vài tháng với các khoản nợ đến hạn cùng kỳ.",
+    "Nêu một kịch bản cụ thể (mất thu nhập, tài sản giảm giá, lãi suất tăng) và chỉ ra nó tác động vào thanh khoản hay vào vốn.",
+    "Đề xuất được một biện pháp tăng đệm và nói rõ cái giá của biện pháp đó."
+   ]
+  },
+  "vid": {
+   "id": "mxsYHiDVNlk",
+   "t": "Introduction to Balance Sheets | Housing | Finance & Capital Markets | Khan Academy",
+   "ch": "Khan Academy",
+   "lang": "en"
+  }
+ },
+ {
   "id": "tc-01",
   "dom": "tc",
   "title": "Lãi 6% một năm có thật là lãi? Lãi suất thực và ảo giác tiền tệ",
@@ -171,6 +545,12 @@
     "Xét xem giỏ chi tiêu của bản thân có tăng giá khác với giỏ bình quân không.",
     "So sánh kết quả với cảm nhận ban đầu và nhận diện chỗ mình đã nghĩ theo số danh nghĩa."
    ]
+  },
+  "vid": {
+   "id": "yiE7QgcJwwQ",
+   "t": "Real vs. nominal interest rate | Banking | Financial Literacy | Khan Academy",
+   "ch": "Khan Academy",
+   "lang": "en"
   }
  },
  {
@@ -343,6 +723,12 @@
     "Chỉ ra nguồn bù cụ thể (lợi nhuận giữ lại, vay, đàm phán lại điều khoản thanh toán) và giới hạn của từng nguồn.",
     "Phân biệt được câu hỏi «có lãi không» với câu hỏi «có đủ tiền đến lúc thu được lãi không»."
    ]
+  },
+  "vid": {
+   "id": "LU_6amWC6H8",
+   "t": "Comparing accrual and cash accounting | Finance & Capital Markets | Khan Academy",
+   "ch": "Khan Academy",
+   "lang": "en"
   }
  },
  {
@@ -436,7 +822,7 @@
     "c": "Ngân hàng Nhà nước Việt Nam (2016). Thông tư số 41/2016/TT-NHNN ngày 30/12/2016 quy định tỷ lệ an toàn vốn đối với ngân hàng, chi nhánh ngân hàng nước ngoài (hiệu lực từ 01/01/2020)."
    },
    {
-    "c": "Jakab, Z., & Kumhof, M. (2015). Banks are not intermediaries of loanable funds — and why this matters. Bank of England Working Paper No. 529."
+    "c": "Jakab, Z., & Kumhof, M. (2015). Banks are not intermediaries of loanable funds: and why this matters. Bank of England Working Paper No. 529."
    }
   ],
   "quiz": [
@@ -515,6 +901,205 @@
     "Xét đến chiều ngược lại: điều gì xảy ra khi tín dụng chậm lại và người vay trả nợ.",
     "Nêu được ít nhất một ràng buộc (vốn, lãi suất, chỉ tiêu tín dụng) có thể làm dự đoán sai."
    ]
+  },
+  "vid": {
+   "id": "CvRAqR2pAgw",
+   "t": "Money creation in the modern economy - Quarterly Bulletin",
+   "ch": "Bank of England",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "tc-10",
+  "dom": "tc",
+  "title": "Từ một mức lãi suất đến giá bữa cơm: ngân hàng trung ương điều hành thế nào",
+  "q": "Ngân hàng trung ương chỉ đổi một mức lãi suất mà hầu như không người dân nào vay trực tiếp. Bằng cách nào quyết định ấy chạm tới giá cả và việc làm, và vì sao phải chờ một đến hai năm mới thấy đủ?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: cần gạt nhỏ, cỗ máy lớn",
+    "p": [
+     "Lãi suất điều hành là mức lãi suất ngân hàng trung ương áp dụng với các ngân hàng thương mại. Vậy mà mục tiêu của chính sách tiền tệ lại là mức giá chung của cả nền kinh tế. Quãng đường nối công cụ với mục tiêu được gọi là **cơ chế truyền dẫn chính sách tiền tệ**. Điều ít người nghĩ tới: phần chậm và khó đoán nhất nằm ở chặng cuối, nơi ngân hàng trung ương không còn điều khiển trực tiếp."
+    ]
+   },
+   {
+    "h": "Công cụ: ngân hàng trung ương có gì trong tay",
+    "p": [
+     "Luật Ngân hàng Nhà nước Việt Nam số 46/2010/QH12 liệt kê các công cụ thực hiện chính sách tiền tệ quốc gia: tái cấp vốn, lãi suất, tỷ giá hối đoái, dự trữ bắt buộc, nghiệp vụ thị trường mở và các công cụ khác theo quy định của Chính phủ. Dự trữ bắt buộc là số tiền tổ chức tín dụng phải gửi tại Ngân hàng Nhà nước. Nghiệp vụ thị trường mở là việc mua, bán giấy tờ có giá với tổ chức tín dụng [1]. Điểm chung: chúng tác động vào giá và lượng của **dự trữ**, tức tiền ngân hàng thương mại giữ tại ngân hàng trung ương để thanh toán với nhau.",
+     "Cũng theo luật này, Quốc hội quyết định chỉ tiêu lạm phát hằng năm thông qua chỉ số giá tiêu dùng; Thủ tướng Chính phủ và Thống đốc quyết định việc sử dụng công cụ [1]. Một mốc số liệu: Quyết định 1123/QĐ-NHNN, hiệu lực từ ngày 19 tháng 6 năm 2023, đặt lãi suất tái cấp vốn 4,5% một năm và lãi suất tái chiết khấu 3,0% một năm [5]. Các mức này có thể đã được điều chỉnh sau đó; khi cần, hãy tra mức hiện hành trên trang của Ngân hàng Nhà nước."
+    ]
+   },
+   {
+    "h": "Lập luận: hai chặng truyền dẫn",
+    "p": [
+     "Natalie Burr và Tim Willems (2024), trong bài tổng hợp của Ngân hàng Trung ương Anh, chia quãng đường làm hai chặng. Chặng một đi từ lãi suất điều hành tới các điều kiện tài chính: lãi suất thị trường, lãi vay mua nhà, tỷ giá. Chặng này tương đối nhanh. Chặng hai đi từ điều kiện tài chính tới chi tiêu, việc làm và giá cả, và cần nhiều thời gian hơn [2].",
+     "Trên quãng đường đó có nhiều kênh song song. Kênh lãi suất: vay đắt hơn, gửi tiết kiệm lợi hơn, nên hộ gia đình và doanh nghiệp hoãn chi tiêu, đầu tư. Kênh giá tài sản: cổ phiếu, nhà đất giảm giá, người nắm giữ chi tiêu ít đi. Kênh tỷ giá: nội tệ thường lên giá, hàng nhập khẩu rẻ đi. Kênh kỳ vọng: doanh nghiệp đặt giá và người lao động đòi lương theo lạm phát họ dự đoán.",
+     "Ben Bernanke và Mark Gertler (1995) bổ sung **kênh tín dụng**: khi tiền tệ thắt chặt, bảng cân đối của người vay xấu đi và nguồn cho vay của ngân hàng co lại, khiến vốn vay bên ngoài đắt hơn hẳn vốn tự có. Tác động lên nền kinh tế thực vì thế mạnh hơn mức riêng lãi suất giải thích được [4]."
+    ]
+   },
+   {
+    "h": "Bằng chứng: mạnh đến đâu, lâu đến đâu",
+    "p": [
+     "Với nước Anh giai đoạn 1997–2019, ước lượng mà Burr và Willems dẫn ra cho thấy một lần tăng bất ngờ 1 điểm phần trăm làm mức giá thấp hơn khoảng 0,3%, đạt đỉnh sau khoảng một năm, và làm GDP thực thấp hơn khoảng 1,3%, đạt đỉnh sau khoảng hai năm. Gộp nhiều nghiên cứu, mức giảm của giá nằm trong khoảng 0,3–1,0%, của GDP trong khoảng 0,5–1,4%, và tác động đỉnh thường đến sau một đến ba năm [2]. Trang giải thích cho công chúng của ngân hàng này nói gọn: lãi suất cao hơn cần thời gian để có tác dụng, thường tới hai năm [3].",
+     "Hệ quả: ngân hàng trung ương phải quyết định theo **dự báo** cho một đến hai năm tới, không theo con số lạm phát vừa công bố."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Chính bài của Ngân hàng Trung ương Anh nhấn mạnh rằng không có đáp số duy nhất: tác động của chính sách tiền tệ vốn dĩ bất định, thay đổi theo thời kỳ và cấu trúc nền kinh tế; các con số trên là trung bình của quá khứ [2]. Lãi suất cũng là công cụ thô: nó không chọn được ngành nào sẽ chịu tác động.",
+     "Các ước lượng đó không thể bê nguyên sang Việt Nam. Ở đây chỉ tiêu lạm phát do Quốc hội đặt hằng năm, tỷ giá là một công cụ được luật nêu tên, và nền kinh tế dựa nhiều vào tín dụng ngân hàng: theo Ngân hàng Nhà nước, tín dụng trên GDP là 146% năm 2025, và việc vốn dồn lên tín dụng ngân hàng gây khó cho điều hành lãi suất [6]. Bài này không tìm được ước lượng tương đương cho Việt Nam từ nguồn đã kiểm chứng nên không nêu con số."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi đọc tin về một lần đổi lãi suất điều hành, hãy tách hai chặng. Lãi vay thả nổi, lãi tiết kiệm, tỷ giá phản ứng trước. Doanh số, việc làm và giá cả phải tính bằng quý và bằng năm. Một doanh nghiệp vay lãi suất thả nổi sẽ thấy chi phí lãi đổi trước, sức mua của khách hàng đổi sau.",
+     "Cũng nên đọc quyết định lãi suất như một dự báo: nó cho biết cơ quan điều hành nhìn một đến hai năm tới ra sao. Và một mức lãi suất phải phục vụ cùng lúc mục tiêu lạm phát, tỷ giá và an toàn hệ thống ngân hàng, nên hiếm khi tối ưu cho riêng mục tiêu nào."
+    ]
+   }
+  ],
+  "keys": [
+   "Ngân hàng trung ương tác động vào chi phí và lượng dự trữ của các ngân hàng thương mại; từ đó ảnh hưởng lan ra lãi suất thị trường, tín dụng, giá tài sản, tỷ giá và kỳ vọng.",
+   "Truyền dẫn có hai chặng: tới điều kiện tài chính thì nhanh, tới chi tiêu, việc làm và giá cả thì chậm.",
+   "Ước lượng cho nước Anh: tăng 1 điểm phần trăm làm mức giá giảm khoảng 0,3–1,0% và GDP giảm khoảng 0,5–1,4%, đỉnh tác động sau một đến ba năm; con số này bất định và không áp thẳng cho nước khác.",
+   "Vì độ trễ, quyết định lãi suất dựa trên dự báo cho một đến hai năm tới chứ không dựa trên lạm phát vừa công bố.",
+   "Ở Việt Nam, Quốc hội quyết định chỉ tiêu lạm phát hằng năm; Luật Ngân hàng Nhà nước 2010 nêu năm công cụ: tái cấp vốn, lãi suất, tỷ giá, dự trữ bắt buộc, nghiệp vụ thị trường mở."
+  ],
+  "terms": [
+   {
+    "t": "Lãi suất điều hành (policy rate)",
+    "d": "Mức lãi suất do ngân hàng trung ương công bố và áp dụng trong quan hệ với các ngân hàng thương mại."
+   },
+   {
+    "t": "Cơ chế truyền dẫn chính sách tiền tệ (monetary transmission mechanism)",
+    "d": "Chuỗi tác động từ thay đổi lãi suất điều hành tới điều kiện tài chính, chi tiêu, việc làm và giá cả."
+   },
+   {
+    "t": "Tái cấp vốn",
+    "d": "Hình thức cấp tín dụng của Ngân hàng Nhà nước nhằm cung ứng vốn ngắn hạn và phương tiện thanh toán cho tổ chức tín dụng."
+   },
+   {
+    "t": "Nghiệp vụ thị trường mở (open market operations)",
+    "d": "Việc ngân hàng trung ương mua, bán giấy tờ có giá với các tổ chức tín dụng để điều tiết lượng dự trữ."
+   },
+   {
+    "t": "Dự trữ bắt buộc (reserve requirement)",
+    "d": "Số tiền tổ chức tín dụng phải gửi tại ngân hàng trung ương theo tỷ lệ quy định."
+   },
+   {
+    "t": "Kênh tín dụng (credit channel)",
+    "d": "Cơ chế trong đó thắt chặt tiền tệ làm vốn vay bên ngoài đắt hơn hẳn vốn tự có, khuếch đại tác động của lãi suất."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2010). Luật Ngân hàng Nhà nước Việt Nam số 46/2010/QH12, ban hành ngày 16/6/2010, hiệu lực từ 01/01/2011 (Điều 3, Điều 10, Điều 11, Điều 14, Điều 15)."
+   },
+   {
+    "c": "Burr, N., & Willems, T. (2024). About a rate of (general) interest: how monetary policy transmits. Bank of England Quarterly Bulletin, 12 July 2024.",
+    "u": "https://www.bankofengland.co.uk/quarterly-bulletin/2024/2024/about-a-rate-of-general-interest-how-monetary-policy-transmits"
+   },
+   {
+    "c": "Bank of England. How do higher interest rates help to lower inflation? Explainers (truy cập tháng 12 năm 2026).",
+    "u": "https://www.bankofengland.co.uk/explainers/how-do-higher-interest-rates-help-to-lower-inflation"
+   },
+   {
+    "c": "Bernanke, B. S., & Gertler, M. (1995). Inside the Black Box: The Credit Channel of Monetary Policy Transmission. Journal of Economic Perspectives, 9(4), 27–48.",
+    "u": "https://doi.org/10.1257/jep.9.4.27"
+   },
+   {
+    "c": "Ngân hàng Nhà nước Việt Nam (2023). Quyết định số 1123/QĐ-NHNN ngày 16/6/2023 về lãi suất tái cấp vốn, lãi suất tái chiết khấu, lãi suất cho vay qua đêm trong thanh toán điện tử liên ngân hàng (hiệu lực từ 19/6/2023); dẫn theo bản tin của Bảo hiểm tiền gửi Việt Nam.",
+    "u": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023"
+   },
+   {
+    "c": "Hoàng Lan (23/12/2026). Tỷ lệ tín dụng so với GDP dự kiến đạt 155% trong năm 2026. VnEconomy (tường thuật họp báo của Ngân hàng Nhà nước Việt Nam).",
+    "u": "https://vneconomy.vn/ty-le-tin-dung-so-voi-gdp-du-kien-dat-155-trong-nam-2026.htm"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Ngân hàng trung ương vừa tăng lãi suất điều hành. Theo cách chia hai chặng của Burr và Willems (2024), nhóm biến số nào phản ứng chậm nhất?",
+    "o": [
+     "Tỷ giá của đồng nội tệ so với các ngoại tệ lớn",
+     "Lãi suất cho vay mua nhà của các ngân hàng",
+     "Lãi suất kỳ hạn một năm trên thị trường tiền tệ",
+     "Mức giá tiêu dùng và sản lượng của nền kinh tế"
+    ],
+    "a": 3,
+    "why": "Tỷ giá, lãi suất thị trường và lãi vay mua nhà thuộc chặng một, phản ứng tương đối nhanh. Giá cả và sản lượng thuộc chặng hai, cần một đến ba năm để đạt tác động đỉnh."
+   },
+   {
+    "q": "Vì sao ngân hàng trung ương phải ra quyết định lãi suất dựa trên dự báo thay vì chờ số liệu lạm phát thực tế?",
+    "o": [
+     "Vì tác động đầy đủ của lãi suất chỉ đến sau một hai năm",
+     "Vì số liệu lạm phát chính thức không bao giờ được công bố",
+     "Vì luật cấm ngân hàng trung ương sử dụng số liệu quá khứ",
+     "Vì lãi suất điều hành tác động tới giá cả ngay trong tuần"
+    ],
+    "a": 0,
+    "why": "Do độ trễ truyền dẫn, một quyết định hôm nay tác động chủ yếu lên nền kinh tế của một đến hai năm sau. Chờ thấy lạm phát mới hành động thì tác động sẽ đến muộn."
+   },
+   {
+    "q": "Kênh tín dụng do Bernanke và Gertler (1995) mô tả khác các kênh còn lại ở điểm nào?",
+    "o": [
+     "Thắt chặt làm đồng nội tệ lên giá nên hàng nhập khẩu rẻ hơn",
+     "Thắt chặt làm người dân kỳ vọng lạm phát tương lai thấp hơn",
+     "Thắt chặt làm vốn vay ngoài đắt hơn hẳn so với vốn tự có",
+     "Thắt chặt làm giá cổ phiếu giảm nên hộ gia đình bớt chi tiêu"
+    ],
+    "a": 2,
+    "why": "Kênh tín dụng nói về khoảng chênh chi phí giữa vốn vay bên ngoài và vốn tự có nới rộng khi bảng cân đối người vay xấu đi và nguồn cho vay co lại. Các lựa chọn khác lần lượt là kênh tỷ giá, kênh kỳ vọng và kênh giá tài sản."
+   },
+   {
+    "q": "Theo Luật Ngân hàng Nhà nước Việt Nam 2010, chỉ tiêu lạm phát hằng năm do ai quyết định?",
+    "o": [
+     "Thống đốc Ngân hàng Nhà nước, qua lãi suất tái cấp vốn",
+     "Quốc hội, thể hiện qua chỉ tiêu chỉ số giá tiêu dùng",
+     "Hội đồng quản trị của các ngân hàng thương mại lớn",
+     "Quỹ Tiền tệ Quốc tế, áp dụng cho các nước thành viên"
+    ],
+    "a": 1,
+    "why": "Luật quy định Quốc hội quyết định chỉ tiêu lạm phát hằng năm thông qua chỉ số giá tiêu dùng. Thủ tướng Chính phủ và Thống đốc quyết định việc sử dụng công cụ để đạt chỉ tiêu đó."
+   },
+   {
+    "q": "Một bài viết lập luận: «Ở Anh, tăng lãi suất 1 điểm phần trăm làm GDP giảm khoảng 1,3%, vậy ở Việt Nam cũng thế». Lập luận này sai ở đâu?",
+    "o": [
+     "Ước lượng của Anh cho thấy lãi suất không tác động tới GDP",
+     "Việt Nam không dùng lãi suất làm công cụ chính sách tiền tệ",
+     "Ước lượng là trung bình quá khứ của một nền kinh tế khác",
+     "Tác động của lãi suất lên GDP luôn đến ngay trong tháng đầu"
+    ],
+    "a": 2,
+    "why": "Con số là mức trung bình giai đoạn 1997–2019 của nước Anh, có sai số, và phụ thuộc cấu trúc nền kinh tế. Việt Nam khác về vai trò của tín dụng ngân hàng, tỷ giá và cách đặt chỉ tiêu lạm phát."
+   },
+   {
+    "q": "Một công ty vay vốn lưu động lãi suất thả nổi. Ngân hàng trung ương vừa giảm lãi suất điều hành. Cách lập kế hoạch nào phù hợp với cơ chế truyền dẫn?",
+    "o": [
+     "Tính chi phí lãi giảm sớm, còn sức mua của khách tăng chậm hơn",
+     "Tăng mạnh sản lượng ngay vì nhu cầu sẽ bật lên trong tháng tới",
+     "Bỏ qua tin này vì lãi suất điều hành không liên quan lãi vay",
+     "Chờ đúng hai năm rồi mới điều chỉnh bất kỳ khoản chi phí nào"
+    ],
+    "a": 0,
+    "why": "Lãi vay thuộc chặng một nên đổi tương đối sớm; nhu cầu của khách hàng thuộc chặng hai nên đổi chậm và khó đoán hơn. Kế hoạch tốt tách hai mốc thời gian này."
+   }
+  ],
+  "think": {
+   "q": "Giả sử lãi suất điều hành tăng 1 điểm phần trăm trong quý tới. Hãy lần theo từng kênh truyền dẫn và chỉ ra nó chạm vào bạn hoặc doanh nghiệp bạn ở đâu trước, ở đâu sau, và sau khoảng bao lâu.",
+   "pts": [
+    "Tách được tác động thuộc chặng một (lãi vay, lãi tiền gửi, tỷ giá, giá tài sản) với chặng hai (doanh số, việc làm, giá bán).",
+    "Chỉ ra kênh nào quan trọng nhất với trường hợp của mình và giải thích cơ chế.",
+    "Ước lượng được mốc thời gian khác nhau của từng tác động thay vì coi mọi thứ xảy ra cùng lúc.",
+    "Nêu được vì sao con số ước lượng của nước khác không áp thẳng cho Việt Nam.",
+    "Đề xuất một việc cụ thể cần chuẩn bị trước."
+   ]
+  },
+  "vid": {
+   "id": "1dq7mMort9o",
+   "t": "What's all the Yellen About? Monetary Policy and the Federal Reserve: Crash Course Economics #10",
+   "ch": "CrashCourse",
+   "lang": "en"
   }
  },
  {
@@ -686,6 +1271,12 @@
     "Nhận ra khoản mục cụ thể (học phí, y tế, nhà ở) có thể tăng giá khác chỉ số chung.",
     "Rút ra ít nhất một điều chỉnh cho kế hoạch tiết kiệm hoặc thu nhập hiện tại."
    ]
+  },
+  "vid": {
+   "id": "0MqY1bYEg1k",
+   "t": "Why 2% Is the Fed’s Magic Inflation Number | WSJ",
+   "ch": "The Wall Street Journal",
+   "lang": "en"
   }
  },
  {
@@ -858,6 +1449,12 @@
     "Nêu được ít nhất hai nguồn thông tin công khai để đánh giá sức khỏe của tổ chức nhận tiền gửi.",
     "Nhận ra mâu thuẫn giữa lợi ích cá nhân (rút sớm) và ổn định chung, và vai trò của bảo hiểm trong việc gỡ mâu thuẫn đó."
    ]
+  },
+  "vid": {
+   "id": "5GUrBs7Zoek",
+   "t": "35 years later: Diamond-Dybvig model of bank runs",
+   "ch": "WashU Olin Business School",
+   "lang": "en"
   }
  },
  {
@@ -1034,6 +1631,12 @@
     "Chỉ ra kịch bản bất lợi nhất cho trường hợp của mình và giải thích cơ chế.",
     "Nêu được ít nhất một cách giảm mức độ phụ thuộc vào kịch bản đó."
    ]
+  },
+  "vid": {
+   "id": "oLbfAfCVG_4",
+   "t": "The Impossible Trinity - 60 Second Adventures in Economics (5/6)",
+   "ch": "OpenLearn from The Open University",
+   "lang": "en"
   }
  },
  {
@@ -1213,6 +1816,12 @@
     "Thử kịch bản lãi suất tăng hoặc thu nhập giảm và chỉ ra khoản nợ nào chuyển sang loại rủi ro hơn.",
     "Nêu được biện pháp giữ khoảng đệm (giảm đòn bẩy, kéo dài kỳ hạn, dự phòng dòng tiền) và chi phí của biện pháp đó."
    ]
+  },
+  "vid": {
+   "id": "HrXngX2J1K0",
+   "t": "Minsky's Financial Instability Hypothesis I A Level and IB Economics",
+   "ch": "tutor2u",
+   "lang": "en"
   }
  }
 ]

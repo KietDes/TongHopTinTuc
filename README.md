@@ -7,7 +7,7 @@ Mỗi ngày 50 phút bổ túc kiến thức nền, kèm bảng tin và xu hư�
 ## Có gì trong app
 
 - **Buổi học 50 phút** gồm 6 phần cố định: ôn lại, ba bài mới thuộc ba lĩnh vực khác nhau, một câu tự luận, chốt bài. Dừng giữa chừng thì lần sau học tiếp đúng chỗ.
-- **91 bài, 13 lĩnh vực**: công nghệ, AI, truyền thông, marketing, tài chính, kinh doanh, đầu tư, thuế, tâm lý học (Phật, Đạo, Nho), giao tiếp, an toàn thông tin, văn hóa, lượng tử và nguyên tử. Mỗi bài mở bằng một vấn đề ít người nghĩ tới, có lập luận, phản biện, nguồn dẫn.
+- **130 bài, 13 lĩnh vực**, sắp từ nền đến nâng cao, mỗi lĩnh vực có sơ đồ hệ thống; phần lớn bài có video và nút nghe đọc ngay trong bài. Chủ đề: công nghệ, AI, truyền thông, marketing, tài chính, kinh doanh, đầu tư, thuế, tâm lý học (Phật, Đạo, Nho), giao tiếp, an toàn thông tin, văn hóa, lượng tử và nguyên tử. Mỗi bài mở bằng một vấn đề ít người nghĩ tới, có lập luận, phản biện, nguồn dẫn.
 - **Ôn ngắt quãng (FSRS)**: mỗi câu hỏi quay lại đúng lúc sắp quên.
 - **Bảng tin** và **Xu hướng**: tin nổi bật từ các báo lớn, tự cập nhật 4 lần mỗi ngày. Bấm 🔖 để giữ tin vào Kho lưu; tin không lưu thì trôi theo ngày.
 - **Thời tiết** theo thành phố.

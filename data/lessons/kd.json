@@ -1,5 +1,370 @@
 [
  {
+  "id": "kd-08",
+  "dom": "kd",
+  "title": "Doanh nghiệp là một cỗ máy tạo giá trị: bản đồ toàn cảnh của kinh doanh",
+  "q": "Một công ty có thể bán rất chạy mà vẫn lỗ, hoặc lãi lớn mà khách hàng vẫn thấy mình được lợi. Các bộ phận của doanh nghiệp nối với nhau thành một hệ thống như thế nào, và lợi nhuận thật ra sinh ra ở đâu?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: thấy phòng ban mà không thấy hệ thống",
+    "p": [
+     "Hỏi một người đi làm «công ty anh chị gồm những gì», câu trả lời thường là một danh sách phòng ban. Danh sách ấy đúng nhưng không giải thích được hai hiện tượng quen thuộc: có doanh nghiệp bán rất chạy mà vẫn lỗ, và có doanh nghiệp lãi cao nhiều năm trong khi khách hàng vẫn thấy mình mua được giá hời.",
+     "Muốn hiểu hai hiện tượng đó phải nhìn doanh nghiệp như một hệ thống: cái gì chảy vào, cái gì chảy ra, và phần chênh lệch thuộc về ai. Peter Drucker (1954) đặt điểm xuất phát ở bên ngoài công ty: theo ông, mục đích của doanh nghiệp là tạo ra khách hàng, và vì thế hai chức năng cơ bản của nó là marketing và đổi mới [1]."
+    ]
+   },
+   {
+    "h": "Lõi của hệ thống: tạo giá trị rồi mới chia giá trị",
+    "p": [
+     "Brandenburger và Stuart (1996) đưa ra một định nghĩa chính xác. Giá trị mà doanh nghiệp cùng nhà cung cấp và khách hàng tạo ra bằng **mức sẵn lòng trả** (willingness-to-pay) của người mua trừ đi **chi phí cơ hội** của nhà cung cấp, tức mức thấp nhất mà nhà cung cấp chấp nhận để giao nguồn lực [2]. Giá bán và giá mua đầu vào không làm tổng giá trị ấy tăng hay giảm; chúng chỉ chia nó thành ba phần. Khách hàng giữ phần chênh giữa mức sẵn lòng trả và giá bán. Nhà cung cấp, kể cả người lao động, giữ phần chênh giữa giá họ nhận và chi phí cơ hội. Doanh nghiệp giữ phần ở giữa, tức giá bán trừ chi phí.",
+     "Cách nhìn này giải thích hai hiện tượng ở trên. Bán chạy mà lỗ là khi doanh nghiệp có tạo ra giá trị nhưng nhường gần hết cho khách hàng hoặc nhà cung cấp. Lãi cao mà khách vẫn hài lòng là khi tổng giá trị đủ lớn để chia cho các bên. Hai tác giả còn chỉ ra giới hạn trên của phần doanh nghiệp giữ được: trong những điều kiện nhất định, nó không vượt quá **giá trị gia tăng** (added value) của doanh nghiệp, tức phần giá trị sẽ mất đi nếu doanh nghiệp ấy rời khỏi cuộc chơi [2]."
+    ]
+   },
+   {
+    "h": "Các khối của cỗ máy và dòng chảy giữa chúng",
+    "p": [
+     "Michael Porter (1985) sắp các hoạt động của một doanh nghiệp thành **chuỗi giá trị** (value chain). Năm hoạt động chính nối tiếp nhau: hậu cần đầu vào, vận hành, hậu cần đầu ra, marketing và bán hàng, dịch vụ. Bốn hoạt động hỗ trợ chạy xuyên suốt: hạ tầng quản lý của doanh nghiệp, quản trị nhân lực, phát triển công nghệ và mua sắm [3]. Theo Porter, lợi thế nằm ở từng hoạt động và ở cách các hoạt động khớp với nhau.",
+     "Osterwalder và Pigneur (2010) vẽ cùng cỗ máy ấy dưới góc nhìn **mô hình kinh doanh**, gồm chín ô: phân khúc khách hàng, đề xuất giá trị, kênh, quan hệ khách hàng, dòng doanh thu, nguồn lực chính, hoạt động chính, đối tác chính và cơ cấu chi phí [4]. Có thể đọc chín ô theo một dòng chảy: bán cho ai và họ được gì; cần hoạt động, nguồn lực, đối tác nào để làm ra thứ đó; tiền vào từ đâu và tiền ra vì đâu.",
+     "Ghép lại, dòng vận hành chính của một doanh nghiệp là: hiểu khách hàng, chọn đề xuất giá trị, tổ chức hoạt động và nguồn lực để thực hiện, thu tiền, trả chi phí, rồi dùng phần còn lại để tái đầu tư. Bao quanh dòng chảy ấy là công việc quản trị, mà Henri Fayol từ năm 1916 đã chia thành năm chức năng: hoạch định, tổ chức, chỉ huy, phối hợp và kiểm soát."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn của các bản đồ",
+    "p": [
+     "Mỗi bản đồ trên đều là một cách giản lược. Stabell và Fjeldstad (1998) cho rằng chuỗi giá trị mô tả tốt doanh nghiệp biến đầu vào thành sản phẩm theo trình tự, nhưng không khớp với hai kiểu tạo giá trị khác. Kiểu thứ nhất là «xưởng giá trị» (value shop), nơi giá trị đến từ việc giải quyết vấn đề riêng của từng khách, như ở hãng tư vấn. Kiểu thứ hai là «mạng giá trị» (value network), nơi giá trị đến từ việc kết nối các khách hàng với nhau [6].",
+     "Joan Magretta (2002) lưu ý rằng mô hình kinh doanh và chiến lược hay bị dùng lẫn nhưng là hai khái niệm khác nhau. Theo bà, một mô hình tốt phải qua hai phép thử: câu chuyện có hợp lý không, và con số có ra lãi không [5]. Mô hình mô tả các mảnh ghép khớp nhau thế nào; còn việc doanh nghiệp làm gì khác đối thủ là câu hỏi của chiến lược.",
+     "Còn mức sẵn lòng trả và chi phí cơ hội thì không quan sát trực tiếp được, nên khung của Brandenburger và Stuart là một công cụ lập luận dựa trên lý thuyết trò chơi hợp tác, không phải một phép đo kế toán [2]."
+    ]
+   },
+   {
+    "h": "Vận dụng: bốn câu hỏi để đọc một doanh nghiệp bất kỳ",
+    "p": [
+     "Từ các khung trên có thể rút ra bốn câu hỏi. Một, khách hàng là ai và vì sao họ sẵn lòng trả ở mức đó [1][2]? Hai, những hoạt động nào thật sự tạo ra mức sẵn lòng trả ấy, và hoạt động nào chỉ tạo chi phí [3]? Ba, trong tổng giá trị tạo ra, ai đang giữ phần lớn nhất: khách hàng, nhà cung cấp hay doanh nghiệp, và nếu doanh nghiệp biến mất thì các bên mất gì [2]? Bốn, câu chuyện có hợp lý không và con số có khép được không [5]?"
+    ]
+   }
+  ],
+  "keys": [
+   "Giá trị tạo ra bằng mức sẵn lòng trả của khách hàng trừ chi phí cơ hội của nhà cung cấp; giá bán và giá mua chỉ chia giá trị ấy cho ba bên.",
+   "Lợi nhuận là phần giá trị doanh nghiệp giữ lại được, và phần này bị giới hạn bởi mức độ khó thay thế của doanh nghiệp.",
+   "Chuỗi giá trị của Porter gồm năm hoạt động chính và bốn hoạt động hỗ trợ; lợi thế nằm ở từng hoạt động và cách chúng khớp nhau.",
+   "Dòng vận hành chính: hiểu khách hàng, chọn đề xuất giá trị, tổ chức hoạt động và nguồn lực, thu tiền, trả chi phí, tái đầu tư.",
+   "Mô hình kinh doanh mô tả các mảnh ghép khớp nhau ra sao; chiến lược trả lời doanh nghiệp làm gì khác đối thủ."
+  ],
+  "terms": [
+   {
+    "t": "Mức sẵn lòng trả (willingness-to-pay)",
+    "d": "Mức giá cao nhất mà một khách hàng chấp nhận bỏ ra cho một sản phẩm hay dịch vụ."
+   },
+   {
+    "t": "Chi phí cơ hội của nhà cung cấp (opportunity cost)",
+    "d": "Mức thấp nhất mà nhà cung cấp chấp nhận để giao nguồn lực, vì dưới mức đó họ sẽ dùng nguồn lực vào việc khác."
+   },
+   {
+    "t": "Giá trị gia tăng (added value)",
+    "d": "Phần tổng giá trị sẽ mất đi nếu một doanh nghiệp rời khỏi cuộc chơi; là giới hạn trên của phần giá trị doanh nghiệp ấy giữ được."
+   },
+   {
+    "t": "Chuỗi giá trị (value chain)",
+    "d": "Cách chia doanh nghiệp thành các hoạt động chính và hoạt động hỗ trợ để xem giá trị và chi phí phát sinh ở đâu."
+   },
+   {
+    "t": "Mô hình kinh doanh (business model)",
+    "d": "Mô tả cách một doanh nghiệp tạo ra giá trị, đưa nó đến khách hàng và thu lại tiền."
+   }
+  ],
+  "src": [
+   {
+    "c": "Drucker, P. F. (1954). The Practice of Management. New York: Harper & Brothers."
+   },
+   {
+    "c": "Brandenburger, A. M., & Stuart, H. W. (1996). Value-based Business Strategy. Journal of Economics & Management Strategy, 5(1), 5–24.",
+    "u": "https://ideas.repec.org/a/bla/jemstr/v5y1996i1p5-24.html"
+   },
+   {
+    "c": "Porter, M. E. (1985). Competitive Advantage: Creating and Sustaining Superior Performance. New York: Free Press."
+   },
+   {
+    "c": "Osterwalder, A., & Pigneur, Y. (2010). Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. Hoboken, NJ: John Wiley & Sons."
+   },
+   {
+    "c": "Magretta, J. (2002). Why Business Models Matter. Harvard Business Review, 80(5), 86–92."
+   },
+   {
+    "c": "Stabell, C. B., & Fjeldstad, Ø. D. (1998). Configuring Value for Competitive Advantage: On Chains, Shops, and Networks. Strategic Management Journal, 19(5), 413–437."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một quán cà phê luôn kín khách nhưng chủ quán gần như không có lãi vì tiền thuê mặt bằng tăng đều mỗi năm. Theo khung của Brandenburger và Stuart, điều gì đang xảy ra?",
+    "o": [
+     "Quán không tạo ra giá trị nào cho khách hàng của mình",
+     "Giá trị có được tạo ra nhưng chảy về chủ mặt bằng",
+     "Mức sẵn lòng trả của khách thấp hơn chi phí cơ hội",
+     "Quán đang giữ phần giá trị lớn hơn phần của khách"
+    ],
+    "a": 1,
+    "why": "Quán kín khách nghĩa là có tạo ra giá trị; vấn đề nằm ở khâu chia. Chủ mặt bằng là một nhà cung cấp khó thay thế nên giữ được phần lớn giá trị."
+   },
+   {
+    "q": "Phòng mua hàng đàm phán giảm được 5% giá nguyên liệu, chất lượng không đổi. Tổng giá trị mà doanh nghiệp cùng nhà cung cấp và khách hàng tạo ra thay đổi thế nào?",
+    "o": [
+     "Tăng đúng 5% vì chi phí đầu vào đã giảm xuống",
+     "Tăng nhẹ vì doanh nghiệp có thêm lợi nhuận",
+     "Giảm vì nhà cung cấp bị thiệt nên làm kém đi",
+     "Không đổi, chỉ cách chia giữa hai bên thay đổi"
+    ],
+    "a": 3,
+    "why": "Tổng giá trị bằng mức sẵn lòng trả trừ chi phí cơ hội của nhà cung cấp; giá mua đầu vào chỉ là đường chia. Người chưa quen thường nhầm lợi nhuận của doanh nghiệp với giá trị được tạo ra."
+   },
+   {
+    "q": "Trong chuỗi giá trị của Porter, hoạt động nào thuộc nhóm hoạt động hỗ trợ?",
+    "o": [
+     "Tuyển dụng và đào tạo nhân viên cho công ty",
+     "Vận chuyển thành phẩm đến các đại lý",
+     "Lắp ráp sản phẩm trên dây chuyền nhà máy",
+     "Bảo hành và sửa chữa cho khách đã mua"
+    ],
+    "a": 0,
+    "why": "Quản trị nhân lực là một trong bốn hoạt động hỗ trợ. Vận chuyển thành phẩm là hậu cần đầu ra, lắp ráp là vận hành, bảo hành là dịch vụ; cả ba là hoạt động chính."
+   },
+   {
+    "q": "Một ứng dụng kiếm tiền nhờ nối người cần thuê nhà với chủ nhà. Theo Stabell và Fjeldstad, vì sao chuỗi giá trị không mô tả tốt doanh nghiệp này?",
+    "o": [
+     "Vì doanh nghiệp công nghệ không có hoạt động hỗ trợ",
+     "Vì ứng dụng không phát sinh chi phí vận hành nào",
+     "Vì giá trị đến từ việc kết nối các khách hàng",
+     "Vì chuỗi giá trị chỉ dùng cho công ty rất lớn"
+    ],
+    "a": 2,
+    "why": "Đây là kiểu «mạng giá trị»: giá trị nằm ở việc nối các khách hàng với nhau chứ không ở việc biến đầu vào thành sản phẩm theo trình tự. Quy mô hay ngành công nghệ không phải lý do."
+   },
+   {
+    "q": "Một công ty giao đồ ăn có câu chuyện hấp dẫn và khách rất thích, nhưng chi phí giao mỗi đơn luôn cao hơn phần chênh thu được trên đơn đó. Theo Magretta, mô hình này trượt ở đâu?",
+    "o": [
+     "Trượt phép thử câu chuyện vì khách hàng không có nhu cầu",
+     "Trượt phép thử con số vì các phép tính không ra lãi",
+     "Trượt về chiến lược vì có quá nhiều đối thủ cùng ngành",
+     "Không trượt, vì doanh thu vẫn đang tăng đều mỗi tháng"
+    ],
+    "a": 1,
+    "why": "Câu chuyện hợp lý (khách muốn dịch vụ) nhưng con số không khép được. Doanh thu tăng không cứu được một mô hình lỗ trên từng đơn."
+   },
+   {
+    "q": "Vì sao theo Brandenburger và Stuart, một doanh nghiệp dễ bị thay thế khó giữ được nhiều lợi nhuận, kể cả khi vận hành tốt?",
+    "o": [
+     "Vì khách hàng luôn chọn doanh nghiệp lâu đời hơn",
+     "Vì doanh nghiệp ấy có chi phí cao hơn mức bình quân",
+     "Vì nếu nó rời đi, tổng giá trị gần như không đổi",
+     "Vì nhà cung cấp sẽ từ chối bán hàng cho nó"
+    ],
+    "a": 2,
+    "why": "Phần giá trị một doanh nghiệp giữ được bị chặn trên bởi giá trị gia tăng của nó, tức phần sẽ mất nếu nó biến mất. Dễ bị thay thế nghĩa là giá trị gia tăng gần bằng không."
+   }
+  ],
+  "think": {
+   "q": "Hãy vẽ nhanh «bản đồ giá trị» cho đơn vị bạn đang làm việc: khách hàng trả tiền vì điều gì, hoạt động nào tạo ra điều đó, và trong tổng giá trị tạo ra thì khách hàng, nhà cung cấp, doanh nghiệp mỗi bên đang giữ khoảng bao nhiêu?",
+   "pts": [
+    "Nêu được khách hàng cụ thể và lý do họ sẵn lòng trả, không chỉ mô tả sản phẩm.",
+    "Chỉ ra hoạt động nào thật sự làm tăng mức sẵn lòng trả hoặc giảm chi phí, hoạt động nào không.",
+    "Ước lượng bên nào đang giữ phần giá trị lớn nhất và vì sao bên đó khó thay thế.",
+    "Kiểm tra phép thử câu chuyện và phép thử con số cho mô hình hiện tại.",
+    "Xác định mắt xích yếu nhất trong dòng chảy từ khách hàng đến tái đầu tư."
+   ]
+  },
+  "vid": {
+   "id": "o7Ik1OB4TaE",
+   "t": "What Is Strategy? It’s a Lot Simpler Than You Think",
+   "ch": "Harvard Business Review",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "kd-09",
+  "dom": "kd",
+  "title": "Chiến lược là gì? Vì sao làm tốt hơn đối thủ chưa phải là chiến lược",
+  "q": "Hầu hết công ty đều có một bản «chiến lược» gồm mục tiêu tăng trưởng và danh sách việc cần làm tốt hơn. Vì sao Michael Porter cho rằng phần lớn những bản ấy không phải chiến lược, và lợi nhuận vượt trội thật ra đến từ đâu?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: chạy nhanh hơn trên cùng một đường đua",
+    "p": [
+     "Trong nhiều doanh nghiệp, «chiến lược» là tên gọi của bất cứ thứ gì quan trọng. Năm 1996, Michael Porter tách bạch hai thứ hay bị gộp làm một. **Hiệu quả vận hành** (operational effectiveness) là thực hiện những hoạt động tương tự đối thủ nhưng làm tốt hơn. **Định vị chiến lược** là thực hiện những hoạt động khác đối thủ, hoặc thực hiện hoạt động tương tự theo cách khác [1].",
+     "Theo Porter, cả hai đều cần cho kết quả vượt trội, nhưng hiệu quả vận hành thường không đủ. Lý do là cách làm tốt lan rất nhanh. Khi mọi đối thủ cùng học một bộ thực hành và cùng mua một loại công nghệ, họ giống nhau dần, và cuộc đua chỉ còn là đua về giá [1]. Vậy lợi nhuận bền đến từ đâu? Có hai câu trả lời lớn: từ ngành, và từ chính doanh nghiệp."
+    ]
+   },
+   {
+    "h": "Nhìn từ ngoài vào: cấu trúc ngành và năm lực lượng",
+    "p": [
+     "Câu trả lời thứ nhất do chính Porter đưa ra từ năm 1979 và cập nhật năm 2008. Theo ông, khả năng sinh lời của một ngành do năm lực lượng cạnh tranh định hình: nguy cơ từ người mới gia nhập, sức mặc cả của khách hàng, sức mặc cả của nhà cung cấp, nguy cơ từ sản phẩm thay thế, và mức ganh đua giữa các đối thủ hiện có [2]. Năm lực lượng này quyết định giá trị mà ngành tạo ra được chia thế nào giữa các doanh nghiệp trong ngành với khách hàng, nhà cung cấp, người mới vào và sản phẩm thay thế.",
+     "Hệ quả là có những ngành mà doanh nghiệp giỏi vẫn lãi mỏng. Việc của chiến lược, theo cách nhìn này, là tìm một vị trí nơi các lực lượng yếu nhất, hoặc tác động để thay đổi chúng [2]."
+    ]
+   },
+   {
+    "h": "Nhìn từ trong ra: đánh đổi, sự ăn khớp và nguồn lực khó bắt chước",
+    "p": [
+     "Trong cùng một ngành, lợi nhuận của các công ty vẫn chênh nhau xa. Porter (1996) giải thích bằng hai ý. Một, chiến lược đòi hỏi **đánh đổi** (trade-off): chọn phục vụ kiểu khách này bằng cách này thì phải chấp nhận không làm điều khác, vì một số hoạt động không tương thích với nhau. Hai, lợi thế bền nằm ở **sự ăn khớp** (fit) giữa nhiều hoạt động củng cố lẫn nhau; đối thủ có thể chép một hoạt động, nhưng khó chép cả một hệ thống [1].",
+     "Jay Barney (1991) trả lời từ phía nguồn lực. Một nguồn lực chỉ tạo ra lợi thế cạnh tranh bền vững khi nó có giá trị, hiếm, khó bắt chước hoàn toàn và không có thứ thay thế tương đương; bốn điều kiện này thường được viết tắt là VRIN [3]. Máy móc mua được ngoài thị trường hiếm khi qua được phép thử ấy; uy tín tích lũy qua nhiều năm thì dễ qua hơn."
+    ]
+   },
+   {
+    "h": "Bằng chứng: ngành quan trọng đến đâu?",
+    "p": [
+     "Hai cách nhìn có thể được đối chiếu bằng số liệu: chênh lệch lợi nhuận giữa các đơn vị kinh doanh gắn với ngành đến đâu, gắn với riêng từng đơn vị đến đâu? Rumelt (1991), dùng dữ liệu của Ủy ban Thương mại Liên bang Mỹ, thấy hiệu ứng ngành ổn định là nhỏ, hiệu ứng riêng của từng đơn vị kinh doanh rất lớn, còn hiệu ứng của công ty mẹ không đáng kể [5].",
+     "McGahan và Porter (1997) phân tích các công ty đại chúng Mỹ ở nhiều khu vực kinh tế và ra kết quả cân bằng hơn: yếu tố ngành ứng với khoảng 19% phương sai lợi nhuận, yếu tố riêng của đơn vị kinh doanh 32%, công ty mẹ 4% và biến động theo năm 2% [4]. Cách đọc thận trọng: cả ngành lẫn yếu tố riêng đều có vai trò, yếu tố riêng thường lớn hơn, và một phần đáng kể của chênh lệch không được giải thích."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Cả hai khung đều bị phê bình. Với quan điểm nguồn lực, Priem và Butler (2001) cho rằng lập luận có nguy cơ luẩn quẩn: nguồn lực được gọi là «có giá trị» vì nó tạo ra lợi thế, rồi lợi thế lại được giải thích bằng nguồn lực có giá trị; họ cũng cho rằng khung này ít hàm ý chỉ dẫn hành động. Với năm lực lượng, số liệu ở trên cho thấy ngành chỉ giải thích một phần chênh lệch lợi nhuận [4][5].",
+     "Mintzberg và Waters (1985) phê bình từ gốc hơn: hình dung chiến lược như một bản kế hoạch nghĩ xong rồi mới làm là chưa đủ. Họ phân biệt chiến lược **chủ định** (deliberate), được thực hiện đúng như dự tính, với chiến lược **nổi lên** (emergent), là mẫu hình hình thành dần từ nhiều quyết định mà không ai định trước. Theo họ, chiến lược trong thực tế nằm đâu đó giữa hai cực này [6]."
+    ]
+   },
+   {
+    "h": "Vận dụng: ba phép thử cho một bản chiến lược",
+    "p": [
+     "Một, phép thử đánh đổi: bản chiến lược có nói rõ nhóm khách hàng nào ta không phục vụ và việc gì ta không làm không? Nếu mọi mục đều là «làm tốt hơn», đó là kế hoạch nâng hiệu quả vận hành [1]. Hai, phép thử cấu trúc: lực lượng nào đang lấy đi nhiều lợi nhuận nhất của ngành, và vị trí ta chọn có né được nó không [2]? Ba, phép thử bắt chước: thứ ta dựa vào có hiếm và khó chép không, hay đối thủ mua được ngay [3]?",
+     "Cuối cùng, nên định kỳ đối chiếu bản kế hoạch với việc tổ chức thật sự đang làm: theo Mintzberg và Waters, khoảng cách giữa hai thứ ấy có thể là một chiến lược đang nổi lên, cần được nhận diện để quyết định giữ hay bỏ [6]."
+    ]
+   }
+  ],
+  "keys": [
+   "Hiệu quả vận hành là làm cùng việc tốt hơn đối thủ; chiến lược là chọn làm việc khác hoặc làm theo cách khác, và chấp nhận đánh đổi.",
+   "Năm lực lượng cạnh tranh quyết định giá trị của ngành được chia thế nào giữa doanh nghiệp, khách hàng, nhà cung cấp, người mới vào và sản phẩm thay thế.",
+   "Lợi thế bền đến từ hệ thống hoạt động ăn khớp nhau và từ nguồn lực có giá trị, hiếm, khó bắt chước, khó thay thế.",
+   "Số liệu cho thấy cả ngành lẫn yếu tố riêng của doanh nghiệp đều có vai trò, và yếu tố riêng thường lớn hơn.",
+   "Chiến lược thực tế vừa có phần chủ định vừa có phần nổi lên từ hành động hằng ngày."
+  ],
+  "terms": [
+   {
+    "t": "Hiệu quả vận hành (operational effectiveness)",
+    "d": "Việc thực hiện những hoạt động tương tự đối thủ nhưng tốt hơn, nhanh hơn hoặc rẻ hơn."
+   },
+   {
+    "t": "Năm lực lượng cạnh tranh (five forces)",
+    "d": "Khung của Porter gồm người mới gia nhập, khách hàng, nhà cung cấp, sản phẩm thay thế và đối thủ hiện có, dùng để phân tích khả năng sinh lời của một ngành."
+   },
+   {
+    "t": "Đánh đổi (trade-off)",
+    "d": "Tình huống chọn làm tốt điều này buộc phải chấp nhận không làm hoặc làm kém điều khác."
+   },
+   {
+    "t": "Quan điểm dựa trên nguồn lực (resource-based view)",
+    "d": "Cách giải thích lợi thế cạnh tranh bằng những nguồn lực có giá trị, hiếm, khó bắt chước và khó thay thế mà doanh nghiệp nắm giữ."
+   },
+   {
+    "t": "Chiến lược nổi lên (emergent strategy)",
+    "d": "Mẫu hình hành động nhất quán hình thành dần qua thời gian mà không xuất phát từ một kế hoạch định trước."
+   }
+  ],
+  "src": [
+   {
+    "c": "Porter, M. E. (1996). What Is Strategy? Harvard Business Review, 74(6), 61–78."
+   },
+   {
+    "c": "Porter, M. E. (2008). The Five Competitive Forces That Shape Strategy. Harvard Business Review, 86(1), 78–93. (Bản cập nhật của bài How Competitive Forces Shape Strategy, Harvard Business Review, 1979.)"
+   },
+   {
+    "c": "Barney, J. (1991). Firm Resources and Sustained Competitive Advantage. Journal of Management, 17(1), 99–120."
+   },
+   {
+    "c": "McGahan, A. M., & Porter, M. E. (1997). How Much Does Industry Matter, Really? Strategic Management Journal, 18(S1), 15–30.",
+    "u": "https://ideas.repec.org/a/bla/stratm/v18y1997is1p15-30.html"
+   },
+   {
+    "c": "Rumelt, R. P. (1991). How Much Does Industry Matter? Strategic Management Journal, 12(3), 167–185.",
+    "u": "https://ideas.repec.org/a/bla/stratm/v12y1991i3p167-185.html"
+   },
+   {
+    "c": "Mintzberg, H., & Waters, J. A. (1985). Of Strategies, Deliberate and Emergent. Strategic Management Journal, 6(3), 257–272."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một chuỗi bán lẻ đặt mục tiêu «giao hàng nhanh hơn, tồn kho thấp hơn, nhân viên thân thiện hơn mọi đối thủ». Theo Porter (1996), bản mục tiêu này thuộc loại nào?",
+    "o": [
+     "Định vị chiến lược, vì nó nhắm vượt lên mọi đối thủ",
+     "Chiến lược nổi lên, vì nó hình thành từ thực tiễn",
+     "Nâng hiệu quả vận hành, cần nhưng dễ bị chép lại",
+     "Lợi thế nguồn lực, vì nhân viên là thứ khó sao chép"
+    ],
+    "a": 2,
+    "why": "Mọi mục đều là làm cùng việc tốt hơn, không có lựa chọn làm khác đi hay từ bỏ điều gì. Porter coi đó là hiệu quả vận hành: cần thiết nhưng đối thủ cũng theo kịp."
+   },
+   {
+    "q": "Một ngành có vài nhà cung cấp lớn nắm nguyên liệu, khách hàng đổi nhà bán rất dễ, và ai cũng có thể mở xưởng. Khung năm lực lượng dự đoán gì?",
+    "o": [
+     "Lợi nhuận bình quân ngành thấp dù từng hãng làm tốt",
+     "Lợi nhuận bình quân ngành cao vì cạnh tranh sôi động",
+     "Lợi nhuận chỉ tùy vào tài quản trị của mỗi hãng",
+     "Lợi nhuận ngành sẽ tăng dần khi có thêm hãng mới"
+    ],
+    "a": 0,
+    "why": "Nhà cung cấp mạnh, khách hàng mạnh và rào cản gia nhập thấp đều đẩy giá trị ra khỏi các doanh nghiệp trong ngành. Năng lực từng hãng vẫn có vai trò nhưng không xóa được sức ép cấu trúc."
+   },
+   {
+    "q": "Theo bốn điều kiện của Barney, nguồn lực nào có khả năng tạo lợi thế cạnh tranh bền vững cao nhất?",
+    "o": [
+     "Dây chuyền máy mới mua từ một nhà cung cấp lớn",
+     "Phần mềm quản lý bán hàng thuê bao theo tháng",
+     "Mặt bằng thuê ngắn hạn ở một khu phố đông khách",
+     "Uy tín với khách hàng tích lũy qua nhiều năm"
+    ],
+    "a": 3,
+    "why": "Uy tín hình thành qua thời gian nên hiếm và khó bắt chước. Ba thứ còn lại đối thủ đều mua hoặc thuê được ngoài thị trường, nên không hiếm."
+   },
+   {
+    "q": "Kết quả của McGahan và Porter (1997) về các nguồn tạo ra chênh lệch lợi nhuận hàm ý điều gì?",
+    "o": [
+     "Ngành quyết định gần như toàn bộ lợi nhuận",
+     "Ngành có vai trò, nhưng yếu tố riêng lớn hơn",
+     "Công ty mẹ là yếu tố giải thích mạnh nhất",
+     "Biến động theo năm lấn át các yếu tố khác"
+    ],
+    "a": 1,
+    "why": "Ngành ứng với khoảng 19% phương sai lợi nhuận, yếu tố riêng của đơn vị kinh doanh 32%, công ty mẹ 4% và năm 2%. Cả hai kết luận cực đoan về ngành đều không khớp số liệu."
+   },
+   {
+    "q": "Phê bình của Priem và Butler (2001) đối với quan điểm dựa trên nguồn lực nhấn vào điểm nào?",
+    "o": [
+     "Lập luận dễ luẩn quẩn giữa giá trị và lợi thế",
+     "Nguồn lực không ảnh hưởng gì đến kết quả kinh doanh",
+     "Doanh nghiệp nhỏ không thể sở hữu nguồn lực hiếm",
+     "Nguồn lực hữu hình luôn quan trọng hơn vô hình"
+    ],
+    "a": 0,
+    "why": "Họ cho rằng lập luận dễ luẩn quẩn: nguồn lực có giá trị vì tạo lợi thế, lợi thế có vì nguồn lực có giá trị. Họ không phủ nhận rằng nguồn lực có ảnh hưởng đến kết quả."
+   },
+   {
+    "q": "Một hãng phần mềm lập kế hoạch bán cho tập đoàn lớn, nhưng đơn hàng từ các phòng khám nhỏ cứ tăng dần và ba năm sau thành mảng chính. Theo Mintzberg và Waters, đây là gì?",
+    "o": [
+     "Chiến lược chủ định được làm đúng như kế hoạch",
+     "Thất bại thực thi, phải quay ngay về kế hoạch ban đầu",
+     "Hiệu quả vận hành vượt trội so với các đối thủ",
+     "Chiến lược nổi lên từ các quyết định không định trước"
+    ],
+    "a": 3,
+    "why": "Mẫu hình nhất quán (phục vụ phòng khám nhỏ) hình thành từ nhiều quyết định nhỏ chứ không từ kế hoạch. Coi nó là thất bại thực thi sẽ bỏ lỡ việc nhận diện một chiến lược đang thành hình."
+   }
+  ],
+  "think": {
+   "q": "Lấy bản chiến lược hoặc kế hoạch năm của đơn vị bạn. Áp ba phép thử của bài (đánh đổi, cấu trúc ngành, khả năng bắt chước): bản ấy là chiến lược, hay là danh sách việc cần làm tốt hơn?",
+   "pts": [
+    "Chỉ ra ít nhất một điều đơn vị chủ động không làm hoặc một nhóm khách hàng không phục vụ, hoặc thừa nhận là chưa có.",
+    "Xác định lực lượng cạnh tranh nào đang lấy đi nhiều lợi nhuận nhất trong ngành của mình.",
+    "Nêu nguồn lực hoặc hệ thống hoạt động mà đối thủ khó chép, kèm lý do vì sao khó.",
+    "Phân biệt mục nào là nâng hiệu quả vận hành, mục nào là lựa chọn định vị.",
+    "So kế hoạch với việc thực tế đang làm để nhận ra chiến lược nổi lên, nếu có."
+   ]
+  },
+  "vid": {
+   "id": "mYF2_FBCvXw",
+   "t": "The Five Competitive Forces That Shape Strategy",
+   "ch": "Harvard Business Review",
+   "lang": "en"
+  }
+ },
+ {
   "id": "kd-01",
   "dom": "kd",
   "title": "Vì sao công ty «vĩ đại» trong sách kinh doanh hay tụt lại sau khi sách ra?",
@@ -162,6 +527,200 @@
     "Ước lượng phần may rủi và khả năng hồi quy về trung bình trong kết quả được ca ngợi.",
     "Đề xuất cách kiểm định lại bài học trên một giai đoạn hoặc một đơn vị khác."
    ]
+  },
+  "vid": {
+   "id": "NtUCxKsK4xg",
+   "t": "Missing what’s missing: How survivorship bias skews our perception | David McRaney | TEDxJackson",
+   "ch": "TEDx Talks",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "kd-10",
+  "dom": "kd",
+  "title": "Vì sao sơ đồ tổ chức nào cũng có điểm yếu? Phân công, phối hợp và cấu trúc",
+  "q": "Công ty nào cũng tái cơ cấu vài năm một lần, và lần nào cũng gỡ được vấn đề cũ rồi sinh ra vấn đề mới. Có tồn tại một cấu trúc tổ chức tốt nhất không, hay mọi sơ đồ đều là một sự đánh đổi?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: tái cơ cấu mãi không xong",
+    "p": [
+     "Một công ty tổ chức theo phòng chức năng than rằng các phòng không chịu phối hợp, bèn chuyển sang các khối theo sản phẩm. Vài năm sau, công ty lại than rằng mỗi khối tự làm lại những việc giống nhau khiến chi phí phình ra, rồi gom về phòng chức năng. Vòng lặp này dễ bị coi là do lãnh đạo thiếu nhất quán.",
+     "Lý thuyết tổ chức đưa ra cách giải thích khác: không sơ đồ nào đáp ứng trọn vẹn hai yêu cầu kéo ngược chiều nhau. Mọi tổ chức phải **chia việc** để chuyên môn hóa, rồi lại phải **ghép việc** để các phần đã chia ăn khớp với nhau."
+    ]
+   },
+   {
+    "h": "Hai bài toán gốc: phân công và phối hợp",
+    "p": [
+     "Henry Mintzberg, trong cuốn The Structuring of Organizations (1979) và bài tổng hợp năm 1980, coi cấu trúc là cách tổ chức chia nhiệm vụ chung thành các việc riêng rồi phối hợp các việc ấy lại. Ông nêu năm cơ chế phối hợp cơ bản: điều chỉnh lẫn nhau (người làm tự trao đổi với nhau), giám sát trực tiếp (một người ra chỉ thị cho những người khác), chuẩn hóa quy trình làm việc, chuẩn hóa đầu ra, và chuẩn hóa kỹ năng [1]. Nhóm nhỏ chỉ cần cơ chế đầu tiên; tổ chức càng lớn càng phải dựa vào chuẩn hóa.",
+     "Puranam, Alexy và Reitzig (2014) diễn đạt lại thành những bài toán mà hình thức tổ chức nào cũng phải giải: chia nhiệm vụ, giao nhiệm vụ cho từng người, phân phối phần thưởng để người ta muốn làm, và cung cấp thông tin để người ta biết phải làm gì và khớp với ai [6]."
+    ]
+   },
+   {
+    "h": "Ba dạng cấu trúc quen thuộc và cái giá của từng dạng",
+    "p": [
+     "Giáo trình quản trị thường mô tả ba dạng chính. Cấu trúc **chức năng** gom người cùng chuyên môn vào một phòng: sản xuất, marketing, kế toán. Ưu điểm là chuyên môn sâu; nhược điểm là thông tin đi ngang chậm và các phòng dễ thành «lãnh địa». Cấu trúc **theo bộ phận** (divisional) chia công ty thành các đơn vị tự chủ theo sản phẩm hoặc thị trường. Nó cho phép đo kết quả từng đơn vị và phản ứng nhanh với thị trường, đổi lại là nguồn lực bị trùng lặp và tốn thêm tầng quản lý. Cấu trúc **ma trận** đặt một người dưới hai tuyến chỉ huy, chức năng và dự án, để có cả hai ưu điểm; cái giá là tranh chấp quyền lực và mệnh lệnh chồng chéo.",
+     "Nhà sử học kinh doanh Alfred Chandler (1962) nghiên cứu sâu bốn tập đoàn Mỹ là du Pont, General Motors, Standard Oil (New Jersey) và Sears, Roebuck. Khi các công ty này mở rộng sang nhiều sản phẩm và nhiều vùng, bộ máy tập trung bị quá tải, và họ lần lượt chuyển sang cấu trúc nhiều bộ phận có trụ sở chung điều phối [2]. Luận điểm này thường được tóm gọn là «cấu trúc đi theo chiến lược»."
+    ]
+   },
+   {
+    "h": "Thuyết tình huống: cấu trúc tốt là cấu trúc hợp hoàn cảnh",
+    "p": [
+     "Trong thập niên 1960, nhiều nghiên cứu đi đến cùng một kết luận: không có cách tổ chức tốt nhất cho mọi nơi. Burns và Stalker (1961), khảo sát các hãng chế tạo ở Anh và Scotland, phân biệt hệ thống **cơ giới** (mechanistic), với nhiệm vụ chia nhỏ, chức trách định rõ và thứ bậc chặt, và hệ thống **hữu cơ** (organic), linh hoạt và dựa vào trao đổi ngang. Theo họ, kiểu thứ nhất hợp với điều kiện ổn định, kiểu thứ hai hợp với điều kiện thay đổi nhanh [3].",
+     "Lawrence và Lorsch (1967) so sánh sáu doanh nghiệp trong cùng một ngành. Các bộ phận bán hàng, nghiên cứu và sản xuất đối mặt với những môi trường con khác nhau nên cần khác nhau về cách làm việc, gọi là **phân hóa** (differentiation). Nhưng càng khác nhau thì càng khó phối hợp, nên cần **tích hợp** (integration). Những doanh nghiệp có kết quả kinh tế tốt nhất là những doanh nghiệp đạt được cả hai cùng lúc [4]. Mintzberg (1980) tổng hợp dòng nghiên cứu này thành năm cấu hình điển hình, mỗi cấu hình hợp với một hoàn cảnh về tuổi đời, quy mô, hệ thống kỹ thuật và môi trường [1]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, chiều nhân quả của Chandler bị đặt lại. Hall và Saias (1980) lập luận rằng cấu trúc do con người dựng nên, nhưng về sau chính nó giới hạn những lựa chọn chiến lược mà họ có thể đưa ra [5]. Quan hệ giữa chiến lược và cấu trúc vì vậy là hai chiều.",
+     "Thứ hai, các cấu hình của Mintzberg là kiểu mẫu lý tưởng; chính ông ghi nhận nhiều tổ chức mang dạng lai [1]. Thứ ba, bằng chứng gốc của thuyết tình huống có quy mô hạn chế: nghiên cứu của Lawrence và Lorsch dựa trên sáu doanh nghiệp, với dữ liệu từ bảng hỏi và phỏng vấn lãnh đạo cấp cao [4]."
+    ]
+   },
+   {
+    "h": "Vận dụng: ba câu hỏi trước khi vẽ lại sơ đồ",
+    "p": [
+     "Một, sự phụ thuộc lẫn nhau nào quan trọng nhất với chiến lược hiện tại: giữa các chuyên môn trong cùng một sản phẩm, hay giữa các sản phẩm trong cùng một chuyên môn? Cách gom nhóm nên theo sự phụ thuộc ấy [1][2]. Hai, những mối nối bị ranh giới cắt ngang sẽ được phối hợp bằng cơ chế nào: quy trình chuẩn, chỉ tiêu đầu ra, người điều phối hay nhóm liên phòng [1][4]? Ba, môi trường của từng bộ phận ổn định hay biến động? Áp cùng một kiểu quản lý chặt cho cả phòng nghiên cứu lẫn dây chuyền sản xuất là đi ngược các phát hiện của thuyết tình huống [3][4]."
+    ]
+   }
+  ],
+  "keys": [
+   "Mọi tổ chức phải giải hai bài toán kéo ngược nhau: chia việc để chuyên môn hóa và ghép việc để phối hợp.",
+   "Có năm cơ chế phối hợp cơ bản: điều chỉnh lẫn nhau, giám sát trực tiếp, chuẩn hóa quy trình, chuẩn hóa đầu ra và chuẩn hóa kỹ năng.",
+   "Cấu trúc chức năng, theo bộ phận và ma trận mỗi dạng đổi một ưu điểm lấy một nhược điểm; không dạng nào tốt cho mọi hoàn cảnh.",
+   "Cấu trúc hợp với điều kiện ổn định khác cấu trúc hợp với điều kiện biến động; doanh nghiệp tốt vừa phân hóa vừa tích hợp được các bộ phận.",
+   "Chiến lược định hình cấu trúc, nhưng cấu trúc hiện có cũng giới hạn chiến lược về sau."
+  ],
+  "terms": [
+   {
+    "t": "Cơ chế phối hợp (coordinating mechanism)",
+    "d": "Cách các phần việc đã được chia ra được ghép lại cho ăn khớp, ví dụ trao đổi trực tiếp, giám sát hoặc chuẩn hóa."
+   },
+   {
+    "t": "Cấu trúc theo bộ phận (divisional structure)",
+    "d": "Cách tổ chức công ty thành các đơn vị tương đối tự chủ theo sản phẩm hoặc thị trường, dưới sự điều phối của trụ sở chung."
+   },
+   {
+    "t": "Cấu trúc ma trận (matrix structure)",
+    "d": "Cách tổ chức trong đó một người đồng thời thuộc một tuyến chức năng và một tuyến dự án hoặc sản phẩm."
+   },
+   {
+    "t": "Phân hóa và tích hợp (differentiation, integration)",
+    "d": "Mức độ các bộ phận khác nhau về cách làm việc, và mức độ chúng phối hợp được với nhau thành một thể thống nhất."
+   },
+   {
+    "t": "Hệ thống cơ giới và hữu cơ (mechanistic, organic)",
+    "d": "Hai kiểu quản lý ở hai đầu một dải: một bên chặt chẽ, định rõ chức trách; một bên linh hoạt, dựa vào trao đổi ngang."
+   },
+   {
+    "t": "Thuyết tình huống (contingency theory)",
+    "d": "Quan điểm cho rằng không có cách tổ chức tốt nhất chung; cấu trúc phù hợp tùy vào môi trường, quy mô, công nghệ của tổ chức."
+   }
+  ],
+  "src": [
+   {
+    "c": "Mintzberg, H. (1980). Structure in 5's: A Synthesis of the Research on Organization Design. Management Science, 26(3), 322–341. (Tóm lược cuốn The Structuring of Organizations, Prentice-Hall, 1979.)",
+    "u": "https://ideas.repec.org/a/inm/ormnsc/v26y1980i3p322-341.html"
+   },
+   {
+    "c": "Chandler, A. D., Jr. (1962). Strategy and Structure: Chapters in the History of the Industrial Enterprise. Cambridge, MA: MIT Press."
+   },
+   {
+    "c": "Burns, T., & Stalker, G. M. (1961). The Management of Innovation. London: Tavistock."
+   },
+   {
+    "c": "Lawrence, P. R., & Lorsch, J. W. (1967). Differentiation and Integration in Complex Organizations. Administrative Science Quarterly, 12(1), 1–47."
+   },
+   {
+    "c": "Hall, D. J., & Saias, M. A. (1980). Strategy Follows Structure! Strategic Management Journal, 1(2), 149–163."
+   },
+   {
+    "c": "Puranam, P., Alexy, O., & Reitzig, M. (2014). What's «New» About New Forms of Organizing? Academy of Management Review, 39(2), 162–180."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một xưởng mộc bốn người phối hợp bằng cách nói chuyện trực tiếp với nhau. Khi xưởng lớn lên thành 400 người, theo Mintzberg điều gì phải thay đổi?",
+    "o": [
+     "Vẫn chỉ cần mọi người tự trao đổi như lúc đầu",
+     "Phải dựa nhiều hơn vào các hình thức chuẩn hóa",
+     "Nên bỏ phân công để khỏi cần phối hợp nữa",
+     "Chỉ cần một giám đốc giám sát từng người một"
+    ],
+    "a": 1,
+    "why": "Điều chỉnh lẫn nhau chỉ đủ cho nhóm nhỏ, và một người không giám sát trực tiếp được hàng trăm người. Tổ chức lớn phải chuẩn hóa quy trình, đầu ra hoặc kỹ năng."
+   },
+   {
+    "q": "Một công ty tổ chức theo phòng chức năng mở thêm bốn dòng sản phẩm rất khác nhau, và ban giám đốc quá tải vì mọi việc liên phòng đều dồn lên. Các tập đoàn mà Chandler nghiên cứu đã xử lý tình huống tương tự ra sao?",
+    "o": [
+     "Gộp các phòng chức năng thành một phòng lớn",
+     "Bỏ bớt sản phẩm để quay về một dòng duy nhất",
+     "Tăng số cấp quản lý trong mỗi phòng chức năng",
+     "Chuyển sang các bộ phận tự chủ theo sản phẩm"
+    ],
+    "a": 3,
+    "why": "Khi đa dạng hóa, du Pont, General Motors và các tập đoàn khác chuyển sang cấu trúc nhiều bộ phận có trụ sở chung điều phối. Đó là nội dung của luận điểm «cấu trúc đi theo chiến lược»."
+   },
+   {
+    "q": "Theo Lawrence và Lorsch, những doanh nghiệp có kết quả tốt nhất trong mẫu của họ có đặc điểm gì?",
+    "o": [
+     "Để các bộ phận khác nhau mà vẫn phối hợp chặt",
+     "Buộc mọi bộ phận làm việc theo cùng một kiểu",
+     "Để các bộ phận tách rời và tự lo kết quả riêng",
+     "Giảm số bộ phận xuống mức ít nhất có thể được"
+    ],
+    "a": 0,
+    "why": "Họ đạt được đồng thời phân hóa (mỗi bộ phận hợp với môi trường riêng) và tích hợp (các bộ phận vẫn khớp nhau). Đồng nhất hóa hay tách rời đều chỉ đạt một trong hai yêu cầu."
+   },
+   {
+    "q": "Theo Burns và Stalker, tình huống nào hợp với hệ thống quản lý cơ giới nhất?",
+    "o": [
+     "Nhóm nghiên cứu sản phẩm cho thị trường chưa rõ",
+     "Công ty khởi nghiệp đang dò tìm mô hình kinh doanh",
+     "Nhà máy sản xuất ổn định một mặt hàng lâu năm",
+     "Hãng tư vấn nhận các dự án mỗi lần một khác"
+    ],
+    "a": 2,
+    "why": "Hệ thống cơ giới hợp với điều kiện ổn định, nơi công việc chia nhỏ và định rõ trước được. Ba tình huống còn lại biến động nhanh nên hợp với hệ thống hữu cơ hơn."
+   },
+   {
+    "q": "Lập luận của Hall và Saias (1980) bổ sung gì cho luận điểm của Chandler?",
+    "o": [
+     "Chiến lược luôn phải định xong trước cấu trúc",
+     "Cấu trúc không liên quan đến việc chọn chiến lược",
+     "Chỉ công ty nhỏ mới cần quan tâm đến cấu trúc",
+     "Cấu trúc hiện có giới hạn lựa chọn chiến lược về sau"
+    ],
+    "a": 3,
+    "why": "Họ cho rằng cấu trúc do con người dựng nên nhưng sau đó ràng buộc chính những lựa chọn chiến lược của họ, nên quan hệ là hai chiều chứ không chỉ một chiều từ chiến lược đến cấu trúc."
+   },
+   {
+    "q": "Một kỹ sư báo cáo cho trưởng phòng kỹ thuật lẫn giám đốc dự án, và hai người giao việc mâu thuẫn nhau. Theo bài, nên hiểu hiện tượng này thế nào?",
+    "o": [
+     "Dấu hiệu cấu trúc chức năng thiếu chuyên môn sâu",
+     "Hệ quả của việc chuẩn hóa kỹ năng quá mức",
+     "Cái giá đã biết trước của cấu trúc ma trận",
+     "Bằng chứng nên bỏ hẳn mọi cơ chế phối hợp"
+    ],
+    "a": 2,
+    "why": "Ma trận đặt một người dưới hai tuyến chỉ huy để được cả chuyên môn sâu lẫn phản ứng nhanh, và mệnh lệnh chồng chéo là cái giá đi kèm. Đó là đánh đổi của thiết kế, không phải lỗi cá nhân."
+   }
+  ],
+  "think": {
+   "q": "Nhìn vào sơ đồ tổ chức của đơn vị bạn: nó đang ưu tiên sự phụ thuộc nào (chuyên môn, sản phẩm, khu vực), và mối phối hợp nào đang bị ranh giới phòng ban cắt ngang? Nếu được sửa một điểm, bạn sửa gì và chấp nhận trả giá ở đâu?",
+   "pts": [
+    "Xác định dạng cấu trúc hiện tại và điều nó đang làm tốt.",
+    "Chỉ ra một mối phối hợp quan trọng đang phải vượt ranh giới phòng ban và cơ chế đang dùng để nối nó.",
+    "Đánh giá môi trường của bộ phận mình ổn định hay biến động, và cách quản lý hiện tại có hợp không.",
+    "Đề xuất một thay đổi cụ thể về gom nhóm hoặc cơ chế phối hợp.",
+    "Nêu rõ cái giá của thay đổi ấy, vì mọi sơ đồ đều là đánh đổi."
+   ]
+  },
+  "vid": {
+   "id": "MEZT9A7kgoE",
+   "t": "Introduction to Business: Organisational Structure",
+   "ch": "Westminster International University in Tashkent",
+   "lang": "en"
   }
  },
  {
@@ -332,174 +891,12 @@
     "Liệt kê các chi phí giao dịch và chi phí bộ máy chưa được tính trong lần quyết định trước.",
     "Cân nhắc một dạng lai (hợp đồng dài hạn, chia sẻ đầu tư) và vai trò của lòng tin, uy tín."
    ]
-  }
- },
- {
-  "id": "kd-03",
-  "dom": "kd",
-  "title": "Thế lưỡng nan của nhà đổi mới: lý thuyết nổi tiếng nhất đúng được bao nhiêu phần?",
-  "q": "«Đột phá» (disruption) là từ được dùng nhiều bậc nhất trong kinh doanh. Nhưng khi kiểm tra lại chính các ví dụ gốc, lý thuyết của Christensen khớp với thực tế đến mức nào?",
-  "lv": 2,
-  "secs": [
-   {
-    "h": "Vấn đề: thất bại vì quản trị tốt?",
-    "p": [
-     "Cách hiểu thông thường cho rằng công ty lớn thua vì chủ quan, chậm chạp, không nghe khách hàng. Năm 1997, Clayton Christensen đưa ra một luận điểm ngược hẳn: nhiều công ty dẫn đầu sụp đổ **chính vì** họ làm đúng mọi điều sách quản trị dạy, tức lắng nghe khách hàng tốt nhất và dồn vốn vào nơi biên lợi nhuận cao nhất [1].",
-     "Ngày nay gần như mọi sản phẩm mới đều tự gọi mình là «đột phá». Vì vậy cần hỏi hai điều: lý thuyết gốc thật ra nói gì, và bằng chứng ủng hộ nó mạnh đến đâu."
-    ]
-   },
-   {
-    "h": "Lý thuyết gốc nói gì",
-    "p": [
-     "Christensen phân biệt hai loại đổi mới. Đổi mới duy trì (sustaining innovation) làm sản phẩm tốt hơn theo tiêu chí mà khách hàng chính đang coi trọng; công ty dẫn đầu gần như luôn thắng ở loại này. Đổi mới đột phá (disruptive innovation) lúc đầu **kém hơn** theo chính tiêu chí ấy, nhưng rẻ hơn, đơn giản hơn hoặc tiện hơn, nên chỉ hấp dẫn nhóm khách hàng ở đáy thị trường hoặc người trước đó chưa từng mua [1].",
-     "Cơ chế gồm ba bước. Một, công nghệ cải tiến nhanh hơn nhu cầu của khách hàng, nên sản phẩm của người dẫn đầu dần vượt quá mức đa số cần. Hai, quy trình phân bổ vốn của người dẫn đầu loại bỏ dự án phục vụ thị trường nhỏ, biên lợi nhuận thấp; về mặt tài chính đó là quyết định hợp lý. Ba, kẻ mới vào cải tiến dần từ đáy lên cho đến khi «đủ tốt» với thị trường chính, lúc đó người dẫn đầu đã chậm chân. Các ví dụ gốc gồm ngành ổ đĩa cứng và các lò thép mini [1]."
-    ]
-   },
-   {
-    "h": "Kiểm tra lại các ví dụ",
-    "p": [
-     "King và Baatartogtokh (2015) khảo sát và phỏng vấn 79 chuyên gia về 77 trường hợp mà Christensen nêu trong hai cuốn sách chính. Họ kiểm tra bốn yếu tố của lý thuyết: người dẫn đầu đang cải tiến theo hướng duy trì; mức cải tiến vượt quá nhu cầu khách hàng; người dẫn đầu có năng lực ứng phó; và người dẫn đầu chao đảo vì kẻ đột phá. Chỉ khoảng **9%** số trường hợp khớp cả bốn yếu tố [2]. Hai tác giả lưu ý đây là đánh giá của chuyên gia, không phải con số chính xác tuyệt đối.",
-     "Nhà sử học Jill Lepore (2014) phê bình từ hướng khác: các ví dụ được chọn bằng tay, và một số công ty bị mô tả là nạn nhân, như Seagate trong ngành ổ đĩa, về sau vẫn dẫn đầu ngành [3].",
-     "Nhà kinh tế Mitsuru Igami (2017) ước lượng một mô hình cấu trúc trên chính ngành ổ đĩa cứng giai đoạn 1981–1998. Ông thấy hiện tượng người dẫn đầu chậm đổi mới là có thật, và nỗi lo sản phẩm mới ăn vào doanh thu sản phẩm cũ (cannibalization) giải thích ít nhất 57% khoảng cách đổi mới giữa người dẫn đầu và kẻ mới vào [5]. Kết quả này ủng hộ phần cốt lõi của Christensen, tức sự chậm trễ có lý do hợp lý, nhưng quy nó về một động cơ kinh tế quen thuộc hơn là về việc quá chiều khách hàng."
-    ]
-   },
-   {
-    "h": "Phản hồi của Christensen và giới hạn của khái niệm",
-    "p": [
-     "Christensen, Raynor và McDonald (2015) đáp rằng nhiều phê bình nhắm vào cách dùng lỏng lẻo của công chúng chứ không phải lý thuyết. Theo định nghĩa của họ, đột phá là một **quá trình** bắt đầu từ đáy thị trường hoặc từ thị trường mới. Vì vậy Uber, dù làm rung chuyển ngành taxi, không phải đổi mới đột phá: hãng khởi đầu ngay ở thị trường chính với dịch vụ không hề kém hơn [4].",
-     "Trong bài tổng kết năm 2018, nhóm Christensen thừa nhận lý thuyết đã dịch chuyển từ mô tả sang khuyến nghị, và việc dùng «đột phá» như từ đồng nghĩa với mọi mối đe dọa làm mất ý nghĩa chính xác của nó [6]. Điểm còn tranh luận: nếu định nghĩa hẹp như vậy thì lý thuyết khớp với ít trường hợp, và khả năng dự báo trước, chứ không chỉ giải thích sau, vẫn chưa được chứng minh thuyết phục [2][3]."
-    ]
-   },
-   {
-    "h": "Vận dụng",
-    "p": [
-     "Từ các nguồn trên có thể rút ra cách dùng thận trọng. Trước khi gọi một đối thủ là «đột phá», hãy kiểm tra bốn yếu tố của King và Baatartogtokh thay vì dựa vào cảm giác [2]. Khi là người dẫn đầu, hãy rà quy trình duyệt đầu tư: nó có tự động loại mọi dự án biên lợi nhuận thấp và dự án ăn vào doanh thu hiện tại không [1][5]? Và khi một mối đe dọa không khớp mô hình, điều đó không có nghĩa nó vô hại: phần lớn các trường hợp người dẫn đầu gặp khó trong mẫu của King và Baatartogtokh có nguyên nhân khác, không phải cơ chế đột phá [2]."
-    ]
-   }
-  ],
-  "keys": [
-   "Theo Christensen, đổi mới đột phá khởi đầu kém hơn theo tiêu chí của thị trường chính và đi lên từ đáy thị trường hoặc từ nhóm chưa từng mua.",
-   "Người dẫn đầu bỏ qua nó vì quy trình phân bổ vốn hợp lý về tài chính, không phải vì kém cỏi.",
-   "Khi chuyên gia rà lại 77 ví dụ gốc, chỉ khoảng 9% khớp đủ bốn yếu tố của lý thuyết.",
-   "Nghiên cứu định lượng trên ngành ổ đĩa cho thấy nỗi lo tự ăn vào doanh thu cũ giải thích phần lớn sự chậm trễ của người dẫn đầu.",
-   "Không phải mọi kẻ làm rung chuyển một ngành đều là «đột phá» theo nghĩa lý thuyết, và mối đe dọa không khớp mô hình vẫn có thể nguy hiểm."
-  ],
-  "terms": [
-   {
-    "t": "Đổi mới duy trì (sustaining innovation)",
-    "d": "Cải tiến làm sản phẩm tốt hơn theo những tiêu chí mà khách hàng chính hiện tại đang coi trọng."
-   },
-   {
-    "t": "Đổi mới đột phá (disruptive innovation)",
-    "d": "Sản phẩm ban đầu kém hơn theo tiêu chí chính nhưng rẻ hoặc tiện hơn, bám rễ ở đáy thị trường hay thị trường mới rồi cải tiến dần lên."
-   },
-   {
-    "t": "Vượt quá nhu cầu (overshoot)",
-    "d": "Tình trạng sản phẩm được cải tiến nhanh hơn mức mà đa số khách hàng cần hoặc sẵn lòng trả tiền."
-   },
-   {
-    "t": "Tự ăn doanh thu (cannibalization)",
-    "d": "Việc sản phẩm mới của một công ty lấy mất doanh thu từ chính sản phẩm cũ của công ty đó."
-   }
-  ],
-  "src": [
-   {
-    "c": "Christensen, C. M. (1997). The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail. Boston: Harvard Business School Press."
-   },
-   {
-    "c": "King, A. A., & Baatartogtokh, B. (2015). How Useful Is the Theory of Disruptive Innovation? MIT Sloan Management Review, 57(1), 77–90."
-   },
-   {
-    "c": "Lepore, J. (2014, 23 tháng 6). The Disruption Machine: What the gospel of innovation gets wrong. The New Yorker."
-   },
-   {
-    "c": "Christensen, C. M., Raynor, M. E., & McDonald, R. (2015). What Is Disruptive Innovation? Harvard Business Review, 93(12), 44–53."
-   },
-   {
-    "c": "Igami, M. (2017). Estimating the Innovator's Dilemma: Structural Analysis of Creative Destruction in the Hard Disk Drive Industry, 1981–1998. Journal of Political Economy, 125(3), 798–847.",
-    "u": "https://doi.org/10.1086/691524"
-   },
-   {
-    "c": "Christensen, C. M., McDonald, R., Altman, E. J., & Palmer, J. E. (2018). Disruptive Innovation: An Intellectual History and Directions for Future Research. Journal of Management Studies, 55(7), 1043–1078.",
-    "u": "https://doi.org/10.1111/joms.12349"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Một hãng mới tung ra máy đo huyết áp chính xác hơn, đắt hơn, nhắm thẳng vào các bệnh viện lớn. Theo định nghĩa của Christensen, đây là loại đổi mới nào?",
-    "o": [
-     "Đột phá, vì sản phẩm do một hãng mới gia nhập tung ra",
-     "Đột phá, vì nó đe dọa trực tiếp vị thế các hãng dẫn đầu",
-     "Duy trì, vì nó tốt hơn theo tiêu chí của khách chính",
-     "Duy trì, vì nó có giá bán cao hơn sản phẩm đang có"
-    ],
-    "a": 2,
-    "why": "Tiêu chí phân loại là sản phẩm tốt hơn hay kém hơn theo thước đo của thị trường chính, không phải ai tung ra hay giá bao nhiêu. Tốt hơn và nhắm vào khách hàng chính là đổi mới duy trì."
-   },
-   {
-    "q": "Vì sao Christensen và đồng tác giả cho rằng Uber không phải đổi mới đột phá?",
-    "o": [
-     "Vì Uber khởi đầu ở thị trường chính, dịch vụ không kém hơn",
-     "Vì Uber chưa có lợi nhuận trong suốt nhiều năm đầu hoạt động",
-     "Vì ngành taxi không có công ty dẫn đầu nào đủ lớn để bị lật",
-     "Vì Uber dùng công nghệ có sẵn chứ không tự phát minh"
-    ],
-    "a": 0,
-    "why": "Định nghĩa đòi hỏi điểm khởi đầu ở đáy thị trường hoặc thị trường mới với sản phẩm ban đầu kém hơn. Lợi nhuận hay nguồn gốc công nghệ không nằm trong định nghĩa."
-   },
-   {
-    "q": "Theo lý thuyết gốc, vì sao người dẫn đầu thường không đầu tư vào sản phẩm đột phá khi nó mới xuất hiện?",
-    "o": [
-     "Vì họ không có kỹ sư đủ giỏi để làm ra sản phẩm đó",
-     "Vì họ không hề biết đến sự tồn tại của công nghệ mới",
-     "Vì luật cạnh tranh ngăn họ bước vào phân khúc giá thấp",
-     "Vì quy trình duyệt vốn ưu tiên nơi biên lợi nhuận cao hơn"
-    ],
-    "a": 3,
-    "why": "Luận điểm trung tâm là người dẫn đầu thường có đủ công nghệ và biết rõ sản phẩm mới, nhưng quy trình phân bổ vốn hợp lý về tài chính lại loại dự án thị trường nhỏ, biên thấp."
-   },
-   {
-    "q": "Con số 9% trong nghiên cứu của King và Baatartogtokh nên được hiểu thế nào?",
-    "o": [
-     "9% công ty dẫn đầu trên thế giới bị đột phá mỗi năm",
-     "Khoảng 9% ví dụ gốc khớp đủ bốn yếu tố, theo chuyên gia",
-     "Lý thuyết dự báo sai tương lai trong 91% trường hợp được xét",
-     "9% chuyên gia được hỏi đồng ý với lý thuyết đột phá"
-    ],
-    "a": 1,
-    "why": "Đó là tỷ lệ trong 77 trường hợp do chính Christensen nêu, dựa trên đánh giá của 79 chuyên gia. Nó không đo tần suất đột phá trong nền kinh tế, cũng không phải tỷ lệ dự báo sai."
-   },
-   {
-    "q": "Kết quả của Igami (2017) bổ sung gì cho cách giải thích của Christensen?",
-    "o": [
-     "Người dẫn đầu chậm chân vì thiếu thông tin về công nghệ mới",
-     "Người dẫn đầu thật ra đổi mới nhanh hơn kẻ mới vào",
-     "Nỗi lo tự ăn doanh thu cũ giải thích phần lớn sự chậm trễ",
-     "Chi phí sản xuất cao là lý do chính khiến họ chậm chân đổi mới"
-    ],
-    "a": 2,
-    "why": "Igami ước lượng cannibalization giải thích ít nhất 57% khoảng cách đổi mới, dù người dẫn đầu có lợi thế chi phí. Sự chậm trễ là có thật và có lý do kinh tế, không phải do thiếu thông tin."
-   },
-   {
-    "q": "Một đối thủ mới không khớp mô hình đột phá (không đi từ đáy lên, sản phẩm không kém hơn). Kết luận nào hợp với bằng chứng trong bài?",
-    "o": [
-     "Đối thủ ấy không thể gây thiệt hại đáng kể nào cho người dẫn đầu",
-     "Vẫn phải đánh giá riêng, vì đa số ca gặp khó có nguyên nhân khác",
-     "Người dẫn đầu nên lập tức mở một công ty con tách biệt để đối phó",
-     "Lý thuyết đột phá cần được mở rộng định nghĩa để bao gồm đối thủ ấy"
-    ],
-    "a": 1,
-    "why": "Trong mẫu của King và Baatartogtokh, phần lớn trường hợp người dẫn đầu gặp khó không theo cơ chế đột phá. Không khớp mô hình chỉ có nghĩa là cần một phân tích khác, không có nghĩa là an toàn."
-   }
-  ],
-  "think": {
-   "q": "Trong ngành của bạn, hãy chọn một đối thủ hoặc công nghệ đang được gọi là «đột phá». Kiểm tra nó bằng bốn yếu tố của King và Baatartogtokh, rồi xem quy trình duyệt đầu tư ở tổ chức bạn sẽ xử lý một dự án tương tự ra sao.",
-   "pts": [
-    "Xác định sản phẩm ấy khởi đầu ở đáy thị trường, thị trường mới hay ngay thị trường chính, và ban đầu kém hay tốt hơn theo tiêu chí chính.",
-    "Đánh giá sản phẩm của người dẫn đầu có đang vượt quá nhu cầu của đa số khách hàng không.",
-    "Chỉ ra tiêu chí duyệt vốn nào (biên lợi nhuận, quy mô thị trường, lo ăn vào doanh thu cũ) có thể loại dự án tương tự.",
-    "Nếu không khớp mô hình, nêu một cách giải thích khác cho mối đe dọa và phản ứng phù hợp."
-   ]
+  },
+  "vid": {
+   "id": "K_FRm1yNcAU",
+   "t": "What is transaction cost theory?",
+   "ch": "FNEGE Médias",
+   "lang": "en"
   }
  },
  {
@@ -670,6 +1067,12 @@
     "Nêu một chỉ số cục bộ đang khuyến khích làm thừa hoặc đẩy việc dồn về điểm nghẽn.",
     "Đề xuất cách đệm biến động (công suất dự phòng, giới hạn việc dở dang) và cái giá phải trả."
    ]
+  },
+  "vid": {
+   "id": "W18n8m97uuk",
+   "t": "Eli Goldratt on What is the Theory of Constraints?",
+   "ch": "TOCICO",
+   "lang": "en"
   }
  },
  {
@@ -846,6 +1249,186 @@
     "Đề xuất điều chỉnh: giảm cường độ thưởng, thêm kiểm tra chất lượng độc lập, hoặc dùng đánh giá tổng hợp.",
     "Nêu cái giá của điều chỉnh ấy, ví dụ động lực yếu hơn hoặc chi phí giám sát cao hơn."
    ]
+  },
+  "vid": {
+   "id": "kd2r3ARB2tk",
+   "t": "What Is the Principal-Agent Problem?",
+   "ch": "Marginal Revolution University",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "kd-03",
+  "dom": "kd",
+  "title": "Thế lưỡng nan của nhà đổi mới: lý thuyết nổi tiếng nhất đúng được bao nhiêu phần?",
+  "q": "«Đột phá» (disruption) là từ được dùng nhiều bậc nhất trong kinh doanh. Nhưng khi kiểm tra lại chính các ví dụ gốc, lý thuyết của Christensen khớp với thực tế đến mức nào?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: thất bại vì quản trị tốt?",
+    "p": [
+     "Cách hiểu thông thường cho rằng công ty lớn thua vì chủ quan, chậm chạp, không nghe khách hàng. Năm 1997, Clayton Christensen đưa ra một luận điểm ngược hẳn: nhiều công ty dẫn đầu sụp đổ **chính vì** họ làm đúng mọi điều sách quản trị dạy, tức lắng nghe khách hàng tốt nhất và dồn vốn vào nơi biên lợi nhuận cao nhất [1].",
+     "Ngày nay gần như mọi sản phẩm mới đều tự gọi mình là «đột phá». Vì vậy cần hỏi hai điều: lý thuyết gốc thật ra nói gì, và bằng chứng ủng hộ nó mạnh đến đâu."
+    ]
+   },
+   {
+    "h": "Lý thuyết gốc nói gì",
+    "p": [
+     "Christensen phân biệt hai loại đổi mới. Đổi mới duy trì (sustaining innovation) làm sản phẩm tốt hơn theo tiêu chí mà khách hàng chính đang coi trọng; công ty dẫn đầu gần như luôn thắng ở loại này. Đổi mới đột phá (disruptive innovation) lúc đầu **kém hơn** theo chính tiêu chí ấy, nhưng rẻ hơn, đơn giản hơn hoặc tiện hơn, nên chỉ hấp dẫn nhóm khách hàng ở đáy thị trường hoặc người trước đó chưa từng mua [1].",
+     "Cơ chế gồm ba bước. Một, công nghệ cải tiến nhanh hơn nhu cầu của khách hàng, nên sản phẩm của người dẫn đầu dần vượt quá mức đa số cần. Hai, quy trình phân bổ vốn của người dẫn đầu loại bỏ dự án phục vụ thị trường nhỏ, biên lợi nhuận thấp; về mặt tài chính đó là quyết định hợp lý. Ba, kẻ mới vào cải tiến dần từ đáy lên cho đến khi «đủ tốt» với thị trường chính, lúc đó người dẫn đầu đã chậm chân. Các ví dụ gốc gồm ngành ổ đĩa cứng và các lò thép mini [1]."
+    ]
+   },
+   {
+    "h": "Kiểm tra lại các ví dụ",
+    "p": [
+     "King và Baatartogtokh (2015) khảo sát và phỏng vấn 79 chuyên gia về 77 trường hợp mà Christensen nêu trong hai cuốn sách chính. Họ kiểm tra bốn yếu tố của lý thuyết: người dẫn đầu đang cải tiến theo hướng duy trì; mức cải tiến vượt quá nhu cầu khách hàng; người dẫn đầu có năng lực ứng phó; và người dẫn đầu chao đảo vì kẻ đột phá. Chỉ khoảng **9%** số trường hợp khớp cả bốn yếu tố [2]. Hai tác giả lưu ý đây là đánh giá của chuyên gia, không phải con số chính xác tuyệt đối.",
+     "Nhà sử học Jill Lepore (2014) phê bình từ hướng khác: các ví dụ được chọn bằng tay, và một số công ty bị mô tả là nạn nhân, như Seagate trong ngành ổ đĩa, về sau vẫn dẫn đầu ngành [3].",
+     "Nhà kinh tế Mitsuru Igami (2017) ước lượng một mô hình cấu trúc trên chính ngành ổ đĩa cứng giai đoạn 1981–1998. Ông thấy hiện tượng người dẫn đầu chậm đổi mới là có thật, và nỗi lo sản phẩm mới ăn vào doanh thu sản phẩm cũ (cannibalization) giải thích ít nhất 57% khoảng cách đổi mới giữa người dẫn đầu và kẻ mới vào [5]. Kết quả này ủng hộ phần cốt lõi của Christensen, tức sự chậm trễ có lý do hợp lý, nhưng quy nó về một động cơ kinh tế quen thuộc hơn là về việc quá chiều khách hàng."
+    ]
+   },
+   {
+    "h": "Phản hồi của Christensen và giới hạn của khái niệm",
+    "p": [
+     "Christensen, Raynor và McDonald (2015) đáp rằng nhiều phê bình nhắm vào cách dùng lỏng lẻo của công chúng chứ không phải lý thuyết. Theo định nghĩa của họ, đột phá là một **quá trình** bắt đầu từ đáy thị trường hoặc từ thị trường mới. Vì vậy Uber, dù làm rung chuyển ngành taxi, không phải đổi mới đột phá: hãng khởi đầu ngay ở thị trường chính với dịch vụ không hề kém hơn [4].",
+     "Trong bài tổng kết năm 2018, nhóm Christensen thừa nhận lý thuyết đã dịch chuyển từ mô tả sang khuyến nghị, và việc dùng «đột phá» như từ đồng nghĩa với mọi mối đe dọa làm mất ý nghĩa chính xác của nó [6]. Điểm còn tranh luận: nếu định nghĩa hẹp như vậy thì lý thuyết khớp với ít trường hợp, và khả năng dự báo trước, chứ không chỉ giải thích sau, vẫn chưa được chứng minh thuyết phục [2][3]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Từ các nguồn trên có thể rút ra cách dùng thận trọng. Trước khi gọi một đối thủ là «đột phá», hãy kiểm tra bốn yếu tố của King và Baatartogtokh thay vì dựa vào cảm giác [2]. Khi là người dẫn đầu, hãy rà quy trình duyệt đầu tư: nó có tự động loại mọi dự án biên lợi nhuận thấp và dự án ăn vào doanh thu hiện tại không [1][5]? Và khi một mối đe dọa không khớp mô hình, điều đó không có nghĩa nó vô hại: phần lớn các trường hợp người dẫn đầu gặp khó trong mẫu của King và Baatartogtokh có nguyên nhân khác, không phải cơ chế đột phá [2]."
+    ]
+   }
+  ],
+  "keys": [
+   "Theo Christensen, đổi mới đột phá khởi đầu kém hơn theo tiêu chí của thị trường chính và đi lên từ đáy thị trường hoặc từ nhóm chưa từng mua.",
+   "Người dẫn đầu bỏ qua nó vì quy trình phân bổ vốn hợp lý về tài chính, không phải vì kém cỏi.",
+   "Khi chuyên gia rà lại 77 ví dụ gốc, chỉ khoảng 9% khớp đủ bốn yếu tố của lý thuyết.",
+   "Nghiên cứu định lượng trên ngành ổ đĩa cho thấy nỗi lo tự ăn vào doanh thu cũ giải thích phần lớn sự chậm trễ của người dẫn đầu.",
+   "Không phải mọi kẻ làm rung chuyển một ngành đều là «đột phá» theo nghĩa lý thuyết, và mối đe dọa không khớp mô hình vẫn có thể nguy hiểm."
+  ],
+  "terms": [
+   {
+    "t": "Đổi mới duy trì (sustaining innovation)",
+    "d": "Cải tiến làm sản phẩm tốt hơn theo những tiêu chí mà khách hàng chính hiện tại đang coi trọng."
+   },
+   {
+    "t": "Đổi mới đột phá (disruptive innovation)",
+    "d": "Sản phẩm ban đầu kém hơn theo tiêu chí chính nhưng rẻ hoặc tiện hơn, bám rễ ở đáy thị trường hay thị trường mới rồi cải tiến dần lên."
+   },
+   {
+    "t": "Vượt quá nhu cầu (overshoot)",
+    "d": "Tình trạng sản phẩm được cải tiến nhanh hơn mức mà đa số khách hàng cần hoặc sẵn lòng trả tiền."
+   },
+   {
+    "t": "Tự ăn doanh thu (cannibalization)",
+    "d": "Việc sản phẩm mới của một công ty lấy mất doanh thu từ chính sản phẩm cũ của công ty đó."
+   }
+  ],
+  "src": [
+   {
+    "c": "Christensen, C. M. (1997). The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail. Boston: Harvard Business School Press."
+   },
+   {
+    "c": "King, A. A., & Baatartogtokh, B. (2015). How Useful Is the Theory of Disruptive Innovation? MIT Sloan Management Review, 57(1), 77–90."
+   },
+   {
+    "c": "Lepore, J. (2014, 23 tháng 6). The Disruption Machine: What the gospel of innovation gets wrong. The New Yorker."
+   },
+   {
+    "c": "Christensen, C. M., Raynor, M. E., & McDonald, R. (2015). What Is Disruptive Innovation? Harvard Business Review, 93(12), 44–53."
+   },
+   {
+    "c": "Igami, M. (2017). Estimating the Innovator's Dilemma: Structural Analysis of Creative Destruction in the Hard Disk Drive Industry, 1981–1998. Journal of Political Economy, 125(3), 798–847.",
+    "u": "https://doi.org/10.1086/691524"
+   },
+   {
+    "c": "Christensen, C. M., McDonald, R., Altman, E. J., & Palmer, J. E. (2018). Disruptive Innovation: An Intellectual History and Directions for Future Research. Journal of Management Studies, 55(7), 1043–1078.",
+    "u": "https://doi.org/10.1111/joms.12349"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một hãng mới tung ra máy đo huyết áp chính xác hơn, đắt hơn, nhắm thẳng vào các bệnh viện lớn. Theo định nghĩa của Christensen, đây là loại đổi mới nào?",
+    "o": [
+     "Đột phá, vì sản phẩm do một hãng mới gia nhập tung ra",
+     "Đột phá, vì nó đe dọa trực tiếp vị thế các hãng dẫn đầu",
+     "Duy trì, vì nó tốt hơn theo tiêu chí của khách chính",
+     "Duy trì, vì nó có giá bán cao hơn sản phẩm đang có"
+    ],
+    "a": 2,
+    "why": "Tiêu chí phân loại là sản phẩm tốt hơn hay kém hơn theo thước đo của thị trường chính, không phải ai tung ra hay giá bao nhiêu. Tốt hơn và nhắm vào khách hàng chính là đổi mới duy trì."
+   },
+   {
+    "q": "Vì sao Christensen và đồng tác giả cho rằng Uber không phải đổi mới đột phá?",
+    "o": [
+     "Vì Uber khởi đầu ở thị trường chính, dịch vụ không kém hơn",
+     "Vì Uber chưa có lợi nhuận trong suốt nhiều năm đầu hoạt động",
+     "Vì ngành taxi không có công ty dẫn đầu nào đủ lớn để bị lật",
+     "Vì Uber dùng công nghệ có sẵn chứ không tự phát minh"
+    ],
+    "a": 0,
+    "why": "Định nghĩa đòi hỏi điểm khởi đầu ở đáy thị trường hoặc thị trường mới với sản phẩm ban đầu kém hơn. Lợi nhuận hay nguồn gốc công nghệ không nằm trong định nghĩa."
+   },
+   {
+    "q": "Theo lý thuyết gốc, vì sao người dẫn đầu thường không đầu tư vào sản phẩm đột phá khi nó mới xuất hiện?",
+    "o": [
+     "Vì họ không có kỹ sư đủ giỏi để làm ra sản phẩm đó",
+     "Vì họ không hề biết đến sự tồn tại của công nghệ mới",
+     "Vì luật cạnh tranh ngăn họ bước vào phân khúc giá thấp",
+     "Vì quy trình duyệt vốn ưu tiên nơi biên lợi nhuận cao hơn"
+    ],
+    "a": 3,
+    "why": "Luận điểm trung tâm là người dẫn đầu thường có đủ công nghệ và biết rõ sản phẩm mới, nhưng quy trình phân bổ vốn hợp lý về tài chính lại loại dự án thị trường nhỏ, biên thấp."
+   },
+   {
+    "q": "Con số 9% trong nghiên cứu của King và Baatartogtokh nên được hiểu thế nào?",
+    "o": [
+     "9% công ty dẫn đầu trên thế giới bị đột phá mỗi năm",
+     "Khoảng 9% ví dụ gốc khớp đủ bốn yếu tố, theo chuyên gia",
+     "Lý thuyết dự báo sai tương lai trong 91% trường hợp được xét",
+     "9% chuyên gia được hỏi đồng ý với lý thuyết đột phá"
+    ],
+    "a": 1,
+    "why": "Đó là tỷ lệ trong 77 trường hợp do chính Christensen nêu, dựa trên đánh giá của 79 chuyên gia. Nó không đo tần suất đột phá trong nền kinh tế, cũng không phải tỷ lệ dự báo sai."
+   },
+   {
+    "q": "Kết quả của Igami (2017) bổ sung gì cho cách giải thích của Christensen?",
+    "o": [
+     "Người dẫn đầu chậm chân vì thiếu thông tin về công nghệ mới",
+     "Người dẫn đầu thật ra đổi mới nhanh hơn kẻ mới vào",
+     "Nỗi lo tự ăn doanh thu cũ giải thích phần lớn sự chậm trễ",
+     "Chi phí sản xuất cao là lý do chính khiến họ chậm chân đổi mới"
+    ],
+    "a": 2,
+    "why": "Igami ước lượng cannibalization giải thích ít nhất 57% khoảng cách đổi mới, dù người dẫn đầu có lợi thế chi phí. Sự chậm trễ là có thật và có lý do kinh tế, không phải do thiếu thông tin."
+   },
+   {
+    "q": "Một đối thủ mới không khớp mô hình đột phá (không đi từ đáy lên, sản phẩm không kém hơn). Kết luận nào hợp với bằng chứng trong bài?",
+    "o": [
+     "Đối thủ ấy không thể gây thiệt hại đáng kể nào cho người dẫn đầu",
+     "Vẫn phải đánh giá riêng, vì đa số ca gặp khó có nguyên nhân khác",
+     "Người dẫn đầu nên lập tức mở một công ty con tách biệt để đối phó",
+     "Lý thuyết đột phá cần được mở rộng định nghĩa để bao gồm đối thủ ấy"
+    ],
+    "a": 1,
+    "why": "Trong mẫu của King và Baatartogtokh, phần lớn trường hợp người dẫn đầu gặp khó không theo cơ chế đột phá. Không khớp mô hình chỉ có nghĩa là cần một phân tích khác, không có nghĩa là an toàn."
+   }
+  ],
+  "think": {
+   "q": "Trong ngành của bạn, hãy chọn một đối thủ hoặc công nghệ đang được gọi là «đột phá». Kiểm tra nó bằng bốn yếu tố của King và Baatartogtokh, rồi xem quy trình duyệt đầu tư ở tổ chức bạn sẽ xử lý một dự án tương tự ra sao.",
+   "pts": [
+    "Xác định sản phẩm ấy khởi đầu ở đáy thị trường, thị trường mới hay ngay thị trường chính, và ban đầu kém hay tốt hơn theo tiêu chí chính.",
+    "Đánh giá sản phẩm của người dẫn đầu có đang vượt quá nhu cầu của đa số khách hàng không.",
+    "Chỉ ra tiêu chí duyệt vốn nào (biên lợi nhuận, quy mô thị trường, lo ăn vào doanh thu cũ) có thể loại dự án tương tự.",
+    "Nếu không khớp mô hình, nêu một cách giải thích khác cho mối đe dọa và phản ứng phù hợp."
+   ]
+  },
+  "vid": {
+   "id": "qDrMAzCHFUU",
+   "t": "Disruptive Innovation Explained",
+   "ch": "Harvard Business Review",
+   "lang": "en"
   }
  },
  {
@@ -1193,6 +1776,12 @@
     "Đề xuất một thực hành cơ bản nên khôi phục hoặc đưa vào, kèm cách giữ nó khi nhân sự thay đổi.",
     "Cân nhắc liệu thực hành ấy có thật sự phù hợp hoàn cảnh đơn vị hay không."
    ]
+  },
+  "vid": {
+   "id": "q9kYwVciFnI",
+   "t": "John Van Reenen: What determines productivity?",
+   "ch": "CORE Econ",
+   "lang": "en"
   }
  }
 ]

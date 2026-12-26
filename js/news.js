@@ -120,7 +120,7 @@
           $('#sv-clear')?.addEventListener('click', () => { if (!confirm(`Xóa cả ${S.saved.length} tin đã lưu?`)) return; for (const x of S.saved) A.forget('sv:' + x.id); S.saved.length = 0; save(); paintSavedCount(); draw(); });
         } else if (cur === 'mark') {
           const L = Object.keys(S.marks).map(id => D.byId[id]).filter(Boolean).filter(x => !n || norm(x.title).includes(n)).sort((a, b) => S.marks[b.id] - S.marks[a.id]);
-          box.innerHTML = L.length ? `<div class="col">${L.map(A.lrow).join('')}</div>` : `<div class="center pad empty"><div class="big-emoji">📚</div><p class="muted">Chưa đánh dấu bài học nào. Mở một bài trong Thư viện rồi bấm 🔖 Đánh dấu.</p><a class="btn" href="#lib">📚 Mở Thư viện</a></div>`;
+          box.innerHTML = L.length ? `<div class="col">${L.map(x => A.lrow(x)).join('')}</div>` : `<div class="center pad empty"><div class="big-emoji">📚</div><p class="muted">Chưa đánh dấu bài học nào. Mở một bài trong Thư viện rồi bấm 🔖 Đánh dấu.</p><a class="btn" href="#lib">📚 Mở Thư viện</a></div>`;
         } else {
           const L = S.notes.filter(x => !n || norm(x.text + ' ' + (x.title || '')).includes(n));
           box.innerHTML = `<div class="row"><button class="btn" id="nt-new">＋ Ghi chú mới</button></div>` + (L.length ? L.map(x => `<div class="note card pad" data-at="${x.at}"><div class="small muted">${stampOf(x.at)}${x.ref && D.byId[x.ref] ? ` · <a href="#lesson/${esc(x.ref)}">${esc(D.byId[x.ref].title)}</a>` : x.title ? ' · ' + esc(x.title) : ''}</div><p>${esc(x.text).replace(/\n/g, '<br>')}</p><div class="row end"><button class="link" data-del="${x.at}">🗑 Xóa</button></div></div>`).join('')

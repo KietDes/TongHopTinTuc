@@ -1,5 +1,193 @@
 [
  {
+  "id": "gt-08",
+  "dom": "gt",
+  "title": "Giao tiếp vận hành thế nào: từ «chuyển tin» đến «cùng tạo nghĩa»",
+  "q": "Nếu giao tiếp chỉ là chuyển một thông điệp từ đầu người này sang đầu người kia, vì sao nói rõ ràng vẫn bị hiểu sai? Một cuộc trao đổi gồm những bộ phận nào và chúng nối với nhau ra sao?",
+  "lv": 1,
+  "vid": {
+   "id": "gCfzeONu3Mo",
+   "t": "How miscommunication happens (and how to avoid it) - Katherine Hampsten",
+   "ch": "TED-Ed",
+   "lang": "en"
+  },
+  "secs": [
+   {
+    "h": "Hình dung quen thuộc: giao tiếp là chuyển phát",
+    "p": [
+     "Hầu hết chúng ta nghĩ về giao tiếp như gửi một bưu kiện: mình có ý trong đầu, đóng gói thành lời, người kia mở ra và nhận đúng ý ấy. Theo hình dung này, hiểu lầm chỉ xảy ra khi người nói diễn đạt kém hoặc người nghe không chú ý.",
+     "Hình dung đó có nguồn gốc kỹ thuật và giải thích được một phần thực tế. Nhưng ngành truyền thông học đã đặt thêm hai lớp lên trên nó. Nắm ba lớp này là nắm được khung của cả lĩnh vực."
+    ]
+   },
+   {
+    "h": "Lớp thứ nhất: mô hình truyền tin",
+    "p": [
+     "Năm 1948, kỹ sư Claude Shannon công bố một lý thuyết toán học về truyền tin trên tạp chí kỹ thuật của hãng Bell. Sơ đồ của ông gồm nguồn tin, bộ phát biến thông điệp thành tín hiệu, kênh truyền, bộ thu và đích đến; trên kênh có **nhiễu** làm tín hiệu sai lệch. Shannon nói rõ ông chỉ giải bài toán kỹ thuật: theo lời ông, các khía cạnh ngữ nghĩa của giao tiếp «không liên quan đến bài toán kỹ thuật» [1].",
+     "Khi được mượn sang giao tiếp giữa người với người, sơ đồ này cho ta bộ từ vựng nền. Người gửi **mã hóa** (encoding) ý nghĩ thành lời nói, chữ viết, cử chỉ; thông điệp đi qua một **kênh**, tức con đường giác quan như nghe hay nhìn; người nhận **giải mã** (decoding) nó trở lại thành ý nghĩ. Nhiễu không chỉ là tiếng ồn vật lý mà còn là nhiễu ngữ nghĩa: hai người hiểu cùng một từ theo hai cách [2]. Điểm yếu của mô hình là nó coi người nhận như điểm cuối: thông điệp hoặc đến nơi, hoặc không [2]."
+    ]
+   },
+   {
+    "h": "Lớp thứ hai và thứ ba: phản hồi, bối cảnh, cùng tạo nghĩa",
+    "p": [
+     "Mô hình tương tác (interaction model) thêm **phản hồi** (feedback), tức thông điệp gửi lại để đáp một thông điệp khác. Hai bên luân phiên làm người gửi và người nhận, và cuộc trao đổi diễn ra trong bối cảnh vật lý lẫn tâm lý [2].",
+     "Mô hình giao dịch (transaction model), gắn với Dean Barnlund (1970), đi xa hơn: hai bên **đồng thời** vừa gửi vừa nhận. Trong lúc bạn nói, nét mặt người đối diện đã là một thông điệp khiến bạn đổi cách nói. Theo mô hình này, giao tiếp không chỉ trao đổi thông tin mà còn tạo ra quan hệ và hình ảnh của mỗi người, trong các lớp bối cảnh xã hội, quan hệ và văn hóa [2][3].",
+     "Hai ý tưởng kinh điển làm rõ lớp này. Watzlawick, Beavin và Jackson (1967) cho rằng trong tương tác, mọi hành vi đều có giá trị thông điệp, kể cả im lặng; và mỗi thông điệp có hai mặt: mặt **nội dung** (nói gì) và mặt **quan hệ** (ta là gì của nhau), trong đó mặt quan hệ định hướng cách hiểu mặt nội dung [4]. Clark và Brennan (1991) mô tả hội thoại như một việc làm chung: hai bên phải liên tục xác lập **nền chung** (common ground), tức những điều hai người cùng biết là mình cùng biết, bằng cách đưa ra một phát ngôn rồi chờ dấu hiệu rằng nó đã được hiểu đủ cho mục đích hiện tại [5]."
+    ]
+   },
+   {
+    "h": "Ghép lại thành một hệ thống",
+    "p": [
+     "Có thể đọc cả lĩnh vực theo một dòng chảy: ý định, mã hóa, kênh, giải mã, phản hồi, rồi nền chung được cập nhật và vòng lặp tiếp tục. Ở khâu mã hóa: người nói biết quá nhiều nên bỏ qua điều người nghe cần. Ở khâu kênh: lời, giọng, nét mặt và chữ viết mang những loại tín hiệu khác nhau. Ở khâu giải mã và phản hồi: lắng nghe, đặt câu hỏi, góp ý.",
+     "Trên nền đó là các mục đích khó hơn: thuyết phục, tức làm người khác đổi thái độ; xử lý xung đột và đàm phán, khi mục tiêu hai bên vênh nhau. Mặt quan hệ chạy xuyên suốt: một lời góp ý đúng về nội dung vẫn có thể hỏng vì người nghe đọc ra thông điệp «anh coi thường tôi»."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Ba mô hình là công cụ mô tả, không phải định luật. Sơ đồ của Shannon vốn dành cho hệ thống viễn thông; áp nó cho con người là một phép mượn, và chính tác giả đã để ý nghĩa ra ngoài phạm vi [1]. Giáo trình cũng lưu ý mô hình truyền tin vẫn hợp với những tình huống một chiều như tin nhắn văn bản, nên mô hình sau không xóa bỏ mô hình trước [2].",
+     "Các tiên đề của Watzlawick là mệnh đề lý thuyết, không phải kết quả thí nghiệm; giới nghiên cứu về sau xem một số tiên đề là còn tranh cãi hoặc nói quá, dù vẫn có giá trị gợi mở [4]."
+    ]
+   },
+   {
+    "h": "Vận dụng: dò theo từng mắt xích",
+    "p": [
+     "Khi một cuộc trao đổi hỏng, thay vì kết luận «anh ấy không chịu nghe», hãy dò từng khâu. Mã hóa: mình có dùng từ mà người kia không biết? Kênh: nội dung này hợp với tin nhắn, hay cần gọi? Phản hồi: mình đã có bằng chứng nào cho thấy họ hiểu, hay mới chỉ nghe «dạ vâng»? Quan hệ: câu chữ của mình đang ngầm nói gì về vị thế hai bên?",
+     "Ví dụ, trưởng phòng nhắn trong nhóm: «Mai nộp báo cáo nhé.» Ba người hiểu ba kiểu: bản nháp hay bản cuối, đầu giờ hay cuối ngày, nộp cho ai. Vấn đề là nền chung chưa được xác lập và kênh tin nhắn không cho phản hồi tức thì. Một câu hỏi lại, hoặc một dòng ghi rõ «bản cuối, trước 15 giờ, gửi chị Lan», là đủ đóng vòng lặp."
+    ]
+   }
+  ],
+  "keys": [
+   "Mô hình truyền tin cho bộ khái niệm nền: người gửi mã hóa, kênh, nhiễu, người nhận giải mã; nhưng nó coi người nhận là điểm cuối.",
+   "Mô hình tương tác thêm phản hồi và bối cảnh; mô hình giao dịch coi hai bên đồng thời gửi và nhận, và giao tiếp còn tạo ra quan hệ.",
+   "Mỗi thông điệp có mặt nội dung và mặt quan hệ; mặt quan hệ định hướng cách người nghe hiểu nội dung.",
+   "Hiểu nhau là việc làm chung: hai bên phải xác lập nền chung và cần bằng chứng rằng mình đã được hiểu.",
+   "Khi giao tiếp hỏng, dò theo từng khâu (mã hóa, kênh, giải mã, phản hồi, quan hệ) hữu ích hơn là quy lỗi cho một người."
+  ],
+  "terms": [
+   {
+    "t": "Mã hóa và giải mã (encoding, decoding)",
+    "d": "Mã hóa là biến ý nghĩ thành lời, chữ, cử chỉ; giải mã là biến những tín hiệu ấy trở lại thành ý nghĩ."
+   },
+   {
+    "t": "Kênh (channel)",
+    "d": "Con đường giác quan mà thông điệp đi qua, chủ yếu là nghe và nhìn, cùng phương tiện mang nó."
+   },
+   {
+    "t": "Nhiễu (noise)",
+    "d": "Bất cứ thứ gì cản trở thông điệp, từ tiếng ồn vật lý đến việc hai bên hiểu một ký hiệu theo hai nghĩa."
+   },
+   {
+    "t": "Phản hồi (feedback)",
+    "d": "Thông điệp được gửi lại để đáp một thông điệp khác, cho người nói biết mình được tiếp nhận ra sao."
+   },
+   {
+    "t": "Nền chung (common ground)",
+    "d": "Tập hợp hiểu biết, niềm tin và giả định mà hai bên cùng có và cùng biết là bên kia cũng có."
+   },
+   {
+    "t": "Mặt nội dung và mặt quan hệ (content, relationship)",
+    "d": "Mặt nội dung là thông tin được nói ra; mặt quan hệ là điều thông điệp ngầm nói về quan hệ giữa hai bên."
+   }
+  ],
+  "src": [
+   {
+    "c": "Shannon, C. E. (1948). A Mathematical Theory of Communication. Bell System Technical Journal, 27(3), 379–423 và 27(4), 623–656.",
+    "u": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+   },
+   {
+    "c": "Communication in the Real World: An Introduction to Communication Studies (2016), mục 1.2 «The Communication Process». University of Minnesota Libraries Publishing (bản mở, phỏng theo ấn bản 2013).",
+    "u": "https://courses.lumenlearning.com/suny-realworldcomm/chapter/1-2-the-communication-process"
+   },
+   {
+    "c": "Barnlund, D. C. (1970). A transactional model of communication. Trong K. K. Sereno & C. D. Mortensen (chủ biên), Foundations of Communication Theory. New York: Harper & Row."
+   },
+   {
+    "c": "Watzlawick, P., Beavin, J. H., & Jackson, D. D. (1967). Pragmatics of Human Communication: A Study of Interactional Patterns, Pathologies, and Paradoxes. New York: W. W. Norton."
+   },
+   {
+    "c": "Clark, H. H., & Brennan, S. E. (1991). Grounding in communication. Trong L. B. Resnick, J. M. Levine, & S. D. Teasley (chủ biên), Perspectives on Socially Shared Cognition (tr. 127–149). Washington, DC: American Psychological Association.",
+    "u": "https://doi.org/10.1037/10096-006"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trưởng nhóm nói «làm gấp giúp anh». Nhân viên hiểu là trong tuần, còn trưởng nhóm muốn xong trong ngày. Theo mô hình truyền tin, sự cố này thuộc loại nào?",
+    "o": [
+     "Nhiễu môi trường, vì tiếng ồn làm người nghe sót mất một phần lời nói",
+     "Lỗi của kênh, vì lời nói trực tiếp không lưu lại được để xem lại sau",
+     "Nhiễu ngữ nghĩa, vì hai người gán hai nghĩa khác nhau cho cùng một từ",
+     "Thiếu bối cảnh văn hóa, vì hai người lớn lên ở hai vùng miền khác nhau"
+    ],
+    "a": 2,
+    "why": "Chữ «gấp» được mã hóa và giải mã theo hai nghĩa: đó là nhiễu ngữ nghĩa. Không có tiếng ồn nào, và không có dữ kiện nào về khác biệt vùng miền."
+   },
+   {
+    "q": "Điểm khác biệt cốt lõi của mô hình giao dịch so với mô hình tương tác là gì?",
+    "o": [
+     "Hai bên đồng thời gửi và nhận, và giao tiếp còn tạo ra quan hệ giữa họ",
+     "Hai bên lần lượt gửi rồi nhận, và phản hồi lần đầu được đưa vào sơ đồ",
+     "Người nhận chỉ là điểm cuối, còn người gửi quyết định sự thành bại",
+     "Nhiễu được loại bỏ hẳn nhờ có thêm bước phản hồi sau mỗi thông điệp gửi đi"
+    ],
+    "a": 0,
+    "why": "Luân phiên gửi nhận và có phản hồi là đặc điểm của mô hình tương tác. Mô hình giao dịch nhấn mạnh tính đồng thời và việc giao tiếp kiến tạo quan hệ trong bối cảnh xã hội, văn hóa."
+   },
+   {
+    "q": "Sếp nói «Em cứ làm theo ý em đi» rồi quay lại màn hình. Nhân viên thấy bất an dù câu chữ là cho phép. Khái niệm nào giải thích tốt nhất?",
+    "o": [
+     "Nhiễu môi trường làm nhân viên nghe không trọn vẹn câu nói của sếp",
+     "Mã hóa sai, vì sếp chọn nhầm từ so với điều mình thật sự muốn nói",
+     "Thiếu phản hồi, vì nhân viên chưa kịp nói lại điều mình đã hiểu",
+     "Mặt quan hệ của thông điệp đang định hướng cách hiểu mặt nội dung"
+    ],
+    "a": 3,
+    "why": "Nội dung là sự cho phép, nhưng cách nói gửi một thông điệp về quan hệ (thờ ơ hoặc phật ý), và người nghe hiểu nội dung qua lăng kính đó. Câu chữ không sai và cũng không bị nghe sót."
+   },
+   {
+    "q": "Vì sao không nên coi sơ đồ của Shannon (1948) là mô tả đầy đủ về giao tiếp giữa người với người?",
+    "o": [
+     "Vì sơ đồ đã bị các thí nghiệm sau này chứng minh là sai về mặt toán học",
+     "Vì nó giải bài toán kỹ thuật và chủ động để ý nghĩa ra ngoài phạm vi",
+     "Vì nó chỉ áp dụng được cho chữ viết, không áp dụng được cho lời nói",
+     "Vì nó không hề có khái niệm nhiễu trên đường truyền của tín hiệu"
+    ],
+    "a": 1,
+    "why": "Shannon viết rõ khía cạnh ngữ nghĩa không thuộc bài toán kỹ thuật của ông. Lý thuyết không sai về toán học và chính nó đưa ra khái niệm nhiễu; giới hạn nằm ở phạm vi áp dụng."
+   },
+   {
+    "q": "Theo cách nhìn của Clark và Brennan (1991), câu «Em hiểu rồi ạ» sau khi nghe giao việc nên được xem là gì?",
+    "o": [
+     "Bằng chứng chắc chắn rằng nền chung giữa hai bên đã xác lập xong",
+     "Một dấu hiệu chấp nhận, nhưng có thể chưa đủ cho mục đích của việc đó",
+     "Một dạng nhiễu ngữ nghĩa, vì câu trả lời không thêm được thông tin mới nào",
+     "Một thông điệp một chiều, nên không được tính là phản hồi hội thoại"
+    ],
+    "a": 1,
+    "why": "Xác lập nền chung cần bằng chứng hiểu ở mức đủ cho mục đích hiện tại. Một câu «hiểu rồi» là dấu hiệu chấp nhận yếu; với việc quan trọng, cần bằng chứng mạnh hơn như nhờ người nghe nói lại."
+   },
+   {
+    "q": "Một nhóm làm việc từ xa hay hiểu lệch nhau về hạn nộp. Cách chẩn đoán nào đúng tinh thần bài học?",
+    "o": [
+     "Tìm xem ai thiếu trách nhiệm nhất rồi nhắc nhở riêng với người đó",
+     "Chuyển mọi trao đổi sang họp trực tiếp vì văn bản luôn kém hiệu quả",
+     "Dò từng khâu: từ ngữ, kênh, cách hiểu, phản hồi, rồi sửa khâu hỏng",
+     "Yêu cầu mọi người viết dài hơn để thông điệp chứa được nhiều tin hơn"
+    ],
+    "a": 2,
+    "why": "Bài học coi giao tiếp là một hệ thống nhiều mắt xích, nên chẩn đoán theo khâu thay vì quy lỗi cho cá nhân. Văn bản không «luôn kém», và viết dài hơn không tự tạo ra nền chung."
+   }
+  ],
+  "think": {
+   "q": "Chọn một lần hiểu lầm gần đây trong công việc của bạn. Hãy dò lại theo dòng chảy: ý định, mã hóa, kênh, giải mã, phản hồi. Mắt xích nào đã hỏng? Thông điệp khi đó ngầm nói gì về quan hệ giữa hai bên?",
+   "pts": [
+    "Mô tả được tình huống theo từng khâu thay vì quy lỗi chung cho một người.",
+    "Chỉ ra cụ thể loại nhiễu hoặc chỗ nền chung chưa được xác lập.",
+    "Tách được mặt nội dung và mặt quan hệ của thông điệp trong tình huống đó.",
+    "Nêu một thay đổi cụ thể cho lần sau: đổi kênh, thêm bước kiểm tra hiểu, hoặc viết rõ điều đang ngầm định."
+   ]
+  }
+ },
+ {
   "id": "gt-01",
   "dom": "gt",
   "title": "«93% giao tiếp là phi ngôn ngữ»: nghiên cứu gốc thật ra nói gì",
@@ -171,6 +359,12 @@
   "title": "Hỏi nhiều hơn thì được quý hơn? Bằng chứng về câu hỏi và lắng nghe",
   "q": "Ai cũng được khuyên «hãy lắng nghe», nhưng lắng nghe kiểu nào thì người đối diện mới thật sự cảm thấy được nghe? Và vì sao đa số chúng ta hỏi ít hơn mức có lợi cho chính mình?",
   "lv": 1,
+  "vid": {
+   "id": "aDMtx5ivKK0",
+   "t": "The Art of Active Listening | The Harvard Business Review Guide",
+   "ch": "Harvard Business Review",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Nghịch lý của người muốn gây ấn tượng",
@@ -295,7 +489,7 @@
     "why": "Diễn đạt lại làm tăng cảm giác được hiểu so với lời khuyên và tiếng đáp đơn giản, nhưng sự hài lòng không khác nhóm nhận lời khuyên và hiệu ứng nhỏ. Kỹ thuật có ích ở mức khiêm tốn, không phải phép màu."
    },
    {
-    "q": "Tương quan giữa «được lắng nghe» và hiệu suất giảm từ khoảng 0,36 xuống 0,21 khi bỏ các nghiên cứu dùng tự báo cáo. Điều này gợi ý gì?",
+    "q": "Tương quan giữa «được lắng nghe» và các kết quả công việc là khoảng 0,39; riêng với hiệu suất, con số còn khoảng 0,21 khi bỏ các nghiên cứu dùng tự báo cáo. Điều này gợi ý gì?",
     "o": [
      "Lắng nghe thật ra hoàn toàn không liên quan gì đến hiệu suất làm việc của nhân viên",
      "Một phần mối liên hệ ban đầu có thể do cùng một người tự đánh giá hai thứ",
@@ -514,6 +708,12 @@
   "title": "Email và tin nhắn: người viết nghe thấy giọng điệu, người đọc thì không",
   "q": "Vì sao một tin nhắn «Ok em.» có thể khiến người nhận mất ngủ, trong khi người gửi không hề có ý gì? Ai là người đánh giá sai: người viết hay người đọc?",
   "lv": 2,
+  "vid": {
+   "id": "7Hodm2VvJ-U",
+   "t": "Why People Send Terrible Emails (research explains...)",
+   "ch": "BrainCraft",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Một câu, hai cách đọc",
@@ -684,6 +884,12 @@
   "title": "Phản hồi làm kết quả tệ đi trong hơn một phần ba trường hợp: vì sao?",
   "q": "Góp ý được xem là công cụ cải thiện hiệu suất hiển nhiên. Vậy vì sao phân tích gộp lớn nhất về đề tài này lại thấy hơn một phần ba số lần phản hồi khiến người nhận làm kém đi?",
   "lv": 2,
+  "vid": {
+   "id": "wtl5UrrgU8c",
+   "t": "The secret to giving great feedback | The Way We Work, a TED series",
+   "ch": "TED",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Niềm tin không ai kiểm tra",
@@ -853,11 +1059,387 @@
   }
  },
  {
+  "id": "gt-09",
+  "dom": "gt",
+  "title": "Hai con đường thuyết phục: khi nào lý lẽ thắng, khi nào ấn tượng thắng",
+  "q": "Cùng một bài nói, có lúc người nghe soi từng lập luận, có lúc họ chỉ nhìn xem ai đang nói. Điều gì quyết định họ đi đường nào, và thái độ hình thành theo mỗi đường bền đến đâu?",
+  "lv": 2,
+  "vid": {
+   "id": "o6oyCeYQWPE",
+   "t": "Persuasion, attitude change, and the elaboration likelihood model | MCAT | Khan Academy",
+   "ch": "khanacademymedicine",
+   "lang": "en"
+  },
+  "secs": [
+   {
+    "h": "Lý lẽ chặt mà vẫn thua?",
+    "p": [
+     "Một kỹ sư trình bày đề xuất với số liệu chặt chẽ, nhưng ban giám đốc lại nghiêng về phương án của một người «có tiếng» hơn. Một quảng cáo không nêu lý do nào vẫn bán được hàng nhờ gương mặt người nổi tiếng. Phản ứng thường gặp là kết luận rằng con người phi lý, hoặc rằng «nói hay quan trọng hơn nói đúng».",
+     "Nghiên cứu về thuyết phục đưa ra câu trả lời có điều kiện hơn: lý lẽ và ấn tượng đều có tác dụng, nhưng trong những hoàn cảnh khác nhau, và để lại những thái độ có độ bền khác nhau [2]."
+    ]
+   },
+   {
+    "h": "Khung cổ điển: ba phương tiện thuyết phục",
+    "p": [
+     "Trong «Tu từ học», Aristotle định nghĩa tu từ là năng lực nhìn ra điều có thể thuyết phục trong từng trường hợp, và nêu ba phương tiện: tư cách của người nói (ethos), trạng thái cảm xúc của người nghe (pathos) và bản thân lập luận (logos). Người nói đáng tin khi chính lời nói cho thấy sự hiểu biết thực tiễn, đức hạnh và thiện chí; cảm xúc quan trọng vì nó làm người ta phán xét khác đi [1]. Khung này cho biết có những **đòn bẩy** nào, nhưng chưa cho biết khi nào đòn bẩy nào nặng hơn."
+    ]
+   },
+   {
+    "h": "Mô hình ELM: hai con đường, hai điều kiện",
+    "p": [
+     "Mô hình khả năng xử lý kỹ (elaboration likelihood model, viết tắt ELM) của Richard Petty và John Cacioppo (1986) trả lời câu hỏi đó. Thái độ có thể đổi theo hai con đường. Trên **đường trung tâm** (central route), người nghe suy xét kỹ nội dung, đối chiếu lập luận với điều mình đã biết. Trên **đường ngoại vi** (peripheral route), họ dựa vào tín hiệu đơn giản: người nói có phải chuyên gia không, có dễ mến không, có bao nhiêu lý do được nêu. Hai đường là hai đầu của một dải liên tục về mức độ suy xét [2].",
+     "Đi đường nào phụ thuộc vào hai điều kiện: **động lực** (vấn đề có liên quan đến mình không) và **khả năng** (có đủ kiến thức, thời gian, sự tập trung để nghĩ không). Thiếu một trong hai, người nghe nghiêng về tín hiệu ngoại vi [2].",
+     "Thí nghiệm kinh điển của Petty, Cacioppo và Goldman (1981) minh họa điều này. Sinh viên nghe một thông điệp ủng hộ việc bắt buộc thi tổng hợp trước khi tốt nghiệp. Ba yếu tố được thay đổi: quy định sẽ áp dụng ngay năm sau (liên quan trực tiếp đến người nghe) hay mười năm nữa; lập luận mạnh hay yếu; nguồn là chuyên gia hay không chuyên. Khi vấn đề liên quan đến chính mình, thái độ của sinh viên phụ thuộc chủ yếu vào chất lượng lập luận. Khi vấn đề xa vời, họ dựa chủ yếu vào việc nguồn có phải chuyên gia hay không [3].",
+     "Hệ quả quan trọng nhất nằm ở độ bền. Theo Petty và Cacioppo, thái độ hình thành qua suy xét kỹ thì **tồn tại lâu hơn, khó bị thuyết phục ngược hơn và dự báo hành vi tốt hơn** so với thái độ hình thành qua tín hiệu ngoại vi [2]. Cùng thời, Shelly Chaiken (1980) đề xuất một mô hình gần gũi, phân biệt xử lý có hệ thống với xử lý theo lối tắt (heuristic) [4]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "ELM không phải không bị thách thức. Kruglanski và Thompson (1999) lập luận rằng không cần đến hai con đường: lập luận và tín hiệu về nguồn là những loại bằng chứng tương đương về chức năng, được xử lý bằng cùng một kiểu suy luận. Theo cách đọc của họ, khác biệt trong các thí nghiệm trước có thể đến từ việc lập luận thường dài và khó xử lý hơn tín hiệu, chứ không phải từ hai quá trình khác nhau về chất; họ báo cáo bốn nghiên cứu ủng hộ cách nhìn này [5]. Tranh luận giữa hai phía chưa ngã ngũ.",
+     "Còn hai giới hạn thực tế. Phần lớn bằng chứng đến từ thí nghiệm ngắn trong phòng thí nghiệm với sinh viên và chủ đề giả định, nên việc chuyển sang các quyết định kéo dài trong tổ chức là suy rộng. Và mô hình mô tả **quá trình** tiếp nhận, không tự cho biết lập luận nào là mạnh với một nhóm người nghe cụ thể; điều đó vẫn phải tìm hiểu ở chính người nghe."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Trước khi thuyết phục, hãy hỏi hai câu về người nghe: việc này có chạm đến quyền lợi của họ không, và họ có điều kiện để nghĩ kỹ không. Với ban giám đốc sắp phải chịu trách nhiệm về quyết định, hãy đầu tư vào lập luận: số liệu, phương án so sánh, rủi ro. Trước người nghe đang soi kỹ, phong thái tự tin không bù được cho lập luận yếu.",
+     "Với người nghe bận rộn hoặc thấy vấn đề xa mình, tín hiệu ngoại vi sẽ quyết định ấn tượng ban đầu: ai giới thiệu, trình bày có gọn không, có được người họ tin xác nhận không. Nhưng nếu cần sự ủng hộ **bền**, ví dụ để nhân viên duy trì một quy trình mới, hãy tạo động lực và khả năng cho họ nghĩ kỹ: chỉ rõ việc này ảnh hưởng gì đến chính họ, cho thời gian, bỏ biệt ngữ. Thái độ đến từ ấn tượng dễ đổi khi gặp một ấn tượng khác.",
+     "Chiều ngược lại cũng đáng nhớ: khi chính mình bị cuốn theo một đề nghị, hãy tự hỏi mình đang đáp lại lập luận hay đáp lại người nói."
+    ]
+   }
+  ],
+  "keys": [
+   "Aristotle nêu ba phương tiện thuyết phục: tư cách người nói (ethos), cảm xúc người nghe (pathos) và lập luận (logos).",
+   "Theo ELM, người nghe xử lý theo đường trung tâm khi có động lực và có khả năng suy xét; thiếu một trong hai, họ dựa vào tín hiệu ngoại vi.",
+   "Thái độ hình thành qua suy xét kỹ bền hơn, khó bị thuyết phục ngược hơn và dự báo hành vi tốt hơn.",
+   "Tín hiệu ngoại vi như uy tín của nguồn có tác dụng thật, nhất là khi vấn đề ít liên quan đến người nghe.",
+   "ELM bị thách thức bởi mô hình một quá trình (unimodel), và bằng chứng chủ yếu đến từ thí nghiệm ngắn với sinh viên."
+  ],
+  "terms": [
+   {
+    "t": "Ethos, pathos, logos",
+    "d": "Ba phương tiện thuyết phục theo Aristotle: tư cách người nói, trạng thái cảm xúc của người nghe và bản thân lập luận."
+   },
+   {
+    "t": "Mô hình khả năng xử lý kỹ (elaboration likelihood model, ELM)",
+    "d": "Mô hình cho rằng thái độ thay đổi theo mức độ người nghe suy xét kỹ thông điệp, từ rất ít đến rất nhiều."
+   },
+   {
+    "t": "Đường trung tâm (central route)",
+    "d": "Cách thay đổi thái độ dựa trên việc suy xét cẩn thận chất lượng lập luận trong thông điệp."
+   },
+   {
+    "t": "Đường ngoại vi (peripheral route)",
+    "d": "Cách thay đổi thái độ dựa trên tín hiệu đơn giản như uy tín, sự dễ mến của nguồn hay số lượng lý do."
+   },
+   {
+    "t": "Lối tắt suy nghĩ (heuristic)",
+    "d": "Quy tắc đơn giản dùng để phán đoán nhanh, chẳng hạn «chuyên gia nói thì chắc đúng»."
+   }
+  ],
+  "src": [
+   {
+    "c": "Aristotle. Tu từ học (Rhetoric), quyển I, chương 2; trình bày theo Rapp, C. (2002, sửa đổi 2022). Aristotle's Rhetoric. Stanford Encyclopedia of Philosophy.",
+    "u": "https://plato.stanford.edu/entries/aristotle-rhetoric/"
+   },
+   {
+    "c": "Petty, R. E., & Cacioppo, J. T. (1986). The elaboration likelihood model of persuasion. Advances in Experimental Social Psychology, 19, 123–205.",
+    "u": "https://doi.org/10.1016/S0065-2601(08)60214-2"
+   },
+   {
+    "c": "Petty, R. E., Cacioppo, J. T., & Goldman, R. (1981). Personal involvement as a determinant of argument-based persuasion. Journal of Personality and Social Psychology, 41(5), 847–855.",
+    "u": "https://doi.org/10.1037/0022-3514.41.5.847"
+   },
+   {
+    "c": "Chaiken, S. (1980). Heuristic versus systematic information processing and the use of source versus message cues in persuasion. Journal of Personality and Social Psychology, 39(5), 752–766.",
+    "u": "https://doi.org/10.1037/0022-3514.39.5.752"
+   },
+   {
+    "c": "Kruglanski, A. W., & Thompson, E. P. (1999). Persuasion by a single route: A view from the unimodel. Psychological Inquiry, 10(2), 83–109.",
+    "u": "https://doi.org/10.1207/s15327965pl100201"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Theo ELM, hai điều kiện nào khiến người nghe xử lý thông điệp theo đường trung tâm?",
+    "o": [
+     "Người nói có uy tín chuyên môn và có ngoại hình gây được thiện cảm",
+     "Người nghe có động lực suy xét và có khả năng suy xét thông điệp",
+     "Thông điệp thật ngắn gọn và được lặp lại nhiều lần trong thời gian dài",
+     "Người nghe đang vui vẻ và chưa có sẵn ý kiến nào về vấn đề được nêu"
+    ],
+    "a": 1,
+    "why": "Đường trung tâm đòi hỏi đồng thời động lực (vấn đề liên quan đến mình) và khả năng (kiến thức, thời gian, sự tập trung). Uy tín và ngoại hình của người nói là tín hiệu ngoại vi."
+   },
+   {
+    "q": "Trong thí nghiệm năm 1981, vì sao sinh viên nghe về quy định áp dụng sau mười năm lại dựa chủ yếu vào uy tín của nguồn?",
+    "o": [
+     "Vì lập luận trong thông điệp dành cho nhóm này được viết yếu hơn hẳn",
+     "Vì nhóm này được yêu cầu ghi nhớ tên và chức danh của người nói",
+     "Vì nguồn chuyên gia chỉ được giới thiệu cho riêng nhóm này mà thôi",
+     "Vì vấn đề ít liên quan đến họ nên họ ít động lực soi xét lập luận"
+    ],
+    "a": 3,
+    "why": "Quy định mười năm sau không ảnh hưởng đến người nghe, nên động lực suy xét thấp và tín hiệu về nguồn chiếm ưu thế. Lập luận mạnh, yếu và loại nguồn được phân đều cho các nhóm."
+   },
+   {
+    "q": "Công ty muốn nhân viên tuân thủ lâu dài một quy trình bảo mật mới. Theo ELM, cách nào có triển vọng tạo thái độ bền nhất?",
+    "o": [
+     "Giải thích rủi ro với công việc của từng người và dành thời gian để hỏi",
+     "Mời một người nổi tiếng quay video ngắn kêu gọi mọi người tuân thủ",
+     "Gửi thông báo có chữ ký tổng giám đốc rồi nhắc lại hằng tuần qua thư nội bộ",
+     "Thiết kế áp phích bắt mắt với khẩu hiệu dễ nhớ dán ở các phòng họp"
+    ],
+    "a": 0,
+    "why": "Làm rõ mức liên quan cá nhân và cho điều kiện suy nghĩ là tạo động lực và khả năng cho đường trung tâm, nơi thái độ bền hơn. Ba cách còn lại dựa vào tín hiệu ngoại vi: người nổi tiếng, chức danh, hình thức."
+   },
+   {
+    "q": "Phê bình của Kruglanski và Thompson (1999) đối với ELM tập trung vào điểm nào?",
+    "o": [
+     "Thuyết phục hoàn toàn không phụ thuộc vào động lực của người nghe",
+     "Tín hiệu về nguồn luôn có sức nặng lớn hơn chất lượng của lập luận",
+     "Lập luận và tín hiệu là bằng chứng cùng loại, xử lý bằng một quá trình",
+     "Các thí nghiệm về ELM đều không lặp lại được ở những nhóm mẫu khác"
+    ],
+    "a": 2,
+    "why": "Mô hình một quá trình cho rằng lập luận và tín hiệu tương đương về chức năng, chỉ khác về độ dài và độ khó xử lý. Họ không phủ nhận vai trò của động lực và không nói các thí nghiệm không lặp lại được."
+   },
+   {
+    "q": "Một diễn giả mở đầu bằng việc cho thấy mình hiểu thực tế của người nghe và có thiện chí với họ. Theo Aristotle, đó là phương tiện thuyết phục nào?",
+    "o": [
+     "Logos, vì diễn giả đang đưa ra một chuỗi suy luận có tiền đề, kết luận",
+     "Pathos, vì diễn giả đang khơi dậy cảm xúc mạnh nơi những người nghe",
+     "Đường ngoại vi, vì đây là tên Aristotle đặt cho uy tín của người nói",
+     "Ethos, vì sức thuyết phục đến từ tư cách người nói lộ ra qua lời nói"
+    ],
+    "a": 3,
+    "why": "Hiểu biết thực tiễn và thiện chí là các thành tố làm người nói đáng tin, tức ethos. «Đường ngoại vi» là thuật ngữ của ELM thế kỷ 20, không phải của Aristotle."
+   },
+   {
+    "q": "Nhận định nào về tín hiệu ngoại vi là đúng với bài học?",
+    "o": [
+     "Chúng có tác dụng thật, nhưng thái độ tạo ra dễ đổi khi gặp tín hiệu khác",
+     "Chúng là thủ đoạn thao túng nên không có chỗ đứng trong giao tiếp nghiêm túc",
+     "Chúng chỉ có tác dụng với người học vấn thấp hoặc còn thiếu kinh nghiệm",
+     "Chúng tạo thái độ bền hơn lập luận vì đi thẳng vào cảm xúc người nghe"
+    ],
+    "a": 0,
+    "why": "Thí nghiệm cho thấy sinh viên đại học cũng dựa vào uy tín của nguồn khi vấn đề ít liên quan. Tín hiệu ngoại vi có hiệu lực, nhưng thái độ do chúng tạo ra kém bền hơn thái độ qua suy xét kỹ."
+   }
+  ],
+  "think": {
+   "q": "Nghĩ đến một đề xuất bạn sắp phải thuyết phục người khác chấp nhận. Người nghe có động lực và khả năng suy xét kỹ không? Bạn đang dựa vào lập luận hay vào tín hiệu ngoại vi, và bạn cần một sự đồng ý nhanh hay một sự ủng hộ bền?",
+   "pts": [
+    "Đánh giá được động lực (mức liên quan) và khả năng (kiến thức, thời gian) của người nghe cụ thể.",
+    "Phân biệt được đâu là lập luận, đâu là tín hiệu ngoại vi trong cách trình bày của mình.",
+    "Nối mục tiêu với con đường: cần ủng hộ bền thì phải tạo điều kiện cho suy xét kỹ.",
+    "Nêu được giới hạn: bằng chứng chủ yếu từ thí nghiệm ngắn với sinh viên, và ELM còn bị tranh luận."
+   ]
+  }
+ },
+ {
+  "id": "gt-10",
+  "dom": "gt",
+  "title": "Xung đột: bất đồng về việc, va chạm về người và năm cách ứng xử",
+  "q": "Sách quản trị thường nói tranh luận về công việc thì tốt, chỉ va chạm cá nhân mới hại. Dữ liệu từ hàng chục nghiên cứu có ủng hộ điều đó không? Và khi bất đồng nổ ra, ta có những cách ứng xử nào ngoài «thắng» hoặc «nhịn»?",
+  "lv": 2,
+  "vid": {
+   "id": "gOHoSuDEO4M",
+   "t": "How to Handle Conflict: Crash Course Business - Soft Skills #13",
+   "ch": "CrashCourse",
+   "lang": "en"
+  },
+  "secs": [
+   {
+    "h": "Một niềm tin dễ chịu",
+    "p": [
+     "Nhiều nhà quản lý tin vào một phép chia gọn gàng: bất đồng về công việc giúp nhóm nghĩ sâu hơn, chỉ có mâu thuẫn cá nhân mới làm nhóm yếu đi. Từ đó sinh ra lời khuyên: cứ khuyến khích tranh luận, miễn là «đối sự không đối nhân».",
+     "Lời khuyên này có cơ sở lý thuyết. Nhưng khi gom dữ liệu thực tế lại, bức tranh phức tạp hơn [1][2]."
+    ]
+   },
+   {
+    "h": "Xung đột là gì và có những loại nào",
+    "p": [
+     "De Dreu và Weingart (2003) mô tả xung đột là quá trình nảy sinh từ căng thẳng giữa các thành viên do những khác biệt có thật hoặc **được cảm nhận** [1]. Nghĩa là xung đột có thể tồn tại chỉ vì một bên tin rằng mục tiêu hai bên trái nhau.",
+     "Theo cách phân loại gắn với Karen Jehn, có ba loại. **Xung đột nhiệm vụ** là bất đồng về nội dung công việc: phân bổ nguồn lực, chính sách, cách diễn giải số liệu. **Xung đột quan hệ** là va chạm về con người: tính cách, giá trị, phong cách ứng xử. **Xung đột quy trình** là bất đồng về cách tổ chức công việc, chẳng hạn ai chịu trách nhiệm phần nào [1][2][5]."
+    ]
+   },
+   {
+    "h": "Dữ liệu nói gì",
+    "p": [
+     "Phân tích gộp của De Dreu và Weingart trên 30 nghiên cứu cho kết quả gây bất ngờ: không chỉ xung đột quan hệ mà cả xung đột nhiệm vụ đều tương quan **âm** với hiệu quả nhóm, ở mức gần như nhau (hệ số đã hiệu chỉnh khoảng −0,22 và −0,23), và cùng tương quan âm với sự hài lòng của thành viên [1]. Quan hệ âm mạnh hơn ở nhiệm vụ phức tạp như ra quyết định hay dự án so với công việc sản xuất; và xung đột nhiệm vụ ít gây hại hơn ở những nhóm mà nó **không kéo theo** xung đột quan hệ [1].",
+     "Chín năm sau, de Wit, Greer và Jehn (2012) phân tích lại trên 116 nghiên cứu. Xung đột quan hệ và xung đột quy trình vẫn gắn ổn định với kết quả xấu. Riêng xung đột nhiệm vụ thì không còn quan hệ âm rõ rệt với hiệu quả; tác động của nó tùy bối cảnh, trong đó có mức độ nó đi kèm xung đột quan hệ và cách đo kết quả [2].",
+     "Một lời giải thích là về xử lý thông tin: chút bất đồng buộc người ta xem xét vấn đề kỹ hơn, nhưng khi căng thẳng tăng, tải nhận thức tăng theo và tư duy kém linh hoạt [1]."
+    ]
+   },
+   {
+    "h": "Năm cách ứng xử",
+    "p": [
+     "Biết loại xung đột mới là một nửa; nửa kia là cách ứng xử. Kilmann và Thomas (1977) cho rằng nhìn xung đột theo một trục duy nhất «hợp tác hay cạnh tranh» là quá nghèo. Họ dùng hai trục độc lập: mức **quyết đoán** (cố thỏa mãn mối quan tâm của mình) và mức **hợp tác** (cố thỏa mãn mối quan tâm của bên kia). Từ đó có năm kiểu: cạnh tranh (cao về mình, thấp về người), nhường nhịn (ngược lại), né tránh (thấp ở hai trục), cộng tác (cao ở hai trục) và thỏa hiệp (ở giữa, mỗi bên bớt một ít) [3]. Cộng tác khác thỏa hiệp ở chỗ: thỏa hiệp chia phần cái đang có, cộng tác tìm phương án đáp ứng đủ mối quan tâm của đôi bên.",
+     "Phân tích gộp của DeChurch, Mesmer-Magnus và Doty (2013) trên 45 nghiên cứu cho thấy **cách nhóm xử lý bất đồng** quan trọng không kém loại và mức độ bất đồng: sau khi đã tính đến xung đột nhiệm vụ và quan hệ, quá trình xử lý giải thích thêm 13% phương sai của hiệu quả nhóm. Có những cách xử lý có lợi và những cách có hại; các tác giả xếp cộng tác và trao đổi cởi mở vào nhóm hướng về tập thể, né tránh và cạnh tranh vào nhóm hướng về cá nhân [4]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Hầu hết dữ liệu trên là **tương quan**: các nghiên cứu đo xung đột chứ không tạo ra nó, nên không loại trừ được chiều ngược lại, tức nhóm làm kém thì sinh mâu thuẫn [1]. Hai phân tích gộp cho kết quả khác nhau về xung đột nhiệm vụ, nghĩa là câu «tranh luận về việc thì tốt» chưa được chứng minh, mà câu «tranh luận về việc thì hại» cũng không [1][2].",
+     "Mô hình năm kiểu ứng xử là một khung phân loại đo bằng bảng hỏi tự trả lời [3], không phải phép xếp loại tính cách cố định: cùng một người có thể ứng xử khác nhau tùy việc và tùy người đối diện."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Thứ nhất, giữ bất đồng ở tầng công việc. Dữ liệu gợi ý rằng tranh luận về việc đáng lo nhất khi nó trượt thành va chạm về người. Hãy nói «Em thấy giả định tăng trưởng 20% chưa có căn cứ» thay vì «Anh lúc nào cũng lạc quan quá».",
+     "Thứ hai, chọn cách ứng xử theo tình huống thay vì theo thói quen. Việc nhỏ mà quan hệ quan trọng: có thể nhường. Việc khẩn cấp liên quan đến an toàn: cần quyết. Việc lớn mà hai bên đều có lý do chính đáng: bỏ thời gian cộng tác, bắt đầu bằng câu hỏi «Điều gì ở phương án này quan trọng nhất với chị?». Đây cũng là chỗ nối sang đàm phán: tìm mối quan tâm đứng sau yêu cầu.",
+     "Thứ ba, đừng coi né tránh là hòa bình. Một bất đồng về phân công bị lờ đi vẫn còn nguyên đó, và có thể quay lại dưới dạng va chạm cá nhân."
+    ]
+   }
+  ],
+  "keys": [
+   "Xung đột gồm ba loại chính: về nhiệm vụ, về quan hệ và về quy trình; nó có thể nảy sinh từ khác biệt chỉ được cảm nhận.",
+   "Xung đột quan hệ và xung đột quy trình gắn ổn định với kết quả nhóm kém; tác động của xung đột nhiệm vụ tùy bối cảnh.",
+   "Xung đột nhiệm vụ ít gây hại hơn khi nó không kéo theo xung đột quan hệ.",
+   "Có năm cách ứng xử trên hai trục quyết đoán và hợp tác: cạnh tranh, nhường nhịn, né tránh, cộng tác, thỏa hiệp.",
+   "Cách nhóm xử lý bất đồng quan trọng không kém bản thân bất đồng; bằng chứng hiện có chủ yếu là tương quan."
+  ],
+  "terms": [
+   {
+    "t": "Xung đột nhiệm vụ (task conflict)",
+    "d": "Bất đồng về nội dung công việc như phân bổ nguồn lực, chính sách, cách diễn giải dữ kiện."
+   },
+   {
+    "t": "Xung đột quan hệ (relationship conflict)",
+    "d": "Va chạm giữa các cá nhân về tính cách, giá trị, sở thích hay phong cách ứng xử."
+   },
+   {
+    "t": "Xung đột quy trình (process conflict)",
+    "d": "Bất đồng về cách tổ chức công việc: phân công, trách nhiệm, trình tự thực hiện."
+   },
+   {
+    "t": "Quyết đoán và hợp tác (assertiveness, cooperativeness)",
+    "d": "Hai trục của mô hình ứng xử: mức cố thỏa mãn mối quan tâm của mình và của bên kia."
+   },
+   {
+    "t": "Cộng tác (collaborating)",
+    "d": "Cách ứng xử cao ở hai trục, tìm phương án đáp ứng đầy đủ mối quan tâm của các bên."
+   },
+   {
+    "t": "Thỏa hiệp (compromising)",
+    "d": "Cách ứng xử ở mức giữa trên hai trục, mỗi bên nhận một phần và từ bỏ một phần."
+   }
+  ],
+  "src": [
+   {
+    "c": "De Dreu, C. K. W., & Weingart, L. R. (2003). Task versus relationship conflict, team performance, and team member satisfaction: A meta-analysis. Journal of Applied Psychology, 88(4), 741–749.",
+    "u": "https://doi.org/10.1037/0021-9010.88.4.741"
+   },
+   {
+    "c": "de Wit, F. R. C., Greer, L. L., & Jehn, K. A. (2012). The paradox of intragroup conflict: A meta-analysis. Journal of Applied Psychology, 97(2), 360–390.",
+    "u": "https://doi.org/10.1037/a0024844"
+   },
+   {
+    "c": "Kilmann, R. H., & Thomas, K. W. (1977). Developing a forced-choice measure of conflict-handling behavior: The «MODE» instrument. Educational and Psychological Measurement, 37(2), 309–325.",
+    "u": "https://doi.org/10.1177/001316447703700204"
+   },
+   {
+    "c": "DeChurch, L. A., Mesmer-Magnus, J. R., & Doty, D. (2013). Moving beyond relationship and task conflict: Toward a process-state perspective. Journal of Applied Psychology, 98(4), 559–578.",
+    "u": "https://doi.org/10.1037/a0032896"
+   },
+   {
+    "c": "Jehn, K. A. (1995). A multimethod examination of the benefits and detriments of intragroup conflict. Administrative Science Quarterly, 40(2), 256–282."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Hai trưởng phòng tranh luận gay gắt về việc nên dồn ngân sách cho kênh bán hàng nào. Theo cách phân loại trong bài, đây là loại xung đột gì?",
+    "o": [
+     "Xung đột quan hệ, vì hai người đang tỏ ra khó chịu với nhau",
+     "Xung đột quy trình, vì hai người chưa thống nhất ai làm việc gì",
+     "Chưa phải xung đột, vì hai người chỉ đang trao đổi công việc",
+     "Xung đột nhiệm vụ, vì bất đồng nằm ở việc phân bổ nguồn lực"
+    ],
+    "a": 3,
+    "why": "Bất đồng về phân bổ nguồn lực là xung đột nhiệm vụ. Mức gay gắt không tự biến nó thành xung đột quan hệ, dù đó là nguy cơ cần để ý; và bất đồng về việc vẫn là một dạng xung đột."
+   },
+   {
+    "q": "Kết quả phân tích gộp năm 2003 của De Dreu và Weingart đi ngược với niềm tin phổ biến nào?",
+    "o": [
+     "Niềm tin rằng xung đột quan hệ làm giảm sự hài lòng của thành viên",
+     "Niềm tin rằng xung đột nhiệm vụ nhìn chung có lợi cho hiệu quả nhóm",
+     "Niềm tin rằng nhóm làm việc phức tạp dễ bị xung đột ảnh hưởng hơn",
+     "Niềm tin rằng xung đột trong nhóm là hiện tượng có thể đo lường được"
+    ],
+    "a": 1,
+    "why": "Phân tích thấy xung đột nhiệm vụ tương quan âm với hiệu quả nhóm, trái với dự đoán rằng nó có lợi. Tác hại của xung đột quan hệ và vai trò của độ phức tạp nhiệm vụ thì đúng như dự đoán."
+   },
+   {
+    "q": "Hai phòng tranh nhau một nhân sự giỏi. Phương án nào là cộng tác chứ không phải thỏa hiệp?",
+    "o": [
+     "Hỏi mỗi phòng cần người đó cho việc gì rồi xếp lịch theo các việc ấy",
+     "Chia đôi thời gian của người đó, mỗi phòng được dùng đúng nửa tuần",
+     "Để phòng có trưởng phòng cấp cao hơn được ưu tiên dùng người trước",
+     "Hoãn quyết định sang quý sau để hai phòng có thời gian bình tĩnh trở lại"
+    ],
+    "a": 0,
+    "why": "Cộng tác đi tìm mối quan tâm thật của từng bên để thiết kế phương án đáp ứng đủ. Chia đôi là thỏa hiệp, ưu tiên theo cấp bậc là cạnh tranh bằng quyền lực, còn hoãn lại là né tránh."
+   },
+   {
+    "q": "Vì sao chưa thể kết luận từ các phân tích gộp trong bài rằng xung đột là nguyên nhân làm giảm hiệu quả nhóm?",
+    "o": [
+     "Vì các nghiên cứu chỉ khảo sát nhóm sinh viên làm bài tập ngắn hạn",
+     "Vì hai phân tích gộp dùng hai định nghĩa trái ngược nhau về xung đột",
+     "Vì xung đột chỉ được đo chứ không được tạo ra, nên chưa rõ nhân quả",
+     "Vì hệ số tương quan tìm thấy quá nhỏ nên không có ý nghĩa thống kê"
+    ],
+    "a": 2,
+    "why": "Các nghiên cứu đo xung đột có sẵn chứ không gây ra nó một cách có kiểm soát, nên có thể chính kết quả kém làm nảy sinh mâu thuẫn. Hệ số tìm thấy có ý nghĩa thống kê."
+   },
+   {
+    "q": "Phân tích năm 2012 của de Wit và cộng sự bổ sung điều gì so với phân tích năm 2003?",
+    "o": [
+     "Xung đột quan hệ hóa ra có lợi cho hiệu quả của các nhóm lãnh đạo",
+     "Xung đột quy trình là loại duy nhất không liên quan gì đến kết quả của nhóm",
+     "Tác động của xung đột nhiệm vụ tùy bối cảnh, không âm rõ rệt như trước",
+     "Mọi loại xung đột đều có lợi nếu nhóm đã làm việc cùng nhau đủ lâu"
+    ],
+    "a": 2,
+    "why": "Với nhiều nghiên cứu hơn, xung đột nhiệm vụ không còn quan hệ âm rõ rệt với hiệu quả và phụ thuộc bối cảnh. Xung đột quan hệ và quy trình vẫn gắn ổn định với kết quả xấu."
+   },
+   {
+    "q": "Theo khung hai trục của Kilmann và Thomas, kiểu né tránh nằm ở đâu?",
+    "o": [
+     "Quyết đoán cao, hợp tác thấp: chỉ lo cho mối quan tâm của riêng bản thân",
+     "Quyết đoán thấp, hợp tác thấp: không theo đuổi mối quan tâm của ai",
+     "Quyết đoán thấp, hợp tác cao: đặt mối quan tâm của người lên trước",
+     "Quyết đoán vừa, hợp tác vừa: mỗi bên chấp nhận bớt đi một phần"
+    ],
+    "a": 1,
+    "why": "Né tránh thấp ở hai trục: không bảo vệ mối quan tâm của mình mà cũng không giúp bên kia. Ba lựa chọn còn lại lần lượt mô tả cạnh tranh, nhường nhịn và thỏa hiệp."
+   }
+  ],
+  "think": {
+   "q": "Nhớ lại một bất đồng gần đây trong nhóm của bạn. Nó bắt đầu là xung đột nhiệm vụ, quan hệ hay quy trình, và có trượt từ loại này sang loại khác không? Bạn đã ứng xử theo kiểu nào trong năm kiểu, và kiểu nào lẽ ra hợp hơn?",
+   "pts": [
+    "Phân loại được bất đồng và chỉ ra thời điểm nó chuyển từ việc sang người, nếu có.",
+    "Gọi tên được cách ứng xử của mình và của bên kia theo hai trục quyết đoán, hợp tác.",
+    "Lập luận vì sao một kiểu ứng xử khác hợp hơn với mức quan trọng của việc và của quan hệ.",
+    "Nêu được giới hạn của bằng chứng: chủ yếu là tương quan, và kết quả về xung đột nhiệm vụ chưa thống nhất."
+   ]
+  }
+ },
+ {
   "id": "gt-06",
   "dom": "gt",
   "title": "Đàm phán: lợi ích nằm sau lập trường, và ai nên ra giá trước",
   "q": "Lời khuyên dân gian là «đừng bao giờ ra giá trước». Thí nghiệm lại cho thấy người ra giá trước thường có lợi. Khi nào mỗi bên đúng, và vì sao hai người cùng muốn một quả cam vẫn có thể cùng hài lòng?",
   "lv": 3,
+  "vid": {
+   "id": "FTrxX0b4I4o",
+   "t": "How to Become a Better Negotiator: Crash Course Business - Soft Skills #8",
+   "ch": "CrashCourse",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Hai ngộ nhận về đàm phán",
@@ -1034,6 +1616,12 @@
   "title": "Càng tranh luận, người kia càng bám chặt: bài học từ phỏng vấn tạo động lực",
   "q": "Khi ai đó đang lưỡng lự, vì sao đưa thêm lý lẽ đúng lại thường đẩy họ về phía ngược lại? Và người làm nghề thuyết phục khó nhất, các nhà trị liệu nghiện, đã đổi cách nói như thế nào?",
   "lv": 3,
+  "vid": {
+   "id": "TtN0KFEctc0",
+   "t": "How do you have patient-centered conversations? Motivational Interviewing Basics",
+   "ch": "YaleCourses",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Nghịch lý của lý lẽ đúng",

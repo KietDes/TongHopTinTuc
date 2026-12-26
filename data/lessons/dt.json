@@ -1,5 +1,374 @@
 [
  {
+  "id": "dt-08",
+  "dom": "dt",
+  "title": "Bản đồ đầu tư: lợi nhuận từ đâu ra và ai trả cho ai",
+  "q": "Gửi tiết kiệm, mua trái phiếu, mua cổ phiếu, mua vàng đều được gọi là «đầu tư». Lợi nhuận của mỗi thứ do ai trả, và vì sao thứ này trả nhiều hơn thứ kia?",
+  "lv": 1,
+  "vid": {
+   "id": "rs1md3e4aYU",
+   "t": "Bonds vs. stocks | Stocks and bonds | Finance & Capital Markets | Khan Academy",
+   "ch": "Khan Academy",
+   "lang": "en"
+  },
+  "secs": [
+   {
+    "h": "Vấn đề: một chữ «đầu tư» cho những thứ rất khác nhau",
+    "p": [
+     "Nhiều người bước vào đầu tư bằng câu hỏi «mua gì». Câu hỏi nền hơn ít khi được đặt ra: khoản lợi nhuận mình trông đợi do ai trả, và họ trả để đổi lấy cái gì? Thiếu câu trả lời, mọi so sánh giữa tiền gửi, trái phiếu, cổ phiếu hay vàng chỉ là so các con số quá khứ.",
+     "Bài này vẽ bản đồ của cả lĩnh vực: các loại tài sản, hai nguồn lợi nhuận, mối nối giữa rủi ro với lợi nhuận, và những thứ ăn mòn kết quả. Các bài sau đào sâu từng ô."
+    ]
+   },
+   {
+    "h": "Khối thứ nhất: tài sản là quyền đòi dòng tiền",
+    "p": [
+     "Về bản chất, một tài sản tài chính là quyền nhận tiền trong tương lai. **Tiền gửi và tín phiếu** là cho vay ngắn hạn, số tiền nhận lại gần như biết trước. **Trái phiếu** là cho vay dài hạn: người vay, có thể là chính phủ hoặc doanh nghiệp, trả lãi định kỳ và trả gốc khi đáo hạn. **Cổ phiếu** là phần sở hữu doanh nghiệp: cổ đông hưởng phần còn lại sau khi doanh nghiệp đã trả lương, thuế và chủ nợ, và không ai hứa trước con số nào. Vàng không sinh dòng tiền; người nắm chỉ trông vào giá bán lại.",
+     "Từ đó có hai nguồn lợi nhuận: **dòng tiền** mà tài sản trả ra (lãi, cổ tức) và **thay đổi giá** khi bán lại. Khi mua cổ phiếu trên sàn, người mua trả tiền cho một nhà đầu tư khác chứ không phải cho doanh nghiệp; doanh nghiệp chỉ nhận vốn khi phát hành lần đầu hoặc phát hành thêm."
+    ]
+   },
+   {
+    "h": "Khối thứ hai: gánh rủi ro thì được trông đợi phần bù",
+    "p": [
+     "Chủ nợ được trả trước và biết trước số tiền; cổ đông nhận phần còn lại, có thể rất lớn hoặc bằng không. Nếu hai thứ có lợi nhuận trông đợi như nhau thì không ai chịu nắm thứ bấp bênh hơn. Vì vậy giá của tài sản rủi ro phải thấp vừa đủ để người nắm trông đợi nhận thêm một khoản, gọi là **phần bù rủi ro** (risk premium). Lợi nhuận cao hơn là tiền công của việc chịu bấp bênh thay người khác.",
+     "Chuỗi dữ liệu dài nhất hiện có khớp với lập luận này. Niên giám của Dimson, Marsh và Staunton (2026) theo dõi 35 thị trường từ năm 1900. Tại Mỹ giai đoạn 1900–2025, sau khi trừ lạm phát, cổ phiếu đạt 6,6% mỗi năm, trái phiếu dài hạn 1,6% và tín phiếu 0,5%. Trong 21 nước có dữ liệu liên tục, cổ phiếu là loại có kết quả cao nhất ở mọi nước, còn trái phiếu thắng tín phiếu ở mọi nước trừ Bồ Đào Nha. [1]",
+     "Phần bù ấy lớn đến mức thành một câu đố. Mehra và Prescott (1985) ghi nhận trong giai đoạn 1889–1978 lợi nhuận thực bình quân của chỉ số S&P 500 khoảng 7% mỗi năm, còn nợ ngắn hạn gần như phi rủi ro chưa tới 1%. Mô hình kinh tế chuẩn của họ chỉ giải thích được mức chênh tối đa 0,4 điểm phần trăm; vì sao phần bù lớn như vậy đến nay vẫn còn tranh luận. [2]"
+    ]
+   },
+   {
+    "h": "Khối thứ ba: danh mục, chi phí và hành vi",
+    "p": [
+     "Không ai buộc phải chọn một loại duy nhất. Quyết định chia tiền theo tỷ lệ nào giữa các loại tài sản gọi là **phân bổ tài sản** (asset allocation). Ibbotson và Kaplan (2000) xét 94 quỹ cân bằng và 58 quỹ hưu trí ở Mỹ: chính sách phân bổ giải thích khoảng 90% mức lên xuống theo thời gian của một quỹ, khoảng 40% chênh lệch kết quả giữa các quỹ với nhau, và xấp xỉ 100% mức lợi nhuận bình quân. Phần lớn những gì một danh mục trải qua đến từ việc nó nắm loại tài sản nào. [3]",
+     "Giữa lợi nhuận của tài sản và số tiền về túi người đầu tư còn ba lớp hao hụt: lạm phát, chi phí (phí quản lý, phí giao dịch, thuế) và hành vi của chính người đầu tư. Lạm phát ở Mỹ bình quân 2,9% mỗi năm từ 1900 nghe có vẻ nhỏ, nhưng đủ để 1 đô la năm 1900 có sức mua ngang 38 đô la hôm nay. [1]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Con số lịch sử không phải lời hứa. Phần bù rủi ro là thứ được **trông đợi**, không được bảo đảm; nếu chắc chắn nhận được thì nó đã không còn là tiền công của rủi ro. Cũng theo niên giám, từ năm 1900 cổ phiếu và trái phiếu đều đã vài lần mất hơn 70% giá trị thực. [1]",
+     "Số liệu Mỹ dễ gây lạc quan quá mức. Thị trường Mỹ nay chiếm khoảng 62% giá trị cổ phiếu toàn cầu, một phần vì lợi nhuận của nó cao hơn nơi khác; lấy kẻ thắng cuộc làm chuẩn là thiên lệch chọn mẫu. Vàng chỉ tăng thực 1,3% mỗi năm từ 1900, và trong 28 năm lạm phát vượt 3% thì có 13 năm vàng cho lợi nhuận âm. [1]",
+     "Với Việt Nam, chuỗi dữ liệu thị trường ngắn hơn nhiều, nên các con số trên chỉ nên dùng để hiểu cơ chế, không dùng làm dự báo."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Trước một sản phẩm đầu tư bất kỳ, có thể hỏi bốn câu theo bản đồ: nó là quyền đòi dòng tiền nào và do ai trả; rủi ro nào khiến người khác chịu nhường phần bù cho mình; lạm phát và chi phí lấy đi bao nhiêu; và mình sẽ làm gì khi giá của nó giảm mạnh. Một lời mời «lợi nhuận cao, không rủi ro» mâu thuẫn với chính cơ chế tạo ra lợi nhuận."
+    ]
+   }
+  ],
+  "keys": [
+   "Tài sản tài chính là quyền đòi dòng tiền tương lai; lợi nhuận đến từ dòng tiền được trả và từ thay đổi giá.",
+   "Tài sản bấp bênh hơn phải có lợi nhuận trông đợi cao hơn, gọi là phần bù rủi ro; đó là tiền công, không phải bảo đảm.",
+   "Ở Mỹ giai đoạn 1900–2025, lợi nhuận thực mỗi năm là 6,6% với cổ phiếu, 1,6% với trái phiếu và 0,5% với tín phiếu.",
+   "Theo Ibbotson và Kaplan (2000), phân bổ tài sản giải thích khoảng 90% mức lên xuống theo thời gian của một quỹ.",
+   "Lạm phát, chi phí và hành vi là ba lớp hao hụt nằm giữa lợi nhuận của tài sản và lợi nhuận của người đầu tư."
+  ],
+  "terms": [
+   {
+    "t": "Trái phiếu (bond)",
+    "d": "Giấy nợ dài hạn: người phát hành trả lãi định kỳ và hoàn gốc khi đáo hạn."
+   },
+   {
+    "t": "Cổ phiếu (stock)",
+    "d": "Phần sở hữu doanh nghiệp, được hưởng phần lợi nhuận còn lại sau khi đã trả các nghĩa vụ khác."
+   },
+   {
+    "t": "Phần bù rủi ro (risk premium)",
+    "d": "Phần lợi nhuận trông đợi cao hơn tài sản an toàn mà nhà đầu tư đòi để chịu nắm tài sản bấp bênh."
+   },
+   {
+    "t": "Phân bổ tài sản (asset allocation)",
+    "d": "Quyết định chia vốn theo tỷ lệ nào giữa các loại tài sản như cổ phiếu, trái phiếu và tiền."
+   },
+   {
+    "t": "Lợi nhuận thực (real return)",
+    "d": "Lợi nhuận sau khi đã trừ lạm phát, phản ánh mức tăng của sức mua."
+   },
+   {
+    "t": "Thị trường thứ cấp (secondary market)",
+    "d": "Nơi các nhà đầu tư mua bán lại với nhau những chứng khoán đã phát hành."
+   }
+  ],
+  "src": [
+   {
+    "c": "Dimson, E., Marsh, P., & Staunton, M. (2026). UBS Global Investment Returns Yearbook 2026: Public summary edition. UBS.",
+    "u": "https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf"
+   },
+   {
+    "c": "Mehra, R., & Prescott, E. C. (1985). The equity premium: A puzzle. Journal of Monetary Economics, 15, 145–161."
+   },
+   {
+    "c": "Ibbotson, R. G., & Kaplan, P. D. (2000). Does asset allocation policy explain 40, 90, or 100 percent of performance? Financial Analysts Journal, 56(1), 26–33.",
+    "u": "https://doi.org/10.2469/faj.v56.n1.2327"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một người mua cổ phiếu của công ty X trên sàn từ một nhà đầu tư khác. Số tiền người này trả đi đâu?",
+    "o": [
+     "Vào quỹ vốn của công ty X để mở rộng sản xuất",
+     "Về tay người bán, công ty X không nhận thêm tiền",
+     "Vào ngân sách nhà nước dưới dạng phí niêm yết",
+     "Vào quỹ dự phòng của sở giao dịch chứng khoán"
+    ],
+    "a": 1,
+    "why": "Giao dịch trên sàn là mua bán lại giữa các nhà đầu tư. Doanh nghiệp chỉ nhận vốn khi phát hành lần đầu hoặc phát hành thêm, điều mà người mới hay nhầm."
+   },
+   {
+    "q": "Vì sao về nguyên tắc cổ phiếu phải có lợi nhuận trông đợi cao hơn tín phiếu?",
+    "o": [
+     "Vì doanh nghiệp cam kết trả cổ tức cao hơn lãi tín phiếu",
+     "Vì nhà nước quy định mức sinh lời tối thiểu cho cổ đông",
+     "Vì cổ phiếu luôn tăng giá nhanh hơn lạm phát hằng năm",
+     "Vì không ai chịu nắm thứ bấp bênh hơn nếu không được bù"
+    ],
+    "a": 3,
+    "why": "Phần bù rủi ro hình thành qua giá: tài sản bấp bênh phải rẻ vừa đủ để có người chịu nắm. Không có cam kết hay quy định nào bảo đảm cổ tức hoặc mức tăng giá."
+   },
+   {
+    "q": "Một quảng cáo viết: «Lợi nhuận 15% mỗi năm, an toàn như gửi tiết kiệm». Theo bản đồ của bài, điểm đáng ngờ nhất là gì?",
+    "o": [
+     "Lợi nhuận vượt xa tài sản an toàn mà không kèm rủi ro nào",
+     "Con số 15% thấp hơn mức thị trường cổ phiếu thường đạt",
+     "Tiền gửi tiết kiệm thật ra rủi ro hơn cổ phiếu về dài hạn",
+     "Quảng cáo không nói sản phẩm được niêm yết trên sàn nào"
+    ],
+    "a": 0,
+    "why": "Lợi nhuận cao hơn tài sản an toàn là tiền công của việc gánh rủi ro. Nếu thật sự không có rủi ro, cạnh tranh sẽ đẩy giá lên cho tới khi phần lợi nhuận vượt trội biến mất."
+   },
+   {
+    "q": "Theo Ibbotson và Kaplan (2000), con số «khoảng 90%» nói về điều gì?",
+    "o": [
+     "Phần chênh lệch kết quả giữa các quỹ do phân bổ tạo ra",
+     "Tỷ lệ quỹ có kết quả thấp hơn chỉ số sau khi trừ phí",
+     "Phần lên xuống theo thời gian của một quỹ do phân bổ giải thích",
+     "Tỷ trọng cổ phiếu bình quân trong các quỹ cân bằng ở Mỹ"
+    ],
+    "a": 2,
+    "why": "Khoảng 90% là mức lên xuống theo thời gian của từng quỹ. Chênh lệch giữa các quỹ với nhau chỉ được giải thích khoảng 40%; lẫn hai con số này là lỗi rất phổ biến."
+   },
+   {
+    "q": "Từ năm 1900 lạm phát Mỹ bình quân 2,9% mỗi năm, và 1 đô la khi đó có sức mua ngang 38 đô la nay. Điều này minh họa ý nào của bài?",
+    "o": [
+     "Lạm phát thấp nên có thể bỏ qua khi tính lợi nhuận dài hạn",
+     "Giữ tiền mặt là cách bảo toàn sức mua chắc chắn hơn hết",
+     "Lạm phát chỉ ảnh hưởng tới trái phiếu, không tới cổ phiếu",
+     "Hao hụt nhỏ mỗi năm, nhân dồn lâu, lấy đi phần lớn sức mua"
+    ],
+    "a": 3,
+    "why": "Một tỷ lệ nhỏ nhân dồn qua hơn một thế kỷ làm sức mua của tiền giảm vài chục lần. Vì thế lợi nhuận phải được xét sau lạm phát, với mọi loại tài sản."
+   },
+   {
+    "q": "Vì sao không nên lấy thẳng mức 6,6% mỗi năm của cổ phiếu Mỹ làm kỳ vọng cho một thị trường khác?",
+    "o": [
+     "Vì Mỹ là thị trường thắng cuộc, không phải mức điển hình",
+     "Vì con số ấy chưa trừ lạm phát nên cao hơn thực tế nhiều",
+     "Vì niên giám chỉ tính các công ty lớn, bỏ qua công ty nhỏ",
+     "Vì cổ phiếu ở những nước khác không có phần bù rủi ro"
+    ],
+    "a": 0,
+    "why": "Thị trường Mỹ chiếm khoảng 62% giá trị cổ phiếu toàn cầu một phần vì lợi nhuận của nó cao hơn nơi khác. Con số 6,6% đã trừ lạm phát, và cổ phiếu thắng tín phiếu ở mọi nước có dữ liệu liên tục."
+   }
+  ],
+  "think": {
+   "q": "Hãy liệt kê các khoản bạn đang để tiền vào (tiết kiệm, vàng, đất, cổ phiếu, quỹ, bảo hiểm liên kết). Với từng khoản, lợi nhuận bạn trông đợi do ai trả và bạn đang gánh rủi ro gì để đổi lấy nó?",
+   "pts": [
+    "Chỉ ra được với từng khoản nguồn lợi nhuận là dòng tiền (lãi, cổ tức, tiền thuê) hay chỉ là thay đổi giá.",
+    "Nêu được rủi ro cụ thể mà mình đang gánh để được trông đợi phần bù, thay vì chỉ nêu mức lãi quá khứ.",
+    "Tính đến lạm phát và chi phí khi so các khoản với nhau.",
+    "Nhận ra tỷ lệ giữa các loại tài sản của mình là do chủ động chọn hay hình thành ngẫu nhiên."
+   ]
+  }
+ },
+ {
+  "id": "dt-09",
+  "dom": "dt",
+  "title": "Rủi ro và lợi nhuận: đo bằng gì, và rủi ro nào mới được trả công",
+  "q": "Một khoản đầu tư có lợi nhuận bình quân 0% mỗi năm vẫn có thể làm bạn mất một phần tư số vốn. Và vì sao gánh thêm rủi ro không phải lúc nào cũng được trả thêm lợi nhuận?",
+  "lv": 1,
+  "vid": {
+   "id": "1efOTn5oeHs",
+   "t": "Lợi nhuận, rủi ro và mô hình định giá tài sản",
+   "ch": "Digital Learning Center HCMUTE",
+   "lang": "vi"
+  },
+  "secs": [
+   {
+    "h": "Vấn đề: con số bình quân che mất điều gì",
+    "p": [
+     "Một khoản đầu tư tăng 50% năm đầu rồi giảm 50% năm sau. Bình quân cộng của hai năm là 0%, nghe như hòa vốn. Nhưng 100 đồng thành 150 rồi còn 75: mất một phần tư. Con số bình quân không sai; nó trả lời một câu hỏi khác.",
+     "Bài này làm rõ ba điều mà các bài khác ngầm coi là đã biết: đo lợi nhuận bằng con số nào, đo rủi ro bằng gì, và loại rủi ro nào thị trường mới chịu trả công."
+    ]
+   },
+   {
+    "h": "Đo lợi nhuận: ba cặp dễ lẫn",
+    "p": [
+     "Cặp thứ nhất là **danh nghĩa và thực**. Theo niên giám của Dimson, Marsh và Staunton (2026), cổ phiếu Mỹ giai đoạn 1900–2025 đạt 9,8% mỗi năm tính bằng tiền, nhưng lạm phát bình quân 2,9%, nên lợi nhuận thực, tức mức tăng sức mua, là 6,6%. [1]",
+     "Cặp thứ hai là **bình quân cộng và bình quân nhân**. Bình quân cộng lấy tổng lợi nhuận các năm chia cho số năm. Bình quân nhân là tốc độ lãi kép đưa số vốn đầu kỳ thành số vốn cuối kỳ, và là con số người nắm giữ thực nhận. Bình quân nhân không bao giờ cao hơn bình quân cộng, và dao động càng mạnh thì khoảng cách càng rộng; ví dụ mở đầu là trường hợp cực đoan.",
+     "Cặp thứ ba là **đã xảy ra và kỳ vọng**: số liệu quá khứ là một lần lịch sử diễn ra, không phải mức được hứa. Khi ba cặp này được dùng nhất quán, lãi kép cho thấy sức nặng của vài điểm phần trăm: với mức thực 6,6%, 1 đô la đặt vào cổ phiếu Mỹ năm 1900 có sức mua 3.296 đô la cuối năm 2025; với 1,6% của trái phiếu là 7,5 đô la; với 0,5% của tín phiếu là 1,8 đô la. [1]"
+    ]
+   },
+   {
+    "h": "Đo rủi ro: độ lệch chuẩn và mức sụt giảm",
+    "p": [
+     "Thước đo thông dụng nhất là **độ lệch chuẩn** (standard deviation), cho biết lợi nhuận từng năm thường nằm cách mức bình quân bao xa. Trong dữ liệu Mỹ 1889–1978 của Mehra và Prescott (1985), lợi nhuận thực của chỉ số S&P 500 bình quân 6,98% mỗi năm với độ lệch chuẩn 16,54%; tài sản gần như phi rủi ro bình quân 0,80% với độ lệch chuẩn 5,67%. Một năm tăng hơn 20% hay giảm hơn 10% vì thế là chuyện bình thường của cổ phiếu, không phải biến cố. [2]",
+     "Thước đo thứ hai gần với trải nghiệm hơn là **mức sụt giảm** (drawdown): từ đỉnh xuống đáy mất bao nhiêu. Theo niên giám, từ năm 1900 cổ phiếu và trái phiếu đều đã vài lần mất hơn 70% giá trị thực, trong khi một danh mục 60% cổ phiếu, 40% trái phiếu chưa từng giảm quá 50%. [1]"
+    ]
+   },
+   {
+    "h": "Rủi ro nào được trả công: ý tưởng của CAPM",
+    "p": [
+     "Nếu rủi ro được trả công thì có phải cứ tài sản dao động mạnh là lợi nhuận kỳ vọng cao? **Mô hình định giá tài sản vốn** (CAPM) của William Sharpe (1964) trả lời là không. Dao động của một cổ phiếu gồm hai phần. Phần riêng của công ty (một vụ kiện, một sản phẩm thất bại) sẽ tự bù trừ khi nắm nhiều mã. Phần chung là phần lên xuống cùng cả thị trường, nắm thêm bao nhiêu mã cũng còn. [3]",
+     "Vì rủi ro riêng có thể loại bỏ gần như miễn phí, không ai phải trả công cho người gánh nó. Chỉ rủi ro chung mới có phần bù, và CAPM đo nó bằng **beta**: beta bằng 1 nghĩa là tài sản lên xuống ngang thị trường, 1,5 là mạnh gấp rưỡi. Lợi nhuận kỳ vọng theo mô hình bằng lãi suất phi rủi ro cộng beta nhân với phần bù của thị trường. Hệ quả ngược trực giác: một cổ phiếu rất bấp bênh vì chuyện riêng của nó không vì thế mà hứa hẹn lợi nhuận cao hơn."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "CAPM đẹp về logic nhưng yếu về bằng chứng. Fama và French (1992) thấy trong dữ liệu Mỹ, quy mô công ty và tỷ số giá trị sổ sách trên giá thị trường mô tả khác biệt lợi nhuận giữa các cổ phiếu tốt hơn beta; khi tách beta khỏi quy mô, quan hệ giữa beta và lợi nhuận bình quân là phẳng. [4] Trong bài tổng quan năm 2004, hai ông viết rằng thành tích thực nghiệm của mô hình kém đến mức làm mất giá trị cách nó thường được ứng dụng, dù nó vẫn là mô hình được dạy nhiều nhất. Họ cũng nêu khả năng lỗi nằm ở phép kiểm định: «danh mục thị trường» trong lý thuyết gồm mọi tài sản, còn kiểm định chỉ dùng được chỉ số cổ phiếu làm đại diện. [5]",
+     "Độ lệch chuẩn cũng có giới hạn: nó coi dao động lên và xuống như nhau, và mô tả kém những cú sụt hiếm nhưng rất sâu. Số liệu trong bài chủ yếu là của Mỹ; thị trường có lịch sử ngắn chưa đủ dữ liệu để ước lượng chắc các đại lượng này."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi gặp một con số lợi nhuận, hãy hỏi: danh nghĩa hay thực, bình quân cộng hay lãi kép, trước hay sau chi phí, và của giai đoạn nào. Hai con số chỉ so được với nhau khi cùng một cách đo.",
+     "Khi gặp một khoản «rủi ro cao», hãy hỏi tiếp: rủi ro này là riêng của một tài sản, tức có thể phân tán, hay là rủi ro chung? Theo lập luận của Sharpe, chỉ loại sau mới có lý do được trả công; gánh loại đầu là chịu bấp bênh mà không có phần bù tương ứng."
+    ]
+   }
+  ],
+  "keys": [
+   "Lợi nhuận phải được nói rõ là danh nghĩa hay thực, bình quân cộng hay lãi kép; bình quân nhân mới là con số người nắm giữ thực nhận.",
+   "Dao động càng mạnh thì lợi nhuận lãi kép càng thấp hơn bình quân cộng: tăng 50% rồi giảm 50% là mất 25%.",
+   "Độ lệch chuẩn và mức sụt giảm là hai thước đo rủi ro thông dụng; cổ phiếu và trái phiếu đều từng mất hơn 70% giá trị thực.",
+   "Theo CAPM của Sharpe (1964), chỉ rủi ro chung của thị trường, đo bằng beta, mới có phần bù; rủi ro riêng phân tán được nên không được trả công.",
+   "Fama và French (1992, 2004) cho thấy beta giải thích kém lợi nhuận thực tế, nên CAPM là khung tư duy hơn là công cụ dự báo."
+  ],
+  "terms": [
+   {
+    "t": "Bình quân nhân (geometric mean)",
+    "d": "Tốc độ lãi kép mỗi kỳ đưa số vốn đầu kỳ thành số vốn cuối kỳ."
+   },
+   {
+    "t": "Độ lệch chuẩn (standard deviation)",
+    "d": "Số đo mức độ lợi nhuận từng kỳ nằm phân tán quanh mức bình quân."
+   },
+   {
+    "t": "Mức sụt giảm (drawdown)",
+    "d": "Phần giá trị mất đi tính từ một đỉnh xuống đáy kế tiếp."
+   },
+   {
+    "t": "Beta",
+    "d": "Số đo mức độ một tài sản lên xuống theo thị trường chung; thị trường có beta bằng 1."
+   },
+   {
+    "t": "Mô hình định giá tài sản vốn (CAPM)",
+    "d": "Mô hình cho rằng lợi nhuận kỳ vọng của một tài sản chỉ phụ thuộc vào beta của nó."
+   },
+   {
+    "t": "Lãi suất phi rủi ro (risk-free rate)",
+    "d": "Lợi nhuận của tài sản coi như chắc chắn, thường lấy tín phiếu kho bạc làm đại diện."
+   }
+  ],
+  "src": [
+   {
+    "c": "Dimson, E., Marsh, P., & Staunton, M. (2026). UBS Global Investment Returns Yearbook 2026: Public summary edition. UBS.",
+    "u": "https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf"
+   },
+   {
+    "c": "Mehra, R., & Prescott, E. C. (1985). The equity premium: A puzzle. Journal of Monetary Economics, 15, 145–161."
+   },
+   {
+    "c": "Sharpe, W. F. (1964). Capital asset prices: A theory of market equilibrium under conditions of risk. The Journal of Finance, 19(3), 425–442."
+   },
+   {
+    "c": "Fama, E. F., & French, K. R. (1992). The cross-section of expected stock returns. The Journal of Finance, 47(2), 427–465.",
+    "u": "https://doi.org/10.1111/j.1540-6261.1992.tb04398.x"
+   },
+   {
+    "c": "Fama, E. F., & French, K. R. (2004). The capital asset pricing model: Theory and evidence. Journal of Economic Perspectives, 18(3), 25–46.",
+    "u": "https://www.aeaweb.org/articles?id=10.1257/0895330042162430"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một khoản đầu tư tăng 50% năm đầu rồi giảm 50% năm sau. Người góp 100 đồng từ đầu còn lại bao nhiêu, và vì sao?",
+    "o": [
+     "Còn 100 đồng, vì hai mức tăng và giảm bù trừ cho nhau",
+     "Còn 125 đồng, vì năm tăng luôn nặng ký hơn năm giảm",
+     "Còn 75 đồng, vì mức giảm tính trên số vốn đã lớn hơn",
+     "Còn 50 đồng, vì mức giảm 50% tính trên vốn ban đầu"
+    ],
+    "a": 2,
+    "why": "100 thành 150 rồi mất một nửa của 150, còn 75. Bình quân cộng 0% khiến nhiều người nghĩ là hòa vốn; lãi kép mới cho biết số tiền thực còn lại."
+   },
+   {
+    "q": "Một tài liệu ghi cổ phiếu Mỹ 1900–2025 đạt 9,8% mỗi năm, tài liệu khác ghi 6,6%. Cần hỏi gì trước khi cho rằng một bên sai?",
+    "o": [
+     "Con số nào đã trừ lạm phát và con số nào còn chưa trừ",
+     "Con số nào do tổ chức tài chính lớn hơn công bố ra",
+     "Con số nào tính bằng đô la và con số nào tính bằng euro",
+     "Con số nào chỉ tính năm gần nhất thay vì trọn giai đoạn"
+    ],
+    "a": 0,
+    "why": "9,8% là danh nghĩa, 6,6% là thực sau khi trừ lạm phát bình quân 2,9%. Hai con số cùng đúng, chỉ khác cách đo."
+   },
+   {
+    "q": "Theo CAPM, một cổ phiếu dao động rất mạnh vì các tin riêng của công ty. Điều gì đúng về lợi nhuận kỳ vọng của nó?",
+    "o": [
+     "Phải cao hơn thị trường, vì dao động mạnh là rủi ro lớn",
+     "Phải thấp hơn tín phiếu, vì tin riêng thường là tin xấu",
+     "Bằng không, vì rủi ro riêng triệt tiêu hết lợi nhuận",
+     "Không vì thế mà cao hơn, vì rủi ro riêng phân tán được"
+    ],
+    "a": 3,
+    "why": "Rủi ro riêng có thể loại bỏ bằng cách nắm nhiều mã nên thị trường không trả công cho nó. Người chưa học CAPM thường suy ra dao động mạnh thì kỳ vọng phải cao."
+   },
+   {
+    "q": "Beta của một danh mục bằng 1,5 nói lên điều gì?",
+    "o": [
+     "Danh mục lãi cao gấp rưỡi thị trường trong mọi năm",
+     "Danh mục thường lên xuống mạnh gấp rưỡi thị trường",
+     "Danh mục chứa số mã nhiều gấp rưỡi chỉ số tham chiếu",
+     "Danh mục có rủi ro riêng gấp rưỡi một mã điển hình"
+    ],
+    "a": 1,
+    "why": "Beta đo độ nhạy với thị trường chung theo cả hai chiều: thị trường giảm thì danh mục có xu hướng giảm sâu hơn. Nó không nói gì về số mã hay rủi ro riêng."
+   },
+   {
+    "q": "Fama và French (1992) tìm thấy điều gì khiến CAPM bị nghi ngờ?",
+    "o": [
+     "Quan hệ giữa beta và lợi nhuận bình quân gần như phẳng",
+     "Cổ phiếu beta cao luôn lỗ nặng hơn cổ phiếu beta thấp",
+     "Phần bù rủi ro của thị trường cổ phiếu Mỹ gần bằng không",
+     "Rủi ro riêng được trả công cao hơn rủi ro của thị trường"
+    ],
+    "a": 0,
+    "why": "CAPM dự đoán beta cao thì lợi nhuận bình quân cao; dữ liệu không cho thấy quan hệ đó khi tách beta khỏi quy mô. Bài không phủ nhận sự tồn tại của phần bù thị trường."
+   },
+   {
+    "q": "Độ lệch chuẩn là thước đo rủi ro tiện dụng, nhưng có giới hạn nào được bài nêu?",
+    "o": [
+     "Nó chỉ tính được cho trái phiếu, không dùng cho cổ phiếu",
+     "Nó chỉ đo được sau khi bán, không đo được lúc còn giữ",
+     "Nó coi lên và xuống như nhau, mô tả kém cú sụt hiếm",
+     "Nó đổi theo đơn vị tiền tệ nên không thể đem so sánh"
+    ],
+    "a": 2,
+    "why": "Độ lệch chuẩn tóm tắt mức phân tán quanh bình quân, không phân biệt chiều và không cho thấy các đợt mất giá rất sâu. Vì vậy cần xem thêm mức sụt giảm."
+   }
+  ],
+  "think": {
+   "q": "Hãy lấy một con số lợi nhuận bạn từng dùng để ra quyết định (lãi một khoản đầu tư, tăng trưởng doanh thu, thành tích một quỹ). Đó là bình quân cộng hay lãi kép, danh nghĩa hay thực? Nếu đo lại cho đúng thì kết luận của bạn có đổi không?",
+   "pts": [
+    "Xác định được con số ấy thuộc loại nào trong ba cặp: danh nghĩa hay thực, cộng hay nhân, quá khứ hay kỳ vọng.",
+    "Tự tính lại được bằng lãi kép từ giá trị đầu kỳ và cuối kỳ.",
+    "Nêu được mức dao động hoặc mức sụt giảm lớn nhất đi kèm con số lợi nhuận đó.",
+    "Phân biệt phần rủi ro riêng có thể phân tán với phần rủi ro chung phải chấp nhận."
+   ]
+  }
+ },
+ {
   "id": "dt-01",
   "dom": "dt",
   "title": "Phần lớn cổ phiếu thua tín phiếu kho bạc, vì sao thị trường vẫn thắng?",
@@ -166,6 +535,12 @@
   "title": "Số học của quản lý chủ động: vì sao đa số quỹ thua chỉ số sau phí",
   "q": "Các nhà quản lý quỹ đều giỏi, có đội phân tích và dữ liệu riêng. Vậy vì sao năm nào thống kê cũng cho thấy đa số họ thua một chỉ số không cần ai suy nghĩ?",
   "lv": 1,
+  "vid": {
+   "id": "MAPZ0sGmCBY",
+   "t": "SPIVA By the Numbers: A Global Perspective",
+   "ch": "S&P Dow Jones Indices Channel",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Vấn đề: người giỏi thi đấu với người giỏi",
@@ -333,11 +708,371 @@
   }
  },
  {
+  "id": "dt-10",
+  "dom": "dt",
+  "title": "Giá và giá trị: một tài sản đáng bao nhiêu, và giá thị trường đo cái gì",
+  "q": "Cổ phiếu của một công ty làm ăn rất tốt vẫn có thể là khoản đầu tư tồi, và có khi tin tốt công bố xong thì giá lại giảm. Giá trên thị trường thật ra đang đo điều gì?",
+  "lv": 2,
+  "vid": {
+   "id": "ks33lMoxst0",
+   "t": "Introduction to present value | Interest and debt | Finance & Capital Markets | Khan Academy",
+   "ch": "Khan Academy",
+   "lang": "en"
+  },
+  "secs": [
+   {
+    "h": "Vấn đề: công ty tốt chưa chắc là cổ phiếu tốt",
+    "p": [
+     "Người mới thường đồng nhất hai chuyện: doanh nghiệp tốt và khoản đầu tư tốt. Rồi họ bối rối khi công ty báo lãi tăng mà giá giảm.",
+     "Muốn gỡ, cần hai mảnh ghép. Mảnh thứ nhất là cách quy một dòng tiền tương lai về giá trị hôm nay. Mảnh thứ hai là câu hỏi giá thị trường đã chứa sẵn bao nhiêu thông tin. Ghép lại sẽ thấy lợi nhuận của người mua đến từ khoảng chênh giữa điều xảy ra và điều giá đã trông đợi."
+    ]
+   },
+   {
+    "h": "Mảnh thứ nhất: giá trị là dòng tiền tương lai quy về hôm nay",
+    "p": [
+     "Một đồng nhận sau một năm đáng ít hơn một đồng hôm nay, vì đồng hôm nay có thể đem cho vay lấy lãi. Nếu lãi suất là 10%, 110 đồng nhận sau một năm có **giá trị hiện tại** (present value) là 100 đồng. Phép chia ngược này gọi là **chiết khấu**. Dòng tiền càng xa và càng bấp bênh thì tỷ suất chiết khấu càng cao: nó gồm lãi suất phi rủi ro cộng một phần bù rủi ro.",
+     "Theo lý thuyết cơ bản, giá trị một cổ phiếu bằng giá trị kỳ vọng của các khoản cổ tức tương lai sau khi chiết khấu. [1] Dạng gọn nhất, thường gắn với tên Myron Gordon (1959), giả định cổ tức tăng đều mãi mãi: giá trị bằng cổ tức năm tới chia cho hiệu giữa tỷ suất chiết khấu và tốc độ tăng trưởng. [2]",
+     "Một ví dụ số học thuần túy: cổ tức năm tới 5 đồng, tăng 5% mỗi năm, chiết khấu 10%, giá trị là 5 chia 0,05, bằng 100 đồng. Nâng chiết khấu lên 11%, giá trị còn khoảng 83 đồng. Giữ chiết khấu 10% nhưng hạ tăng trưởng xuống 4%, giá trị cũng còn khoảng 83 đồng. **Một điểm phần trăm trong giả định làm giá trị đổi khoảng 17%.** Đó là lý do giá tài sản nhạy với lãi suất và với kỳ vọng tăng trưởng, và lý do hệ số giá trên lợi nhuận (P/E) cao chưa chắc là đắt: nó có thể phản ánh tăng trưởng được trông đợi cao hoặc tỷ suất chiết khấu thấp."
+    ]
+   },
+   {
+    "h": "Mảnh thứ hai: giá đã chứa thông tin đến đâu",
+    "p": [
+     "Giả sử nhiều người cùng đoán được một cổ phiếu sẽ tăng mạnh trong năm tới. Họ sẽ mua ngay, đẩy giá lên cho đến khi cổ phiếu hết hấp dẫn. Điều còn lại là những biến động không đoán trước được, phản ánh tin mới xuất hiện. Viện Hàn lâm Khoa học Hoàng gia Thụy Điển dùng chính lập luận này để giải thích vì sao thị trường vận hành tốt thì giá rất khó dự báo. [1]",
+     "Eugene Fama (1970) hệ thống hóa ý tưởng thành **giả thuyết thị trường hiệu quả**: giá phản ánh thông tin sẵn có. Ông xếp các kiểm định thành ba dạng theo tập thông tin: dạng yếu (giá quá khứ), dạng bán mạnh (mọi thông tin công khai) và dạng mạnh (cả thông tin riêng). [3] Bằng chứng ban đầu ủng hộ hai dạng đầu: các nghiên cứu của Fama trong thập niên 1960 cho thấy giá quá khứ gần như vô dụng để đoán lợi nhuận ngắn hạn, còn nghiên cứu sự kiện của Fama, Fisher, Jensen và Roll (1969) cho thấy giá hấp thụ tin rất nhanh. [1]",
+     "Từ đây giải được nghịch lý ban đầu. Tin tốt đã được trông đợi thì không làm giá tăng; chỉ phần bất ngờ mới làm giá đổi. Công ty tốt mà ai cũng biết là tốt thì giá đã cao tương ứng."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Robert Shiller (1981) chỉ ra giá cổ phiếu dao động mạnh hơn nhiều so với mức mà dòng cổ tức có thể giải thích, hàm ý lợi nhuận dài hạn dự báo được phần nào. Giải Nobel Kinh tế 2013 được trao chung cho Fama, Hansen và Shiller với tóm tắt: không có cách nào đoán giá trong vài ngày hay vài tuần tới, nhưng có thể thấy trước hướng đi chung trong ba đến năm năm. Viện Hàn lâm nói rõ còn quá sớm để kết luận phần dự báo được ấy đến từ rủi ro thay đổi hợp lý hay từ định giá sai. [1]",
+     "Khó phân xử vì mọi kiểm định về hiệu quả đều cần một mô hình cho biết mức lợi nhuận «bình thường» để bù rủi ro là bao nhiêu. Kết quả trái kỳ vọng có thể do thị trường kém hiệu quả, cũng có thể do mô hình rủi ro sai. [1] Burton Malkiel (2003), sau khi điểm lại các phê phán, kết luận rằng thị trường cổ phiếu hiệu quả hơn và khó dự báo hơn so với mức nhiều bài báo học thuật gợi ý. [4]",
+     "Về phía định giá, công thức chiết khấu chính xác về toán nhưng đầu vào là phỏng đoán; như ví dụ trên, sai một điểm phần trăm là lệch gần một phần năm. Phần lớn bằng chứng đến từ thị trường Mỹ; mức hiệu quả ở các thị trường nhỏ và trẻ hơn cần được đo riêng."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Thay câu hỏi «công ty này có tốt không» bằng «giá hiện tại đang trông đợi điều gì, và mình biết gì mà giá chưa phản ánh?». Tin đã lên báo nên được coi là đã nằm trong giá.",
+     "Khi đọc một báo cáo định giá, hãy tìm hai giả định quyết định kết quả, tỷ suất chiết khấu và tốc độ tăng trưởng dài hạn, rồi thử xê dịch mỗi cái một điểm phần trăm. Nếu kết luận mua hay bán đảo chiều, báo cáo ấy nói về giả định nhiều hơn về doanh nghiệp."
+    ]
+   }
+  ],
+  "keys": [
+   "Giá trị của một tài sản là các dòng tiền tương lai được chiết khấu về hôm nay; tỷ suất chiết khấu gồm lãi suất phi rủi ro và phần bù rủi ro.",
+   "Giá trị rất nhạy với giả định: trong ví dụ tăng trưởng đều, đổi một điểm phần trăm làm giá trị đổi khoảng 17%.",
+   "Theo Fama (1970), thị trường hiệu quả khi giá phản ánh thông tin sẵn có; vì vậy chỉ tin bất ngờ mới làm giá đổi.",
+   "Shiller (1981) cho thấy giá dao động nhiều hơn cổ tức; ngắn hạn khó dự báo nhưng dài hạn dự báo được phần nào.",
+   "Kiểm định hiệu quả luôn phải dựa vào một mô hình rủi ro, nên tranh luận giữa hai cách hiểu chưa ngã ngũ."
+  ],
+  "terms": [
+   {
+    "t": "Giá trị hiện tại (present value)",
+    "d": "Số tiền hôm nay tương đương với một khoản tiền sẽ nhận trong tương lai, sau khi chiết khấu."
+   },
+   {
+    "t": "Tỷ suất chiết khấu (discount rate)",
+    "d": "Mức sinh lời đòi hỏi dùng để quy dòng tiền tương lai về hiện tại, gồm lãi suất phi rủi ro và phần bù rủi ro."
+   },
+   {
+    "t": "Mô hình tăng trưởng Gordon (Gordon growth model)",
+    "d": "Công thức định giá cổ phiếu bằng cổ tức năm tới chia cho hiệu của tỷ suất chiết khấu và tốc độ tăng trưởng."
+   },
+   {
+    "t": "Giả thuyết thị trường hiệu quả (efficient market hypothesis)",
+    "d": "Giả thuyết cho rằng giá tài sản phản ánh thông tin sẵn có, nên khó kiếm lợi nhuận vượt trội từ thông tin đó."
+   },
+   {
+    "t": "Nghiên cứu sự kiện (event study)",
+    "d": "Phương pháp đo phản ứng của giá quanh thời điểm một tin tức được công bố."
+   },
+   {
+    "t": "Hệ số giá trên lợi nhuận (P/E)",
+    "d": "Giá cổ phiếu chia cho lợi nhuận trên mỗi cổ phiếu, cho biết thị trường trả bao nhiêu cho một đồng lợi nhuận."
+   }
+  ],
+  "src": [
+   {
+    "c": "The Royal Swedish Academy of Sciences (2013). Trendspotting in asset markets: Popular science background, The Prize in Economic Sciences 2013.",
+    "u": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2013.pdf"
+   },
+   {
+    "c": "Gordon, M. J. (1959). Dividends, earnings, and stock prices. The Review of Economics and Statistics, 41(2), 99–105."
+   },
+   {
+    "c": "Fama, E. F. (1970). Efficient capital markets: A review of theory and empirical work. The Journal of Finance, 25(2), 383–417."
+   },
+   {
+    "c": "Malkiel, B. G. (2003). The efficient market hypothesis and its critics. Journal of Economic Perspectives, 17(1), 59–82.",
+    "u": "https://doi.org/10.1257/089533003321164958"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Công ty A làm ăn rất tốt và ai cũng biết điều đó. Vì sao cổ phiếu A chưa chắc là khoản đầu tư tốt?",
+    "o": [
+     "Vì công ty tốt thường trả cổ tức thấp hơn công ty kém",
+     "Vì cổ phiếu công ty tốt hay bị thao túng giá rất mạnh",
+     "Vì công ty tốt hiếm khi được niêm yết trên sàn lớn",
+     "Vì giá hiện tại đã phản ánh sẵn kỳ vọng tốt đẹp ấy"
+    ],
+    "a": 3,
+    "why": "Lợi nhuận của người mua đến từ chênh lệch giữa thực tế và điều giá đã trông đợi. Chất lượng doanh nghiệp mà mọi người đều biết thì đã được trả tiền trong giá."
+   },
+   {
+    "q": "Cổ tức năm tới 5 đồng, tăng đều 5% mỗi năm, chiết khấu 10% cho giá trị 100 đồng. Nếu tỷ suất chiết khấu lên 11% thì giá trị thay đổi ra sao?",
+    "o": [
+     "Giảm khoảng 1%, đúng bằng mức tăng của chiết khấu",
+     "Giảm khoảng 17%, vì mẫu số tăng từ 5% lên 6%",
+     "Tăng khoảng 10%, vì chiết khấu cao là lãi cao hơn",
+     "Không đổi, vì dòng cổ tức dự kiến vẫn giữ nguyên"
+    ],
+    "a": 1,
+    "why": "5 chia 0,06 xấp xỉ 83, thấp hơn 100 khoảng 17%. Người chưa quen hay nghĩ một điểm phần trăm chỉ làm giá trị đổi 1%."
+   },
+   {
+    "q": "Công ty công bố lợi nhuận tăng 20% nhưng giá cổ phiếu giảm ngay sau đó. Cách giải thích nào khớp với thị trường hiệu quả?",
+    "o": [
+     "Thị trường đã trông đợi mức tăng cao hơn con số công bố",
+     "Thị trường chưa kịp đọc báo cáo nên phản ứng sai chiều",
+     "Giá cổ phiếu không liên quan gì đến lợi nhuận công ty",
+     "Nhà đầu tư lớn cố ý bán ra để ép giá rồi mua lại sau"
+    ],
+    "a": 0,
+    "why": "Giá chỉ đổi theo phần bất ngờ của tin. Nếu kỳ vọng nằm sẵn trong giá là tăng 30% thì con số 20% là tin xấu, dù nhìn riêng thì rất đẹp."
+   },
+   {
+    "q": "Ba dạng kiểm định thị trường hiệu quả của Fama (1970) khác nhau ở điểm nào?",
+    "o": [
+     "Ở quy mô của thị trường được chọn để kiểm định",
+     "Ở độ dài của chuỗi dữ liệu được đem ra xem xét",
+     "Ở tập thông tin mà giá được cho là đã phản ánh",
+     "Ở loại tài sản là cổ phiếu, trái phiếu hay vàng"
+    ],
+    "a": 2,
+    "why": "Dạng yếu xét giá quá khứ, dạng bán mạnh xét mọi thông tin công khai, dạng mạnh xét cả thông tin riêng. Cách chia không dựa vào quy mô thị trường hay loại tài sản."
+   },
+   {
+    "q": "Phát hiện của Shiller (1981) đặt ra thách thức gì cho quan niệm giá luôn bằng giá trị?",
+    "o": [
+     "Giá phản ứng quá chậm với tin tức về cổ tức mới",
+     "Giá dao động mạnh hơn mức cổ tức có thể giải thích",
+     "Giá ngắn hạn đoán được chính xác từ giá quá khứ",
+     "Giá cổ phiếu hầu như đứng yên qua các thập niên"
+    ],
+    "a": 1,
+    "why": "Nếu giá chỉ là cổ tức tương lai chiết khấu với tỷ suất không đổi thì nó phải êm gần như dòng cổ tức. Shiller không nói giá ngắn hạn dự báo được."
+   },
+   {
+    "q": "Vì sao bằng chứng «dự báo được lợi nhuận dài hạn» chưa đủ để kết luận thị trường kém hiệu quả?",
+    "o": [
+     "Vì dữ liệu giá cổ phiếu quá khứ thường bị ghi chép sai",
+     "Vì thị trường hiệu quả thì giá phải đứng yên theo thời gian",
+     "Vì chỉ các quỹ lớn mới kiểm định được giả thuyết này",
+     "Vì phần dự báo được có thể là phần bù rủi ro thay đổi"
+    ],
+    "a": 3,
+    "why": "Kiểm định hiệu quả luôn đi kèm một mô hình về lợi nhuận bù rủi ro. Lợi nhuận kỳ vọng cao sau giai đoạn giá thấp có thể là tiền công hợp lý cho rủi ro cao hơn."
+   }
+  ],
+  "think": {
+   "q": "Hãy nhớ lại một lần bạn đánh giá một cơ hội (cổ phiếu, mảnh đất, thương vụ, ứng viên) là «tốt» chỉ dựa vào chất lượng của nó. Khi đó mức giá phải trả đã trông đợi điều gì, và bạn biết gì mà phía bên kia chưa biết?",
+   "pts": [
+    "Tách được chất lượng của đối tượng khỏi mức giá phải trả cho nó.",
+    "Nêu được kỳ vọng nào đã nằm sẵn trong giá tại thời điểm đó.",
+    "Chỉ ra giả định nào (tăng trưởng, tỷ suất chiết khấu) chi phối kết quả định giá và thử xê dịch nó.",
+    "Thừa nhận thông tin công khai nhiều khả năng đã được phản ánh, và nêu giới hạn của chính lập luận thị trường hiệu quả."
+   ]
+  }
+ },
+ {
+  "id": "dt-05",
+  "dom": "dt",
+  "title": "Đa dạng hóa: bữa trưa miễn phí dễ hết đúng lúc cần nhất",
+  "q": "Chia trứng ra nhiều giỏ làm giảm rủi ro mà không giảm lợi nhuận kỳ vọng. Nhưng vì sao trong khủng hoảng, các giỏ lại thường rơi cùng một lúc?",
+  "lv": 2,
+  "vid": {
+   "id": "JtQCoQKlC-U",
+   "t": "CAPM and Diversification - Financial Markets by Yale University #18",
+   "ch": "Coursera",
+   "lang": "en"
+  },
+  "secs": [
+   {
+    "h": "Vấn đề: lời khuyên ai cũng thuộc, ít ai hiểu giới hạn",
+    "p": [
+     "«Đừng bỏ hết trứng vào một giỏ» là lời khuyên đầu tư cổ nhất. Điều ít người để ý là nó có một cơ sở toán học chính xác, và cơ sở ấy cũng chỉ ra khi nào lời khuyên mất tác dụng.",
+     "Nhiều danh mục trông đa dạng (mười mã, ba loại tài sản, vài quốc gia) lại giảm gần như đồng loạt trong các năm khủng hoảng. Để hiểu vì sao, cần xem đa dạng hóa thực sự loại bỏ cái gì."
+    ]
+   },
+   {
+    "h": "Lập luận: rủi ro của danh mục phụ thuộc vào tương quan",
+    "p": [
+     "Harry Markowitz (1952) chỉ ra rằng nhà đầu tư nên xét cả danh mục chứ không từng tài sản riêng lẻ. Lợi nhuận kỳ vọng của danh mục là bình quân có trọng số của các thành phần, nhưng độ biến động của nó **thấp hơn** bình quân có trọng số, miễn là các thành phần không biến động hoàn toàn cùng chiều. Mức giảm phụ thuộc vào **hệ số tương quan** giữa chúng. Vì thế đa dạng hóa hay được gọi là «bữa trưa miễn phí» của đầu tư: giảm rủi ro mà không phải trả bằng lợi nhuận kỳ vọng. [1]",
+     "Công thức cho thấy luôn có một cái sàn. Với N mã tỷ trọng bằng nhau, phần rủi ro riêng của từng công ty giảm dần theo 1/N, nhưng phần rủi ro chung thì ở lại. Ví dụ số học: nếu mỗi mã có độ lệch chuẩn 40% mỗi năm và tương quan bình quân giữa các mã là 0,3, thì dù nắm hàng nghìn mã, độ lệch chuẩn danh mục vẫn không xuống dưới khoảng 22%. Nếu tương quan là 0,7, cái sàn là khoảng 33%.",
+     "Về số mã cần có, Meir Statman (1987) tính rằng một danh mục cổ phiếu Mỹ chọn ngẫu nhiên cần ít nhất khoảng 30 đến 40 mã mới được coi là đa dạng hóa tốt, nhiều hơn con số khoảng 10 mã phổ biến trước đó. [2]"
+    ]
+   },
+   {
+    "h": "Bằng chứng: tương quan tăng khi thị trường giảm",
+    "p": [
+     "Cái sàn nói trên không cố định. Longin và Solnik (2001) dùng dữ liệu hằng tháng 1959–1996 của năm thị trường cổ phiếu lớn nhất và lý thuyết giá trị cực trị để xét riêng các tháng biến động rất lớn. Họ thấy **tương quan giữa các thị trường tăng lên trong các đợt giảm mạnh, nhưng không tăng trong các đợt tăng mạnh**. Điều chi phối là xu hướng giảm, không phải bản thân mức biến động. [3]",
+     "Hệ quả thực tế: hệ số tương quan đo trong giai đoạn bình thường đánh giá quá cao mức bảo vệ mà danh mục có được trong giai đoạn xấu. Lợi ích đa dạng hóa mỏng đi đúng lúc người ta cần nó nhất."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Mô hình của Markowitz đòi hỏi biết lợi nhuận kỳ vọng, độ biến động và tương quan của mọi tài sản; trong thực tế chúng phải được ước lượng từ quá khứ và sai số rất lớn. DeMiguel, Garlappi và Uppal (2009) so 14 mô hình tối ưu hóa với quy tắc chia đều 1/N trên bảy bộ dữ liệu: không mô hình nào thắng nhất quán cách chia đều, vì lợi ích của tối ưu hóa bị sai số ước lượng nuốt mất. Theo ước tính của họ, cần khoảng 3.000 tháng dữ liệu để tối ưu hóa thắng 1/N với danh mục 25 tài sản. [4]",
+     "Việc tương quan tăng trong khủng hoảng không có nghĩa đa dạng hóa vô dụng: tương quan tăng nhưng thường chưa bằng 1, và rủi ro riêng của từng công ty (phá sản, gian lận) vẫn được phân tán. Nó chỉ có nghĩa là không nên kỳ vọng đa dạng hóa giữa các loại cổ phiếu sẽ chống được một cú giảm chung.",
+     "Các nghiên cứu trên dùng dữ liệu thị trường phát triển. Ở Việt Nam, vốn hóa tập trung vào một số ngành như ngân hàng và bất động sản, và nhà đầu tư cá nhân chiếm phần lớn giao dịch; về nguyên tắc, mười mã cùng nhóm ngành chịu chung các yếu tố tín dụng và lãi suất sẽ có tương quan cao hơn con số 30–40 mã ngẫu nhiên của Statman hàm ý. Mức cụ thể cần đo bằng dữ liệu Việt Nam."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Đếm số mã là chưa đủ; câu hỏi đúng là «các khoản này cùng phụ thuộc vào điều gì?». Lương của bạn, giá trị căn nhà, cổ phiếu ngành bạn làm và sổ tiết kiệm ở ngân hàng địa phương có thể cùng xấu đi trong một kịch bản.",
+     "Hãy thử nghiệm danh mục bằng kịch bản xấu, giả định các tài sản rủi ro giảm cùng lúc, thay vì bằng tương quan của những năm yên ả. Và hãy nhớ kết quả của DeMiguel và cộng sự: một cách chia đơn giản, ổn định có thể tốt ngang mô hình phức tạp dựa trên số liệu ước lượng kém."
+    ]
+   }
+  ],
+  "keys": [
+   "Theo Markowitz (1952), độ biến động của danh mục thấp hơn bình quân của các thành phần khi chúng không tương quan hoàn toàn.",
+   "Đa dạng hóa loại được rủi ro riêng của từng tài sản, không loại được rủi ro chung; tương quan bình quân quyết định cái sàn.",
+   "Longin và Solnik (2001) cho thấy tương quan giữa các thị trường cổ phiếu tăng trong các đợt giảm mạnh, không tăng trong các đợt tăng mạnh.",
+   "Tối ưu hóa danh mục nhạy với sai số ước lượng; trong kiểm định của DeMiguel và cộng sự (2009), không mô hình nào thắng nhất quán cách chia đều.",
+   "Đa dạng hóa thật là đa dạng nguồn rủi ro, không phải số lượng tên tài sản."
+  ],
+  "terms": [
+   {
+    "t": "Hệ số tương quan (correlation)",
+    "d": "Số từ −1 đến 1 đo mức độ hai tài sản biến động cùng chiều; càng gần 1 thì lợi ích đa dạng hóa càng nhỏ."
+   },
+   {
+    "t": "Rủi ro riêng (idiosyncratic risk)",
+    "d": "Phần biến động chỉ gắn với một công ty hay tài sản, có thể giảm bằng cách nắm nhiều tài sản."
+   },
+   {
+    "t": "Rủi ro hệ thống (systematic risk)",
+    "d": "Phần biến động chung của cả thị trường, không mất đi dù nắm bao nhiêu tài sản cùng loại."
+   },
+   {
+    "t": "Tối ưu trung bình–phương sai (mean–variance optimization)",
+    "d": "Phương pháp của Markowitz chọn tỷ trọng để có rủi ro thấp nhất ứng với một mức lợi nhuận kỳ vọng."
+   },
+   {
+    "t": "Quy tắc 1/N",
+    "d": "Cách chia vốn đều cho N tài sản, không dùng ước lượng nào về lợi nhuận hay rủi ro."
+   }
+  ],
+  "src": [
+   {
+    "c": "Markowitz, H. (1952). Portfolio selection. The Journal of Finance, 7(1), 77–91.",
+    "u": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x"
+   },
+   {
+    "c": "Statman, M. (1987). How many stocks make a diversified portfolio? Journal of Financial and Quantitative Analysis, 22(3), 353–363."
+   },
+   {
+    "c": "Longin, F., & Solnik, B. (2001). Extreme correlation of international equity markets. The Journal of Finance, 56(2), 649–676.",
+    "u": "https://doi.org/10.1111/0022-1082.00340"
+   },
+   {
+    "c": "DeMiguel, V., Garlappi, L., & Uppal, R. (2009). Optimal versus naive diversification: How inefficient is the 1/N portfolio strategy? The Review of Financial Studies, 22(5), 1915–1953.",
+    "u": "https://doi.org/10.1093/rfs/hhm075"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao đa dạng hóa được gọi là «bữa trưa miễn phí»?",
+    "o": [
+     "Vì nó làm tăng lợi nhuận kỳ vọng mà không tăng rủi ro",
+     "Vì nó giảm rủi ro mà không giảm lợi nhuận kỳ vọng",
+     "Vì nó loại bỏ hoàn toàn khả năng thua lỗ của danh mục",
+     "Vì nó không làm phát sinh chi phí giao dịch nào thêm"
+    ],
+    "a": 1,
+    "why": "Lợi nhuận kỳ vọng là bình quân có trọng số, còn độ biến động thì thấp hơn bình quân khi tương quan nhỏ hơn 1. Đa dạng hóa không tăng lợi nhuận kỳ vọng và không xóa được rủi ro chung."
+   },
+   {
+    "q": "Một người nắm 12 mã, gồm 7 ngân hàng và 5 công ty bất động sản. Nhận định nào sát với bài nhất?",
+    "o": [
+     "Danh mục đủ đa dạng vì đã vượt mốc 10 mã cổ điển",
+     "Danh mục quá đa dạng nên lợi nhuận kỳ vọng sẽ rất thấp",
+     "Danh mục chỉ cần thêm vài mã ngân hàng là đủ an toàn",
+     "Danh mục có nhiều tên nhưng ít nguồn rủi ro độc lập"
+    ],
+    "a": 3,
+    "why": "Hai ngành cùng nhạy với tín dụng và lãi suất nên tương quan cao, cái sàn rủi ro ở mức cao. Số mã không phải thước đo; nguồn rủi ro mới là thước đo."
+   },
+   {
+    "q": "Phát hiện chính của Longin và Solnik (2001) là gì?",
+    "o": [
+     "Tương quan giữa các thị trường tăng khi thị trường giảm mạnh",
+     "Tương quan giữa các thị trường tăng đều theo thời gian",
+     "Tương quan tăng như nhau khi thị trường tăng mạnh và giảm mạnh",
+     "Tương quan giữa các thị trường không đổi qua mọi giai đoạn"
+    ],
+    "a": 0,
+    "why": "Sự bất đối xứng là điểm then chốt: tương quan tăng ở đuôi giảm, không tăng ở đuôi tăng. Vì thế điều chi phối là xu hướng giảm chứ không phải mức biến động nói chung."
+   },
+   {
+    "q": "Mỗi mã có độ lệch chuẩn 40%, tương quan bình quân 0,3. Thêm mã từ 100 lên 1.000 mã thì rủi ro danh mục thay đổi thế nào?",
+    "o": [
+     "Giảm khoảng mười lần vì số mã đã tăng lên mười lần",
+     "Giảm về gần 0 vì rủi ro riêng đã được phân tán hết",
+     "Hầu như không đổi vì đã gần chạm sàn khoảng 22%",
+     "Tăng lên vì nắm quá nhiều mã thì khó theo dõi hơn"
+    ],
+    "a": 2,
+    "why": "Với 100 mã, rủi ro riêng đã gần như triệt tiêu; phần còn lại là rủi ro chung, bằng căn của 0,3 nhân 40%, khoảng 22%. Thêm mã cùng loại không hạ được sàn này."
+   },
+   {
+    "q": "Vì sao trong kiểm định của DeMiguel, Garlappi và Uppal (2009) các mô hình tối ưu không thắng nhất quán cách chia đều?",
+    "o": [
+     "Vì lý thuyết của Markowitz sai ngay từ nền tảng toán học",
+     "Vì sai số khi ước lượng đầu vào lấn át lợi ích tối ưu hóa",
+     "Vì chia đều luôn cho mức lợi nhuận kỳ vọng cao nhất có thể",
+     "Vì các mô hình tối ưu không xét đến tương quan tài sản"
+    ],
+    "a": 1,
+    "why": "Toán của Markowitz đúng nếu biết chính xác đầu vào; vấn đề là đầu vào phải ước lượng từ dữ liệu hữu hạn. Chia đều không cần ước lượng gì nên không chịu loại sai số đó."
+   },
+   {
+    "q": "Một kỹ sư ngành xây dựng có nhà đang trả góp, cổ phiếu công ty mình và cổ phiếu vài công ty bất động sản. Rủi ro nào bài học nhấn mạnh?",
+    "o": [
+     "Anh ấy nắm quá ít mã nên phí giao dịch bình quân cao",
+     "Anh ấy có tương quan âm giữa thu nhập và giá cổ phiếu",
+     "Anh ấy nên chuyển hết sang một mã có tiềm năng nhất",
+     "Thu nhập và tài sản cùng phụ thuộc vào một chu kỳ ngành"
+    ],
+    "a": 3,
+    "why": "Lương, nhà và cổ phiếu đều gắn với thị trường bất động sản và tín dụng, nên có thể xấu đi cùng lúc. Đa dạng hóa phải tính cả thu nhập từ lao động, không riêng danh mục."
+   }
+  ],
+  "think": {
+   "q": "Hãy liệt kê các nguồn thu nhập và tài sản chính của gia đình bạn. Chúng cùng phụ thuộc vào những yếu tố nào (ngành, địa phương, lãi suất, một chủ lao động)? Kịch bản xấu nào sẽ đánh vào nhiều khoản cùng lúc?",
+   "pts": [
+    "Kể được cả thu nhập từ lao động và tài sản, không chỉ danh mục chứng khoán.",
+    "Chỉ ra ít nhất một yếu tố chung khiến nhiều khoản biến động cùng chiều.",
+    "Phân biệt rủi ro riêng (có thể phân tán) với rủi ro chung (không phân tán được trong cùng loại tài sản).",
+    "Nêu rằng tương quan đo lúc bình thường có thể thấp hơn tương quan lúc khủng hoảng."
+   ]
+  }
+ },
+ {
   "id": "dt-03",
   "dom": "dt",
   "title": "Giao dịch càng nhiều, lãi càng ít: bán vội mã lãi, ôm mãi mã lỗ",
   "q": "Vì sao người chăm chỉ theo dõi bảng giá và ra vào liên tục lại thường có kết quả kém hơn người ít làm gì? Và vì sao ta dễ bán cổ phiếu đang lãi hơn cổ phiếu đang lỗ?",
   "lv": 2,
+  "vid": {
+   "id": "zRLA_gzCHns",
+   "t": "Behavioral Finance Basics - Disposition Effect and Connection to Prospect Theory",
+   "ch": "Dr. Bryan Foltice - Behavioral Finance",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Vấn đề: nỗ lực không được trả công",
@@ -509,6 +1244,12 @@
   "title": "Quỹ lãi 10% một năm, người góp vốn vào quỹ lãi bao nhiêu?",
   "q": "Một quỹ công bố lợi nhuận bình quân dương trong nhiều năm, nhưng tính gộp lại thì những người bỏ tiền vào quỹ lại lỗ. Điều đó có thể xảy ra mà không ai gian dối không?",
   "lv": 2,
+  "vid": {
+   "id": "pX8b7wSKbyo",
+   "t": "Investors Still Need to Mind the Gap in Their Funds’ Returns",
+   "ch": "Morningstar, Inc.",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Vấn đề: hai con số cùng đúng",
@@ -668,180 +1409,17 @@
   }
  },
  {
-  "id": "dt-05",
-  "dom": "dt",
-  "title": "Đa dạng hóa: bữa trưa miễn phí dễ hết đúng lúc cần nhất",
-  "q": "Chia trứng ra nhiều giỏ làm giảm rủi ro mà không giảm lợi nhuận kỳ vọng. Nhưng vì sao trong khủng hoảng, các giỏ lại thường rơi cùng một lúc?",
-  "lv": 2,
-  "secs": [
-   {
-    "h": "Vấn đề: lời khuyên ai cũng thuộc, ít ai hiểu giới hạn",
-    "p": [
-     "«Đừng bỏ hết trứng vào một giỏ» là lời khuyên đầu tư cổ nhất. Điều ít người để ý là nó có một cơ sở toán học chính xác, và cơ sở ấy cũng chỉ ra khi nào lời khuyên mất tác dụng.",
-     "Nhiều danh mục trông đa dạng (mười mã, ba loại tài sản, vài quốc gia) lại giảm gần như đồng loạt trong các năm khủng hoảng. Để hiểu vì sao, cần xem đa dạng hóa thực sự loại bỏ cái gì."
-    ]
-   },
-   {
-    "h": "Lập luận: rủi ro của danh mục phụ thuộc vào tương quan",
-    "p": [
-     "Harry Markowitz (1952) chỉ ra rằng nhà đầu tư nên xét cả danh mục chứ không từng tài sản riêng lẻ. Lợi nhuận kỳ vọng của danh mục là bình quân có trọng số của các thành phần, nhưng độ biến động của nó **thấp hơn** bình quân có trọng số, miễn là các thành phần không biến động hoàn toàn cùng chiều. Mức giảm phụ thuộc vào **hệ số tương quan** giữa chúng. Vì thế đa dạng hóa hay được gọi là «bữa trưa miễn phí» của đầu tư: giảm rủi ro mà không phải trả bằng lợi nhuận kỳ vọng. [1]",
-     "Công thức cho thấy luôn có một cái sàn. Với N mã tỷ trọng bằng nhau, phần rủi ro riêng của từng công ty giảm dần theo 1/N, nhưng phần rủi ro chung thì ở lại. Ví dụ số học: nếu mỗi mã có độ lệch chuẩn 40% mỗi năm và tương quan bình quân giữa các mã là 0,3, thì dù nắm hàng nghìn mã, độ lệch chuẩn danh mục vẫn không xuống dưới khoảng 22%. Nếu tương quan là 0,7, cái sàn là khoảng 33%.",
-     "Về số mã cần có, Meir Statman (1987) tính rằng một danh mục cổ phiếu Mỹ chọn ngẫu nhiên cần ít nhất khoảng 30 đến 40 mã mới được coi là đa dạng hóa tốt, nhiều hơn con số khoảng 10 mã phổ biến trước đó. [2]"
-    ]
-   },
-   {
-    "h": "Bằng chứng: tương quan tăng khi thị trường giảm",
-    "p": [
-     "Cái sàn nói trên không cố định. Longin và Solnik (2001) dùng dữ liệu hằng tháng 1959–1996 của năm thị trường cổ phiếu lớn nhất và lý thuyết giá trị cực trị để xét riêng các tháng biến động rất lớn. Họ thấy **tương quan giữa các thị trường tăng lên trong các đợt giảm mạnh, nhưng không tăng trong các đợt tăng mạnh**. Điều chi phối là xu hướng giảm, không phải bản thân mức biến động. [3]",
-     "Hệ quả thực tế: hệ số tương quan đo trong giai đoạn bình thường đánh giá quá cao mức bảo vệ mà danh mục có được trong giai đoạn xấu. Lợi ích đa dạng hóa mỏng đi đúng lúc người ta cần nó nhất."
-    ]
-   },
-   {
-    "h": "Phản biện và giới hạn",
-    "p": [
-     "Mô hình của Markowitz đòi hỏi biết lợi nhuận kỳ vọng, độ biến động và tương quan của mọi tài sản; trong thực tế chúng phải được ước lượng từ quá khứ và sai số rất lớn. DeMiguel, Garlappi và Uppal (2009) so 14 mô hình tối ưu hóa với quy tắc chia đều 1/N trên bảy bộ dữ liệu: không mô hình nào thắng nhất quán cách chia đều, vì lợi ích của tối ưu hóa bị sai số ước lượng nuốt mất. Theo ước tính của họ, cần khoảng 3.000 tháng dữ liệu để tối ưu hóa thắng 1/N với danh mục 25 tài sản. [4]",
-     "Việc tương quan tăng trong khủng hoảng không có nghĩa đa dạng hóa vô dụng: tương quan tăng nhưng thường chưa bằng 1, và rủi ro riêng của từng công ty (phá sản, gian lận) vẫn được phân tán. Nó chỉ có nghĩa là không nên kỳ vọng đa dạng hóa giữa các loại cổ phiếu sẽ chống được một cú giảm chung.",
-     "Các nghiên cứu trên dùng dữ liệu thị trường phát triển. Ở Việt Nam, vốn hóa tập trung vào một số ngành như ngân hàng và bất động sản, và nhà đầu tư cá nhân chiếm phần lớn giao dịch; về nguyên tắc, mười mã cùng nhóm ngành chịu chung các yếu tố tín dụng và lãi suất sẽ có tương quan cao hơn con số 30–40 mã ngẫu nhiên của Statman hàm ý. Mức cụ thể cần đo bằng dữ liệu Việt Nam."
-    ]
-   },
-   {
-    "h": "Vận dụng",
-    "p": [
-     "Đếm số mã là chưa đủ; câu hỏi đúng là «các khoản này cùng phụ thuộc vào điều gì?». Lương của bạn, giá trị căn nhà, cổ phiếu ngành bạn làm và sổ tiết kiệm ở ngân hàng địa phương có thể cùng xấu đi trong một kịch bản.",
-     "Hãy thử nghiệm danh mục bằng kịch bản xấu, giả định các tài sản rủi ro giảm cùng lúc, thay vì bằng tương quan của những năm yên ả. Và hãy nhớ kết quả của DeMiguel và cộng sự: một cách chia đơn giản, ổn định có thể tốt ngang mô hình phức tạp dựa trên số liệu ước lượng kém."
-    ]
-   }
-  ],
-  "keys": [
-   "Theo Markowitz (1952), độ biến động của danh mục thấp hơn bình quân của các thành phần khi chúng không tương quan hoàn toàn.",
-   "Đa dạng hóa loại được rủi ro riêng của từng tài sản, không loại được rủi ro chung; tương quan bình quân quyết định cái sàn.",
-   "Longin và Solnik (2001) cho thấy tương quan giữa các thị trường cổ phiếu tăng trong các đợt giảm mạnh, không tăng trong các đợt tăng mạnh.",
-   "Tối ưu hóa danh mục nhạy với sai số ước lượng; trong kiểm định của DeMiguel và cộng sự (2009), không mô hình nào thắng nhất quán cách chia đều.",
-   "Đa dạng hóa thật là đa dạng nguồn rủi ro, không phải số lượng tên tài sản."
-  ],
-  "terms": [
-   {
-    "t": "Hệ số tương quan (correlation)",
-    "d": "Số từ −1 đến 1 đo mức độ hai tài sản biến động cùng chiều; càng gần 1 thì lợi ích đa dạng hóa càng nhỏ."
-   },
-   {
-    "t": "Rủi ro riêng (idiosyncratic risk)",
-    "d": "Phần biến động chỉ gắn với một công ty hay tài sản, có thể giảm bằng cách nắm nhiều tài sản."
-   },
-   {
-    "t": "Rủi ro hệ thống (systematic risk)",
-    "d": "Phần biến động chung của cả thị trường, không mất đi dù nắm bao nhiêu tài sản cùng loại."
-   },
-   {
-    "t": "Tối ưu trung bình–phương sai (mean–variance optimization)",
-    "d": "Phương pháp của Markowitz chọn tỷ trọng để có rủi ro thấp nhất ứng với một mức lợi nhuận kỳ vọng."
-   },
-   {
-    "t": "Quy tắc 1/N",
-    "d": "Cách chia vốn đều cho N tài sản, không dùng ước lượng nào về lợi nhuận hay rủi ro."
-   }
-  ],
-  "src": [
-   {
-    "c": "Markowitz, H. (1952). Portfolio selection. The Journal of Finance, 7(1), 77–91.",
-    "u": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x"
-   },
-   {
-    "c": "Statman, M. (1987). How many stocks make a diversified portfolio? Journal of Financial and Quantitative Analysis, 22(3), 353–363."
-   },
-   {
-    "c": "Longin, F., & Solnik, B. (2001). Extreme correlation of international equity markets. The Journal of Finance, 56(2), 649–676.",
-    "u": "https://doi.org/10.1111/0022-1082.00340"
-   },
-   {
-    "c": "DeMiguel, V., Garlappi, L., & Uppal, R. (2009). Optimal versus naive diversification: How inefficient is the 1/N portfolio strategy? The Review of Financial Studies, 22(5), 1915–1953.",
-    "u": "https://doi.org/10.1093/rfs/hhm075"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Vì sao đa dạng hóa được gọi là «bữa trưa miễn phí»?",
-    "o": [
-     "Vì nó làm tăng lợi nhuận kỳ vọng mà không tăng rủi ro",
-     "Vì nó giảm rủi ro mà không giảm lợi nhuận kỳ vọng",
-     "Vì nó loại bỏ hoàn toàn khả năng thua lỗ của danh mục",
-     "Vì nó không làm phát sinh chi phí giao dịch nào thêm"
-    ],
-    "a": 1,
-    "why": "Lợi nhuận kỳ vọng là bình quân có trọng số, còn độ biến động thì thấp hơn bình quân khi tương quan nhỏ hơn 1. Đa dạng hóa không tăng lợi nhuận kỳ vọng và không xóa được rủi ro chung."
-   },
-   {
-    "q": "Một người nắm 12 mã, gồm 7 ngân hàng và 5 công ty bất động sản. Nhận định nào sát với bài nhất?",
-    "o": [
-     "Danh mục đủ đa dạng vì đã vượt mốc 10 mã cổ điển",
-     "Danh mục quá đa dạng nên lợi nhuận kỳ vọng sẽ rất thấp",
-     "Danh mục chỉ cần thêm vài mã ngân hàng là đủ an toàn",
-     "Danh mục có nhiều tên nhưng ít nguồn rủi ro độc lập"
-    ],
-    "a": 3,
-    "why": "Hai ngành cùng nhạy với tín dụng và lãi suất nên tương quan cao, cái sàn rủi ro ở mức cao. Số mã không phải thước đo; nguồn rủi ro mới là thước đo."
-   },
-   {
-    "q": "Phát hiện chính của Longin và Solnik (2001) là gì?",
-    "o": [
-     "Tương quan giữa các thị trường tăng khi thị trường giảm mạnh",
-     "Tương quan giữa các thị trường tăng đều theo thời gian",
-     "Tương quan tăng như nhau khi thị trường tăng mạnh và giảm mạnh",
-     "Tương quan giữa các thị trường không đổi qua mọi giai đoạn"
-    ],
-    "a": 0,
-    "why": "Sự bất đối xứng là điểm then chốt: tương quan tăng ở đuôi giảm, không tăng ở đuôi tăng. Vì thế điều chi phối là xu hướng giảm chứ không phải mức biến động nói chung."
-   },
-   {
-    "q": "Mỗi mã có độ lệch chuẩn 40%, tương quan bình quân 0,3. Thêm mã từ 100 lên 1.000 mã thì rủi ro danh mục thay đổi thế nào?",
-    "o": [
-     "Giảm khoảng mười lần vì số mã đã tăng lên mười lần",
-     "Giảm về gần 0 vì rủi ro riêng đã được phân tán hết",
-     "Hầu như không đổi vì đã gần chạm sàn khoảng 22%",
-     "Tăng lên vì nắm quá nhiều mã thì khó theo dõi hơn"
-    ],
-    "a": 2,
-    "why": "Với 100 mã, rủi ro riêng đã gần như triệt tiêu; phần còn lại là rủi ro chung, bằng căn của 0,3 nhân 40%, khoảng 22%. Thêm mã cùng loại không hạ được sàn này."
-   },
-   {
-    "q": "Vì sao trong kiểm định của DeMiguel, Garlappi và Uppal (2009) các mô hình tối ưu không thắng nhất quán cách chia đều?",
-    "o": [
-     "Vì lý thuyết của Markowitz sai ngay từ nền tảng toán học",
-     "Vì sai số khi ước lượng đầu vào lấn át lợi ích tối ưu hóa",
-     "Vì chia đều luôn cho mức lợi nhuận kỳ vọng cao nhất có thể",
-     "Vì các mô hình tối ưu không xét đến tương quan tài sản"
-    ],
-    "a": 1,
-    "why": "Toán của Markowitz đúng nếu biết chính xác đầu vào; vấn đề là đầu vào phải ước lượng từ dữ liệu hữu hạn. Chia đều không cần ước lượng gì nên không chịu loại sai số đó."
-   },
-   {
-    "q": "Một kỹ sư ngành xây dựng có nhà đang trả góp, cổ phiếu công ty mình và cổ phiếu vài công ty bất động sản. Rủi ro nào bài học nhấn mạnh?",
-    "o": [
-     "Anh ấy nắm quá ít mã nên phí giao dịch bình quân cao",
-     "Anh ấy có tương quan âm giữa thu nhập và giá cổ phiếu",
-     "Anh ấy nên chuyển hết sang một mã có tiềm năng nhất",
-     "Thu nhập và tài sản cùng phụ thuộc vào một chu kỳ ngành"
-    ],
-    "a": 3,
-    "why": "Lương, nhà và cổ phiếu đều gắn với thị trường bất động sản và tín dụng, nên có thể xấu đi cùng lúc. Đa dạng hóa phải tính cả thu nhập từ lao động, không riêng danh mục."
-   }
-  ],
-  "think": {
-   "q": "Hãy liệt kê các nguồn thu nhập và tài sản chính của gia đình bạn. Chúng cùng phụ thuộc vào những yếu tố nào (ngành, địa phương, lãi suất, một chủ lao động)? Kịch bản xấu nào sẽ đánh vào nhiều khoản cùng lúc?",
-   "pts": [
-    "Kể được cả thu nhập từ lao động và tài sản, không chỉ danh mục chứng khoán.",
-    "Chỉ ra ít nhất một yếu tố chung khiến nhiều khoản biến động cùng chiều.",
-    "Phân biệt rủi ro riêng (có thể phân tán) với rủi ro chung (không phân tán được trong cùng loại tài sản).",
-    "Nêu rằng tương quan đo lúc bình thường có thể thấp hơn tương quan lúc khủng hoảng."
-   ]
-  }
- },
- {
   "id": "dt-06",
   "dom": "dt",
   "title": "CAPE và định giá: biết thị trường đắt có giúp biết khi nào nó giảm?",
   "q": "Nếu một chỉ số định giá dự báo được lợi nhuận mười năm tới, vì sao gần như không ai dùng nó để mua đáy bán đỉnh thành công?",
   "lv": 3,
+  "vid": {
+   "id": "h-ZaNNzkMVE",
+   "t": "What is the Shiller p/e or CAPE ratio? - MoneyWeek Videos",
+   "ch": "MoneyWeek",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Vấn đề: dự báo được dài hạn, bất lực trong ngắn hạn",
@@ -1014,6 +1592,12 @@
   "title": "Kỳ vọng dương mà vẫn cháy túi: tiêu chí Kelly và bài toán ergodic",
   "q": "Một trò chơi có lợi nhuận kỳ vọng dương ở mỗi lượt. Vì sao gần như mọi người chơi đủ lâu đều trắng tay, và nên đặt bao nhiêu để điều đó không xảy ra?",
   "lv": 3,
+  "vid": {
+   "id": "CCLtQHL-VUs",
+   "t": "Random multiplicative dynamics -- Ole Peters",
+   "ch": "Ergodicity TV",
+   "lang": "en"
+  },
   "secs": [
    {
     "h": "Vấn đề: trung bình của đám đông khác số phận của một người",

@@ -1,5 +1,372 @@
 [
  {
+  "id": "mk-08",
+  "dom": "mk",
+  "title": "Marketing như một hệ thống: từ hiểu thị trường đến đo kết quả",
+  "q": "Nhiều người coi marketing là quảng cáo và bán hàng. Nếu vậy, vì sao quyết định về sản phẩm, giá và kênh bán cũng được xếp vào marketing, và các khối ấy nối với nhau ra sao?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: marketing bị hiểu thành khâu cuối",
+    "p": [
+     "Ở nhiều doanh nghiệp, phòng marketing nhận việc khi sản phẩm đã làm xong và giá đã chốt; phần còn lại là «làm truyền thông». Cách chia việc ấy khiến marketing bị hiểu thành quảng cáo. Định nghĩa của Hiệp hội Marketing Hoa Kỳ (AMA) rộng hơn nhiều: marketing là hoạt động, tập hợp các thiết chế và các quy trình nhằm tạo ra, truyền thông, phân phối và trao đổi những thứ có giá trị đối với khách hàng, đối tác và xã hội nói chung [1]. Trong bốn động từ ấy, quảng cáo chỉ ứng với một.",
+     "Theodore Levitt (1960) mô tả cái giá của cách nhìn hẹp trong bài «Marketing Myopia». Theo ông, đường sắt Mỹ sa sút không phải vì nhu cầu chở người và chở hàng giảm đi, mà vì các hãng tự coi mình làm đường sắt chứ không làm vận tải, tức lấy sản phẩm làm trung tâm thay vì lấy khách hàng [2]. Muốn tránh lối nhìn ấy, cần thấy marketing như một hệ thống gồm nhiều khối quyết định nối với nhau."
+    ]
+   },
+   {
+    "h": "Bốn khối quyết định",
+    "p": [
+     "Các giáo trình quản trị marketing thường trình bày lĩnh vực này theo một trình tự có thể gom thành bốn khối.",
+     "**Khối một: hiểu thị trường.** Ai mua, mua khi nào, vì sao mua, đang mua của ai. Công cụ là nghiên cứu thị trường và dữ liệu mua hàng.",
+     "**Khối hai: chọn nơi cạnh tranh**, thường gọi tắt là STP: phân khúc (segmentation), chọn thị trường mục tiêu (targeting) và định vị (positioning). Wendell Smith (1956) đưa khái niệm phân khúc vào lý thuyết marketing từ nhận xét rằng trong cạnh tranh không hoàn hảo, nhu cầu của người mua không đồng nhất, nên điều chỉnh chào hàng theo từng nhóm người mua là một chiến lược bên cạnh việc làm cho sản phẩm khác đối thủ [3].",
+     "**Khối ba: thiết kế chào hàng**, tức marketing hỗn hợp (marketing mix). Neil Borden (1964) phổ biến thuật ngữ này từ hình ảnh người làm marketing như «người pha trộn các nguyên liệu» của James Culliton [4]. E. Jerome McCarthy (1960) gom các nguyên liệu thành bốn nhóm, quen gọi là 4P: sản phẩm (product), giá (price), phân phối (place) và xúc tiến (promotion) [5]. Quảng cáo và khuyến mãi nằm trong chữ P cuối cùng.",
+     "**Khối bốn: đo và điều chỉnh.** Kết quả được theo dõi ở nhiều tầng: người mua có biết và nhớ thương hiệu không, họ có mua không, doanh nghiệp thu về bao nhiêu. Số đo quay lại làm đầu vào cho khối một, nên hệ thống là một vòng lặp chứ không phải đường thẳng."
+    ]
+   },
+   {
+    "h": "Vì sao các khối phải khớp nhau",
+    "p": [
+     "Điểm cốt lõi của cách nhìn hệ thống là các quyết định ràng buộc lẫn nhau. Định vị cao cấp đòi hỏi sản phẩm, mức giá, nơi bán và thông điệp cùng nói một điều; chỉ cần một thành phần lệch, ví dụ giảm giá sâu liên tục, các thành phần còn lại mất tác dụng. Kênh phân phối quyết định ai nhìn thấy hàng, nên truyền thông hay đến đâu cũng không bán được ở nơi hàng không có mặt. Hình ảnh «pha trộn» của Borden hàm ý đúng điều đó: nguyên liệu phải hợp nhau, và không có một công thức chung cho mọi doanh nghiệp [4].",
+     "Có thể hình dung hai dòng chảy ngược chiều. Giá trị đi từ doanh nghiệp đến người mua qua sản phẩm, kênh bán và truyền thông. Tiền và thông tin đi ngược lại, dưới dạng doanh thu và dữ liệu. Về số học, doanh thu bằng số người mua nhân với số lần mua và giá trị mỗi lần mua; mỗi quyết định marketing rốt cuộc tác động vào một trong ba thừa số này."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Khung 4P không phải là bất biến. Các tác giả về marketing dịch vụ, tiêu biểu là Booms và Bitner (1981), bổ sung con người, quy trình và bằng chứng hữu hình, thành 7P; cũng có những đề xuất thay thế khác. Khung nào cũng chỉ là một danh mục để khỏi bỏ sót quyết định, không phải lý thuyết dự báo được kết quả.",
+     "Bước phân khúc cũng có giới hạn thực nghiệm. Hammond, Ehrenberg và Goodhardt (1996) dùng dữ liệu hộ gia đình ở hơn 20 ngành hàng tạp hóa và thấy các thương hiệu cạnh tranh trong cùng một ngành được mua bởi những kiểu người khá giống nhau: hồ sơ nhân khẩu và xã hội của người mua chênh nhau rất ít [6]. Kết quả này không phủ nhận rằng nhu cầu khác nhau giữa các ngành hàng hay giữa các tình huống sử dụng, nhưng nó đặt dấu hỏi cho giả định mỗi thương hiệu có một nhóm khách riêng biệt.",
+     "Sau cùng, sơ đồ bốn khối là cách sắp xếp để dễ học. Trong thực tế các khối diễn ra đồng thời, và doanh nghiệp nhỏ thường quyết định cả bốn trong một buổi họp."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi gặp một vấn đề marketing, bước đầu tiên là xác định nó nằm ở khối nào trước khi chọn công cụ. Doanh số yếu có thể do sản phẩm chưa đúng nhu cầu, giá lệch, hàng không có mặt ở nơi khách mua, hoặc ít người biết đến; chỉ trường hợp cuối mới giải được bằng quảng cáo.",
+     "Bản đồ này cũng là cách đọc các bài tiếp theo: thương hiệu và nguồn tăng trưởng thuộc khối một và hai; lựa chọn, giá và phân bổ ngân sách truyền thông thuộc khối ba; chỉ số, phần tăng thêm và thử nghiệm thuộc khối bốn."
+    ]
+   }
+  ],
+  "keys": [
+   "Marketing gồm tạo ra, truyền thông, phân phối và trao đổi giá trị; quảng cáo chỉ là một phần của việc truyền thông.",
+   "Hệ thống có bốn khối nối nhau: hiểu thị trường, chọn nơi cạnh tranh (STP), thiết kế chào hàng (4P), đo và điều chỉnh.",
+   "Các thành phần của marketing hỗn hợp ràng buộc lẫn nhau, nên một thành phần lệch có thể làm hỏng những thành phần còn lại.",
+   "Doanh thu bằng số người mua nhân số lần mua nhân giá trị mỗi lần; mọi quyết định marketing tác động vào một trong ba thừa số.",
+   "Các khung STP và 4P là danh mục kiểm tra có giới hạn: dữ liệu cho thấy thương hiệu cạnh tranh thường có người mua khá giống nhau."
+  ],
+  "terms": [
+   {
+    "t": "Marketing hỗn hợp (marketing mix)",
+    "d": "Tập hợp các quyết định mà doanh nghiệp phối hợp để chào hàng ra thị trường, thường gom thành 4P."
+   },
+   {
+    "t": "4P (product, price, place, promotion)",
+    "d": "Bốn nhóm quyết định về sản phẩm, giá, phân phối và xúc tiến do McCarthy đề xuất năm 1960."
+   },
+   {
+    "t": "Phân khúc thị trường (market segmentation)",
+    "d": "Việc chia người mua thành các nhóm có nhu cầu hoặc hành vi tương đối giống nhau."
+   },
+   {
+    "t": "Định vị (positioning)",
+    "d": "Vị trí mà doanh nghiệp muốn chào hàng của mình chiếm trong đầu người mua so với đối thủ."
+   },
+   {
+    "t": "Thiển cận marketing (marketing myopia)",
+    "d": "Lỗi tự định nghĩa doanh nghiệp theo sản phẩm đang bán thay vì theo nhu cầu của khách hàng."
+   }
+  ],
+  "src": [
+   {
+    "c": "American Marketing Association. Definitions of Marketing (định nghĩa chính thức, do hội đồng học giả của AMA rà soát định kỳ; truy cập tháng 12/2026).",
+    "u": "https://www.ama.org/the-definition-of-marketing-what-is-marketing/"
+   },
+   {
+    "c": "Levitt, T. (1960). Marketing Myopia. Harvard Business Review, số tháng 7–8 năm 1960."
+   },
+   {
+    "c": "Smith, W. R. (1956). Product Differentiation and Market Segmentation as Alternative Marketing Strategies. Journal of Marketing, 21(1), 3–8.",
+    "u": "https://doi.org/10.1177/002224295602100102"
+   },
+   {
+    "c": "Borden, N. H. (1964). The Concept of the Marketing Mix. Journal of Advertising Research, 2–7."
+   },
+   {
+    "c": "McCarthy, E. J. (1960). Basic Marketing: A Managerial Approach. Homewood, IL: Richard D. Irwin."
+   },
+   {
+    "c": "Hammond, K., Ehrenberg, A. S. C., & Goodhardt, G. J. (1996). Market Segmentation for Competitive Brands. European Journal of Marketing, 30(12), 39–49.",
+    "u": "https://doi.org/10.1108/03090569610153291"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một quán cà phê có doanh số yếu và người chủ định tăng ngay tiền quảng cáo. Theo cách nhìn hệ thống trong bài, việc nào nên làm trước?",
+    "o": [
+     "Tăng gấp đôi ngân sách quảng cáo để xem doanh số có nhúc nhích không",
+     "Giảm giá toàn bộ thực đơn vì giá luôn là nguyên nhân dễ gặp nhất",
+     "Xác định điểm nghẽn nằm ở sản phẩm, giá, kênh bán hay truyền thông",
+     "Đổi tên và bộ nhận diện vì thương hiệu cũ rõ ràng đã hết sức hút"
+    ],
+    "a": 2,
+    "why": "Doanh số yếu có thể đến từ bất kỳ khối nào; chỉ khi nguyên nhân là ít người biết đến thì quảng cáo mới là lời giải. Ba phương án còn lại đều chọn công cụ trước khi biết vấn đề nằm ở đâu."
+   },
+   {
+    "q": "Trong định nghĩa marketing của AMA, quảng cáo ứng với phần nào?",
+    "o": [
+     "Chỉ một trong bốn việc: truyền thông về thứ có giá trị cho khách",
+     "Toàn bộ định nghĩa, vì các việc còn lại thuộc về phòng kinh doanh",
+     "Việc tạo ra giá trị, vì quảng cáo làm cho sản phẩm đáng giá hơn",
+     "Việc trao đổi giá trị, vì quảng cáo là nơi diễn ra sự mua bán"
+    ],
+    "a": 0,
+    "why": "Định nghĩa nêu bốn việc: tạo ra, truyền thông, phân phối và trao đổi. Quảng cáo là một công cụ của việc truyền thông; sản phẩm, kênh bán và giá thuộc ba việc còn lại."
+   },
+   {
+    "q": "Ví dụ về đường sắt Mỹ của Levitt (1960) minh họa điều gì?",
+    "o": [
+     "Ngành nào rồi cũng suy tàn khi có công nghệ mới hơn xuất hiện",
+     "Doanh nghiệp nên tránh những ngành cần vốn đầu tư ban đầu lớn",
+     "Quảng cáo yếu khiến khách quên mất sự tồn tại của đường sắt",
+     "Tự định nghĩa theo sản phẩm làm khuất nhu cầu thật của khách"
+    ],
+    "a": 3,
+    "why": "Levitt lập luận rằng nhu cầu vận tải không hề giảm; các hãng sa sút vì coi mình làm đường sắt thay vì làm vận tải. Ông không quy nguyên nhân cho công nghệ, vốn hay quảng cáo."
+   },
+   {
+    "q": "Một hãng mỹ phẩm định vị cao cấp nhưng bán chủ yếu qua các đợt giảm giá sâu liên tục. Xét theo marketing hỗn hợp, vấn đề chính là gì?",
+    "o": [
+     "Kênh giảm giá không tiếp cận được đủ số người mua tiềm năng",
+     "Các thành phần của hỗn hợp không khớp nhau nên triệt tiêu nhau",
+     "Hãng đã chọn sai phân khúc ngay từ bước nghiên cứu thị trường",
+     "Giá thấp luôn làm giảm chất lượng thật của sản phẩm bán ra"
+    ],
+    "a": 1,
+    "why": "Các quyết định trong hỗn hợp ràng buộc lẫn nhau: mức giá phải nói cùng một điều với định vị. Bài không nói giá thấp làm giảm chất lượng thật, cũng không có cơ sở kết luận hãng chọn sai phân khúc."
+   },
+   {
+    "q": "Một nhãn nước giặt khẳng định «khách của chúng tôi là kiểu người khác hẳn khách của đối thủ». Kết quả của Hammond và cộng sự (1996) gợi ý phản ứng nào?",
+    "o": [
+     "Nhận định ấy đúng, vì mỗi thương hiệu luôn có một phân khúc riêng",
+     "Cần kiểm tra bằng dữ liệu, vì hồ sơ người mua thường khá giống nhau",
+     "Nhận định ấy sai, vì phân khúc thị trường là khái niệm đã bị bác bỏ",
+     "Không kiểm tra được, vì dữ liệu hộ gia đình không ghi nhân khẩu"
+    ],
+    "a": 1,
+    "why": "Nghiên cứu thấy các thương hiệu cạnh tranh trong cùng ngành hàng tạp hóa có hồ sơ người mua chênh nhau rất ít, nên khẳng định kiểu này cần được đối chiếu với dữ liệu. Nghiên cứu không bác bỏ khái niệm phân khúc nói chung."
+   },
+   {
+    "q": "Vì sao bài học gọi hệ thống marketing là một vòng lặp chứ không phải một đường thẳng?",
+    "o": [
+     "Kết quả đo được quay lại làm đầu vào cho việc hiểu thị trường",
+     "Mỗi năm doanh nghiệp phải lập lại kế hoạch theo lịch tài chính",
+     "Khách hàng luôn quay lại mua thêm sau lần mua hàng đầu tiên",
+     "Bốn chữ P phải được thực hiện lần lượt theo thứ tự cố định"
+    ],
+    "a": 0,
+    "why": "Khối đo lường cho biết thị trường phản ứng thế nào, và thông tin đó làm thay đổi hiểu biết về người mua ở khối một. Bài không nói khách luôn quay lại, và nêu rõ các khối trong thực tế diễn ra đồng thời."
+   }
+  ],
+  "think": {
+   "q": "Hãy chọn một sản phẩm hoặc dịch vụ bạn đang làm hoặc hiểu rõ. Vẽ nhanh bốn khối của nó (hiểu thị trường, chọn nơi cạnh tranh, 4P, đo lường): khối nào đang được đầu tư nhiều nhất, khối nào bị bỏ trống, và thành phần nào trong 4P đang lệch với các thành phần còn lại?",
+   "pts": [
+    "Mô tả được cả bốn khối cho trường hợp cụ thể, không chỉ phần truyền thông.",
+    "Chỉ ra ít nhất một chỗ các thành phần 4P không khớp nhau hoặc không khớp với định vị.",
+    "Nêu được doanh thu đang bị giới hạn bởi thừa số nào: số người mua, số lần mua hay giá trị mỗi lần.",
+    "Nói rõ kết quả đang được đo bằng gì và số đo ấy có quay lại thay đổi quyết định hay không."
+   ]
+  },
+  "vid": {
+   "id": "3ye3k_sC-y4",
+   "t": "Marketing căn bản - Chuong 1 - Tiet 2 & 3 - Đại học Luật - Tp. Hồ Chí Minh",
+   "ch": "Trường Đại Học Luật TPHCM - Học liệu mở",
+   "lang": "vi"
+  }
+ },
+ {
+  "id": "mk-09",
+  "dom": "mk",
+  "title": "Thương hiệu nằm ở đâu: trong trí nhớ người mua, không phải trên bao bì",
+  "q": "Hai loại nước ngọt gần như giống nhau về thành phần, vì sao người ta vẫn chọn nhãn quen? Thương hiệu tác động vào khâu nào của quyết định mua, và vì sao nó được gọi là tài sản?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: cùng một thứ nước, hai cách đánh giá",
+    "p": [
+     "Năm 1964, Allison và Uhl công bố một thí nghiệm do hãng bia Carling thực hiện: các nhóm người uống bia nếm và chấm điểm bia rót từ chai trần, rồi từ chai có nhãn. Mục đích là tách xem đánh giá của người uống đến từ bản thân thứ bia hay từ hoạt động marketing quanh nó [1]. Theo các tổng thuật về sau, khi không có nhãn người uống nhìn chung không nhận ra loại bia quen của mình, còn khi có nhãn thì điểm chấm thay đổi.",
+     "Bốn mươi năm sau, McClure và cộng sự (2004) lặp lại ý tưởng ấy với Coca-Cola và Pepsi, hai thứ nước gần như giống nhau về thành phần hóa học, và thêm máy chụp cộng hưởng từ chức năng. Khi nếm ẩn danh, sở thích của người tham gia khớp với hoạt động ở một vùng vỏ não trước trán. Khi được cho biết nhãn, hiểu biết về thương hiệu của một trong hai loại nước đã làm thay đổi mạnh cả sở thích họ bày tỏ lẫn phản ứng não đo được [2].",
+     "Nếu cái tên đổi được cả trải nghiệm, thương hiệu không thể chỉ là logo trên bao bì."
+    ]
+   },
+   {
+    "h": "Thương hiệu là kiến thức trong trí nhớ",
+    "p": [
+     "Kevin Lane Keller (1993) đưa ra một định nghĩa có ảnh hưởng lớn: **tài sản thương hiệu dựa trên khách hàng** (customer-based brand equity) là tác động khác biệt mà kiến thức về thương hiệu tạo ra lên cách người tiêu dùng phản ứng với hoạt động marketing của thương hiệu đó. Thương hiệu có tài sản dương khi người mua phản ứng thuận lợi hơn với một thành phần của marketing hỗn hợp, chẳng hạn một mức giá hay một quảng cáo, so với khi chính thứ đó được gắn một cái tên hư cấu hoặc không gắn tên [3].",
+     "Keller mô tả kiến thức thương hiệu như một mạng liên tưởng trong trí nhớ, gồm hai phần. **Nhận biết** (brand awareness) là việc cái tên có mặt trong trí nhớ. **Hình ảnh** (brand image) là tập hợp những liên tưởng gắn với cái tên ấy. Theo ông, tài sản thương hiệu xuất hiện khi người mua quen với thương hiệu và giữ trong đầu những liên tưởng thuận lợi, mạnh và độc đáo [3].",
+     "Cách hiểu này giải thích vì sao thương hiệu được coi là tài sản: nó nằm trong đầu người mua, tích lũy qua nhiều lần tiếp xúc, và làm thay đổi hiệu quả của các quyết định về giá, phân phối hay quảng cáo về sau."
+    ]
+   },
+   {
+    "h": "Vì sao chỉ cần quen cũng đủ thắng",
+    "p": [
+     "Hoyer và Brown (1990) làm một thí nghiệm có kiểm soát với một sản phẩm thông thường, mua lặp lại. Ở nhóm có biết một thương hiệu, sự nhận biết trở thành quy tắc lựa chọn chi phối. Nhóm không biết nhãn nào thì thử nhiều nhãn hơn, và ở lần chọn cuối đã chọn nhãn chất lượng cao thường xuyên hơn rõ rệt so với nhóm kia [4].",
+     "Các tác giả diễn giải rằng người mua dùng những quy tắc đơn giản như «chọn cái mình biết» để tiết kiệm thời gian và công sức, và có thể «trả giá» cho điều đó khi chất lượng giữa các nhãn thật sự khác nhau [4].",
+     "Romaniuk và Sharp (2004) mở rộng ý này thành khái niệm **độ nổi bật của thương hiệu** (brand salience): khả năng thương hiệu được chú ý hoặc nảy ra trong đầu ở các tình huống mua. Theo họ, chỉ xét việc thương hiệu có được nhắc đầu tiên khi hỏi về ngành hàng hay không là quá hẹp; độ nổi bật phản ánh số lượng và chất lượng của cả mạng ký ức mà người mua có về thương hiệu [5]. Đây là mắt xích nối truyền thông với doanh số: truyền thông bồi đắp ký ức, ký ức quyết định thương hiệu nào được nghĩ đến lúc mua."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Giới nghiên cứu chưa thống nhất về việc liên tưởng cần «độc đáo» đến mức nào. Romaniuk, Sharp và Ehrenberg (2007) trình bày dữ liệu ở nhiều ngành hàng tại hai nước cho thấy người mua cảm nhận rất ít khác biệt giữa các thương hiệu cạnh tranh, nhưng vẫn mua chúng. Họ đề xuất đặt **sự dễ nhận diện** (distinctiveness), tức những liên tưởng riêng giúp thương hiệu được nhận ra dễ hơn, vào trung tâm thay cho sự khác biệt được người mua coi trọng [6]. Hai cách nhìn cùng coi thương hiệu là cấu trúc trí nhớ, và khác nhau ở chỗ điều gì trong cấu trúc ấy quan trọng nhất.",
+     "Các bằng chứng cũng có phạm vi hẹp. Thí nghiệm của Hoyer và Brown dùng một loại sản phẩm thông thường [4], nên chưa thể suy ra cho những món đắt tiền mà người mua bỏ nhiều công tìm hiểu. Nghiên cứu hình ảnh não cho thấy nhãn hiệu thay đổi phản ứng trong phòng thí nghiệm [2], không cho biết nó thay đổi doanh số bao nhiêu."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi đánh giá một thương hiệu, phép thử của Keller là câu hỏi thực dụng nhất: cùng sản phẩm, cùng mức giá, nếu bỏ tên đi thì người mua phản ứng khác thế nào. Khoảng chênh ấy là phần thương hiệu đang đóng góp.",
+     "Khi lập kế hoạch truyền thông, nên tách hai mục tiêu: làm cho nhiều người biết và nhớ đến thương hiệu trong đúng tình huống mua, và bồi đắp nội dung của những liên tưởng. Ở vai người mua, «chọn cái quen» là lối tắt hợp lý cho món hàng nhỏ; với quyết định lớn thì đáng bỏ công thử và so sánh."
+    ]
+   }
+  ],
+  "keys": [
+   "Thương hiệu là kiến thức trong trí nhớ người mua: sự nhận biết cái tên và những liên tưởng gắn với nó.",
+   "Tài sản thương hiệu là phần chênh trong phản ứng của người mua khi cùng một chào hàng có tên so với khi không tên.",
+   "Người mua dùng sự quen thuộc như một lối tắt để tiết kiệm công sức, kể cả khi lối tắt ấy bỏ lỡ nhãn tốt hơn.",
+   "Độ nổi bật là khả năng thương hiệu nảy ra trong đầu ở tình huống mua, rộng hơn việc được nhắc tên đầu tiên.",
+   "Còn tranh luận liệu thương hiệu cần khác biệt được coi trọng hay chủ yếu cần dễ nhận ra và dễ nhớ đến."
+  ],
+  "terms": [
+   {
+    "t": "Tài sản thương hiệu dựa trên khách hàng (customer-based brand equity)",
+    "d": "Tác động khác biệt của kiến thức thương hiệu lên phản ứng của người tiêu dùng đối với hoạt động marketing của thương hiệu."
+   },
+   {
+    "t": "Nhận biết thương hiệu (brand awareness)",
+    "d": "Việc cái tên thương hiệu có mặt trong trí nhớ người mua và được nhận ra hoặc nhớ ra."
+   },
+   {
+    "t": "Hình ảnh thương hiệu (brand image)",
+    "d": "Tập hợp những liên tưởng mà người mua gắn với thương hiệu trong trí nhớ."
+   },
+   {
+    "t": "Độ nổi bật của thương hiệu (brand salience)",
+    "d": "Khả năng thương hiệu được chú ý hoặc nảy ra trong đầu người mua ở các tình huống mua."
+   },
+   {
+    "t": "Sự dễ nhận diện (distinctiveness)",
+    "d": "Những liên tưởng riêng giúp thương hiệu được nhận ra dễ dàng, không nhất thiết là điểm khác biệt về lợi ích."
+   }
+  ],
+  "src": [
+   {
+    "c": "Allison, R. I., & Uhl, K. P. (1964). Influence of Beer Brand Identification on Taste Perception. Journal of Marketing Research, 1(3), 36–39.",
+    "u": "https://doi.org/10.1177/002224376400100305"
+   },
+   {
+    "c": "McClure, S. M., Li, J., Tomlin, D., Cypert, K. S., Montague, L. M., & Montague, P. R. (2004). Neural Correlates of Behavioral Preference for Culturally Familiar Drinks. Neuron, 44(2), 379–387.",
+    "u": "https://doi.org/10.1016/j.neuron.2004.09.019"
+   },
+   {
+    "c": "Keller, K. L. (1993). Conceptualizing, Measuring, and Managing Customer-Based Brand Equity. Journal of Marketing, 57(1), 1–22.",
+    "u": "https://doi.org/10.1177/002224299305700101"
+   },
+   {
+    "c": "Hoyer, W. D., & Brown, S. P. (1990). Effects of Brand Awareness on Choice for a Common, Repeat-Purchase Product. Journal of Consumer Research, 17(2), 141–148.",
+    "u": "https://doi.org/10.1086/208544"
+   },
+   {
+    "c": "Romaniuk, J., & Sharp, B. (2004). Conceptualizing and Measuring Brand Salience. Marketing Theory, 4(4), 327–342.",
+    "u": "https://doi.org/10.1177/1470593104047643"
+   },
+   {
+    "c": "Romaniuk, J., Sharp, B., & Ehrenberg, A. (2007). Evidence Concerning the Importance of Perceived Brand Differentiation. Australasian Marketing Journal, 15(2), 42–54."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Theo định nghĩa của Keller (1993), cách nào kiểm tra đúng nhất việc một thương hiệu có tài sản thương hiệu dương?",
+    "o": [
+     "Đếm số người theo dõi thương hiệu trên các nền tảng mạng xã hội",
+     "So phản ứng với cùng một chào hàng khi có tên và khi không tên",
+     "Lấy giá trị sổ sách của công ty trừ đi tài sản hữu hình của nó",
+     "Hỏi khách hàng xem họ có sẵn lòng giới thiệu cho bạn bè không"
+    ],
+    "a": 1,
+    "why": "Keller định nghĩa tài sản thương hiệu là phần khác biệt trong phản ứng của người mua với cùng một thành phần marketing khi nó gắn tên thương hiệu so với khi gắn tên hư cấu hoặc không tên. Các cách còn lại đo thứ khác."
+   },
+   {
+    "q": "Trong thí nghiệm của Hoyer và Brown (1990), nhóm không biết thương hiệu nào đã hành xử ra sao?",
+    "o": [
+     "Chọn ngẫu nhiên vì họ không có thông tin nào để dựa vào khi mua",
+     "Chọn nhãn rẻ nhất vì giá là tín hiệu duy nhất mà họ nhìn thấy",
+     "Bỏ cuộc không chọn vì quá nhiều phương án làm họ khó quyết định",
+     "Thử nhiều nhãn hơn và hay chọn trúng nhãn chất lượng cao hơn"
+    ],
+    "a": 3,
+    "why": "Không có sự quen thuộc để dựa vào, nhóm này thử nhiều nhãn hơn và ở lần chọn cuối chọn nhãn chất lượng cao thường xuyên hơn nhóm có biết một thương hiệu. Nguồn không nói họ chọn ngẫu nhiên hay theo giá."
+   },
+   {
+    "q": "Một người nhận ra ngay logo của một hãng hàng không nhưng không biết gì thêm về hãng. Theo cách chia của Keller, người đó đang có gì?",
+    "o": [
+     "Nhận biết thương hiệu, nhưng chưa có hình ảnh thương hiệu nào",
+     "Hình ảnh thương hiệu, nhưng chưa hề có sự nhận biết thương hiệu",
+     "Tài sản thương hiệu dương, vì đã quen mặt với thương hiệu đó",
+     "Lòng trung thành thương hiệu, vì nhớ được logo của hãng bay"
+    ],
+    "a": 0,
+    "why": "Nhận biết là việc cái tên có trong trí nhớ; hình ảnh là các liên tưởng gắn với nó. Theo Keller, tài sản thương hiệu cần cả sự quen thuộc lẫn những liên tưởng thuận lợi, mạnh và độc đáo, nên chỉ nhận ra logo là chưa đủ."
+   },
+   {
+    "q": "Vì sao quy tắc «chọn cái mình biết» vẫn hợp lý với người mua dù đôi khi khiến họ bỏ lỡ nhãn tốt hơn?",
+    "o": [
+     "Vì thương hiệu quen luôn có chất lượng cao hơn thương hiệu lạ",
+     "Vì người mua không đủ khả năng tự đánh giá chất lượng sản phẩm",
+     "Vì nó tiết kiệm thời gian và công sức cho những lần mua thường ngày",
+     "Vì pháp luật buộc thương hiệu lớn phải bảo đảm chất lượng hơn"
+    ],
+    "a": 2,
+    "why": "Hoyer và Brown diễn giải quy tắc này như một cách tiết kiệm thời gian và công sức, với cái giá phải trả khi chất lượng giữa các nhãn khác nhau. Chính thí nghiệm cho thấy nhãn quen không phải lúc nào cũng tốt hơn."
+   },
+   {
+    "q": "Cách nhìn của Romaniuk, Sharp và Ehrenberg (2007) khác với cách nhìn của Keller chủ yếu ở điểm nào?",
+    "o": [
+     "Thương hiệu có nằm trong trí nhớ của người mua hay là không",
+     "Quảng cáo có ảnh hưởng đến doanh số của thương hiệu hay không",
+     "Nên đo tài sản thương hiệu bằng tiền hay bằng điểm khảo sát",
+     "Liên tưởng cần khác biệt được coi trọng hay chỉ cần dễ nhận ra"
+    ],
+    "a": 3,
+    "why": "Hai bên cùng coi thương hiệu là cấu trúc trí nhớ. Keller nhấn vào liên tưởng thuận lợi, mạnh và độc đáo; nhóm Romaniuk thấy người mua cảm nhận ít khác biệt mà vẫn mua, nên đề cao sự dễ nhận diện."
+   },
+   {
+    "q": "Một nhãn nước ép mới thắng nhãn dẫn đầu trong thử mù nhưng bán kém hơn nhiều. Giải thích nào phù hợp nhất với bài học?",
+    "o": [
+     "Thử mù cho kết quả sai, vì người nếm không biết mình uống gì",
+     "Sản phẩm ngon hơn thì sớm muộn sẽ tự thắng mà không cần làm gì",
+     "Ở quầy hàng người mua dựa vào ký ức về nhãn chứ không nếm mù",
+     "Nhãn dẫn đầu chắc chắn đã dùng khuyến mãi để giữ chân khách"
+    ],
+    "a": 2,
+    "why": "Lúc mua thật, người ta chọn theo những gì có trong trí nhớ: nhãn nào quen và nảy ra trong đầu. Thử mù loại bỏ đúng phần kiến thức thương hiệu ấy, nên kết quả thử mù và kết quả bán hàng có thể lệch nhau."
+   }
+  ],
+  "think": {
+   "q": "Hãy chọn một thương hiệu bạn hay mua và một thương hiệu bạn đang làm việc cùng (hoặc của nơi bạn làm). Nếu bỏ tên và bao bì đi, người mua sẽ phản ứng khác thế nào với mỗi thương hiệu, và phần chênh ấy đến từ sự quen thuộc hay từ những liên tưởng cụ thể?",
+   "pts": [
+    "Áp dụng được phép thử có tên so với không tên cho trường hợp cụ thể.",
+    "Phân biệt sự nhận biết (có trong trí nhớ) với hình ảnh (nội dung liên tưởng).",
+    "Nêu được tình huống mua trong đó thương hiệu nảy ra hoặc không nảy ra trong đầu người mua.",
+    "Thừa nhận giới hạn: với món đắt tiền hoặc người mua sành, sự quen thuộc có thể ít quyết định hơn."
+   ]
+  },
+  "vid": {
+   "id": "kyzKHM7kH7o",
+   "t": "Lecture 40: Customer-based Brand Equity -1",
+   "ch": "IIT Roorkee July 2018",
+   "lang": "en"
+  }
+ },
+ {
   "id": "mk-01",
   "dom": "mk",
   "title": "Thương hiệu lớn lên nhờ thêm người mua, không nhờ khách trung thành hơn",
@@ -330,6 +697,12 @@
     "Nêu cách đo cả hai vế: mức thu hút ban đầu và tỷ lệ quyết định.",
     "Thừa nhận bằng chứng không cho quy tắc chung và cần thử nghiệm trong bối cảnh riêng."
    ]
+  },
+  "vid": {
+   "id": "1pq5jnM1C-A",
+   "t": "Sheena Iyengar: How to make choosing easier",
+   "ch": "TED",
+   "lang": "en"
   }
  },
  {
@@ -506,6 +879,371 @@
     "Phân biệt sản phẩm so sánh bằng thông số với sản phẩm trải nghiệm trực tiếp.",
     "Nêu cách kiểm chứng thay vì giả định hiệu ứng chắc chắn xảy ra."
    ]
+  },
+  "vid": {
+   "id": "9X68dm92HVI",
+   "t": "Are we in control of our decisions? | Dan Ariely",
+   "ch": "TED",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "mk-05",
+  "dom": "mk",
+  "title": "Xây thương hiệu hay kích hoạt bán hàng: quy tắc 60/40 và phần chú thích bị quên",
+  "q": "Khuyến mãi cho thấy doanh số tăng ngay trong tuần, còn quảng cáo thương hiệu thì không. Vì sao nhiều bằng chứng lại cho rằng dồn tiền vào thứ đo được ngay có thể làm thương hiệu yếu đi?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Thứ đo được ngay luôn thắng trong phòng họp",
+    "p": [
+     "Một chương trình giảm giá hay một chiến dịch quảng cáo kêu gọi «mua ngay» cho kết quả thấy được trong vài ngày. Một chiến dịch kể câu chuyện thương hiệu thì hiếm khi làm doanh số nhúc nhích trong tuần. Khi ngân sách bị siết và mỗi đồng phải chứng minh hiệu quả, tiền có xu hướng chảy về nơi đo được nhanh.",
+     "Vấn đề ít người nghĩ đến là **khoảng thời gian đo** tự nó đã quyết định kết quả. Nếu hai loại hoạt động tạo ra tác động theo hai nhịp thời gian khác nhau, thì báo cáo hằng tuần sẽ luôn nghiêng về một phía, bất kể phía nào có lợi hơn về lâu dài."
+    ]
+   },
+   {
+    "h": "Lập luận của Binet và Field",
+    "p": [
+     "Les Binet và Peter Field (2013) phân tích kho hồ sơ dự giải hiệu quả quảng cáo của Viện Quảng cáo Anh (IPA) và phân biệt hai loại hoạt động. **Kích hoạt bán hàng** (sales activation) nhắm vào người sắp mua, tạo ra đỉnh doanh số rõ nhưng tắt nhanh. **Xây thương hiệu** (brand building) nhắm rộng, tác động chậm, nhưng hiệu ứng tích lũy qua thời gian. Theo họ, trong ngắn hạn kích hoạt luôn trông hiệu quả hơn, còn sau khoảng sáu tháng trở lên thì xây thương hiệu mới là nguồn tăng trưởng chính [1].",
+     "Từ dữ liệu này, họ ước lượng rằng các chiến dịch hiệu quả nhất trung bình dành khoảng 60% ngân sách truyền thông cho xây thương hiệu và 40% cho kích hoạt [1]. Con số được truyền đi rộng rãi thành «quy tắc 60/40». Phần chú thích hay bị quên nằm trong công trình năm 2018 của chính hai tác giả: tỷ lệ tối ưu **thay đổi theo bối cảnh**, tùy ngành hàng, quy mô thương hiệu, kênh bán và giai đoạn phát triển [2]."
+    ]
+   },
+   {
+    "h": "Bằng chứng học thuật độc lập nói gì",
+    "p": [
+     "Ý tưởng về hai nhịp thời gian không chỉ dựa vào dữ liệu IPA. Lodish và cộng sự (1995) tổng hợp 55 thử nghiệm thực địa về quảng cáo truyền hình, trong đó các hộ gia đình được chia nhóm để nhận lượng quảng cáo khác nhau. Khi quảng cáo tạo ra mức tăng doanh số trong năm thử nghiệm, mức tăng cộng dồn của hai năm tiếp theo xấp xỉ bằng mức tăng của năm đầu, tức tác động dài hạn gấp khoảng đôi tác động đo được ban đầu. Khi năm đầu không có tác động thì về sau cũng không có [3].",
+     "Về phía khuyến mãi, Mela, Gupta và Lehmann (1997) theo dõi hơn tám năm dữ liệu mua hàng của một ngành hàng tiêu dùng và thấy khuyến mãi giá kéo dài làm người mua **nhạy cảm hơn với giá** và với khuyến mãi, còn quảng cáo có tác động ngược lại [4].",
+     "Tuy vậy, tác động của quảng cáo nhìn chung nhỏ. Phân tích tổng hợp của Sethuraman, Tellis và Briesch (2011) cho độ co giãn quảng cáo trung bình là 0,12 trong ngắn hạn và 0,24 trong dài hạn: tăng 10% chi quảng cáo đi kèm doanh số tăng khoảng 1,2% rồi 2,4% [5]. Tỷ lệ dài hạn gấp đôi ngắn hạn khớp với kết quả của Lodish, nhưng con số tuyệt đối nhắc rằng quảng cáo không phải đòn bẩy mạnh."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Kho dữ liệu IPA gồm các hồ sơ do chính doanh nghiệp và đại lý tự nộp để dự giải, với kết quả tự báo cáo [1]. Đây không phải mẫu ngẫu nhiên của mọi chiến dịch: chiến dịch thất bại hiếm khi được nộp. Giới nghiên cứu marketing, trong đó có Byron Sharp, đã phê bình rằng không thể rút ra một tỷ lệ ngân sách tối ưu từ loại dữ liệu này. Con số 60/40 vì thế nên được hiểu là một quan sát tương quan trên một mẫu đặc thù, không phải một hằng số.",
+     "Ranh giới giữa hai loại hoạt động cũng không luôn rõ. Một quảng cáo có thể vừa xây ký ức về thương hiệu vừa thúc mua ngay, và cách xếp loại ảnh hưởng đến tỷ lệ tính ra.",
+     "Các thử nghiệm của Lodish và nghiên cứu của Mela dựa trên hàng tiêu dùng đóng gói ở Mỹ trong thập niên 1980–1990 [3][4]. Mức độ đúng với dịch vụ, hàng lâu bền hay môi trường quảng cáo số hiện nay chưa được kiểm chứng tương đương."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Điều có nền bằng chứng vững hơn cả không phải là con số 60/40 mà là nguyên tắc phía sau: tác động của xây thương hiệu đến chậm và kéo dài, nên mọi hệ thống chỉ đo trong vài tuần sẽ đánh giá thấp nó một cách có hệ thống.",
+     "Khi xem một báo cáo hiệu quả, hãy hỏi khoảng thời gian đo là bao lâu và liệu nó có đủ dài để hoạt động kia kịp cho kết quả. Khi một thương hiệu dựa ngày càng nhiều vào giảm giá, kết quả của Mela và cộng sự gợi ý nên theo dõi thêm tỷ trọng doanh số bán ở giá đầy đủ, vì đó là nơi độ nhạy giá lộ ra [4]."
+    ]
+   }
+  ],
+  "keys": [
+   "Kích hoạt bán hàng cho đỉnh doanh số nhanh nhưng tắt nhanh; xây thương hiệu tác động chậm nhưng tích lũy.",
+   "Khoảng thời gian đo quyết định hoạt động nào trông hiệu quả hơn: đo ngắn luôn nghiêng về kích hoạt.",
+   "Tỷ lệ 60/40 là mức trung bình trên dữ liệu hồ sơ dự giải của IPA và chính tác giả nói nó thay đổi theo bối cảnh.",
+   "Thử nghiệm thực địa cho thấy khi quảng cáo có tác dụng, tác động dài hạn gấp khoảng đôi tác động năm đầu.",
+   "Khuyến mãi giá kéo dài làm người mua nhạy cảm hơn với giá, theo dữ liệu hơn tám năm của Mela và cộng sự."
+  ],
+  "terms": [
+   {
+    "t": "Kích hoạt bán hàng (sales activation)",
+    "d": "Hoạt động nhắm vào người sắp mua để tạo doanh số ngay, như khuyến mãi hay quảng cáo kêu gọi mua."
+   },
+   {
+    "t": "Xây thương hiệu (brand building)",
+    "d": "Hoạt động tiếp cận rộng nhằm tạo ký ức và liên tưởng về thương hiệu, có tác động chậm và tích lũy."
+   },
+   {
+    "t": "Độ co giãn quảng cáo (advertising elasticity)",
+    "d": "Phần trăm thay đổi của doanh số khi chi tiêu quảng cáo thay đổi một phần trăm."
+   },
+   {
+    "t": "Độ nhạy giá (price sensitivity)",
+    "d": "Mức độ lượng mua của khách hàng thay đổi khi giá thay đổi."
+   },
+   {
+    "t": "Thiên lệch chọn mẫu (selection bias)",
+    "d": "Sai lệch phát sinh khi các trường hợp được đưa vào phân tích không đại diện cho toàn bộ tổng thể."
+   }
+  ],
+  "src": [
+   {
+    "c": "Binet, L., & Field, P. (2013). The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies. London: Institute of Practitioners in Advertising (IPA)."
+   },
+   {
+    "c": "Binet, L., & Field, P. (2018). Effectiveness in Context: A Manual for Brand Building. London: Institute of Practitioners in Advertising (IPA)."
+   },
+   {
+    "c": "Lodish, L. M., Abraham, M. M., Livelsberger, J., Lubetkin, B., Richardson, B., & Stevens, M. E. (1995). A Summary of Fifty-Five In-Market Experimental Estimates of the Long-Term Effect of TV Advertising. Marketing Science, 14(3, supplement), G133–G140."
+   },
+   {
+    "c": "Mela, C. F., Gupta, S., & Lehmann, D. R. (1997). The Long-Term Impact of Promotion and Advertising on Consumer Brand Choice. Journal of Marketing Research, 34(2), 248–261."
+   },
+   {
+    "c": "Sethuraman, R., Tellis, G. J., & Briesch, R. A. (2011). How Well Does Advertising Work? Generalizations from Meta-Analysis of Brand Advertising Elasticities. Journal of Marketing Research, 48(3), 457–471.",
+    "u": "https://doi.org/10.1509/jmkr.48.3.457"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một công ty đánh giá mọi hoạt động marketing bằng doanh số trong bốn tuần sau khi chạy. Theo bài học, hệ quả có hệ thống nào dễ xảy ra?",
+    "o": [
+     "Hoạt động khuyến mãi bị đánh giá thấp vì tác động tắt quá nhanh",
+     "Hai loại hoạt động được đánh giá công bằng vì dùng chung thước đo",
+     "Hoạt động xây thương hiệu được đánh giá cao vì tiếp cận rộng hơn",
+     "Hoạt động xây thương hiệu bị đánh giá thấp vì tác động đến chậm"
+    ],
+    "a": 3,
+    "why": "Trong cửa sổ đo ngắn, kích hoạt bán hàng luôn trông hiệu quả hơn vì đỉnh doanh số của nó rơi trọn trong kỳ đo, còn tác động tích lũy của xây thương hiệu chưa kịp hiện ra. Cùng thước đo không có nghĩa là công bằng."
+   },
+   {
+    "q": "Cách hiểu nào về tỷ lệ 60/40 sát với nguồn gốc của nó nhất?",
+    "o": [
+     "Quy luật đã được chứng minh bằng thử nghiệm ngẫu nhiên trên mọi ngành",
+     "Mức trung bình quan sát trên hồ sơ dự giải, thay đổi theo bối cảnh",
+     "Tỷ lệ bắt buộc mà các hiệp hội quảng cáo quy định cho thành viên",
+     "Kết quả của một phân tích tổng hợp về độ co giãn quảng cáo năm 2011"
+    ],
+    "a": 1,
+    "why": "Con số đến từ phân tích tương quan trên kho hồ sơ dự giải của IPA, và công trình năm 2018 của chính các tác giả nhấn mạnh tỷ lệ tối ưu khác nhau theo ngành, quy mô, kênh. Nó không đến từ thử nghiệm ngẫu nhiên."
+   },
+   {
+    "q": "Vì sao kho dữ liệu hồ sơ dự giải có thể làm lệch kết luận về tỷ lệ ngân sách tối ưu?",
+    "o": [
+     "Vì chiến dịch thất bại hiếm khi được nộp và kết quả là tự báo cáo",
+     "Vì các hồ sơ đều thuộc cùng một ngành hàng và cùng một năm",
+     "Vì ban giám khảo đã sửa số liệu trước khi đưa vào kho dữ liệu",
+     "Vì các hồ sơ chỉ gồm chiến dịch khuyến mãi, không có quảng cáo"
+    ],
+    "a": 0,
+    "why": "Mẫu tự chọn (chỉ những chiến dịch đủ tự tin để dự giải) và số liệu tự báo cáo là hai nguồn thiên lệch chọn mẫu. Bài không nêu việc sửa số liệu hay hồ sơ chỉ thuộc một ngành."
+   },
+   {
+    "q": "Một thương hiệu nước giặt chạy khuyến mãi giá gần như liên tục trong ba năm. Dựa trên Mela, Gupta và Lehmann (1997), hệ quả dài hạn nào đáng lo nhất?",
+    "o": [
+     "Người mua quên hẳn thương hiệu vì không còn thấy quảng cáo",
+     "Người mua tăng lòng trung thành vì được hưởng lợi thường xuyên",
+     "Người mua trở nên nhạy cảm hơn với giá và quen chờ khuyến mãi",
+     "Người mua chuyển sang mua trực tuyến thay vì mua tại cửa hàng"
+    ],
+    "a": 2,
+    "why": "Nghiên cứu thấy khuyến mãi giá kéo dài làm tăng độ nhạy với giá và với khuyến mãi. Việc được lợi thường xuyên không chuyển thành trung thành theo dữ liệu này."
+   },
+   {
+    "q": "Độ co giãn quảng cáo ngắn hạn trung bình 0,12 có nghĩa gần đúng là gì?",
+    "o": [
+     "Tăng chi quảng cáo 10% đi kèm doanh số tăng khoảng 12%",
+     "Mỗi đồng chi cho quảng cáo mang về 0,12 đồng lợi nhuận ròng",
+     "Tăng chi quảng cáo 10% đi kèm doanh số tăng khoảng 1,2%",
+     "Có 12% chiến dịch quảng cáo tạo ra tác động đo được"
+    ],
+    "a": 2,
+    "why": "Độ co giãn là tỷ số giữa phần trăm thay đổi doanh số và phần trăm thay đổi chi quảng cáo: 10% × 0,12 = 1,2%. Nó không phải lợi nhuận trên mỗi đồng, cũng không phải tỷ lệ chiến dịch thành công."
+   },
+   {
+    "q": "Kết quả của Lodish và cộng sự (1995) hàm ý gì với một quảng cáo không tạo ra mức tăng doanh số nào trong năm đầu?",
+    "o": [
+     "Ít có cơ sở để kỳ vọng nó sẽ tạo ra tác động ở các năm sau",
+     "Tác động của nó sẽ xuất hiện gấp đôi vào năm thứ hai và thứ ba",
+     "Nó vẫn đang xây thương hiệu nên cần tiếp tục ít nhất hai năm",
+     "Nó chứng tỏ quảng cáo truyền hình không còn hiệu quả nữa"
+    ],
+    "a": 0,
+    "why": "Trong 55 thử nghiệm, tác động dài hạn chỉ xuất hiện khi đã có tác động ở năm thử nghiệm; không có tác động ban đầu thì về sau cũng không có. «Xây thương hiệu cần thời gian» vì thế không phải lý do để bỏ qua việc không có tín hiệu nào."
+   }
+  ],
+  "think": {
+   "q": "Trong công việc của bạn (hoặc một doanh nghiệp bạn biết rõ), hoạt động nào đang được đánh giá bằng kết quả tức thời và hoạt động nào cho kết quả chậm? Khoảng thời gian đo hiện tại đang làm lệch quyết định phân bổ nguồn lực theo hướng nào?",
+   "pts": [
+    "Phân loại được hoạt động cho kết quả nhanh và hoạt động cho kết quả tích lũy trong bối cảnh cụ thể.",
+    "Chỉ ra khoảng thời gian đo đang dùng và hoạt động nào bị thiệt vì nó.",
+    "Nêu một chỉ số theo dõi dài hạn phù hợp, ví dụ tỷ trọng doanh số ở giá đầy đủ.",
+    "Thừa nhận giới hạn của con số 60/40 và không áp dụng máy móc."
+   ]
+  },
+  "vid": {
+   "id": "8wKIgSe0C_c",
+   "t": "Les Binet - How balanced marketing creates business effects",
+   "ch": "IHM Business School",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "mk-10",
+  "dom": "mk",
+  "title": "Đo hiệu quả marketing: ba tầng chỉ số và cái bẫy tương quan",
+  "q": "Chiến dịch chạy xong, doanh số tăng. Làm sao biết phần tăng ấy do chiến dịch tạo ra, và vì sao chỉ số nhận biết, chỉ số mua hàng và chỉ số tài chính thường kể ba câu chuyện khác nhau?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: ba loại chỉ số, ba câu chuyện",
+    "p": [
+     "Marketing là khoản chi mà kết quả đến một cách gián tiếp: tiền chi ra hôm nay phải đi qua trí nhớ và thói quen của người mua rồi mới thành doanh thu. Vì thế báo cáo marketing thường đặt cạnh nhau ba loại con số: bao nhiêu người biết đến thương hiệu, bao nhiêu người mua, và thu về bao nhiêu tiền.",
+     "Hanssens và Pauwels (2016) chỉ ra chỗ khó: các chỉ số thái độ (như mức nhận biết), chỉ số hành vi (như mức trung thành) và chỉ số tài chính (như doanh thu) không tương quan cao với nhau. Cùng một hoạt động có thể được chỉ số này coi là thành công, chỉ số kia coi là lãng phí [1]."
+    ]
+   },
+   {
+    "h": "Chuỗi tác động và ba tầng chỉ số",
+    "p": [
+     "Có thể hình dung chuỗi như sau: chi tiêu tạo ra lượt tiếp cận; tiếp cận để lại dấu vết trong trí nhớ và thái độ; trí nhớ ảnh hưởng đến hành vi mua; hành vi mua tạo ra kết quả tài chính. Mỗi tầng có nhóm chỉ số riêng, được hệ thống hóa trong các sách tham khảo như của Farris và cộng sự [2].",
+     "**Tầng nhận thức** gồm mức nhận biết, mức cân nhắc, thiện cảm. **Tầng hành vi** gồm **độ thâm nhập** (tỷ lệ người mua thương hiệu ít nhất một lần trong kỳ), tần suất mua, **thị phần** (phần của thương hiệu trong tổng doanh số ngành hàng) và tỷ lệ chuyển đổi. **Tầng tài chính** gồm doanh thu, lợi nhuận gộp và lợi suất trên chi phí marketing.",
+     "Càng về cuối chuỗi, con số càng gần mục tiêu của doanh nghiệp nhưng càng chịu ảnh hưởng của những thứ không phải marketing: thời tiết, đối thủ, mùa vụ. Càng ở đầu chuỗi, con số càng dễ quy về một hoạt động cụ thể nhưng càng xa tiền."
+    ]
+   },
+   {
+    "h": "Lợi suất marketing và bốn thông tin đi kèm",
+    "p": [
+     "Chỉ số tổng hợp hay được yêu cầu nhất là **lợi suất trên chi phí marketing** (MROI): lấy lợi nhuận gộp tăng thêm nhờ marketing trừ đi chi phí marketing, rồi chia cho chi phí ấy. Chi 100 triệu đồng, lợi nhuận gộp tăng thêm 150 triệu đồng thì MROI là 50%.",
+     "Farris, Hanssens, Lenskold và Reibstein (2015) nhận xét rằng chỉ số này được hiểu và dùng theo nhiều cách khác nhau, gây mơ hồ và dẫn tới quyết định kém. Họ đề nghị mỗi con số MROI đi kèm bốn thông tin: đó là lợi suất tổng, tăng thêm hay biên; tính trên phạm vi khoản chi nào; định giá kết quả bằng phương pháp gì; và trong khoảng thời gian nào [3].",
+     "Họ cũng lưu ý rằng tối đa hóa lợi nhuận không đồng nghĩa với tối đa hóa MROI [3]. Có thể hình dung: khoản chi đầu tiên thường có lợi suất rất cao; chi thêm thì lợi suất giảm dần, nhưng chừng nào đồng chi thêm còn mang về hơn một đồng lợi nhuận gộp thì tổng lợi nhuận vẫn tăng. Chỉ chạy theo MROI cao nhất sẽ dẫn đến chi quá ít."
+    ]
+   },
+   {
+    "h": "Chữ «tăng thêm» và cái bẫy tương quan",
+    "p": [
+     "Công thức trên dựa hẳn vào chữ «tăng thêm»: phần kết quả sẽ không có nếu thiếu hoạt động marketing. Phần này không quan sát trực tiếp được, vì không ai nhìn thấy kịch bản «nếu không chạy chiến dịch». So trước với sau, hay so người thấy quảng cáo với người không thấy, chỉ cho ra **tương quan**.",
+     "Lewis, Rao và Reiley (2011) cho thấy tương quan có thể đánh lừa đến mức nào. Qua ba thử nghiệm có đối chứng, họ mô tả **thiên lệch hoạt động** (activity bias): người thấy một quảng cáo trực tuyến trong ngày cũng là người hôm đó làm «nhiều thứ hơn» trên mạng, nên họ tìm kiếm và xem trang nhiều hơn vì những lý do không liên quan đến quảng cáo. Trong một thử nghiệm, số người đăng ký tài khoản ở trang của đối thủ tăng mạnh đúng vào ngày họ thấy quảng cáo, trong khi tác động thật của quảng cáo lên việc này là rất nhỏ. Phương pháp dựa trên dữ liệu quan sát trong hoàn cảnh ấy ước lượng tác động cao hơn thực tế rất nhiều [4].",
+     "Muốn nói về **nhân quả**, cần một nhóm đối chứng giống nhóm nhận quảng cáo ở mọi mặt trừ việc thấy quảng cáo, và cách chắc nhất để có nhóm đó là chia ngẫu nhiên."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thử nghiệm không phải lúc nào cũng làm được: có hoạt động không thể tắt ở một nửa thị trường, và tác động dài hạn cần nhiều thời gian mới lộ ra. Hanssens và Pauwels ghi nhận rằng hai công cụ chính để đánh giá tác động, mô hình phản ứng thống kê và thử nghiệm, hiếm khi được dùng kết hợp [1].",
+     "Kết quả của Lewis và cộng sự đến từ quảng cáo trực tuyến [4]; mức thiên lệch ở kênh khác có thể khác. Các tầng chỉ số ít tương quan cũng không có nghĩa là chỉ số nhận thức vô ích: chúng có thể là tín hiệu sớm, nhưng không thay được số đo hành vi và tài chính."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Trước mỗi con số marketing, nên đặt ba câu hỏi. Nó thuộc tầng nào: nhận thức, hành vi hay tài chính? Nó được so với cái gì: có nhóm đối chứng hay chỉ là trước và sau? Nó tính trong khoảng thời gian nào và trên phạm vi khoản chi nào?",
+     "Một báo cáo tốt trình bày ít nhất một chỉ số ở mỗi tầng và nói rõ con số nào là tương quan, con số nào đến từ thử nghiệm."
+    ]
+   }
+  ],
+  "keys": [
+   "Chỉ số marketing chia ba tầng: nhận thức, hành vi và tài chính; ba tầng này không tương quan cao với nhau.",
+   "Càng về cuối chuỗi tác động, con số càng gần tiền nhưng càng lẫn ảnh hưởng của những yếu tố ngoài marketing.",
+   "MROI bằng lợi nhuận gộp tăng thêm trừ chi phí marketing, chia cho chi phí; cần nêu rõ loại, phạm vi, cách định giá và thời gian.",
+   "Tối đa hóa MROI không phải là tối đa hóa lợi nhuận: chỉ giữ khoản chi lợi suất cao nhất sẽ dẫn đến chi quá ít.",
+   "Phần «tăng thêm» chỉ biết được khi có nhóm đối chứng; so người thấy và không thấy quảng cáo dễ ước lượng quá cao."
+  ],
+  "terms": [
+   {
+    "t": "Lợi suất trên chi phí marketing (MROI, ROMI)",
+    "d": "Lợi nhuận gộp tăng thêm nhờ marketing trừ chi phí marketing, chia cho chi phí marketing."
+   },
+   {
+    "t": "Thị phần (market share)",
+    "d": "Phần doanh số của một thương hiệu trong tổng doanh số của ngành hàng trong một kỳ."
+   },
+   {
+    "t": "Tỷ lệ chuyển đổi (conversion rate)",
+    "d": "Tỷ lệ người thực hiện hành động mong muốn, như mua hàng, trên số người có cơ hội thực hiện."
+   },
+   {
+    "t": "Thiên lệch hoạt động (activity bias)",
+    "d": "Sai lệch do người thấy quảng cáo trong một ngày vốn hoạt động trực tuyến nhiều hơn hẳn vào ngày đó."
+   },
+   {
+    "t": "Nhóm đối chứng (control group)",
+    "d": "Nhóm không nhận tác động, dùng để ước lượng điều sẽ xảy ra nếu không có hoạt động marketing."
+   }
+  ],
+  "src": [
+   {
+    "c": "Hanssens, D. M., & Pauwels, K. H. (2016). Demonstrating the Value of Marketing. Journal of Marketing, 80(6), 173–190.",
+    "u": "https://doi.org/10.1509/jm.15.0417"
+   },
+   {
+    "c": "Farris, P. W., Bendle, N. T., Pfeifer, P. E., & Reibstein, D. J. (2010). Marketing Metrics: The Definitive Guide to Measuring Marketing Performance. Upper Saddle River, NJ: Pearson Education."
+   },
+   {
+    "c": "Farris, P. W., Hanssens, D. M., Lenskold, J. D., & Reibstein, D. J. (2015). Marketing Return on Investment: Seeking Clarity for Concept and Measurement. Applied Marketing Analytics, 1(3), 267–282."
+   },
+   {
+    "c": "Lewis, R. A., Rao, J. M., & Reiley, D. H. (2011). Here, There, and Everywhere: Correlated Online Behaviors Can Lead to Overestimates of the Effects of Advertising. Proceedings of the 20th International Conference on World Wide Web (WWW '11), 157–166.",
+    "u": "https://doi.org/10.1145/1963405.1963431"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một chiến dịch làm mức nhận biết thương hiệu tăng mạnh nhưng doanh số quý đó không đổi. Theo Hanssens và Pauwels (2016), cách đọc nào hợp lý nhất?",
+    "o": [
+     "Chuyện thường gặp, vì chỉ số các tầng vốn không tương quan cao",
+     "Số liệu đã sai, vì nhận biết tăng thì doanh số buộc phải tăng theo",
+     "Chiến dịch thất bại hẳn, vì chỉ doanh số mới là kết quả có thật",
+     "Chiến dịch thành công trọn vẹn, vì nhận biết mới là đích sau cùng"
+    ],
+    "a": 0,
+    "why": "Chỉ số thái độ, hành vi và tài chính không tương quan cao với nhau, nên một tầng tăng mà tầng khác đứng yên là chuyện thường gặp. Kết luận thành công hay thất bại hẳn từ một tầng duy nhất đều vượt quá dữ liệu."
+   },
+   {
+    "q": "Một chiến dịch tốn 200 triệu đồng và làm lợi nhuận gộp tăng thêm 260 triệu đồng. Theo công thức trong bài, MROI là bao nhiêu?",
+    "o": [
+     "130%, vì lấy lợi nhuận gộp tăng thêm chia cho chi phí chiến dịch",
+     "230%, vì cộng lợi nhuận tăng thêm với chi phí rồi chia cho chi phí",
+     "30%, vì lấy lợi nhuận gộp tăng thêm trừ chi phí rồi chia chi phí",
+     "60%, vì lấy phần lợi nhuận tăng thêm sau chi phí chia cho một trăm"
+    ],
+    "a": 2,
+    "why": "MROI = (260 − 200) / 200 = 30%. Con số 130% là tỷ lệ lợi nhuận gộp tăng thêm trên chi phí, chưa trừ chính khoản chi ấy; đây là cách nhầm phổ biến khiến lợi suất trông cao hơn."
+   },
+   {
+    "q": "Dữ liệu cho thấy những người thấy quảng cáo hôm nay tìm kiếm tên thương hiệu nhiều hơn hẳn người không thấy. Theo Lewis, Rao và Reiley (2011), vì sao chưa thể kết luận quảng cáo gây ra điều đó?",
+    "o": [
+     "Vì tìm kiếm tên thương hiệu không bao giờ dẫn đến việc mua hàng",
+     "Vì số người thấy quảng cáo luôn quá nhỏ để so sánh có ý nghĩa",
+     "Vì công cụ tìm kiếm ghi nhận sai phần lớn các lượt tìm kiếm",
+     "Vì người thấy quảng cáo hôm đó vốn làm nhiều thứ hơn trên mạng"
+    ],
+    "a": 3,
+    "why": "Đây là thiên lệch hoạt động: ai trực tuyến nhiều trong ngày thì vừa dễ thấy quảng cáo, vừa tìm kiếm nhiều hơn, dù quảng cáo không gây ra việc tìm kiếm. Chỉ nhóm đối chứng được chia ngẫu nhiên mới tách được hai thứ."
+   },
+   {
+    "q": "Một báo cáo ghi «MROI của kênh X là 400%» và không nói gì thêm. Theo Farris và cộng sự (2015), báo cáo này thiếu điều gì?",
+    "o": [
+     "Tên người phụ trách kênh và số nhân sự đã tham gia chiến dịch",
+     "Loại lợi suất, phạm vi khoản chi, cách định giá và khoảng thời gian",
+     "So sánh với mức lợi suất trung bình của các công ty trong ngành",
+     "Xác nhận của nền tảng quảng cáo rằng con số đã được kiểm tra"
+    ],
+    "a": 1,
+    "why": "Các tác giả đề nghị mỗi con số MROI nêu rõ đó là lợi suất tổng, tăng thêm hay biên, tính trên phạm vi chi nào, định giá bằng phương pháp gì và trong thời gian nào. Thiếu những điều này, hai con số MROI không so được với nhau."
+   },
+   {
+    "q": "Vì sao chọn phương án có MROI cao nhất không bảo đảm lợi nhuận cao nhất?",
+    "o": [
+     "Vì công thức MROI không đưa chi phí marketing vào phép tính",
+     "Vì lợi nhuận chỉ phụ thuộc giá bán chứ không phụ thuộc marketing",
+     "Vì khoản chi nhỏ có thể lợi suất cao nhưng mang về ít lợi nhuận",
+     "Vì MROI chỉ tính được cho quảng cáo truyền hình, không cho kênh số"
+    ],
+    "a": 2,
+    "why": "Lợi suất là tỷ lệ, lợi nhuận là số tuyệt đối. Khoản chi đầu tiên thường có lợi suất cao nhất; chi thêm làm lợi suất giảm nhưng tổng lợi nhuận vẫn có thể tăng, nên chỉ chạy theo MROI cao nhất dẫn đến chi quá ít."
+   },
+   {
+    "q": "Chỉ số nào dưới đây thuộc tầng hành vi trong chuỗi tác động của marketing?",
+    "o": [
+     "Tỷ lệ người nhớ ra tên thương hiệu khi được hỏi về ngành hàng",
+     "Lợi nhuận gộp tăng thêm trong quý sau khi trừ chi phí chiến dịch",
+     "Tỷ lệ người nói rằng họ có thiện cảm với thương hiệu của mình",
+     "Tỷ lệ hộ gia đình đã mua thương hiệu ít nhất một lần trong năm"
+    ],
+    "a": 3,
+    "why": "Độ thâm nhập đo việc người ta có mua hay không, tức hành vi. Mức nhớ tên và thiện cảm thuộc tầng nhận thức; lợi nhuận gộp tăng thêm thuộc tầng tài chính."
+   }
+  ],
+  "think": {
+   "q": "Hãy lấy một báo cáo kết quả gần đây của bạn hoặc của nhóm (không nhất thiết là marketing: có thể là đào tạo, bán hàng, một sáng kiến nội bộ). Con số chính trong đó thuộc tầng nào, được so với cái gì, và phần nào trong kết quả đằng nào cũng xảy ra dù không có hoạt động ấy?",
+   "pts": [
+    "Xếp được con số chính vào tầng nhận thức, hành vi hay tài chính và nêu tầng nào còn thiếu.",
+    "Chỉ ra phép so sánh đang dùng (trước và sau, nhóm này với nhóm kia) và điểm yếu của nó.",
+    "Nêu một nguyên nhân khác có thể tạo ra cùng kết quả, tương tự thiên lệch hoạt động.",
+    "Đề xuất một nhóm đối chứng khả thi, hoặc nói rõ vì sao không thể có.",
+    "Nếu có tính lợi suất: nói rõ phạm vi khoản chi và khoảng thời gian được tính."
+   ]
+  },
+  "vid": {
+   "id": "ROpbdO-gRUo",
+   "t": "Correlation and causality | Statistical studies | Probability and Statistics | Khan Academy",
+   "ch": "Khan Academy",
+   "lang": "en"
   }
  },
  {
@@ -677,176 +1415,12 @@
     "Phân biệt tương quan với kết quả đã qua và khả năng dự báo tương lai.",
     "Cân nhắc rủi ro bóp méo nếu chỉ số gắn với thưởng."
    ]
-  }
- },
- {
-  "id": "mk-05",
-  "dom": "mk",
-  "title": "Xây thương hiệu hay kích hoạt bán hàng: quy tắc 60/40 và phần chú thích bị quên",
-  "q": "Khuyến mãi cho thấy doanh số tăng ngay trong tuần, còn quảng cáo thương hiệu thì không. Vì sao nhiều bằng chứng lại cho rằng dồn tiền vào thứ đo được ngay có thể làm thương hiệu yếu đi?",
-  "lv": 2,
-  "secs": [
-   {
-    "h": "Thứ đo được ngay luôn thắng trong phòng họp",
-    "p": [
-     "Một chương trình giảm giá hay một chiến dịch quảng cáo kêu gọi «mua ngay» cho kết quả thấy được trong vài ngày. Một chiến dịch kể câu chuyện thương hiệu thì hiếm khi làm doanh số nhúc nhích trong tuần. Khi ngân sách bị siết và mỗi đồng phải chứng minh hiệu quả, tiền có xu hướng chảy về nơi đo được nhanh.",
-     "Vấn đề ít người nghĩ đến là **khoảng thời gian đo** tự nó đã quyết định kết quả. Nếu hai loại hoạt động tạo ra tác động theo hai nhịp thời gian khác nhau, thì báo cáo hằng tuần sẽ luôn nghiêng về một phía, bất kể phía nào có lợi hơn về lâu dài."
-    ]
-   },
-   {
-    "h": "Lập luận của Binet và Field",
-    "p": [
-     "Les Binet và Peter Field (2013) phân tích kho hồ sơ dự giải hiệu quả quảng cáo của Viện Quảng cáo Anh (IPA) và phân biệt hai loại hoạt động. **Kích hoạt bán hàng** (sales activation) nhắm vào người sắp mua, tạo ra đỉnh doanh số rõ nhưng tắt nhanh. **Xây thương hiệu** (brand building) nhắm rộng, tác động chậm, nhưng hiệu ứng tích lũy qua thời gian. Theo họ, trong ngắn hạn kích hoạt luôn trông hiệu quả hơn, còn sau khoảng sáu tháng trở lên thì xây thương hiệu mới là nguồn tăng trưởng chính [1].",
-     "Từ dữ liệu này, họ ước lượng rằng các chiến dịch hiệu quả nhất trung bình dành khoảng 60% ngân sách truyền thông cho xây thương hiệu và 40% cho kích hoạt [1]. Con số được truyền đi rộng rãi thành «quy tắc 60/40». Phần chú thích hay bị quên nằm trong công trình năm 2018 của chính hai tác giả: tỷ lệ tối ưu **thay đổi theo bối cảnh**, tùy ngành hàng, quy mô thương hiệu, kênh bán và giai đoạn phát triển [2]."
-    ]
-   },
-   {
-    "h": "Bằng chứng học thuật độc lập nói gì",
-    "p": [
-     "Ý tưởng về hai nhịp thời gian không chỉ dựa vào dữ liệu IPA. Lodish và cộng sự (1995) tổng hợp 55 thử nghiệm thực địa về quảng cáo truyền hình, trong đó các hộ gia đình được chia nhóm để nhận lượng quảng cáo khác nhau. Khi quảng cáo tạo ra mức tăng doanh số trong năm thử nghiệm, mức tăng cộng dồn của hai năm tiếp theo xấp xỉ bằng mức tăng của năm đầu, tức tác động dài hạn gấp khoảng đôi tác động đo được ban đầu. Khi năm đầu không có tác động thì về sau cũng không có [3].",
-     "Về phía khuyến mãi, Mela, Gupta và Lehmann (1997) theo dõi hơn tám năm dữ liệu mua hàng của một ngành hàng tiêu dùng và thấy khuyến mãi giá kéo dài làm người mua **nhạy cảm hơn với giá** và với khuyến mãi, còn quảng cáo có tác động ngược lại [4].",
-     "Tuy vậy, tác động của quảng cáo nhìn chung nhỏ. Phân tích tổng hợp của Sethuraman, Tellis và Briesch (2011) cho độ co giãn quảng cáo trung bình là 0,12 trong ngắn hạn và 0,24 trong dài hạn: tăng 10% chi quảng cáo đi kèm doanh số tăng khoảng 1,2% rồi 2,4% [5]. Tỷ lệ dài hạn gấp đôi ngắn hạn khớp với kết quả của Lodish, nhưng con số tuyệt đối nhắc rằng quảng cáo không phải đòn bẩy mạnh."
-    ]
-   },
-   {
-    "h": "Phản biện và giới hạn",
-    "p": [
-     "Kho dữ liệu IPA gồm các hồ sơ do chính doanh nghiệp và đại lý tự nộp để dự giải, với kết quả tự báo cáo [1]. Đây không phải mẫu ngẫu nhiên của mọi chiến dịch: chiến dịch thất bại hiếm khi được nộp. Giới nghiên cứu marketing, trong đó có Byron Sharp, đã phê bình rằng không thể rút ra một tỷ lệ ngân sách tối ưu từ loại dữ liệu này. Con số 60/40 vì thế nên được hiểu là một quan sát tương quan trên một mẫu đặc thù, không phải một hằng số.",
-     "Ranh giới giữa hai loại hoạt động cũng không luôn rõ. Một quảng cáo có thể vừa xây ký ức về thương hiệu vừa thúc mua ngay, và cách xếp loại ảnh hưởng đến tỷ lệ tính ra.",
-     "Các thử nghiệm của Lodish và nghiên cứu của Mela dựa trên hàng tiêu dùng đóng gói ở Mỹ trong thập niên 1980–1990 [3][4]. Mức độ đúng với dịch vụ, hàng lâu bền hay môi trường quảng cáo số hiện nay chưa được kiểm chứng tương đương."
-    ]
-   },
-   {
-    "h": "Vận dụng",
-    "p": [
-     "Điều có nền bằng chứng vững hơn cả không phải là con số 60/40 mà là nguyên tắc phía sau: tác động của xây thương hiệu đến chậm và kéo dài, nên mọi hệ thống chỉ đo trong vài tuần sẽ đánh giá thấp nó một cách có hệ thống.",
-     "Khi xem một báo cáo hiệu quả, hãy hỏi khoảng thời gian đo là bao lâu và liệu nó có đủ dài để hoạt động kia kịp cho kết quả. Khi một thương hiệu dựa ngày càng nhiều vào giảm giá, kết quả của Mela và cộng sự gợi ý nên theo dõi thêm tỷ trọng doanh số bán ở giá đầy đủ, vì đó là nơi độ nhạy giá lộ ra [4]."
-    ]
-   }
-  ],
-  "keys": [
-   "Kích hoạt bán hàng cho đỉnh doanh số nhanh nhưng tắt nhanh; xây thương hiệu tác động chậm nhưng tích lũy.",
-   "Khoảng thời gian đo quyết định hoạt động nào trông hiệu quả hơn: đo ngắn luôn nghiêng về kích hoạt.",
-   "Tỷ lệ 60/40 là mức trung bình trên dữ liệu hồ sơ dự giải của IPA và chính tác giả nói nó thay đổi theo bối cảnh.",
-   "Thử nghiệm thực địa cho thấy khi quảng cáo có tác dụng, tác động dài hạn gấp khoảng đôi tác động năm đầu.",
-   "Khuyến mãi giá kéo dài làm người mua nhạy cảm hơn với giá, theo dữ liệu hơn tám năm của Mela và cộng sự."
-  ],
-  "terms": [
-   {
-    "t": "Kích hoạt bán hàng (sales activation)",
-    "d": "Hoạt động nhắm vào người sắp mua để tạo doanh số ngay, như khuyến mãi hay quảng cáo kêu gọi mua."
-   },
-   {
-    "t": "Xây thương hiệu (brand building)",
-    "d": "Hoạt động tiếp cận rộng nhằm tạo ký ức và liên tưởng về thương hiệu, có tác động chậm và tích lũy."
-   },
-   {
-    "t": "Độ co giãn quảng cáo (advertising elasticity)",
-    "d": "Phần trăm thay đổi của doanh số khi chi tiêu quảng cáo thay đổi một phần trăm."
-   },
-   {
-    "t": "Độ nhạy giá (price sensitivity)",
-    "d": "Mức độ lượng mua của khách hàng thay đổi khi giá thay đổi."
-   },
-   {
-    "t": "Thiên lệch chọn mẫu (selection bias)",
-    "d": "Sai lệch phát sinh khi các trường hợp được đưa vào phân tích không đại diện cho toàn bộ tổng thể."
-   }
-  ],
-  "src": [
-   {
-    "c": "Binet, L., & Field, P. (2013). The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies. London: Institute of Practitioners in Advertising (IPA)."
-   },
-   {
-    "c": "Binet, L., & Field, P. (2018). Effectiveness in Context: A Manual for Brand Building. London: Institute of Practitioners in Advertising (IPA)."
-   },
-   {
-    "c": "Lodish, L. M., Abraham, M. M., Livelsberger, J., Lubetkin, B., Richardson, B., & Stevens, M. E. (1995). A Summary of Fifty-Five In-Market Experimental Estimates of the Long-Term Effect of TV Advertising. Marketing Science, 14(3, supplement), G133–G140."
-   },
-   {
-    "c": "Mela, C. F., Gupta, S., & Lehmann, D. R. (1997). The Long-Term Impact of Promotion and Advertising on Consumer Brand Choice. Journal of Marketing Research, 34(2), 248–261."
-   },
-   {
-    "c": "Sethuraman, R., Tellis, G. J., & Briesch, R. A. (2011). How Well Does Advertising Work? Generalizations from Meta-Analysis of Brand Advertising Elasticities. Journal of Marketing Research, 48(3), 457–471.",
-    "u": "https://doi.org/10.1509/jmkr.48.3.457"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Một công ty đánh giá mọi hoạt động marketing bằng doanh số trong bốn tuần sau khi chạy. Theo bài học, hệ quả có hệ thống nào dễ xảy ra?",
-    "o": [
-     "Hoạt động khuyến mãi bị đánh giá thấp vì tác động tắt quá nhanh",
-     "Hai loại hoạt động được đánh giá công bằng vì dùng chung thước đo",
-     "Hoạt động xây thương hiệu được đánh giá cao vì tiếp cận rộng hơn",
-     "Hoạt động xây thương hiệu bị đánh giá thấp vì tác động đến chậm"
-    ],
-    "a": 3,
-    "why": "Trong cửa sổ đo ngắn, kích hoạt bán hàng luôn trông hiệu quả hơn vì đỉnh doanh số của nó rơi trọn trong kỳ đo, còn tác động tích lũy của xây thương hiệu chưa kịp hiện ra. Cùng thước đo không có nghĩa là công bằng."
-   },
-   {
-    "q": "Cách hiểu nào về tỷ lệ 60/40 sát với nguồn gốc của nó nhất?",
-    "o": [
-     "Quy luật đã được chứng minh bằng thử nghiệm ngẫu nhiên trên mọi ngành",
-     "Mức trung bình quan sát trên hồ sơ dự giải, thay đổi theo bối cảnh",
-     "Tỷ lệ bắt buộc mà các hiệp hội quảng cáo quy định cho thành viên",
-     "Kết quả của một phân tích tổng hợp về độ co giãn quảng cáo năm 2011"
-    ],
-    "a": 1,
-    "why": "Con số đến từ phân tích tương quan trên kho hồ sơ dự giải của IPA, và công trình năm 2018 của chính các tác giả nhấn mạnh tỷ lệ tối ưu khác nhau theo ngành, quy mô, kênh. Nó không đến từ thử nghiệm ngẫu nhiên."
-   },
-   {
-    "q": "Vì sao kho dữ liệu hồ sơ dự giải có thể làm lệch kết luận về tỷ lệ ngân sách tối ưu?",
-    "o": [
-     "Vì chiến dịch thất bại hiếm khi được nộp và kết quả là tự báo cáo",
-     "Vì các hồ sơ đều thuộc cùng một ngành hàng và cùng một năm",
-     "Vì ban giám khảo đã sửa số liệu trước khi đưa vào kho dữ liệu",
-     "Vì các hồ sơ chỉ gồm chiến dịch khuyến mãi, không có quảng cáo"
-    ],
-    "a": 0,
-    "why": "Mẫu tự chọn (chỉ những chiến dịch đủ tự tin để dự giải) và số liệu tự báo cáo là hai nguồn thiên lệch chọn mẫu. Bài không nêu việc sửa số liệu hay hồ sơ chỉ thuộc một ngành."
-   },
-   {
-    "q": "Một thương hiệu nước giặt chạy khuyến mãi giá gần như liên tục trong ba năm. Dựa trên Mela, Gupta và Lehmann (1997), hệ quả dài hạn nào đáng lo nhất?",
-    "o": [
-     "Người mua quên hẳn thương hiệu vì không còn thấy quảng cáo",
-     "Người mua tăng lòng trung thành vì được hưởng lợi thường xuyên",
-     "Người mua trở nên nhạy cảm hơn với giá và quen chờ khuyến mãi",
-     "Người mua chuyển sang mua trực tuyến thay vì mua tại cửa hàng"
-    ],
-    "a": 2,
-    "why": "Nghiên cứu thấy khuyến mãi giá kéo dài làm tăng độ nhạy với giá và với khuyến mãi. Việc được lợi thường xuyên không chuyển thành trung thành theo dữ liệu này."
-   },
-   {
-    "q": "Độ co giãn quảng cáo ngắn hạn trung bình 0,12 có nghĩa gần đúng là gì?",
-    "o": [
-     "Tăng chi quảng cáo 10% đi kèm doanh số tăng khoảng 12%",
-     "Mỗi đồng chi cho quảng cáo mang về 0,12 đồng lợi nhuận ròng",
-     "Tăng chi quảng cáo 10% đi kèm doanh số tăng khoảng 1,2%",
-     "Có 12% chiến dịch quảng cáo tạo ra tác động đo được"
-    ],
-    "a": 2,
-    "why": "Độ co giãn là tỷ số giữa phần trăm thay đổi doanh số và phần trăm thay đổi chi quảng cáo: 10% × 0,12 = 1,2%. Nó không phải lợi nhuận trên mỗi đồng, cũng không phải tỷ lệ chiến dịch thành công."
-   },
-   {
-    "q": "Kết quả của Lodish và cộng sự (1995) hàm ý gì với một quảng cáo không tạo ra mức tăng doanh số nào trong năm đầu?",
-    "o": [
-     "Ít có cơ sở để kỳ vọng nó sẽ tạo ra tác động ở các năm sau",
-     "Tác động của nó sẽ xuất hiện gấp đôi vào năm thứ hai và thứ ba",
-     "Nó vẫn đang xây thương hiệu nên cần tiếp tục ít nhất hai năm",
-     "Nó chứng tỏ quảng cáo truyền hình không còn hiệu quả nữa"
-    ],
-    "a": 0,
-    "why": "Trong 55 thử nghiệm, tác động dài hạn chỉ xuất hiện khi đã có tác động ở năm thử nghiệm; không có tác động ban đầu thì về sau cũng không có. «Xây thương hiệu cần thời gian» vì thế không phải lý do để bỏ qua việc không có tín hiệu nào."
-   }
-  ],
-  "think": {
-   "q": "Trong công việc của bạn (hoặc một doanh nghiệp bạn biết rõ), hoạt động nào đang được đánh giá bằng kết quả tức thời và hoạt động nào cho kết quả chậm? Khoảng thời gian đo hiện tại đang làm lệch quyết định phân bổ nguồn lực theo hướng nào?",
-   "pts": [
-    "Phân loại được hoạt động cho kết quả nhanh và hoạt động cho kết quả tích lũy trong bối cảnh cụ thể.",
-    "Chỉ ra khoảng thời gian đo đang dùng và hoạt động nào bị thiệt vì nó.",
-    "Nêu một chỉ số theo dõi dài hạn phù hợp, ví dụ tỷ trọng doanh số ở giá đầy đủ.",
-    "Thừa nhận giới hạn của con số 60/40 và không áp dụng máy móc."
-   ]
+  },
+  "vid": {
+   "id": "YwLAGDlhLM8",
+   "t": "Downsides of the Net Promoter Score",
+   "ch": "NNgroup",
+   "lang": "en"
   }
  },
  {
@@ -1022,6 +1596,12 @@
     "Lường trước độ nhiễu và cỡ mẫu, không kết luận chắc chắn từ một phép thử nhỏ.",
     "Nêu nhóm khách nào có khả năng «đằng nào cũng mua»."
    ]
+  },
+  "vid": {
+   "id": "rneZwbvvmcg",
+   "t": "Study Finds Paid Search Ads Don't Always Pay Off",
+   "ch": "UC Berkeley Haas",
+   "lang": "en"
   }
  },
  {
@@ -1201,6 +1781,12 @@
     "Nêu cách kiểm tra lại: lặp lại, kéo dài hoặc thử trên một nhóm khác.",
     "Thừa nhận chi phí của sự thận trọng (thời gian, lượng mẫu) và cân nhắc với tầm quan trọng của quyết định."
    ]
+  },
+  "vid": {
+   "id": "42QuXLucH3Q",
+   "t": "Is Most Published Research Wrong?",
+   "ch": "Veritasium",
+   "lang": "en"
   }
  }
 ]

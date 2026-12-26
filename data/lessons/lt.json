@@ -1,5 +1,394 @@
 [
  {
+  "id": "lt-08",
+  "dom": "lt",
+  "title": "Bản đồ thế giới lượng tử: từ hạt nhân đến con chip, mọi thứ nối với nhau thế nào",
+  "q": "Màu ngọn lửa, độ cứng của mặt bàn, con chip trong điện thoại và lò phản ứng hạt nhân có vẻ chẳng liên quan gì nhau. Nếu chúng cùng tuân theo một bộ quy tắc thì bộ quy tắc ấy gồm những gì, và các mảnh ghép nối với nhau ra sao?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: «lượng tử» không ở đâu xa",
+    "p": [
+     "Nhắc tới «lượng tử», nhiều người nghĩ tới những thứ kỳ lạ và xa vời như máy tính của tương lai. Thật ra màu của ngọn lửa bếp ga, độ cứng của mặt bàn, con chip trong điện thoại đều là hiện tượng lượng tử: đó là bộ quy tắc mà mọi thứ ở thang nguyên tử tuân theo.",
+     "Bài này xếp kiến thức của lĩnh vực thành bản đồ ba tầng: **thành phần và lực**, **quy tắc**, rồi **những gì mọc lên từ quy tắc**. Chín bài còn lại mỗi bài nằm ở một ô trên bản đồ ấy."
+    ]
+   },
+   {
+    "h": "Tầng một: thành phần và bốn lực",
+    "p": [
+     "Nguyên tử gồm một hạt nhân mang điện dương và các electron mang điện âm bao quanh. Hạt nhân làm từ proton và neutron, gọi chung là nucleon, và nhỏ hơn nguyên tử hydro khoảng một trăm nghìn lần [1]. Đi sâu thêm một bậc, proton và neutron lại gồm các quark [2].",
+     "Vật lý hiện biết bốn lực cơ bản. Lực mạnh giữ các quark và các nucleon lại với nhau; nó mạnh nhất nhưng chỉ tác dụng trong khoảng cách cỡ hạt nhân. Lực điện từ yếu hơn khoảng một trăm lần nhưng có tầm xa vô hạn; nó giữ electron quanh hạt nhân và nối các nguyên tử thành phân tử. Lực yếu làm hạt này biến thành hạt khác, như trong một số kiểu phóng xạ. Lực hấp dẫn yếu hơn lực mạnh cỡ 10 mũ 38 lần nên không đáng kể ở thang hạt [2][3]. Tóm lại: **hạt nhân là lãnh địa của lực mạnh, còn nguyên tử, hóa học và vật liệu là lãnh địa của lực điện từ**."
+    ]
+   },
+   {
+    "h": "Tầng hai: bốn quy tắc lượng tử",
+    "p": [
+     "Biết thành phần và lực vẫn chưa đủ, vì ở thang này các hạt không chuyển động theo cơ học Newton mà theo bốn quy tắc sau.",
+     "Một, **lượng tử hóa**: một hệ bị giam, như electron trong nguyên tử, chỉ nhận một số mức năng lượng rời rạc, và ánh sáng trao đổi năng lượng theo từng phần gọi là photon (bài lt-09). Hai, **sóng và xác suất**: mỗi hạt được mô tả bằng một hàm sóng; bình phương độ lớn của nó cho xác suất tìm thấy hạt ở từng nơi, và các khả năng có thể giao thoa với nhau [4] (bài lt-02). Ba, **bất định**: không trạng thái nào có đồng thời vị trí và động lượng sắc nét (bài lt-03). Bốn, **loại trừ**: hai electron trong một nguyên tử không thể có cùng bộ bốn số lượng tử [5] (bài lt-01)."
+    ]
+   },
+   {
+    "h": "Tầng ba: từ quy tắc mọc lên thế giới",
+    "p": [
+     "Ghép hai tầng trên lại sẽ thấy một chuỗi nhân quả. Lực điện từ kéo electron về hạt nhân; lượng tử hóa và bất định khiến electron không rơi vào mà chiếm những mức năng lượng xác định; nguyên lý loại trừ buộc các electron xếp lần lượt lên các lớp, lớp thứ n chứa tối đa 2n² electron. Tính chất hóa học do các electron lớp ngoài cùng quyết định, nên những nguyên tố có lớp ngoài giống nhau nằm chung một cột của bảng tuần hoàn [5].",
+     "Khi rất nhiều nguyên tử xếp sát nhau thành vật rắn, các mức năng lượng riêng lẻ tách thành những dải gần như liên tục. Dải cao nhất đã đầy electron hay còn chỗ, và khe năng lượng tới dải kế tiếp rộng hay hẹp, quyết định vật dẫn điện, cách điện hay bán dẫn [5]. Con chip, đèn LED và laser đều khai thác cấu trúc này.",
+     "Nhánh hạt nhân chạy song song, với một khác biệt lớn về thang năng lượng. Bứt electron khỏi nguyên tử hydro cần 13,6 electronvolt, còn năng lượng liên kết trong hạt nhân vào khoảng 8 triệu electronvolt cho mỗi nucleon [1]. Vì thế phản ứng hóa học không đụng tới hạt nhân, còn phản ứng hạt nhân tỏa năng lượng lớn hơn rất nhiều (bài lt-10). Hiệu ứng đường hầm nối hai nhánh: nó chi phối phóng xạ alpha, phản ứng trong Mặt Trời và cả bộ nhớ flash (bài lt-04).",
+     "Tầng trên cùng là công nghệ lượng tử thế hệ mới, điều khiển trực tiếp chồng chập và rối của từng hệ riêng lẻ: máy tính lượng tử và mật mã (các bài lt-05, lt-06, lt-07). Giải Nobel Vật lý 2025 vinh danh việc phát hiện hiệu ứng đường hầm lượng tử vĩ mô và sự lượng tử hóa năng lượng trong một mạch điện [6]."
+    ]
+   },
+   {
+    "h": "Giới hạn của bản đồ",
+    "p": [
+     "Bản đồ này có hai chỗ cần đọc dè dặt. Thứ nhất, lực hấp dẫn chưa nằm trong Mô hình Chuẩn của vật lý hạt; theo CERN, việc dung hòa nó với lý thuyết lượng tử đến nay vẫn là bài toán khó [3]. Thứ hai, các quy tắc cho dự đoán khớp với thực nghiệm, nhưng ý nghĩa của hàm sóng còn nhiều cách diễn giải; giáo trình chỉ ghi nhận cách diễn giải Copenhagen là cách được dạy phổ biến nhất [4]."
+    ]
+   },
+   {
+    "h": "Vận dụng: ba câu hỏi định vị",
+    "p": [
+     "Gặp một hiện tượng hay một mẩu tin có chữ «lượng tử», hãy đặt ba câu hỏi. Nó thuộc tầng nào: hạt nhân, nguyên tử, vật liệu hay thông tin? Lực nào chi phối và thang năng lượng cỡ nào? Quy tắc nào trong bốn quy tắc đang được dùng?",
+     "Ví dụ, đèn LED thuộc tầng vật liệu, do lực điện từ chi phối, dùng quy tắc lượng tử hóa. Nhà máy điện hạt nhân thuộc tầng hạt nhân, do lực mạnh chi phối, thang năng lượng cao hơn cỡ một triệu lần. Còn một sản phẩm «vòng tay lượng tử» mà không chỉ ra được tầng, lực và quy tắc nào thì không nằm ở đâu trên bản đồ."
+    ]
+   }
+  ],
+  "keys": [
+   "Lĩnh vực có ba tầng: thành phần và lực (hạt nhân, electron, bốn lực), bộ quy tắc lượng tử, và những cấu trúc mọc lên từ quy tắc (nguyên tử, bảng tuần hoàn, vật rắn, công nghệ).",
+   "Lực mạnh chi phối hạt nhân; lực điện từ chi phối nguyên tử, hóa học và vật liệu; hai thang năng lượng chênh nhau cỡ một triệu lần.",
+   "Bốn quy tắc cốt lõi là lượng tử hóa, hàm sóng và xác suất, bất định, và nguyên lý loại trừ.",
+   "Nguyên lý loại trừ xếp electron thành lớp, sinh ra bảng tuần hoàn; trong vật rắn các mức tách thành dải, quyết định chất dẫn điện, cách điện hay bán dẫn.",
+   "Bản đồ có giới hạn: lực hấp dẫn chưa nằm trong Mô hình Chuẩn, và ý nghĩa của hàm sóng còn nhiều cách diễn giải."
+  ],
+  "terms": [
+   {
+    "t": "Nucleon",
+    "d": "Tên gọi chung của proton và neutron, hai loại hạt cấu tạo nên hạt nhân nguyên tử."
+   },
+   {
+    "t": "Bốn lực cơ bản (fundamental forces)",
+    "d": "Lực mạnh, lực điện từ, lực yếu và lực hấp dẫn; mọi tương tác đã biết trong tự nhiên đều quy về bốn lực này."
+   },
+   {
+    "t": "Mô hình Chuẩn (Standard Model)",
+    "d": "Lý thuyết mô tả các hạt vật chất (quark, lepton) và ba lực mạnh, điện từ, yếu; chưa bao gồm lực hấp dẫn."
+   },
+   {
+    "t": "Lượng tử hóa (quantization)",
+    "d": "Việc một đại lượng, như năng lượng của hệ bị giam, chỉ nhận những giá trị rời rạc thay vì mọi giá trị liên tục."
+   },
+   {
+    "t": "Dải năng lượng (energy band)",
+    "d": "Tập hợp rất nhiều mức năng lượng sít nhau của electron trong vật rắn, hình thành khi các nguyên tử xếp gần nhau."
+   },
+   {
+    "t": "Electronvolt (eV)",
+    "d": "Đơn vị năng lượng ở thang nguyên tử; liên kết hóa học vào cỡ vài eV, liên kết hạt nhân vào cỡ triệu eV cho mỗi nucleon."
+   }
+  ],
+  "src": [
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 10.1 «Properties of Nuclei» và mục 10.2 «Nuclear Binding Energy». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei"
+   },
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 11.1 «Introduction to Particle Physics». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics"
+   },
+   {
+    "c": "CERN (truy cập 2026). The Standard Model. Trang giới thiệu khoa học chính thức của Tổ chức Nghiên cứu Hạt nhân châu Âu.",
+    "u": "https://home.cern/science/physics/standard-model"
+   },
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 7.1 «Wave Functions». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions"
+   },
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 8.4 «The Exclusion Principle and the Periodic Table» và mục 9.5 «Band Theory of Solids». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/8-4-the-exclusion-principle-and-the-periodic-table"
+   },
+   {
+    "c": "The Royal Swedish Academy of Sciences (2025). The Nobel Prize in Physics 2025 (J. Clarke, M. H. Devoret, J. M. Martinis): «for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit».",
+    "u": "https://www.nobelprize.org/prizes/physics/2025/summary/"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao các phản ứng hóa học như đốt cháy hay ăn mòn không làm biến đổi hạt nhân của những nguyên tử tham gia?",
+    "o": [
+     "Vì hạt nhân trung hòa điện nên không chịu tác dụng nào từ các electron",
+     "Vì năng lượng hóa học cỡ electronvolt, nhỏ hơn liên kết hạt nhân cỡ triệu lần",
+     "Vì lực hấp dẫn giữ hạt nhân chặt đến mức không một phản ứng nào tác động tới được",
+     "Vì hạt nhân nằm quá xa các electron nên lực điện từ không vươn tới được"
+    ],
+    "a": 1,
+    "why": "Liên kết hóa học ở thang electronvolt, còn liên kết hạt nhân vào khoảng 8 triệu electronvolt cho mỗi nucleon, nên phản ứng hóa học không đủ năng lượng để đụng tới hạt nhân. Hạt nhân mang điện dương và chính lực điện từ của nó giữ electron."
+   },
+   {
+    "q": "Lực nào giữ các nguyên tử trong một phân tử nước lại với nhau, và lực nào giữ các proton trong hạt nhân oxy?",
+    "o": [
+     "Lực hấp dẫn giữ phân tử, lực điện từ giữ các proton trong hạt nhân",
+     "Lực mạnh giữ phân tử, còn lực yếu giữ các proton trong hạt nhân",
+     "Lực điện từ giữ phân tử, lực yếu giữ các proton trong hạt nhân",
+     "Lực điện từ giữ phân tử, lực mạnh giữ các proton trong hạt nhân"
+    ],
+    "a": 3,
+    "why": "Nguyên tử, phân tử và vật liệu là lãnh địa của lực điện từ; hạt nhân là lãnh địa của lực mạnh, vốn chỉ tác dụng ở khoảng cách cỡ hạt nhân. Lực yếu làm hạt biến đổi chứ không giữ hạt nhân; lực hấp dẫn quá yếu ở thang này."
+   },
+   {
+    "q": "Natri và kali có tính chất hóa học rất giống nhau. Theo bản đồ trong bài, nguyên nhân nằm ở đâu?",
+    "o": [
+     "Lớp electron ngoài cùng của chúng có cấu trúc giống nhau",
+     "Hạt nhân của chúng có số neutron đúng bằng nhau",
+     "Khối lượng nguyên tử của chúng gần như bằng nhau",
+     "Chúng chịu lực hấp dẫn của Trái Đất mạnh gần như ngang nhau"
+    ],
+    "a": 0,
+    "why": "Tính chất hóa học do electron lớp ngoài cùng quyết định; natri và kali cùng có một electron ở lớp ngoài nên nằm chung một cột của bảng tuần hoàn. Số neutron và khối lượng không quyết định tính chất hóa học."
+   },
+   {
+    "q": "Silic dẫn điện rất kém ở nhiệt độ thấp nhưng dẫn khá hơn khi ấm lên. Cách giải thích nào khớp với tầng vật rắn của bản đồ?",
+    "o": [
+     "Nhiệt làm hạt nhân silic phân rã và phóng ra thêm electron tự do",
+     "Nhiệt làm lực hấp dẫn giữa các nguyên tử silic yếu đi đáng kể",
+     "Khe năng lượng hẹp nên nhiệt đưa được một số electron lên dải trên",
+     "Nhiệt làm nguyên lý loại trừ ngừng áp dụng cho các electron lớp ngoài"
+    ],
+    "a": 2,
+    "why": "Chất bán dẫn có dải dưới đầy electron và một khe năng lượng hẹp; chuyển động nhiệt đủ đưa một số electron qua khe lên dải trên, nơi chúng dẫn điện được. Nhiệt độ phòng không tác động tới hạt nhân và không tắt được nguyên lý loại trừ."
+   },
+   {
+    "q": "Một quảng cáo nói «vòng tay lượng tử giúp cân bằng năng lượng cơ thể». Câu hỏi nào dựa đúng vào bản đồ để thẩm định?",
+    "o": [
+     "Vòng tay này được sản xuất ở nước nào và giá bán hiện nay là bao nhiêu",
+     "Hiệu ứng thuộc tầng nào, do lực nào và quy tắc lượng tử nào chi phối",
+     "Vòng tay này đã có bao nhiêu người nổi tiếng đeo thử và khen ngợi",
+     "Vòng tay này có đẹp và có hợp với trang phục thường ngày của bạn hay không"
+    ],
+    "a": 1,
+    "why": "Một hiện tượng lượng tử thật luôn chỉ ra được nó thuộc tầng nào, lực nào chi phối, thang năng lượng nào và dùng quy tắc nào. Xuất xứ, giá hay lời khen không cho biết gì về cơ chế vật lý."
+   },
+   {
+    "q": "Phát biểu nào mô tả đúng một giới hạn hiện nay của bức tranh được trình bày trong bài?",
+    "o": [
+     "Cơ học lượng tử cho dự đoán sai ở thang nguyên tử nên cần thay thế",
+     "Lực điện từ chưa được mô tả trong Mô hình Chuẩn của vật lý hạt",
+     "Lực hấp dẫn chưa được đưa vào Mô hình Chuẩn của vật lý hạt",
+     "Nguyên lý loại trừ đã bị thực nghiệm bác bỏ với nguyên tử nặng"
+    ],
+    "a": 2,
+    "why": "Theo CERN, lực hấp dẫn không thuộc Mô hình Chuẩn vì chưa dung hòa được với lý thuyết lượng tử. Lực điện từ thì nằm trong mô hình; các quy tắc lượng tử vẫn khớp với thực nghiệm ở thang nguyên tử."
+   }
+  ],
+  "think": {
+   "q": "Hãy chọn một công nghệ hoặc sản phẩm bạn dùng hằng ngày (màn hình, pin mặt trời, máy chụp cộng hưởng từ, thẻ nhớ, đèn LED…) và định vị nó trên bản đồ ba tầng của bài.",
+   "pts": [
+    "Nêu công nghệ và hiện tượng vật lý cốt lõi mà nó dựa vào.",
+    "Chỉ ra tầng (hạt nhân, nguyên tử, vật liệu hay thông tin) và lực chi phối, kèm thang năng lượng ước chừng.",
+    "Chỉ ra ít nhất một trong bốn quy tắc lượng tử đang được khai thác và nó thể hiện ra sao.",
+    "Nêu một điều về công nghệ ấy mà bạn chưa giải thích được, và bài nào trong lĩnh vực có thể trả lời."
+   ]
+  },
+  "vid": {
+   "id": "gAFAj3pzvAA",
+   "t": "The Map of Quantum Physics",
+   "ch": "Domain of Science",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "lt-09",
+  "dom": "lt",
+  "title": "Năng lượng đi theo từng «gói»: vì sao đèn đỏ sáng mấy cũng không bật nổi electron",
+  "q": "Chiếu ánh sáng đỏ thật mạnh vào một tấm kim loại, không electron nào bật ra; đổi sang tia tử ngoại rất yếu, electron bật ra tức thì. Nếu ánh sáng chỉ là sóng thì điều này vô lý. Vậy năng lượng thật ra được trao đổi như thế nào?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: ba điều mà sóng ánh sáng không giải thích nổi",
+    "p": [
+     "Cuối thế kỷ 19, ánh sáng được hiểu là sóng điện từ: sóng càng mạnh thì mang càng nhiều năng lượng. Theo đó, chiếu ánh sáng đủ mạnh vào kim loại thì electron phải bật ra, bất kể màu gì; ánh sáng yếu thì electron cần thời gian tích đủ năng lượng.",
+     "Thí nghiệm về hiệu ứng quang điện cho kết quả ngược lại ở cả ba điểm. Dưới một tần số giới hạn riêng của từng kim loại, không electron nào bật ra dù chùm sáng mạnh đến đâu. Trên tần số ấy, electron bật ra gần như tức thì, kể cả khi ánh sáng rất yếu. Và tăng cường độ chỉ làm số electron tăng, còn động năng lớn nhất của chúng không đổi [1]."
+    ]
+   },
+   {
+    "h": "Planck: năng lượng chỉ đổi theo từng nấc",
+    "p": [
+     "Lời giải bắt đầu từ một bài toán khác: bức xạ của vật nóng. Lý thuyết cổ điển dự đoán vật nóng phát bức xạ mạnh vô hạn ở bước sóng ngắn («thảm họa tử ngoại»), trong khi phép đo cho thấy cường độ ở vùng tử ngoại là hữu hạn. Năm 1900, Max Planck khớp được với số liệu bằng một giả thiết lạ: các dao động tử trong vật chỉ có thể mang năng lượng bằng một số nguyên lần của hf, trong đó f là tần số và h là một hằng số mới [1]. Năng lượng vì thế được trao đổi theo từng phần, gọi là **lượng tử**.",
+     "Hằng số Planck cực nhỏ, cỡ 6,626 × 10⁻³⁴ joule giây, nên ở thang đời thường các nấc sát nhau đến mức không đo nổi [1]. Planck nhận giải Nobel Vật lý 1918 vì phát hiện các lượng tử năng lượng [4]."
+    ]
+   },
+   {
+    "h": "Einstein: bản thân ánh sáng đi theo từng hạt",
+    "p": [
+     "Năm 1905, Einstein đi xa hơn Planck một bước: chính ánh sáng gồm những lượng tử rời rạc, về sau gọi là photon, mỗi photon mang năng lượng hf và trao trọn năng lượng ấy cho một electron [1]. Ba điều bí ẩn được giải cùng lúc. Electron chỉ thoát khỏi kim loại nếu một photon đủ trả «phí thoát», gọi là công thoát; nhiều photon yếu không góp lại được cho một electron. Không cần thời gian tích lũy vì mỗi lần trao đổi là một photon với một electron. Cường độ lớn hơn nghĩa là nhiều photon hơn, nên nhiều electron hơn, nhưng năng lượng của từng electron chỉ phụ thuộc tần số.",
+     "Ví dụ, natri có công thoát 2,46 electronvolt, ứng với bước sóng giới hạn 504 nanômét, trong vùng nhìn thấy; bạc cần bước sóng ngắn hơn khoảng 262 nanômét, tức tia tử ngoại [1]. Einstein nhận giải Nobel Vật lý 1921, đặc biệt vì phát hiện định luật của hiệu ứng quang điện [5]."
+    ]
+   },
+   {
+    "h": "Từ photon đến các mức năng lượng của nguyên tử",
+    "p": [
+     "Nếu ánh sáng đi theo từng gói thì nguyên tử phát sáng thế nào? Năm 1885, Balmer tìm ra công thức cho các vạch quang phổ của hydro; mắt người thấy được bốn vạch, ở 656, 486, 434 và 410 nanômét [2]. Vì sao chỉ những màu ấy thì khi đó chưa ai hiểu.",
+     "Năm 1913, Bohr đề xuất rằng electron trong nguyên tử chỉ có thể ở một số mức năng lượng nhất định. Với hydro, mức thấp nhất là âm 13,6 electronvolt, các mức cao hơn bằng con số ấy chia cho bình phương số thứ tự của mức. Khi electron chuyển từ mức cao xuống mức thấp, nguyên tử phát ra một photon mang **đúng phần chênh lệch** giữa hai mức; hấp thụ thì ngược lại [2]. Mỗi nguyên tố có bộ mức riêng nên có bộ vạch riêng, như một dấu vân tay.",
+     "Vì sao lại có mức rời rạc? Năm 1924, de Broglie nêu giả thuyết rằng electron cũng có tính sóng. Một sóng bị giam, giống dây đàn kẹp hai đầu, chỉ tồn tại ở những dạng vừa khít; sóng electron khép kín quanh hạt nhân cũng vậy, và điều kiện ấy cho lại đúng quy tắc của Bohr. Năm 1927, Davisson và Germer quan sát được electron nhiễu xạ trên tinh thể niken, xác nhận tính sóng của nó [2]."
+    ]
+   },
+   {
+    "h": "Giới hạn: những gì không nên suy ra",
+    "p": [
+     "Mô hình Bohr chỉ là bước trung gian: nó pha quỹ đạo cổ điển với điều kiện lượng tử và không mô tả được nguyên tử nhiều hơn một electron [2]. Cơ học lượng tử về sau thay quỹ đạo bằng hàm sóng (bài lt-01), nhưng giữ hai ý cốt lõi: mức năng lượng rời rạc và photon mang phần chênh lệch.",
+     "Photon cũng không phải viên bi nhỏ: ánh sáng vẫn giao thoa như sóng, chỉ trao đổi năng lượng theo từng gói (bài lt-02). Còn «bước nhảy lượng tử» trong vật lý là một thay đổi theo nấc rất nhỏ, trái với nghĩa «đột phá lớn» thường dùng."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Màu của nguồn sáng nhân tạo do khoảng cách giữa các mức năng lượng quyết định. Trong laser, một photon có năng lượng khớp với khe giữa hai mức kích cho nguyên tử phát thêm một photon giống hệt, nên ánh sáng laser đơn sắc. Đĩa CD dùng laser 780 nanômét, DVD 650, Blu-ray 405; bước sóng ngắn hơn hội tụ thành điểm nhỏ hơn nên đọc được vết ghi sít hơn [3].",
+     "Trong đo lường, từ đợt sửa đổi hệ SI thông qua năm 2018, hằng số Planck được ấn định giá trị chính xác 6,62607015 × 10⁻³⁴ joule giây, và kilôgam được định nghĩa dựa trên nó thay cho khối kim loại mẫu [6].",
+     "Trong suy luận hằng ngày, hãy hỏi hai câu tách biệt về mọi loại bức xạ: có bao nhiêu photon (cường độ), và mỗi photon mang bao nhiêu năng lượng (tần số). Nhiều photon yếu không thay thế được một photon đủ mạnh."
+    ]
+   }
+  ],
+  "keys": [
+   "Năng lượng được trao đổi theo từng phần rời rạc (lượng tử); với ánh sáng tần số f, mỗi phần là một photon mang năng lượng hf.",
+   "Trong hiệu ứng quang điện, tần số quyết định electron có bật ra không và nhanh cỡ nào; cường độ chỉ quyết định số electron.",
+   "Electron trong nguyên tử chỉ ở những mức năng lượng rời rạc; photon phát ra hay hấp thụ mang đúng phần chênh lệch giữa hai mức, nên mỗi nguyên tố có bộ vạch quang phổ riêng.",
+   "Mức năng lượng rời rạc vì electron có tính sóng và sóng bị giam chỉ tồn tại ở những dạng vừa khít (de Broglie, 1924).",
+   "Mô hình Bohr chỉ đúng cho nguyên tử một electron; photon không phải viên bi, và «bước nhảy lượng tử» là một thay đổi rất nhỏ."
+  ],
+  "terms": [
+   {
+    "t": "Lượng tử năng lượng (energy quantum)",
+    "d": "Phần năng lượng nhỏ nhất, bằng hf, mà một dao động tần số f có thể trao đổi."
+   },
+   {
+    "t": "Photon",
+    "d": "Lượng tử của ánh sáng; mang năng lượng bằng hằng số Planck nhân với tần số."
+   },
+   {
+    "t": "Hằng số Planck (Planck constant)",
+    "d": "Hằng số tự nhiên h, khoảng 6,626 × 10⁻³⁴ joule giây, nối năng lượng của một lượng tử với tần số của nó."
+   },
+   {
+    "t": "Công thoát (work function)",
+    "d": "Năng lượng tối thiểu cần để bứt một electron ra khỏi bề mặt một kim loại; mỗi kim loại có giá trị riêng."
+   },
+   {
+    "t": "Mức năng lượng (energy level)",
+    "d": "Một trong những giá trị năng lượng rời rạc mà electron trong nguyên tử có thể có."
+   },
+   {
+    "t": "Sóng vật chất (matter wave)",
+    "d": "Sóng gắn với một hạt có động lượng p, bước sóng bằng hằng số Planck chia cho p, theo giả thuyết de Broglie."
+   }
+  ],
+  "src": [
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 6.1 «Blackbody Radiation» và mục 6.2 «Photoelectric Effect». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect"
+   },
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 6.4 «Bohr's Model of the Hydrogen Atom» và mục 6.5 «De Broglie's Matter Waves». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom"
+   },
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 8.6 «Lasers». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers"
+   },
+   {
+    "c": "The Royal Swedish Academy of Sciences. The Nobel Prize in Physics 1918 (Max Planck): «in recognition of the services he rendered to the advancement of Physics by his discovery of energy quanta».",
+    "u": "https://www.nobelprize.org/prizes/physics/1918/summary/"
+   },
+   {
+    "c": "The Royal Swedish Academy of Sciences. The Nobel Prize in Physics 1921 (Albert Einstein): «for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect».",
+    "u": "https://www.nobelprize.org/prizes/physics/1921/summary/"
+   },
+   {
+    "c": "Bureau International des Poids et Mesures (BIPM). The SI: defining constants (giá trị ấn định của hằng số Planck theo Đại hội cân đo lần thứ 26, tháng 11/2018); xem thêm NIST, «Kilogram: Introduction».",
+    "u": "https://www.bipm.org/en/measurement-units/si-defining-constants"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Chiếu vào kim loại ánh sáng có tần số thấp hơn tần số giới hạn, rồi tăng cường độ lên gấp trăm lần. Theo cách giải thích của Einstein, điều gì xảy ra?",
+    "o": [
+     "Electron bật ra sau một thời gian chờ đủ lâu để tích lũy năng lượng",
+     "Electron bật ra nhiều gấp trăm lần vì chùm sáng mang nhiều năng lượng hơn",
+     "Vẫn không có electron nào bật ra vì từng photon chưa đủ năng lượng",
+     "Electron bật ra ít nhưng với động năng lớn gấp trăm lần so với trước"
+    ],
+    "a": 2,
+    "why": "Mỗi electron nhận năng lượng từ một photon; nếu photon không đủ công thoát thì thêm bao nhiêu photon cũng vậy. Tích lũy dần là dự đoán của lý thuyết sóng cổ điển, đã bị thí nghiệm bác bỏ."
+   },
+   {
+    "q": "Với ánh sáng đã vượt tần số giới hạn, tăng cường độ chùm sáng (giữ nguyên màu) sẽ làm thay đổi điều gì?",
+    "o": [
+     "Số electron bật ra mỗi giây tăng, động năng cực đại của chúng không đổi",
+     "Động năng cực đại của electron tăng, số electron bật ra mỗi giây không đổi",
+     "Công thoát của kim loại giảm xuống nên electron bật ra dễ dàng hơn trước",
+     "Tần số của từng photon tăng lên nên mỗi electron nhận nhiều năng lượng hơn"
+    ],
+    "a": 0,
+    "why": "Cường độ lớn hơn nghĩa là nhiều photon hơn, nên nhiều electron hơn. Động năng cực đại bằng năng lượng photon trừ công thoát, chỉ phụ thuộc tần số; cường độ không đổi được tần số hay công thoát."
+   },
+   {
+    "q": "Vì sao quang phổ phát xạ của khí hydro gồm những vạch riêng rẽ thay vì một dải màu liên tục?",
+    "o": [
+     "Vì khí hydro quá loãng nên chỉ phát được một ít ánh sáng ở vài màu nhất định",
+     "Vì mắt người và máy đo chỉ nhạy với một vài bước sóng nhất định của ánh sáng",
+     "Vì các nguyên tử hydro va chạm nhau và lọc bớt đi phần lớn các bước sóng",
+     "Vì electron chỉ chuyển giữa các mức rời rạc, photon mang đúng hiệu hai mức"
+    ],
+    "a": 3,
+    "why": "Năng lượng photon bằng hiệu giữa hai mức năng lượng; vì các mức rời rạc nên chỉ có một số bước sóng nhất định. Các vạch là tính chất của nguyên tử, không do máy đo hay mật độ khí."
+   },
+   {
+    "q": "Giả thuyết sóng vật chất của de Broglie giúp hiểu điều gì về các mức năng lượng mà mô hình Bohr chỉ áp đặt?",
+    "o": [
+     "Electron là sóng nên không còn mang điện tích và không bị hạt nhân hút nữa",
+     "Sóng bị giam chỉ tồn tại ở những dạng vừa khít, nên năng lượng rời rạc",
+     "Sóng electron lan nhanh hơn ánh sáng nên thoát khỏi mọi quỹ đạo cố định",
+     "Electron là sóng nên có thể nhận bất kỳ giá trị năng lượng nào tùy ý"
+    ],
+    "a": 1,
+    "why": "Giống dây đàn kẹp hai đầu chỉ rung ở một số nốt, sóng electron khép kín quanh hạt nhân chỉ có một số dạng vừa khít, mỗi dạng ứng với một mức năng lượng. Tính sóng dẫn tới rời rạc chứ không dẫn tới tùy ý."
+   },
+   {
+    "q": "Một người nói: «Bước nhảy lượng tử nghĩa là một thay đổi cực lớn». So với nội dung vật lý, nhận xét nào đúng?",
+    "o": [
+     "Đúng, vì mỗi bước nhảy giải phóng năng lượng cỡ một phản ứng hạt nhân",
+     "Đúng, vì electron phải vượt khoảng cách rất lớn giữa các nguyên tử",
+     "Sai, vì trong nguyên tử năng lượng luôn thay đổi liên tục và trơn tru",
+     "Sai, vì đó là thay đổi theo nấc rời rạc, rất nhỏ so với thang đời thường"
+    ],
+    "a": 3,
+    "why": "Bước nhảy lượng tử là việc chuyển giữa hai mức rời rạc, với năng lượng cỡ vài electronvolt, cực nhỏ ở thang đời thường. Điểm đặc biệt là tính rời rạc, không phải độ lớn."
+   },
+   {
+    "q": "Đầu đọc Blu-ray dùng laser 405 nanômét, đầu đọc CD dùng laser 780 nanômét. Phát biểu nào đúng về photon của hai loại laser này?",
+    "o": [
+     "Photon của laser Blu-ray mang năng lượng lớn hơn vì tần số cao hơn",
+     "Photon của laser CD mang năng lượng lớn hơn vì bước sóng dài hơn",
+     "Hai loại photon mang năng lượng bằng nhau, chỉ khác nhau về số lượng",
+     "Năng lượng photon chỉ phụ thuộc công suất đầu đọc, không phụ thuộc màu"
+    ],
+    "a": 0,
+    "why": "Năng lượng photon bằng hf; bước sóng ngắn hơn nghĩa là tần số cao hơn, nên photon 405 nanômét mang nhiều năng lượng hơn photon 780 nanômét. Công suất chỉ quyết định số photon mỗi giây."
+   }
+  ],
+  "think": {
+   "q": "Trong công việc của bạn có tình huống nào mà «nhiều lần tác động yếu» không thay thế được «một tác động đủ ngưỡng» (giống nhiều photon đỏ không thay được một photon tử ngoại)? Hãy phân tích một ví dụ.",
+   "pts": [
+    "Mô tả tình huống và chỉ rõ đâu là «ngưỡng» cần vượt.",
+    "Giải thích vì sao các tác động dưới ngưỡng không cộng dồn được, hoặc chỉ ra trường hợp chúng thật ra cộng dồn được.",
+    "Phân biệt hai đại lượng tương tự cường độ (số lần) và tần số (độ lớn mỗi lần) trong tình huống đó.",
+    "Nêu giới hạn của phép so sánh: hệ con người khác hệ vật lý ở điểm nào."
+   ]
+  },
+  "vid": {
+   "id": "vuGpUFjLaYE",
+   "t": "Photoelectric effect | Electronic structure of atoms | Chemistry | Khan Academy",
+   "ch": "Khan Academy Organic Chemistry",
+   "lang": "en"
+  }
+ },
+ {
   "id": "lt-01",
   "dom": "lt",
   "title": "Nguyên tử gần như «rỗng», vậy vì sao bạn không lọt qua mặt ghế?",
@@ -167,6 +556,12 @@
     "Phân biệt phần đã có bằng chứng hoặc chứng minh với phần chỉ «nghe hợp lý».",
     "Đề xuất một cách kiểm tra cụ thể (dữ liệu, thử nghiệm, phản ví dụ) để biết quy tắc còn thiếu thành phần gì."
    ]
+  },
+  "vid": {
+   "id": "EK_6OzZAh5k",
+   "t": "How Electron Spin Makes Matter Possible",
+   "ch": "PBS Space Time",
+   "lang": "en"
   }
  },
  {
@@ -342,6 +737,12 @@
     "Chỉ ra bước nhảy từ dữ kiện ở thang nguyên tử sang kết luận ở thang con người và vì sao mất kết hợp chặn bước nhảy đó.",
     "Nêu câu hỏi kiểm chứng bạn sẽ đặt cho người đưa ra tuyên bố."
    ]
+  },
+  "vid": {
+   "id": "GzbKb59my3U",
+   "t": "Single Photon Interference",
+   "ch": "Veritasium",
+   "lang": "en"
   }
  },
  {
@@ -519,6 +920,208 @@
     "Giải thích vì sao gọi đó là «nguyên lý bất định» là dùng sai khái niệm.",
     "Đề xuất thay đổi thiết kế phép đo để giảm tác động (đo gián tiếp, đo không báo trước, lấy mẫu độc lập…)."
    ]
+  },
+  "vid": {
+   "id": "MBnnXbOM5S4",
+   "t": "The more general uncertainty principle, regarding Fourier transforms",
+   "ch": "3Blue1Brown",
+   "lang": "en"
+  }
+ },
+ {
+  "id": "lt-10",
+  "dom": "lt",
+  "title": "Hạt nhân nguyên tử: vì sao tách hạt nặng và ghép hạt nhẹ đều tỏa năng lượng",
+  "q": "Các proton cùng mang điện dương bị ép sát nhau mà hạt nhân không nổ tung. Rồi cùng một kho năng lượng ấy lại được lấy ra bằng hai cách ngược nhau: tách hạt nhân nặng và ghép hạt nhân nhẹ. Quy luật nào đứng sau những điều này?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: một hạt nhân lẽ ra phải nổ tung",
+    "p": [
+     "Hạt nhân gồm proton mang điện dương và neutron không mang điện, gọi chung là nucleon. Số proton Z quyết định nguyên tố; tổng số nucleon A là số khối. Các hạt nhân cùng Z nhưng khác số neutron là các đồng vị: hydro thường không có neutron, deuterium có một, tritium có hai [1]. Việc phát hiện neutron mang lại cho James Chadwick giải Nobel Vật lý 1935 [5].",
+     "Hai câu hỏi nảy ra. Các proton đẩy nhau bằng lực điện và bị ép trong vùng nhỏ hơn nguyên tử cỡ một trăm nghìn lần [1], sao hạt nhân không văng ra? Và vì sao lấy được năng lượng bằng hai cách trái ngược: tách hạt nhân nặng (phân hạch) và ghép hạt nhân nhẹ (nhiệt hạch)?"
+    ]
+   },
+   {
+    "h": "Cuộc giằng co giữa hai lực",
+    "p": [
+     "Trong hạt nhân có hai lực đối nghịch. Lực hạt nhân mạnh hút các nucleon lại với nhau nhưng tầm rất ngắn: mỗi nucleon chỉ hút những nucleon kề bên. Lực đẩy điện thì tầm xa: mỗi proton đẩy mọi proton khác trong hạt nhân [1]. Hạt nhân càng lớn, lực đẩy cộng dồn càng nhanh, còn mỗi nucleon vẫn chỉ hút hàng xóm.",
+     "Hệ quả thấy ngay trên bảng các hạt nhân bền. Hạt nhân nhẹ có số neutron bằng số proton; hạt nhân nặng cần dư neutron, vì neutron góp lực hút mà không góp lực đẩy. Với Z bằng 80, số neutron vào khoảng 120 [1]. Thể tích hạt nhân tỉ lệ với số nucleon: các nucleon xếp sít nhau như phân tử trong giọt chất lỏng, khối lượng riêng cỡ 2,3 × 10¹⁷ kilôgam trên mét khối [1]."
+    ]
+   },
+   {
+    "h": "Khối lượng «mất tích» và đường cong năng lượng liên kết",
+    "p": [
+     "Cân một hạt nhân rồi cân riêng từng proton, neutron của nó: hạt nhân luôn nhẹ hơn tổng các thành phần. Phần hụt ấy, nhân với bình phương tốc độ ánh sáng, chính là **năng lượng liên kết**: năng lượng đã tỏa ra khi hạt nhân hình thành, cũng là năng lượng phải bỏ vào để tách rời nó [2].",
+     "Chia năng lượng liên kết cho số nucleon ta được thước đo độ bền của hạt nhân. Giá trị này từ 6 đến 10 triệu electronvolt, trung bình khoảng 8, so với 13,6 electronvolt để bứt electron khỏi nguyên tử hydro [2]. Vẽ theo số khối, nó tạo thành một đường cong có đỉnh ở vùng sắt (số khối 56). Bên trái đỉnh, lực hút hạt nhân chiếm ưu thế nên hạt nhân lớn hơn thì liên kết chặt hơn. Bên phải đỉnh, lực đẩy điện lấn dần và liên kết lỏng đi [2].",
+     "Đây là lời giải cho nghịch lý: **phản ứng nào đưa sản phẩm về gần vùng sắt hơn thì tỏa năng lượng**. Ghép hạt nhân nhẹ là leo lên đỉnh từ bên trái; tách hạt nhân nặng là leo lên từ bên phải [2]."
+    ]
+   },
+   {
+    "h": "Ba kiểu biến đổi của hạt nhân",
+    "p": [
+     "Phóng xạ: hạt nhân không bền tự biến đổi. Chu kỳ bán rã là thời gian để một nửa số hạt nhân ban đầu phân rã. Carbon-14 có chu kỳ bán rã 5.730 năm; sinh vật chết thì ngừng nạp carbon mới, nên lượng carbon-14 còn lại cho biết tuổi của mẫu, dùng được tới khoảng 50.000 năm [3].",
+     "Phân hạch: hạt nhân urani-235 hấp thụ một neutron rồi vỡ thành hai mảnh, trung bình tỏa khoảng 200 triệu electronvolt và phát thêm neutron; các neutron ấy gây phân hạch tiếp, thành phản ứng dây chuyền. Trong lò phản ứng, chất làm chậm hãm tốc độ neutron để chúng dễ gây phân hạch, còn thanh điều khiển hấp thụ neutron để chỉnh tốc độ phản ứng. Lò đầu tiên do Fermi dựng, chạy ngày 2 tháng 12 năm 1942 tại Đại học Chicago [4]. Otto Hahn nhận giải Nobel Hóa học 1944 vì phát hiện sự phân hạch của hạt nhân nặng [5].",
+     "Nhiệt hạch: trong Mặt Trời, chuỗi proton–proton biến bốn hạt nhân hydro thành một hạt nhân heli, tỏa khoảng 26 triệu electronvolt. Trên Trái Đất, phản ứng được theo đuổi là deuterium với tritium, tỏa 17,6 triệu electronvolt. Nhiệt hạch cần nhiệt độ cỡ chục triệu kelvin [4]; vì sao nhiệt độ ấy đủ là chuyện của bài lt-04."
+    ]
+   },
+   {
+    "h": "Giới hạn và những điều dễ hiểu sai",
+    "p": [
+     "Chu kỳ bán rã là quy luật thống kê cho số đông: nó cho biết một mẫu lớn giảm thế nào, không cho biết khi nào một hạt nhân riêng lẻ phân rã.",
+     "So sánh phân hạch với nhiệt hạch phải nói rõ đơn vị. Theo giáo trình, mỗi phân hạch tỏa năng lượng gấp khoảng mười lần một phản ứng nhiệt hạch, nhưng tính trên mỗi kilôgam nhiên liệu thì deuterium–tritium lại cho gấp khoảng bốn lần [4].",
+     "Nhiệt hạch có kiểm soát vẫn là bài toán mở. Ngày 5 tháng 12 năm 2022, cơ sở NIF của Mỹ lần đầu thu được năng lượng nhiệt hạch (3,15 megajoule) lớn hơn năng lượng laser tới bia (2,05 megajoule); chính thông cáo của Bộ Năng lượng Mỹ nói còn cần nhiều phát triển khoa học và công nghệ nữa mới tới điện nhiệt hạch [6]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Đọc tin về năng lượng hạt nhân, hãy hỏi phản ứng đi về phía nào của đường cong, và năng lượng được so trên đại lượng gì: mỗi phản ứng hay mỗi kilôgam, laser tới bia hay điện năng cả cơ sở tiêu thụ.",
+     "Nghe chữ «phóng xạ», hãy hỏi chu kỳ bán rã. Số phân rã mỗi giây tỉ lệ nghịch với chu kỳ bán rã [3]: với cùng số hạt nhân, chất chu kỳ ngắn bức xạ mạnh nhưng chóng hết, chất chu kỳ rất dài bức xạ yếu nhưng dai dẳng. Stronti-90, chu kỳ 28,8 năm [3], sau khoảng 58 năm vẫn còn một phần tư."
+    ]
+   }
+  ],
+  "keys": [
+   "Hạt nhân bền nhờ lực mạnh tầm ngắn thắng lực đẩy điện tầm xa giữa các proton; hạt nhân càng nặng càng cần dư neutron.",
+   "Hạt nhân nhẹ hơn tổng các nucleon của nó; phần khối lượng hụt ứng với năng lượng liên kết theo hệ thức năng lượng bằng khối lượng nhân bình phương tốc độ ánh sáng.",
+   "Năng lượng liên kết trên mỗi nucleon đạt đỉnh ở vùng sắt, nên ghép hạt nhân nhẹ (nhiệt hạch) và tách hạt nhân nặng (phân hạch) đều tỏa năng lượng.",
+   "Chu kỳ bán rã là quy luật thống kê: sau mỗi chu kỳ còn một nửa; chu kỳ càng ngắn thì bức xạ càng mạnh nhưng càng chóng hết.",
+   "Thí nghiệm NIF năm 2022 thu năng lượng nhiệt hạch lớn hơn năng lượng laser tới bia, nhưng điện nhiệt hạch vẫn còn cần nhiều bước phát triển."
+  ],
+  "terms": [
+   {
+    "t": "Đồng vị (isotope)",
+    "d": "Các hạt nhân có cùng số proton nhưng khác số neutron, thuộc cùng một nguyên tố."
+   },
+   {
+    "t": "Lực hạt nhân mạnh (strong nuclear force)",
+    "d": "Lực hút tầm rất ngắn giữa các nucleon kề nhau, giữ hạt nhân khỏi vỡ ra vì lực đẩy điện."
+   },
+   {
+    "t": "Độ hụt khối (mass defect)",
+    "d": "Hiệu giữa tổng khối lượng các nucleon đứng riêng và khối lượng của hạt nhân tạo từ chúng."
+   },
+   {
+    "t": "Năng lượng liên kết riêng (binding energy per nucleon)",
+    "d": "Năng lượng liên kết chia cho số nucleon; càng lớn thì hạt nhân càng bền."
+   },
+   {
+    "t": "Phân hạch (fission)",
+    "d": "Quá trình một hạt nhân nặng vỡ thành các hạt nhân nhẹ hơn, kèm theo neutron và năng lượng."
+   },
+   {
+    "t": "Nhiệt hạch (fusion)",
+    "d": "Quá trình các hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn, cần nhiệt độ rất cao."
+   }
+  ],
+  "src": [
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 10.1 «Properties of Nuclei». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei"
+   },
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 10.2 «Nuclear Binding Energy». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy"
+   },
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 10.3 «Radioactive Decay». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay"
+   },
+   {
+    "c": "Ling, S. J., Sanny, J., & Moebs, W. (2016). University Physics Volume 3, mục 10.5 «Fission» và mục 10.6 «Nuclear Fusion». OpenStax.",
+    "u": "https://openstax.org/books/university-physics-volume-3/pages/10-5-fission"
+   },
+   {
+    "c": "The Royal Swedish Academy of Sciences. The Nobel Prize in Physics 1935 (James Chadwick): «for the discovery of the neutron»; The Nobel Prize in Chemistry 1944 (Otto Hahn): «for his discovery of the fission of heavy nuclei».",
+    "u": "https://www.nobelprize.org/prizes/physics/1935/summary/"
+   },
+   {
+    "c": "U.S. Department of Energy (2022). DOE National Laboratory Makes History by Achieving Fusion Ignition. Thông cáo báo chí, tháng 12/2022.",
+    "u": "https://www.energy.gov/articles/doe-national-laboratory-makes-history-achieving-fusion-ignition"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao các hạt nhân nặng bền thường có số neutron nhiều hơn hẳn số proton?",
+    "o": [
+     "Vì neutron nặng hơn proton rất nhiều nên kéo hạt nhân lại bằng lực hấp dẫn",
+     "Vì neutron mang điện âm nên trung hòa bớt điện tích dương của các proton",
+     "Vì proton tự biến thành neutron mỗi khi hạt nhân hấp thụ thêm một electron",
+     "Vì neutron góp thêm lực hút hạt nhân mà không góp thêm lực đẩy điện"
+    ],
+    "a": 3,
+    "why": "Lực đẩy điện giữa các proton cộng dồn khi hạt nhân lớn lên; neutron không mang điện nên thêm lực hút hạt nhân mà không thêm lực đẩy. Neutron và proton có khối lượng xấp xỉ nhau, và lực hấp dẫn không đáng kể ở thang này."
+   },
+   {
+    "q": "Khối lượng một hạt nhân heli nhỏ hơn tổng khối lượng hai proton và hai neutron đứng riêng. Phần chênh lệch ấy nói lên điều gì?",
+    "o": [
+     "Phép cân ở thang hạt nhân có sai số lớn nên con số không đáng tin cậy",
+     "Nó ứng với năng lượng đã tỏa ra khi các nucleon liên kết lại với nhau",
+     "Một phần nucleon đã biến mất hẳn khỏi hạt nhân trong lúc nó hình thành",
+     "Các electron quanh hạt nhân đã lấy bớt khối lượng của những nucleon ấy"
+    ],
+    "a": 1,
+    "why": "Độ hụt khối nhân với bình phương tốc độ ánh sáng là năng lượng liên kết, tức năng lượng tỏa ra khi hạt nhân hình thành. Số nucleon vẫn đủ bốn; thứ giảm đi là khối lượng của hệ."
+   },
+   {
+    "q": "Dựa vào đường cong năng lượng liên kết riêng, vì sao phân hạch urani và nhiệt hạch hydro cùng tỏa năng lượng?",
+    "o": [
+     "Sản phẩm của chúng đều gần vùng sắt hơn, nơi nucleon liên kết chặt nhất",
+     "Hai phản ứng đều phá hủy hoàn toàn các nucleon và biến chúng thành nhiệt",
+     "Hai phản ứng đều làm tăng số proton nên lực đẩy điện sinh thêm công",
+     "Sản phẩm của chúng đều nặng hơn nguyên liệu nên chứa nhiều năng lượng hơn"
+    ],
+    "a": 0,
+    "why": "Đỉnh của đường cong nằm ở vùng sắt; đi về phía đỉnh từ bên nào thì các nucleon cũng liên kết chặt hơn và phần chênh lệch tỏa ra. Số nucleon được bảo toàn trong hai loại phản ứng."
+   },
+   {
+    "q": "Một mẫu gỗ cổ còn một phần tư lượng carbon-14 so với gỗ tươi. Biết chu kỳ bán rã của carbon-14 là 5.730 năm, tuổi của mẫu gỗ vào khoảng bao nhiêu?",
+    "o": [
+     "Khoảng 1.400 năm, vì lấy chu kỳ bán rã chia cho bốn",
+     "Khoảng 5.700 năm, vì mẫu đã qua một chu kỳ bán rã",
+     "Khoảng 11.500 năm, vì mẫu đã qua hai chu kỳ bán rã",
+     "Khoảng 23.000 năm, vì lấy chu kỳ bán rã nhân với bốn"
+    ],
+    "a": 2,
+    "why": "Sau một chu kỳ còn một nửa, sau hai chu kỳ còn một phần tư, nên tuổi mẫu là hai lần 5.730 năm, khoảng 11.500 năm. Lượng còn lại giảm theo cấp số nhân, không giảm đều theo thời gian."
+   },
+   {
+    "q": "Trong lò phản ứng phân hạch, thanh điều khiển có vai trò gì đối với phản ứng dây chuyền?",
+    "o": [
+     "Làm chậm neutron nhanh để chúng dễ gây phân hạch tiếp theo hơn",
+     "Cung cấp thêm urani-235 mới khi nhiên liệu trong lò cạn dần đi",
+     "Hấp thụ bớt neutron để giữ tốc độ phản ứng ở mức mong muốn",
+     "Biến nhiệt của phản ứng thành điện năng đưa lên lưới truyền tải"
+    ],
+    "a": 2,
+    "why": "Thanh điều khiển hấp thụ neutron, nhờ đó chỉnh số neutron tiếp tục gây phân hạch. Việc làm chậm neutron là vai trò của chất làm chậm, hai thứ dễ bị lẫn với nhau."
+   },
+   {
+    "q": "Tin tức viết: «Thí nghiệm nhiệt hạch thu về nhiều năng lượng hơn năng lượng laser chiếu vào bia». Cách hiểu nào thận trọng và đúng nhất?",
+    "o": [
+     "Điện nhiệt hạch thương mại đã sẵn sàng, chỉ còn chờ xây nhà máy",
+     "Đây là mốc khoa học thật, nhưng chưa phải một nhà máy phát điện",
+     "Kết quả vô nghĩa vì nhiệt hạch vi phạm định luật bảo toàn năng lượng",
+     "Thí nghiệm chứng tỏ phân hạch đã lỗi thời và cần đóng ngay các lò"
+    ],
+    "a": 1,
+    "why": "Thí nghiệm NIF tháng 12 năm 2022 so năng lượng nhiệt hạch với năng lượng laser tới bia; chính thông cáo nói còn cần nhiều phát triển khoa học và công nghệ. Nhiệt hạch không vi phạm bảo toàn năng lượng: năng lượng đến từ độ hụt khối."
+   }
+  ],
+  "think": {
+   "q": "Hãy tìm một bản tin gần đây về năng lượng hạt nhân, nhiệt hạch hoặc chất phóng xạ (trong nước hay quốc tế) và đọc lại nó bằng các khái niệm của bài.",
+   "pts": [
+    "Xác định bản tin nói về phóng xạ, phân hạch hay nhiệt hạch, và phản ứng đi về phía nào của đường cong năng lượng liên kết.",
+    "Kiểm tra các con số: năng lượng được so trên đại lượng gì, chu kỳ bán rã là bao nhiêu.",
+    "Chỉ ra chỗ bản tin nói quá hoặc bỏ sót so với nguồn gốc (thông cáo, báo cáo kỹ thuật).",
+    "Nêu câu hỏi bạn sẽ đặt cho tác giả bản tin để làm rõ."
+   ]
+  },
+  "vid": {
+   "id": "lUhJL7o6_cA",
+   "t": "Nuclear Physics: Crash Course Physics #45",
+   "ch": "CrashCourse",
+   "lang": "en"
   }
  },
  {
@@ -692,6 +1295,12 @@
     "Chỉ ra quyết định nào sẽ khác đi nếu tính đúng theo hàm mũ.",
     "Liên hệ với ví dụ trong bài (chu kỳ bán rã hoặc độ bền dữ liệu của flash) để thấy điểm tương đồng về cấu trúc."
    ]
+  },
+  "vid": {
+   "id": "Yg0LT3n4mYY",
+   "t": "Quantum Tunneling Explained | Perimeter Institute for Theoretical Physics",
+   "ch": "Perimeter Institute for Theoretical Physics",
+   "lang": "en"
   }
  },
  {
@@ -874,6 +1483,12 @@
     "Nêu giả thuyết «ảnh hưởng trực tiếp» và cần can thiệp gì để phân biệt với giả thuyết trên.",
     "Rút ra điểm tương đồng với bài: tương quan chỉ thấy được khi so hai bộ dữ liệu, và tự nó chưa cho biết cơ chế."
    ]
+  },
+  "vid": {
+   "id": "ZuvK-od647c",
+   "t": "Quantum Entanglement & Spooky Action at a Distance",
+   "ch": "Veritasium",
+   "lang": "en"
   }
  },
  {
@@ -1054,6 +1669,12 @@
     "Yêu cầu so sánh với thuật toán cổ điển tốt nhất hiện có trên chính dữ liệu của đơn vị, và bằng chứng đã bình duyệt.",
     "Tách rủi ro thật cần hành động sớm (mật mã) khỏi cơ hội còn xa, và nêu tiêu chí dừng thử nghiệm."
    ]
+  },
+  "vid": {
+   "id": "RQWpF2Gb-gU",
+   "t": "But what is quantum computing?  (Grover's Algorithm)",
+   "ch": "3Blue1Brown",
+   "lang": "en"
   }
  },
  {
@@ -1236,6 +1857,12 @@
     "Thừa nhận z không biết chắc và lập luận theo kịch bản thay vì một con số duy nhất.",
     "Xác định dữ liệu chịu rủi ro «thu trước, giải sau» và nêu bước đầu tiên cụ thể (kiểm kê, hỏi nhà cung cấp, yêu cầu linh hoạt mật mã)."
    ]
+  },
+  "vid": {
+   "id": "-UrdExQW0cs",
+   "t": "What makes quantum computers SO powerful?",
+   "ch": "Veritasium",
+   "lang": "en"
   }
  }
 ]
