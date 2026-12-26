@@ -208,7 +208,7 @@ rồi mở http://localhost:8766. Cấu hình sẵn tên `trithuc` trong `..\.cl
 **Thêm / sửa bài học**: sửa `data/lessons/<id>.json` theo `docs/SOAN-BAI.md` → `python -I -B scripts/validate_lessons.py` phải ✓ hết → (nên) `python -I -B scripts/check_links.py` → tăng `?v=N` → đẩy.
 **Thêm lĩnh vực**: thêm vào `DOMS` (core.js) + tệp `data/lessons/<id>.json` + bảng trong `docs/SOAN-BAI.md`.
 **Thêm nguồn tin / mục tin**: sửa `FEEDS` / `CATS` trong `scripts/fetch_news.py`, chạy `--probe`, đẩy.
-**Phát hành**: (1) đổi mọi `?v=N` trong `index.html` và `manifest.webmanifest` nếu icon đổi, (2) chạy thử trên localhost: một buổi học trọn, bảng tin, bong bóng, bản điện thoại, (3) `git add -A && git commit && git push origin main`, (4) xem tab Actions xanh, mở trang thật.
+**Phát hành**: (1) đổi mọi `?v=N` trong `index.html` và `manifest.webmanifest` nếu icon đổi, (2) chạy thử trên localhost: một buổi học trọn, bảng tin, bong bóng, bản điện thoại, (3) `git add -A && git commit`, rồi `git fetch origin && git merge --no-edit origin/main` (kho luôn có commit bản tin mới do Actions ghi; KHÔNG dùng `pull --rebase` hay autostash: trên Google Drive nó từng làm rơi thay đổi vào stash), rồi `git push origin main`, (4) xem tab Actions xanh, mở trang thật.
 **Đổi icon**: sửa `scripts/make_icons.py` và `assets/logo.svg` → `python -I -B scripts/make_icons.py` → tăng `?v=` của icon.
 
 **Nhân bản thành app khác** (ví dụ một bộ môn khác): chép cả thư mục → đổi `KEY`/`BAK`/tên IndexedDB trong core.js, các khóa `tt.*` trong sync/lock/update/news, `FILE` và tên tệp workflow nhắc học trong sync.js → đổi `DOMS` và bài học → đổi tên, màu (`:root` trong css), logo → kho GitHub mới, bật Pages nguồn «GitHub Actions».
