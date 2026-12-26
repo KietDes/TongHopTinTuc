@@ -4,7 +4,7 @@
 
 ## Trạng thái (2026-12-26)
 
-- Phiên bản đang phát: **v1** tại https://kietdes.github.io/TongHopTinTuc/
+- Mã v1 đã ở trên `main`. **GitHub Pages CHƯA bật** (lúc kết thúc phiên 1): quy trình `site.yml` chạy xanh tới bước lấy tin rồi dừng ở `configure-pages`. Cách bật: kho → Settings → Pages → Source chọn «GitHub Actions», rồi tab Actions → «Lay tin va phat trang» → Run workflow. Sau đó trang ở https://kietdes.github.io/TongHopTinTuc/
 - Kho: `KietDes/TongHopTinTuc`, nhánh `main`. GitHub Pages lấy nguồn từ **GitHub Actions** (quy trình `site.yml`).
 - 91 bài học, 13 lĩnh vực, mọi tệp qua `validate_lessons.py`.
 - Bảng tin tự chạy theo lịch 4 lần mỗi ngày.
