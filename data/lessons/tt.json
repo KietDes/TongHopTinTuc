@@ -1,0 +1,1240 @@
+[
+ {
+  "id": "tt-01",
+  "dom": "tt",
+  "title": "Tin sai chạy nhanh hơn tin đúng: lỗi của bot hay của người?",
+  "q": "Ai cũng đoán tin sai lan nhanh là do tài khoản máy và thuật toán. Bộ dữ liệu lớn về chuyện này lại chỉ vào một thủ phạm khác. Đó là ai, và kết luận ấy vững đến đâu?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Một lời giải thích dễ chịu",
+    "p": [
+     "Khi một tin thất thiệt lan khắp mạng, lời giải thích thường nghe nhất là có một «đội quân» tài khoản tự động (bot) đẩy tin, hoặc thuật toán của nền tảng ưu ái nội dung giật gân. Cách giải thích này dễ chịu ở chỗ nó đặt lỗi ra ngoài người dùng bình thường.",
+     "Năm 2018, ba nhà nghiên cứu ở Viện Công nghệ Massachusetts (MIT) công bố trên tạp chí Science một phân tích cho phép kiểm tra giả định ấy bằng dữ liệu. Kết quả không khớp với trực giác. [1]"
+    ]
+   },
+   {
+    "h": "Dữ liệu cho thấy gì",
+    "p": [
+     "Vosoughi, Roy và Aral thu thập các câu chuyện lan trên Twitter trong giai đoạn 2006–2017 đã được sáu tổ chức kiểm chứng độc lập xếp loại đúng hoặc sai: khoảng 126.000 câu chuyện, do khoảng 3 triệu người đăng hơn 4,5 triệu lần. Sáu tổ chức này đồng thuận với nhau 95–98% về cách xếp loại. [1]",
+     "Ở mọi nhóm chủ đề, tin sai đi xa hơn, nhanh hơn, sâu hơn và rộng hơn tin đúng. Chênh lệch lớn nhất nằm ở tin chính trị, so với tin về khủng bố, thiên tai, khoa học, truyền thuyết đô thị hay tài chính. Theo ước lượng của nhóm tác giả, một tin sai có khả năng được đăng lại cao hơn tin đúng khoảng 70%, kể cả sau khi tính đến tuổi tài khoản, mức độ hoạt động và số người theo dõi của người đăng đầu tiên. [1]",
+     "Điểm đáng chú ý nhất: khi dùng công cụ nhận diện để loại các tài khoản máy khỏi dữ liệu, kết luận không đổi. Bot đẩy tin đúng và tin sai với tốc độ như nhau. Phần chênh lệch đến từ **con người**. [1]"
+    ]
+   },
+   {
+    "h": "Vì sao người thật lại chuộng tin sai",
+    "p": [
+     "Nhóm tác giả đưa ra hai manh mối. Thứ nhất là **tính mới lạ**: tin sai khác với những gì người dùng đã thấy trước đó nhiều hơn tin đúng. Thứ hai là cảm xúc: phần trả lời dưới tin sai thể hiện sợ hãi, ghê tởm và ngạc nhiên; dưới tin đúng là mong đợi, buồn, vui và tin cậy. [1]",
+     "Pennycook và cộng sự (2021, Nature) bổ sung một lời giải thích khác. Trong các khảo sát thử nghiệm của họ, việc tiêu đề đúng hay sai ảnh hưởng mạnh đến đánh giá «tin này có chính xác không», nhưng ảnh hưởng rất ít đến ý định chia sẻ, dù phần lớn người tham gia nói rằng chỉ nên chia sẻ tin chính xác. Nhóm tác giả kết luận: nhiều người chia sẻ tin sai không phải vì tin nó, mà vì lúc bấm nút, sự chú ý của họ đặt vào thứ khác. Khi được nhắc khéo nghĩ về độ chính xác, chất lượng tin họ chia sẻ tăng lên, kể cả trong một thử nghiệm thực địa trên Twitter. [4]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Kết quả năm 2018 hay bị kể lại quá tay. Mẫu nghiên cứu chỉ gồm những tin **đã được kiểm chứng**, tức những tin đủ gây tranh cãi để có người đi kiểm. Nó không đại diện cho toàn bộ tin tức, và chỉ phản ánh Twitter đến năm 2017. [1]",
+     "Juul và Ugander (2021, PNAS) phân tích lại chính bộ dữ liệu này. Khi so các chuỗi lan truyền có cùng kích thước, những khác biệt về cấu trúc mà bài gốc báo cáo gần như được giải thích hết bởi việc chuỗi tin sai lớn hơn. Theo họ, tin sai và tin đúng lan theo cơ chế khá giống nhau; khác biệt chủ yếu là tin sai «dễ lây» hơn ở mỗi bước. [2]",
+     "Lan nhanh cũng không có nghĩa là chiếm phần lớn những gì người dùng nhìn thấy. Grinberg và cộng sự (2019, Science) khảo sát cử tri có đăng ký ở Mỹ trên Twitter trong kỳ bầu cử 2016 và thấy mức độ cực kỳ tập trung: 1% số người chiếm 80% lượt tiếp xúc với nguồn tin giả, 0,1% chiếm gần 80% lượt chia sẻ. Với người dùng ở mọi khuynh hướng, tin chính trị vẫn chủ yếu đến từ báo chí chính thống. [3]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Ba nhóm bằng chứng gợi ý cùng một hướng: điểm can thiệp nằm ở khoảnh khắc trước khi bấm chia sẻ. Một tin vừa rất lạ vừa khiến ta sợ hoặc phẫn nộ mang đúng hai dấu hiệu mà nghiên cứu gắn với tin sai [1]. Đó là lúc nên hỏi «điều này có chính xác không» trước khi hỏi «có đáng chia sẻ không» [4].",
+     "Với người làm truyền thông trong tổ chức, dữ liệu của Grinberg nhắc một việc cụ thể: trước khi kết luận «cả mạng đang nói về chuyện này», hãy kiểm tra xem lượt chia sẻ có dồn vào một nhóm rất nhỏ tài khoản hay không. [3]"
+    ]
+   }
+  ],
+  "keys": [
+   "Trong dữ liệu Twitter 2006–2017, tin sai đã qua kiểm chứng lan xa và nhanh hơn tin đúng, và phần chênh lệch đến từ người thật chứ không phải tài khoản máy.",
+   "Tin sai thường mới lạ hơn và gợi sợ hãi, ghê tởm, ngạc nhiên; đó là hai đặc điểm gắn với việc được đăng lại nhiều.",
+   "Nhiều người chia sẻ tin sai vì không chú ý đến độ chính xác lúc chia sẻ, không hẳn vì họ tin nó.",
+   "Lan nhanh không đồng nghĩa với phổ biến: tiếp xúc và chia sẻ tin giả tập trung ở một nhóm rất nhỏ người dùng.",
+   "Mẫu chỉ gồm tin đã được kiểm chứng trên một nền tảng, nên không thể suy rộng thành «phần lớn tin trên mạng là sai»."
+  ],
+  "terms": [
+   {
+    "t": "Chuỗi lan truyền (cascade)",
+    "d": "Toàn bộ các lượt đăng lại nối tiếp nhau bắt nguồn từ một bài đăng gốc."
+   },
+   {
+    "t": "Tài khoản máy (bot)",
+    "d": "Tài khoản mạng xã hội do phần mềm điều khiển tự động thay vì một người thật."
+   },
+   {
+    "t": "Giả thuyết mới lạ (novelty hypothesis)",
+    "d": "Giả thuyết rằng thông tin khác với những gì người ta từng thấy thì dễ được chia sẻ hơn."
+   },
+   {
+    "t": "Nhắc về độ chính xác (accuracy prompt)",
+    "d": "Can thiệp nhỏ khiến người dùng nghĩ đến việc tin có đúng không trước khi chia sẻ."
+   },
+   {
+    "t": "Tổ chức kiểm chứng (fact-checking organization)",
+    "d": "Đơn vị chuyên thẩm định độ đúng sai của các tuyên bố đang lưu hành và công bố kết quả."
+   }
+  ],
+  "src": [
+   {
+    "c": "Vosoughi, S., Roy, D., & Aral, S. (2018). The spread of true and false news online. Science, 359(6380), 1146–1151.",
+    "u": "https://doi.org/10.1126/science.aap9559"
+   },
+   {
+    "c": "Juul, J. L., & Ugander, J. (2021). Comparing information diffusion mechanisms by matching on cascade size. Proceedings of the National Academy of Sciences, 118(46), e2100786118.",
+    "u": "https://doi.org/10.1073/pnas.2100786118"
+   },
+   {
+    "c": "Grinberg, N., Joseph, K., Friedland, L., Swire-Thompson, B., & Lazer, D. (2019). Fake news on Twitter during the 2016 U.S. presidential election. Science, 363(6425), 374–378.",
+    "u": "https://doi.org/10.1126/science.aau2706"
+   },
+   {
+    "c": "Pennycook, G., Epstein, Z., Mosleh, M., Arechar, A. A., Eckles, D., & Rand, D. G. (2021). Shifting attention to accuracy can reduce misinformation online. Nature, 592(7855), 590–595.",
+    "u": "https://doi.org/10.1038/s41586-021-03344-2"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một đồng nghiệp nói: «Tin sai lan nhanh là do bot, người thật không liên quan». Kết quả nào của Vosoughi và cộng sự (2018) trực tiếp bác nhận định này?",
+    "o": [
+     "Loại tài khoản máy khỏi dữ liệu thì chênh lệch giữa tin sai và tin đúng vẫn còn",
+     "Tin sai về chính trị lan mạnh hơn rõ rệt so với tin sai về thiên tai hay về khoa học",
+     "Sáu tổ chức kiểm chứng độc lập đồng thuận với nhau 95–98% khi xếp loại các tin",
+     "Phần trả lời dưới tin đúng thường thể hiện sự tin cậy và sự mong đợi của người đọc"
+    ],
+    "a": 0,
+    "why": "Bot đẩy tin đúng và tin sai nhanh như nhau, nên khi bỏ bot ra chênh lệch vẫn còn: phần khác biệt là do người thật. Các lựa chọn còn lại đều là kết quả có thật của bài báo nhưng không nói gì về vai trò của bot."
+   },
+   {
+    "q": "Theo nhóm tác giả năm 2018, hai đặc điểm nào của tin sai giúp giải thích việc con người hay đăng lại nó?",
+    "o": [
+     "Ngắn gọn hơn và thường có nhiều hình ảnh minh họa hơn tin đúng",
+     "Mới lạ hơn và gợi sợ hãi, ghê tởm, ngạc nhiên ở người đọc",
+     "Thường do tài khoản có rất nhiều người theo dõi đăng đầu tiên",
+     "Được thuật toán gợi ý ưu tiên hơn các tin đã qua kiểm chứng"
+    ],
+    "a": 1,
+    "why": "Bài báo đo được tin sai mới lạ hơn và gợi các cảm xúc sợ hãi, ghê tởm, ngạc nhiên. Chênh lệch vẫn còn sau khi đã tính đến số người theo dõi của người đăng đầu tiên, nên không thể quy cho tài khoản lớn."
+   },
+   {
+    "q": "Phân tích lại của Juul và Ugander (2021) thay đổi cách hiểu kết quả năm 2018 ở điểm nào?",
+    "o": [
+     "Tin sai thật ra lan chậm hơn tin đúng khi đo đạc cho chính xác",
+     "Dữ liệu Twitter gốc có lỗi nên kết luận năm 2018 hết giá trị",
+     "Khác biệt về cấu trúc lan truyền chủ yếu do chuỗi tin sai lớn hơn",
+     "Tài khoản máy mới là nguyên nhân chính khi tính bằng cách khác"
+    ],
+    "a": 2,
+    "why": "Khi so các chuỗi cùng kích thước, khác biệt về độ sâu, độ rộng, tốc độ gần như biến mất; tin sai chủ yếu «dễ lây» hơn chứ không lan theo một kiểu riêng. Họ không phủ nhận việc tin sai lan rộng hơn, cũng không quy cho bot."
+   },
+   {
+    "q": "Một người vừa chia sẻ một tin sai. Theo Pennycook và cộng sự (2021), lời giải thích nào phù hợp với bằng chứng nhất cho phần lớn trường hợp như vậy?",
+    "o": [
+     "Người đó tin chắc rằng tin ấy đúng nên mới quyết định chia sẻ",
+     "Người đó cố ý đánh lừa người khác để thu lợi ích cho riêng mình",
+     "Người đó coi trọng lập trường phe mình hơn hẳn sự chính xác",
+     "Lúc chia sẻ, người đó không đặt sự chú ý vào độ chính xác"
+    ],
+    "a": 3,
+    "why": "Nghiên cứu thấy người tham gia phân biệt đúng sai khá tốt khi được hỏi, nhưng ý định chia sẻ gần như không phụ thuộc vào đúng sai; nhắc về độ chính xác thì chất lượng chia sẻ tăng. Điều đó trái với giả định rằng họ tin tin sai hoặc đặt phe phái lên trên sự thật."
+   },
+   {
+    "q": "Phòng truyền thông thấy một tin giả về công ty có hàng nghìn lượt chia sẻ. Áp dụng phát hiện của Grinberg và cộng sự (2019), việc nên làm trước tiên là gì?",
+    "o": [
+     "Xem các lượt chia sẻ có dồn vào một nhóm rất nhỏ tài khoản không",
+     "Coi như đa số khách hàng đã đọc và đã tin vào tin giả ấy",
+     "Yêu cầu nền tảng tắt thuật toán gợi ý đối với mọi tin về công ty",
+     "Chờ tin tự lắng xuống vì tin sai luôn tắt nhanh hơn tin đúng"
+    ],
+    "a": 0,
+    "why": "Trong dữ liệu của Grinberg, 0,1% người dùng tạo ra gần 80% lượt chia sẻ nguồn tin giả, nên số lượt chia sẻ lớn chưa chắc phản ánh số đông. Suy ngay ra «đa số đã tin» là bước nhảy mà dữ liệu không ủng hộ."
+   },
+   {
+    "q": "Vì sao không thể từ nghiên cứu năm 2018 suy ra rằng phần lớn tin tức trên mạng xã hội là tin sai?",
+    "o": [
+     "Vì các tài khoản máy đã bị loại khỏi bộ dữ liệu ngay từ đầu",
+     "Vì mẫu chỉ gồm những tin đã được tổ chức kiểm chứng xếp loại",
+     "Vì tin đúng được đăng lại nhiều hơn tin sai khoảng 70 phần trăm",
+     "Vì nghiên cứu chỉ đo cảm xúc chứ không đo số lượt đăng lại"
+    ],
+    "a": 1,
+    "why": "Tin được đem đi kiểm chứng là tin gây tranh cãi, không phải mẫu ngẫu nhiên của mọi tin tức, nên nghiên cứu nói về tốc độ lan chứ không nói về tỷ trọng. Con số 70% là lợi thế của tin sai, không phải của tin đúng."
+   }
+  ],
+  "think": {
+   "q": "Nhớ lại một tin bạn đã chia sẻ hoặc suýt chia sẻ trong nhóm chat công việc hay gia đình mà sau đó hóa ra sai hoặc thiếu chính xác. Dùng các phát hiện trong bài để phân tích vì sao lúc đó bạn muốn chia sẻ, và bạn sẽ đặt «chốt chặn» nào cho mình.",
+   "pts": [
+    "Chỉ ra tin đó có mang tính mới lạ và gợi cảm xúc mạnh (sợ, ghê tởm, ngạc nhiên) hay không.",
+    "Phân biệt giữa việc mình tin tin đó với việc mình không nghĩ đến độ chính xác lúc bấm chia sẻ.",
+    "Nêu một thói quen cụ thể trước khi chia sẻ, ví dụ tự hỏi về độ chính xác hoặc tìm nguồn gốc.",
+    "Không quy toàn bộ nguyên nhân cho bot hay thuật toán khi dữ liệu chỉ vào hành vi của người dùng."
+   ]
+  }
+ },
+ {
+  "id": "tt-02",
+  "dom": "tt",
+  "title": "Nghe nhiều thành tin: vì sao sự lặp lại tạo ra cảm giác đúng",
+  "q": "Đã biết rõ một câu là sai thì nghe lại bao nhiêu lần cũng không tin, phải không? Các thí nghiệm cho thấy hiểu biết sẵn có không che chắn tốt như ta tưởng.",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Niềm tin vào tấm khiên kiến thức",
+    "p": [
+     "Phần lớn chúng ta nghĩ rằng sự lặp lại chỉ đánh lừa được người thiếu hiểu biết. Một khẩu hiệu quảng cáo, một lời đồn hay một thông điệp tuyên truyền có lặp nghìn lần thì người có kiến thức vẫn nhận ra nó sai.",
+     "Giới nghiên cứu cũng từng giả định như vậy. Chuỗi thí nghiệm kéo dài từ năm 1977 đến nay cho thấy giả định ấy chỉ đúng một phần, và phần sai lại là phần quan trọng với người đọc tin hằng ngày."
+    ]
+   },
+   {
+    "h": "Phát hiện năm 1977 và cơ chế",
+    "p": [
+     "Hasher, Goldstein và Toppino (1977) cho sinh viên đánh giá độ đúng của 60 câu nghe có vẻ hợp lý, trong ba buổi cách nhau hai tuần. Một số câu được lặp lại qua các buổi. Những câu lặp lại được chấm là đúng hơn qua mỗi lần, bất kể thực tế chúng đúng hay sai. [1] Hiện tượng này về sau được gọi là **hiệu ứng sự thật ảo tưởng** (illusory truth effect).",
+     "Phân tích tổng hợp của Dechêne và cộng sự (2010) trên 51 nghiên cứu xác nhận hiệu ứng này ổn định qua nhiều thiết kế thí nghiệm. [2] Lời giải thích được chấp nhận rộng rãi là **sự trôi chảy khi xử lý** (processing fluency): câu đã gặp được bộ não xử lý dễ hơn. Vì trong đời thực, điều quen thuộc và điều đúng thường đi cùng nhau, con người học cách dùng cảm giác dễ dàng ấy làm tín hiệu của sự thật. [2][5]"
+    ]
+   },
+   {
+    "h": "Kiến thức không che chắn được",
+    "p": [
+     "Fazio và cộng sự (2015) kiểm tra trực tiếp giả định «biết rồi thì không bị ảnh hưởng». Họ dùng những câu sai mà người tham gia có sẵn kiến thức để bác, kiểu «Đại Tây Dương là đại dương lớn nhất Trái Đất», và kiểm tra lại kiến thức ấy sau thí nghiệm. Hiệu ứng vẫn xuất hiện ở những người biết đáp án đúng. Nhóm tác giả gọi đây là **bỏ quên kiến thức** (knowledge neglect): có kiến thức trong đầu nhưng không dùng đến khi câu nói nghe trôi chảy. [3]",
+     "Pennycook, Cannon và Rand (2018) chuyển thí nghiệm sang tiêu đề tin giả có thật, trình bày như trên Facebook. Chỉ một lần tiếp xúc trước đó đã làm tăng mức độ tin, cả trong cùng buổi lẫn sau một tuần. Hiệu ứng vẫn có khi tiêu đề bị gắn nhãn «bị bên kiểm chứng phản bác» và khi nó trái với khuynh hướng chính trị của người đọc. [4]",
+     "Lặp bao nhiêu lần thì đủ? Hassan và Barber (2021) cho lặp tới 27 lần. Mức độ tin tăng theo số lần lặp nhưng theo đường cong logarit: cú tăng lớn nhất xảy ra ở **lần gặp thứ hai**, các lần sau thêm ngày càng ít. [5]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, hiệu ứng làm xê dịch điểm đánh giá chứ không biến người không tin thành người tin tuyệt đối. Trong nghiên cứu năm 2018, các tiêu đề tin giả vẫn có mức khả tín chung thấp sau khi lặp. [4]",
+     "Thứ hai, có điều kiện biên. Cũng trong nghiên cứu ấy, những câu hoàn toàn phi lý kiểu «Trái Đất là một hình vuông hoàn hảo» không được tin hơn sau khi lặp; tuy vậy, theo các tác giả, chỉ cần một chút khả tín là đủ để sự lặp lại phát huy tác dụng. [4]",
+     "Thứ ba, hiệu ứng có thể bị chặn. Brashier, Eliseev và Marsh (2020) yêu cầu người tham gia chấm đúng sai ngay ở lần đầu gặp mỗi câu, như một người kiểm chứng. Cách này xóa được ảo giác về sau, nhưng **chỉ khi** người đó có sẵn kiến thức liên quan. [6] Phần lớn bằng chứng đến từ phòng thí nghiệm với các câu kiến thức chung, nên độ lớn của hiệu ứng trong đời thực còn khó ước lượng."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Cảm giác «nghe quen quen» là dữ kiện về số lần ta gặp một câu, không phải về độ đúng của nó. «Tôi thấy điều này ở nhiều nơi» chỉ có giá trị khi các nơi ấy là những nguồn độc lập, không phải cùng một tin được chép lại.",
+     "Kết quả của Brashier gợi ý một thói quen: với tin thuộc lĩnh vực mình có hiểu biết, hãy tự đánh giá đúng sai ngay lần đầu gặp, thay vì lướt qua. [6] Ở chiều ngược lại, hiệu ứng tác động lên cả câu đúng [1], nên người cần truyền đạt thông tin chính xác (quy trình an toàn, chính sách mới) có cơ sở để nhắc lại thông điệp nhất quán, và theo Hassan và Barber, lần nhắc thứ hai là lần đáng giá nhất. [5]"
+    ]
+   }
+  ],
+  "keys": [
+   "Một câu được lặp lại sẽ được đánh giá là đúng hơn, bất kể thực tế nó đúng hay sai.",
+   "Cơ chế là sự trôi chảy khi xử lý: câu quen dễ xử lý hơn và cảm giác dễ ấy bị hiểu thành dấu hiệu của sự thật.",
+   "Có kiến thức đúng trong đầu không bảo đảm miễn nhiễm, vì người ta thường không dùng đến nó khi câu nói nghe trôi chảy.",
+   "Cú tăng niềm tin lớn nhất đến ở lần gặp thứ hai; các lần lặp sau thêm ngày càng ít.",
+   "Tự đánh giá đúng sai ngay lần đầu gặp giúp chặn hiệu ứng, với điều kiện ta có kiến thức về chủ đề đó."
+  ],
+  "terms": [
+   {
+    "t": "Hiệu ứng sự thật ảo tưởng (illusory truth effect)",
+    "d": "Xu hướng đánh giá một phát biểu là đúng hơn chỉ vì đã gặp nó trước đó."
+   },
+   {
+    "t": "Sự trôi chảy khi xử lý (processing fluency)",
+    "d": "Cảm giác dễ dàng khi tiếp nhận và hiểu một thông tin, thường tăng lên khi thông tin đã quen."
+   },
+   {
+    "t": "Bỏ quên kiến thức (knowledge neglect)",
+    "d": "Việc không dùng đến kiến thức mình có sẵn khi đánh giá một phát biểu."
+   },
+   {
+    "t": "Phân tích tổng hợp (meta-analysis)",
+    "d": "Phương pháp thống kê gộp kết quả của nhiều nghiên cứu độc lập để ước lượng một hiệu ứng chung."
+   },
+   {
+    "t": "Điều kiện biên (boundary condition)",
+    "d": "Hoàn cảnh mà ở đó một hiệu ứng yếu đi hoặc không còn xuất hiện."
+   }
+  ],
+  "src": [
+   {
+    "c": "Hasher, L., Goldstein, D., & Toppino, T. (1977). Frequency and the conference of referential validity. Journal of Verbal Learning and Verbal Behavior, 16(1), 107–112.",
+    "u": "https://doi.org/10.1016/S0022-5371(77)80012-1"
+   },
+   {
+    "c": "Dechêne, A., Stahl, C., Hansen, J., & Wänke, M. (2010). The truth about the truth: A meta-analytic review of the truth effect. Personality and Social Psychology Review, 14(2), 238–257.",
+    "u": "https://doi.org/10.1177/1088868309352251"
+   },
+   {
+    "c": "Fazio, L. K., Brashier, N. M., Payne, B. K., & Marsh, E. J. (2015). Knowledge does not protect against illusory truth. Journal of Experimental Psychology: General, 144(5), 993–1002.",
+    "u": "https://doi.org/10.1037/xge0000098"
+   },
+   {
+    "c": "Pennycook, G., Cannon, T. D., & Rand, D. G. (2018). Prior exposure increases perceived accuracy of fake news. Journal of Experimental Psychology: General, 147(12), 1865–1880.",
+    "u": "https://doi.org/10.1037/xge0000465"
+   },
+   {
+    "c": "Hassan, A., & Barber, S. J. (2021). The effects of repetition frequency on the illusory truth effect. Cognitive Research: Principles and Implications, 6, 38.",
+    "u": "https://doi.org/10.1186/s41235-021-00301-5"
+   },
+   {
+    "c": "Brashier, N. M., Eliseev, E. D., & Marsh, E. J. (2020). An initial accuracy focus prevents illusory truth. Cognition, 194, 104054.",
+    "u": "https://doi.org/10.1016/j.cognition.2019.104054"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Thí nghiệm của Fazio và cộng sự (2015) bác bỏ giả định nào sau đây?",
+    "o": [
+     "Sự lặp lại chỉ có tác dụng với người không có sẵn kiến thức",
+     "Sự lặp lại làm cho câu nói dễ xử lý hơn trong đầu người nghe",
+     "Câu nói quen tai thường được chấm là đúng hơn câu mới gặp",
+     "Hiệu ứng lặp lại tồn tại với các câu về kiến thức chung"
+    ],
+    "a": 0,
+    "why": "Hiệu ứng vẫn xuất hiện ở người đã chứng tỏ mình biết đáp án đúng, nên kiến thức không phải tấm khiên. Ba lựa chọn còn lại là những điều nghiên cứu này thừa nhận chứ không bác bỏ."
+   },
+   {
+    "q": "Một chiến dịch dự định cho cùng một người nghe một thông điệp 20 lần. Dựa trên Hassan và Barber (2021), dự đoán nào hợp lý nhất?",
+    "o": [
+     "Mức độ tin tăng thêm một lượng bằng nhau sau mỗi lần lặp lại",
+     "Mức độ tin giảm dần vì người nghe sinh nghi khi bị lặp nhiều",
+     "Cú tăng lớn nhất ở lần thứ hai, các lần sau thêm ngày càng ít",
+     "Chỉ từ khoảng lần thứ mười trở đi thông điệp mới có tác dụng"
+    ],
+    "a": 2,
+    "why": "Mức độ tin tăng theo đường cong logarit: lần gặp thứ hai tạo cú tăng lớn nhất. Nghiên cứu không thấy mức tin đảo chiều giảm xuống trong phạm vi tới 27 lần lặp."
+   },
+   {
+    "q": "Cơ chế «sự trôi chảy khi xử lý» giải thích hiệu ứng sự thật ảo tưởng như thế nào?",
+    "o": [
+     "Người nghe nhớ rõ nguồn phát của câu nói hơn sau mỗi lần gặp lại nó",
+     "Câu quen dễ xử lý hơn và cảm giác dễ ấy bị hiểu là dấu hiệu đúng",
+     "Người nghe có thêm thời gian để tự đi kiểm chứng câu nói đó",
+     "Câu được lặp lại thường do các nguồn uy tín hơn phát ra"
+    ],
+    "a": 1,
+    "why": "Bộ não dùng cảm giác dễ dàng làm tín hiệu của sự thật vì ngoài đời hai thứ thường đi cùng nhau. Hiệu ứng không đòi hỏi người nghe nhớ nguồn hay đã kiểm chứng; nó xảy ra cả khi không có việc nào trong số đó."
+   },
+   {
+    "q": "Theo Pennycook, Cannon và Rand (2018), khi tiêu đề tin giả được gắn nhãn «bị bên kiểm chứng phản bác», tác động của việc đã gặp tiêu đề đó trước ra sao?",
+    "o": [
+     "Biến mất hoàn toàn ngay trong cùng buổi thí nghiệm",
+     "Đảo chiều, người đọc tin ít hơn hẳn so với mức ban đầu",
+     "Chỉ còn ở người có cùng khuynh hướng chính trị với tin",
+     "Vẫn xuất hiện dù tiêu đề đã bị gắn nhãn phản bác"
+    ],
+    "a": 3,
+    "why": "Nghiên cứu thấy hiệu ứng vẫn có khi tin bị gắn nhãn và cả khi tin trái với khuynh hướng chính trị của người đọc. Vì thế các tác giả cho rằng chỉ gắn nhãn là chưa đủ."
+   },
+   {
+    "q": "Bạn muốn giảm tác động của sự lặp lại lên chính mình khi đọc tin về lĩnh vực mình am hiểu. Cách nào có bằng chứng thực nghiệm trong bài?",
+    "o": [
+     "Tự đánh giá câu đó đúng hay sai ngay ở lần đầu tiên gặp nó",
+     "Đọc lại tin nhiều lần để ghi nhớ nội dung cho thật kỹ",
+     "Ưu tiên đọc những tin đã được rất nhiều người chia sẻ",
+     "Chờ đến khi gặp tin lần thứ ba rồi mới bắt đầu đánh giá đúng sai"
+    ],
+    "a": 0,
+    "why": "Brashier và cộng sự (2020) thấy việc chấm đúng sai ngay lần đầu xóa được ảo giác về sau khi người đó có kiến thức liên quan. Đọc lại nhiều lần hay chờ đến lần thứ ba chỉ làm tăng độ quen, tức là tăng chính hiệu ứng."
+   },
+   {
+    "q": "Một người nói: «Tôi đọc thấy điều này ở năm, sáu trang khác nhau rồi, chắc là đúng». Nhận xét nào chính xác nhất theo nội dung bài?",
+    "o": [
+     "Lập luận vững, vì năm sáu nguồn thì chắc chắn độc lập với nhau",
+     "Người đó đã gặp câu ấy nhiều lần, chưa rõ các nguồn có độc lập không",
+     "Điều đó nhiều khả năng sai, vì chỉ tin sai mới cần được lặp lại nhiều lần",
+     "Người đó thiếu kiến thức nền nên mới bị sự lặp lại tác động"
+    ],
+    "a": 1,
+    "why": "Số lần gặp tạo cảm giác đúng nhưng chỉ là bằng chứng khi các nguồn độc lập với nhau. Hiệu ứng xảy ra với cả câu đúng lẫn câu sai và cả ở người có kiến thức, nên hai lựa chọn cuối đều suy diễn quá."
+   }
+  ],
+  "think": {
+   "q": "Chọn một «điều ai cũng biết» trong ngành hoặc nơi làm việc của bạn mà bạn tin từ lâu nhưng chưa từng tự kiểm tra. Bạn tin nó vì bằng chứng nào, hay vì đã nghe nhiều lần? Bạn sẽ kiểm tra nó ra sao?",
+   "pts": [
+    "Tách bạch giữa số lần đã nghe với số nguồn độc lập và chất lượng bằng chứng.",
+    "Nhận ra rằng có chuyên môn không tự động miễn nhiễm với hiệu ứng lặp lại.",
+    "Nêu cách kiểm tra cụ thể: tìm nguồn gốc ban đầu, dữ liệu gốc hoặc nghiên cứu có bình duyệt.",
+    "Nêu một thói quen phòng ngừa, ví dụ tự đánh giá đúng sai ngay lần đầu gặp một nhận định mới."
+   ]
+  }
+ },
+ {
+  "id": "tt-03",
+  "dom": "tt",
+  "title": "Báo chí không bảo ta nghĩ gì, mà bảo ta nghĩ về điều gì",
+  "q": "Bạn tự tin rằng báo chí không đổi được quan điểm của mình. Nhưng danh sách những vấn đề bạn cho là quan trọng nhất lúc này, bạn lấy từ đâu?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Đo ảnh hưởng nhầm chỗ",
+    "p": [
+     "Người ta hay đánh giá sức mạnh của truyền thông bằng một câu hỏi: nó có khiến tôi đổi ý không? Với phần lớn người trưởng thành, câu trả lời thường là không, và từ đó dễ kết luận rằng mình ít bị ảnh hưởng.",
+     "Nhà khoa học chính trị Bernard Cohen (1963) đề xuất một cách nhìn khác, được McCombs và Shaw dẫn lại: báo chí có thể không thành công khi bảo người ta nghĩ gì, nhưng rất thành công khi bảo người ta nghĩ **về điều gì**. [1] Ảnh hưởng nằm ở khâu chọn đề tài, trước khi có ý kiến."
+    ]
+   },
+   {
+    "h": "Thiết lập chương trình nghị sự",
+    "p": [
+     "Trong kỳ bầu cử tổng thống Mỹ năm 1968, McCombs và Shaw phỏng vấn 100 cử tri chưa quyết định ở thị trấn Chapel Hill, hỏi họ vấn đề nào là quan trọng nhất, rồi đối chiếu với mức độ nhấn mạnh từng vấn đề trên các báo, tạp chí và bản tin truyền hình mà họ theo dõi. Hệ số tương quan giữa hai bảng xếp hạng đạt +0,967 với các tin chính. Hai ông gọi đây là chức năng **thiết lập chương trình nghị sự** (agenda setting). [1]",
+     "Tương quan chưa phải nhân quả. Gần nửa thế kỷ sau, King, Schneer và White (2017, Science) làm một thí nghiệm thực địa: họ thuyết phục 48 cơ quan báo chí Mỹ, phần lớn là nhỏ, viết về những chủ đề được duyệt trước vào các ngày do nhóm nghiên cứu chọn ngẫu nhiên. Lượng thảo luận trên Twitter về lĩnh vực chính sách tương ứng tăng khoảng 62,7% so với khối lượng của một ngày, tương đương 13.166 bài đăng thêm trong tuần can thiệp. [4]"
+    ]
+   },
+   {
+    "h": "Đóng khung: cùng dữ kiện, khác kết luận",
+    "p": [
+     "Chọn đề tài mới là tầng thứ nhất. Tầng thứ hai là **đóng khung** (framing). Theo Entman (1993), đóng khung là chọn một số khía cạnh của thực tại và làm chúng nổi bật hơn trong bản tin, qua đó thúc đẩy một cách định nghĩa vấn đề, một lời giải thích nguyên nhân, một đánh giá đạo đức và một hướng xử lý. [2]",
+     "Tversky và Kahneman (1981) cho thấy khung mạnh đến mức nào. Trong bài toán về một dịch bệnh đe dọa 600 người, khi các phương án được diễn đạt theo số người được cứu, 72% người tham gia chọn phương án chắc chắn. Khi vẫn những phương án ấy được diễn đạt theo số người chết, 78% chọn phương án may rủi. [3]",
+     "Trong báo chí, Iyengar (1991) phân biệt khung **tình tiết** (kể vấn đề qua một trường hợp cụ thể) với khung **chủ đề** (đặt vấn đề trong xu hướng và bối cảnh chung). Các thí nghiệm của ông với tin truyền hình cho thấy khung tình tiết khiến người xem quy trách nhiệm cho cá nhân nhiều hơn, còn khung chủ đề hướng trách nhiệm về phía xã hội và chính sách. [5]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Nghiên cứu Chapel Hill chỉ có 100 người ở một địa phương và, như chính các tác giả lưu ý, không loại trừ được chiều ngược lại: báo chí cũng chạy theo điều công chúng đang quan tâm. [1] Thí nghiệm năm 2017 vững hơn về nhân quả nhưng đo phát ngôn công khai trên một mạng xã hội ở Mỹ, không đo suy nghĩ riêng tư. [4]",
+     "Với đóng khung, phần lớn thí nghiệm cho người tham gia xem một khung duy nhất, điều hiếm gặp ngoài đời. Chong và Druckman (2007) thử nghiệm trong điều kiện các khung cạnh tranh nhau và thấy cạnh tranh làm thay đổi nhưng không xóa bỏ hiệu ứng; khung có lập luận mạnh quan trọng hơn khung được lặp lại nhiều. [6]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi đọc tin, có ba câu hỏi rút ra từ các nghiên cứu trên. Vấn đề nào đang vắng mặt trên trang nhất tuần này? [1] Bản tin đang ngầm đưa ra định nghĩa vấn đề, nguyên nhân, đánh giá và giải pháp nào? [2] Và nếu cùng con số ấy được diễn đạt ngược lại, mình có quyết định khác không? [3]",
+     "Trong công việc, người viết báo cáo cũng là người đóng khung. «Tỷ lệ giữ chân khách hàng 90%» và «mất 10% khách hàng» là một dữ kiện. Trình bày theo hai chiều là cách giúp người ra quyết định không bị khung dẫn dắt."
+    ]
+   }
+  ],
+  "keys": [
+   "Thiết lập chương trình nghị sự là ảnh hưởng lên việc công chúng coi vấn đề nào là quan trọng, không phải lên việc họ ủng hộ phía nào.",
+   "Đóng khung là chọn và làm nổi một số khía cạnh của thực tại, kéo theo một cách định nghĩa vấn đề, nguyên nhân, đánh giá và giải pháp.",
+   "Cùng một dữ kiện diễn đạt theo «được» hay «mất» có thể đảo ngược lựa chọn của đa số.",
+   "Kể một vấn đề xã hội qua trường hợp cá nhân khiến người xem quy trách nhiệm cho cá nhân nhiều hơn.",
+   "Hiệu ứng đóng khung yếu đi nhưng không mất khi có khung cạnh tranh, và khung có lập luận mạnh lợi thế hơn khung lặp nhiều."
+  ],
+  "terms": [
+   {
+    "t": "Thiết lập chương trình nghị sự (agenda setting)",
+    "d": "Việc truyền thông, qua mức độ nhấn mạnh, ảnh hưởng đến những vấn đề công chúng coi là quan trọng."
+   },
+   {
+    "t": "Đóng khung (framing)",
+    "d": "Việc chọn và làm nổi bật một số khía cạnh của thực tại để thúc đẩy một cách hiểu nhất định về vấn đề."
+   },
+   {
+    "t": "Khung tình tiết (episodic frame)",
+    "d": "Cách đưa tin trình bày một vấn đề qua một sự việc hoặc một cá nhân cụ thể."
+   },
+   {
+    "t": "Khung chủ đề (thematic frame)",
+    "d": "Cách đưa tin đặt một vấn đề trong xu hướng, số liệu và bối cảnh chung."
+   },
+   {
+    "t": "Thí nghiệm thực địa (field experiment)",
+    "d": "Thí nghiệm phân nhóm ngẫu nhiên tiến hành trong môi trường thực thay vì phòng thí nghiệm."
+   }
+  ],
+  "src": [
+   {
+    "c": "McCombs, M. E., & Shaw, D. L. (1972). The agenda-setting function of mass media. Public Opinion Quarterly, 36(2), 176–187.",
+    "u": "https://doi.org/10.1086/267990"
+   },
+   {
+    "c": "Entman, R. M. (1993). Framing: Toward clarification of a fractured paradigm. Journal of Communication, 43(4), 51–58.",
+    "u": "https://doi.org/10.1111/j.1460-2466.1993.tb01304.x"
+   },
+   {
+    "c": "Tversky, A., & Kahneman, D. (1981). The framing of decisions and the psychology of choice. Science, 211(4481), 453–458.",
+    "u": "https://doi.org/10.1126/science.7455683"
+   },
+   {
+    "c": "King, G., Schneer, B., & White, A. (2017). How the news media activate public expression and influence national agendas. Science, 358(6364), 776–780.",
+    "u": "https://doi.org/10.1126/science.aao1100"
+   },
+   {
+    "c": "Iyengar, S. (1991). Is Anyone Responsible? How Television Frames Political Issues. University of Chicago Press."
+   },
+   {
+    "c": "Chong, D., & Druckman, J. N. (2007). Framing public opinion in competitive democracies. American Political Science Review, 101(4), 637–655."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Hai tờ báo cùng đưa tin dày đặc về giá nhà. Tờ thứ nhất kể chuyện người trẻ không mua nổi nhà, tờ thứ hai phân tích cơ hội sinh lời cho nhà đầu tư. Nhận xét nào đúng?",
+    "o": [
+     "Hai tờ giống nhau về cách đóng khung, khác nhau về chương trình nghị sự",
+     "Hai tờ khác nhau ở mỗi mặt vì nhắm tới hai nhóm độc giả riêng",
+     "Hai tờ giống nhau về chương trình nghị sự, khác nhau về cách đóng khung",
+     "Hai tờ chỉ khác nhau về văn phong, không khác về mặt lý thuyết"
+    ],
+    "a": 2,
+    "why": "Cùng nhấn mạnh một vấn đề là cùng đặt nó lên chương trình nghị sự; chọn làm nổi khía cạnh nào là chuyện đóng khung. Hai khái niệm dễ lẫn vì cùng liên quan đến sự lựa chọn của tòa soạn nhưng ở hai tầng khác nhau."
+   },
+   {
+    "q": "Vì sao hệ số tương quan +0,967 trong nghiên cứu Chapel Hill chưa đủ để kết luận báo chí gây ra mối quan tâm của cử tri?",
+    "o": [
+     "Vì báo chí cũng có thể đang chạy theo mối quan tâm sẵn có của cử tri",
+     "Vì hệ số tương quan ở mức này quá thấp để có ý nghĩa thống kê",
+     "Vì nghiên cứu không hề phân tích nội dung của các cơ quan báo chí",
+     "Vì các cử tri trong mẫu đều đã quyết định xong sẽ bầu cho ai"
+    ],
+    "a": 0,
+    "why": "Tương quan cao không cho biết chiều tác động; mối quan tâm của công chúng cũng có thể định hướng tòa soạn. Hệ số 0,967 là rất cao, nghiên cứu có phân tích nội dung báo chí, và mẫu gồm cử tri chưa quyết định."
+   },
+   {
+    "q": "So với nghiên cứu năm 1972, thí nghiệm của King, Schneer và White (2017) bổ sung điều gì quan trọng nhất về phương pháp?",
+    "o": [
+     "Chứng minh rằng báo chí thay đổi được lá phiếu của cử tri Mỹ",
+     "Cho thấy chỉ các tờ báo lớn mới tạo ra được thảo luận",
+     "Đo được quan điểm riêng tư nhờ phỏng vấn sâu từng người",
+     "Chọn ngẫu nhiên ngày đăng bài để xác lập quan hệ nhân quả"
+    ],
+    "a": 3,
+    "why": "Vì ngày đăng được chọn ngẫu nhiên, mức tăng thảo luận sau đó có thể quy cho bài báo chứ không phải cho sự kiện bên ngoài. Thí nghiệm dùng chủ yếu các báo nhỏ, đo phát ngôn công khai trên Twitter, và không đo lá phiếu."
+   },
+   {
+    "q": "Trưởng dự án trình bày «phương án này có 80% khả năng thành công» thay vì «20% khả năng thất bại», và hội đồng dễ duyệt hơn. Theo Tversky và Kahneman (1981), hiện tượng này là gì?",
+    "o": [
+     "Thiết lập chương trình nghị sự: chọn vấn đề nào được đem ra bàn trước",
+     "Đóng khung: cùng dữ kiện, cách diễn đạt khác dẫn đến lựa chọn khác",
+     "Thông tin sai lệch: hai cách nói mang hai nội dung khác nhau",
+     "Sự thật ảo tưởng: con số được tin hơn vì đã nghe nhiều lần"
+    ],
+    "a": 1,
+    "why": "Hai câu tương đương về dữ kiện nhưng khung «được» và khung «mất» dẫn đến lựa chọn khác nhau, đúng như bài toán dịch bệnh. Không có thông tin nào sai và cũng không có sự lặp lại nào ở đây."
+   },
+   {
+    "q": "Một phóng sự truyền hình về nợ tín dụng tiêu dùng kể trọn câu chuyện của một người vay tiêu xài quá tay. Theo kết quả của Iyengar (1991), người xem có xu hướng nào?",
+    "o": [
+     "Quy trách nhiệm nhiều hơn cho chính sách và các tổ chức tín dụng lớn",
+     "Cho rằng nợ tiêu dùng là vấn đề quan trọng nhất của đất nước",
+     "Quy trách nhiệm nhiều hơn cho cá nhân người vay trong câu chuyện",
+     "Không thay đổi gì trong cách họ quy trách nhiệm về vấn đề"
+    ],
+    "a": 2,
+    "why": "Khung tình tiết, kể vấn đề qua một trường hợp, hướng người xem quy trách nhiệm cho cá nhân; khung chủ đề mới hướng về xã hội và chính sách. Mức độ quan trọng của vấn đề là chuyện chương trình nghị sự, không phải điều thí nghiệm này đo."
+   },
+   {
+    "q": "Theo Chong và Druckman (2007), điều gì xảy ra khi công chúng nghe đồng thời nhiều khung đối lập về cùng một vấn đề?",
+    "o": [
+     "Hiệu ứng đóng khung biến mất hẳn vì các khung đối lập triệt tiêu lẫn nhau",
+     "Hiệu ứng thay đổi nhưng không mất, và khung lập luận mạnh có lợi thế",
+     "Khung nào được lặp lại nhiều lần nhất sẽ thắng bất kể lập luận",
+     "Người nghe luôn giữ nguyên khung mà họ được tiếp xúc trước tiên"
+    ],
+    "a": 1,
+    "why": "Cạnh tranh làm thay đổi nhưng không xóa hiệu ứng, và chất lượng lập luận của khung quan trọng hơn tần suất xuất hiện. Vì vậy cả hai kết luận cực đoan, «khung vô hiệu» và «cứ lặp nhiều là thắng», đều không được ủng hộ."
+   }
+  ],
+  "think": {
+   "q": "Lấy một báo cáo, bài trình bày hoặc thông báo nội bộ gần đây của bạn hay của nơi bạn làm việc. Nó đã đặt vấn đề nào lên «chương trình nghị sự» của người đọc, bỏ vấn đề nào ra ngoài, và dùng khung nào? Nếu viết lại cho công bằng hơn, bạn sẽ sửa gì?",
+   "pts": [
+    "Chỉ ra được vấn đề được nhấn mạnh và ít nhất một vấn đề liên quan bị vắng mặt.",
+    "Phân tích khung theo bốn chức năng của Entman: định nghĩa vấn đề, nguyên nhân, đánh giá, giải pháp.",
+    "Xác định chỗ dùng khung «được» hoặc «mất», khung tình tiết hoặc khung chủ đề.",
+    "Đề xuất cách trình bày lại, ví dụ nêu con số theo hai chiều hoặc bổ sung bối cảnh chung."
+   ]
+  }
+ },
+ {
+  "id": "tt-04",
+  "dom": "tt",
+  "title": "Buồng vang và bong bóng lọc: nỗi lo lớn hơn bằng chứng?",
+  "q": "Nhiều người tin rằng thuật toán nhốt mỗi chúng ta trong một thế giới chỉ toàn ý kiến giống mình và đó là gốc của chia rẽ. Khi các nhà nghiên cứu thử phá «bong bóng» ấy, chuyện gì đã xảy ra?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Một giả thuyết đã thành hiển nhiên",
+    "p": [
+     "Năm 2011, Eli Pariser đưa ra khái niệm **bong bóng lọc** (filter bubble): các thuật toán cá nhân hóa âm thầm loại khỏi tầm mắt mỗi người những nội dung trái với sở thích và quan điểm của họ. [1] Đi cùng với nó là khái niệm **buồng vang** (echo chamber): môi trường mà ở đó một người chỉ nghe lại ý kiến giống mình, do chính họ chọn bạn bè và nguồn tin.",
+     "Hai khái niệm này nhanh chóng trở thành lời giải thích mặc định cho sự phân cực trong xã hội. Câu hỏi thực nghiệm thì đến sau: bong bóng dày đến đâu, do ai tạo ra, và phá nó đi thì thái độ có đổi không?"
+    ]
+   },
+   {
+    "h": "Đo bong bóng: mỏng hơn tưởng tượng",
+    "p": [
+     "Bakshy, Messing và Adamic (2015, Science) phân tích 10,1 triệu người dùng Facebook ở Mỹ. Thuật toán xếp hạng bảng tin có làm giảm lượng nội dung trái chiều, khoảng 5% với người theo khuynh hướng bảo thủ và 8% với người theo khuynh hướng tự do. Nhưng theo kết luận của bài báo, **lựa chọn của chính người dùng**, tức kết bạn với ai và bấm vào bài nào, đóng vai trò lớn hơn thuật toán. [2]",
+     "Guess (2021) dùng dữ liệu duyệt web thực tế của người Mỹ trong hai năm 2015 và 2016. Phần lớn người ở mọi khuynh hướng có «khẩu phần» tin tức khá ôn hòa; phân bố nguồn tin của hai nhóm đảng phái trùng nhau gần 65% năm 2015 và khoảng 50% năm 2016. Theo tác giả, buồng vang nếu có thì là thực tế của một nhóm nhỏ, nhưng nhóm này tạo ra lượng truy cập và độ hiện diện vượt xa tỷ trọng của họ. [3]"
+    ]
+   },
+   {
+    "h": "Thử phá bong bóng",
+    "p": [
+     "Trong kỳ bầu cử Mỹ năm 2020, một nhóm học giả hợp tác với Meta để can thiệp trực tiếp vào bảng tin. Nyhan và cộng sự (2023, Nature) xác nhận nội dung từ nguồn cùng khuynh hướng chiếm đa số những gì người dùng Facebook nhìn thấy, dù tin chính trị chỉ là một phần nhỏ trong đó. Họ giảm khoảng một phần ba lượng nội dung này với 23.377 người. Người tham gia thấy nhiều nội dung trái chiều hơn và ít ngôn từ thô lỗ hơn, nhưng tám thước đo thái độ đăng ký trước, gồm phân cực cảm xúc và niềm tin vào thông tin sai, **không đổi một cách đo được**. [4]",
+     "Guess và cộng sự (2023, Science) thay bảng tin thuật toán của Facebook và Instagram bằng bảng tin xếp theo thời gian. Người dùng ở lại nền tảng ít hơn hẳn và thấy nhiều nội dung chính trị, nhiều nội dung kém tin cậy hơn; nhưng mức phân cực và hiểu biết chính trị không đổi đáng kể trong ba tháng. [5]",
+     "Còn nếu chủ động đưa ý kiến đối lập vào? Bail và cộng sự (2018, PNAS) trả tiền cho người dùng Twitter ở Mỹ theo dõi trong một tháng một tài khoản tự động đăng lại thông điệp của phía bên kia. Người ủng hộ đảng Cộng hòa trở nên bảo thủ hơn rõ rệt; người ủng hộ đảng Dân chủ nhích nhẹ theo hướng tự do, mức thay đổi không có ý nghĩa thống kê. [6]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Các kết quả trên không chứng minh thuật toán vô can. Mọi nghiên cứu đều ở Mỹ. Hai thí nghiệm năm 2023 chỉ kéo dài khoảng ba tháng, giữa một mùa bầu cử khi thái độ của nhiều người đã định hình, và dựa vào dữ liệu do chính nền tảng cung cấp; các tác giả cũng chỉ kết luận trong phạm vi giai đoạn đó. [4][5] Thay đổi bảng tin của một cá nhân cũng khác với thay đổi cho toàn bộ mạng lưới, và không thí nghiệm nào đo được tác động tích lũy qua nhiều năm.",
+     "Nghiên cứu năm 2015 do nhân viên Facebook thực hiện trên những người dùng tự khai khuynh hướng chính trị trong hồ sơ, một nhóm có thể khác với số đông. [2] Nhóm của Bail cũng nêu rõ nghiên cứu có những giới hạn quan trọng và chỉ xét người dùng Twitter thường xuyên. [6]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Bằng chứng hiện có chuyển trọng tâm từ «thuật toán làm gì với tôi» sang «tôi chọn gì». Kiểm kê danh sách nguồn tin mình chủ động theo dõi là việc có cơ sở hơn là chỉ trách bảng tin. [2][3]",
+     "Kết quả của Bail gợi ý rằng thêm ý kiến đối lập vào bảng tin chưa chắc làm người ta xích lại gần nhau. [6] Với người quản lý, phát hiện của Guess nhắc một điều thực tế: một nhóm nhỏ rất ồn ào trên mạng nội bộ hay mạng xã hội không đại diện cho số đông im lặng. [3]"
+    ]
+   }
+  ],
+  "keys": [
+   "Bong bóng lọc là sự thu hẹp do thuật toán; buồng vang là sự thu hẹp do người dùng tự chọn nguồn tin và bạn bè.",
+   "Trên Facebook năm 2015, lựa chọn của người dùng hạn chế nội dung trái chiều nhiều hơn thuật toán xếp hạng.",
+   "Phần lớn người dùng có khẩu phần tin khá ôn hòa; buồng vang rõ rệt chỉ thấy ở một nhóm nhỏ nhưng hoạt động rất mạnh.",
+   "Giảm nội dung cùng khuynh hướng hoặc bỏ thuật toán trong ba tháng năm 2020 không làm thay đổi thái độ một cách đo được.",
+   "Các thí nghiệm ngắn, ở một nước, giữa mùa bầu cử chưa đủ để kết luận về tác động dài hạn của thuật toán."
+  ],
+  "terms": [
+   {
+    "t": "Bong bóng lọc (filter bubble)",
+    "d": "Tình trạng thuật toán cá nhân hóa loại khỏi tầm mắt người dùng những nội dung khác với sở thích của họ."
+   },
+   {
+    "t": "Buồng vang (echo chamber)",
+    "d": "Môi trường thông tin mà một người chủ yếu gặp lại các ý kiến giống với ý kiến của mình."
+   },
+   {
+    "t": "Nội dung trái chiều (cross-cutting content)",
+    "d": "Nội dung đến từ nguồn có khuynh hướng tư tưởng khác với người xem."
+   },
+   {
+    "t": "Phân cực cảm xúc (affective polarization)",
+    "d": "Mức độ ác cảm và thiếu tin tưởng đối với những người thuộc phía chính trị bên kia."
+   },
+   {
+    "t": "Bảng tin theo thời gian (chronological feed)",
+    "d": "Bảng tin hiển thị bài đăng theo thứ tự mới nhất trước, không qua thuật toán xếp hạng."
+   }
+  ],
+  "src": [
+   {
+    "c": "Pariser, E. (2011). The Filter Bubble: What the Internet Is Hiding from You. Penguin Press."
+   },
+   {
+    "c": "Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. Science, 348(6239), 1130–1132.",
+    "u": "https://doi.org/10.1126/science.aaa1160"
+   },
+   {
+    "c": "Guess, A. M. (2021). (Almost) everything in moderation: New evidence on Americans' online media diets. American Journal of Political Science, 65(4), 1007–1022.",
+    "u": "https://doi.org/10.1111/ajps.12589"
+   },
+   {
+    "c": "Nyhan, B., Settle, J., Thorson, E., và cộng sự (2023). Like-minded sources on Facebook are prevalent but not polarizing. Nature, 620(7972), 137–144.",
+    "u": "https://doi.org/10.1038/s41586-023-06297-w"
+   },
+   {
+    "c": "Guess, A. M., Malhotra, N., Pan, J., và cộng sự (2023). How do social media feed algorithms affect attitudes and behavior in an election campaign? Science, 381(6656), 398–404.",
+    "u": "https://doi.org/10.1126/science.abp9364"
+   },
+   {
+    "c": "Bail, C. A., Argyle, L. P., Brown, T. W., và cộng sự (2018). Exposure to opposing views on social media can increase political polarization. Proceedings of the National Academy of Sciences, 115(37), 9216–9221.",
+    "u": "https://doi.org/10.1073/pnas.1804840115"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một người chủ động bỏ theo dõi mọi tài khoản có ý kiến trái với mình, nên bảng tin của họ chỉ còn một luồng quan điểm. Hiện tượng này gọi đúng nhất là gì?",
+    "o": [
+     "Bong bóng lọc, vì nội dung bị thuật toán âm thầm loại bỏ",
+     "Buồng vang, vì sự đồng nhất đến từ lựa chọn của người dùng",
+     "Đóng khung, vì một khía cạnh của vấn đề được làm nổi bật",
+     "Sự thật ảo tưởng, vì quan điểm được lặp lại nhiều lần"
+    ],
+    "a": 1,
+    "why": "Ở đây chính người dùng thu hẹp nguồn tin, nên là buồng vang; bong bóng lọc nói về việc thuật toán lọc mà người dùng không hay biết. Hai khái niệm dễ lẫn vì kết quả bề ngoài giống nhau."
+   },
+   {
+    "q": "Theo Bakshy, Messing và Adamic (2015), yếu tố nào hạn chế việc tiếp xúc với nội dung trái chiều trên Facebook mạnh hơn?",
+    "o": [
+     "Thuật toán xếp hạng bảng tin do nền tảng thiết kế và vận hành",
+     "Chính sách kiểm duyệt nội dung chính trị của nền tảng",
+     "Lựa chọn của người dùng về bạn bè và về bài họ bấm vào",
+     "Số lượng tài khoản tự động hoạt động trong mạng bạn bè"
+    ],
+    "a": 2,
+    "why": "Thuật toán có làm giảm nội dung trái chiều (khoảng 5–8%) nhưng bài báo kết luận lựa chọn cá nhân đóng vai trò lớn hơn. Người ta hay chọn thuật toán vì đó là lời giải thích phổ biến nhất trong dư luận."
+   },
+   {
+    "q": "Trong thí nghiệm của Nyhan và cộng sự (2023), khi lượng nội dung từ nguồn cùng khuynh hướng bị giảm khoảng một phần ba, kết quả là gì?",
+    "o": [
+     "Tiếp xúc với nguồn trái chiều tăng, nhưng thái độ không đổi đo được",
+     "Phân cực cảm xúc giảm rõ rệt chỉ sau vài tuần can thiệp vào bảng tin",
+     "Người dùng trở nên cực đoan hơn hẳn so với nhóm đối chứng không bị can thiệp",
+     "Niềm tin vào thông tin sai giảm mạnh ở nhóm được can thiệp so với đối chứng"
+    ],
+    "a": 0,
+    "why": "Trải nghiệm trên nền tảng thay đổi thật (nhiều nội dung trái chiều hơn, ít ngôn từ thô lỗ hơn) nhưng tám thước đo thái độ không đổi. Kết quả này đi ngược kỳ vọng rằng cứ phá buồng vang là giảm phân cực."
+   },
+   {
+    "q": "Kết quả của Bail và cộng sự (2018) hàm ý điều gì với ý tưởng «cho mọi người xem thêm ý kiến đối lập để bớt chia rẽ»?",
+    "o": [
+     "Ý tưởng đúng, vì tiếp xúc với phía bên kia luôn làm dịu thái độ",
+     "Ý tưởng đúng, nhưng chỉ khi thời gian tiếp xúc dài hơn một năm",
+     "Ý tưởng sai hoàn toàn, vì mọi nhóm đều cực đoan hơn rõ rệt",
+     "Ý tưởng chưa chắc đúng, vì có nhóm còn dịch xa hơn về phía mình"
+    ],
+    "a": 3,
+    "why": "Một nhóm trở nên bảo thủ hơn rõ rệt sau khi theo dõi thông điệp đối lập, nhóm kia thay đổi không có ý nghĩa thống kê. Nghiên cứu vì thế không ủng hộ kết luận «luôn làm dịu», cũng không cho phép nói mọi nhóm đều cực đoan hơn."
+   },
+   {
+    "q": "Vì sao từ hai thí nghiệm năm 2023 chưa thể kết luận rằng thuật toán mạng xã hội không ảnh hưởng gì đến phân cực?",
+    "o": [
+     "Vì số người tham gia quá ít để có kết quả đáng tin cậy",
+     "Vì thí nghiệm chỉ dài vài tháng, ở một nước, giữa mùa bầu cử",
+     "Vì các thí nghiệm không thay đổi được nội dung người dùng thấy",
+     "Vì kết quả của hai thí nghiệm này mâu thuẫn trực tiếp với nhau"
+    ],
+    "a": 1,
+    "why": "Giới hạn chính là thời gian ngắn, bối cảnh đặc thù và việc can thiệp trên từng cá nhân chứ không trên cả mạng lưới. Mẫu thì lớn (hơn hai vạn người), nội dung người dùng thấy có đổi thật, và hai nghiên cứu cho kết quả nhất quán."
+   },
+   {
+    "q": "Trên mạng nội bộ công ty có khoảng ba chục tài khoản tranh cãi gay gắt về một chính sách mới. Ban lãnh đạo kết luận «nhân viên đang chia rẽ sâu sắc». Phát hiện của Guess (2021) gợi ý lưu ý nào?",
+    "o": [
+     "Thuật toán của mạng nội bộ chắc chắn đã khuếch đại cuộc tranh cãi",
+     "Cần cho nhóm tranh cãi đọc thêm thật nhiều ý kiến trái chiều",
+     "Một nhóm nhỏ hoạt động mạnh có thể không đại diện cho số đông",
+     "Tranh cãi trực tuyến luôn phản ánh đúng thái độ của tập thể"
+    ],
+    "a": 2,
+    "why": "Guess thấy buồng vang là thực tế của một nhóm nhỏ nhưng có độ hiện diện vượt xa tỷ trọng của họ. Suy từ nhóm ồn ào ra cả tập thể là bước suy diễn cần kiểm tra bằng dữ liệu về số đông im lặng."
+   }
+  ],
+  "think": {
+   "q": "Liệt kê các nguồn tin bạn thực sự đọc trong bảy ngày qua (báo, kênh, nhóm, người bạn theo dõi). Bao nhiêu phần là do bạn chủ động chọn, bao nhiêu phần do nền tảng gợi ý? Dựa trên bằng chứng trong bài, bạn sẽ điều chỉnh gì và không kỳ vọng gì ở sự điều chỉnh đó?",
+   "pts": [
+    "Phân biệt được phần do lựa chọn của bản thân với phần do thuật toán gợi ý.",
+    "Nhận ra vai trò của lựa chọn cá nhân lớn hơn mình thường nghĩ, theo dữ liệu năm 2015.",
+    "Nêu điều chỉnh cụ thể, ví dụ chủ động thêm nguồn có phương pháp tốt thuộc góc nhìn khác.",
+    "Không kỳ vọng rằng chỉ cần thấy thêm ý kiến đối lập là thái độ tự thay đổi.",
+    "Nêu giới hạn của bằng chứng: chủ yếu từ Mỹ, ngắn hạn, khó suy rộng sang bối cảnh khác."
+   ]
+  }
+ },
+ {
+  "id": "tt-05",
+  "dom": "tt",
+  "title": "Đính chính có phản tác dụng không? Chuyện một hiệu ứng không lặp lại được",
+  "q": "Suốt nhiều năm, giới truyền thông truyền nhau rằng đưa sự thật cho người tin sai chỉ khiến họ tin sai hơn. Khi thử lại trên hơn mười nghìn người, hiệu ứng ấy đi đâu mất?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Một phát hiện gây nản lòng",
+    "p": [
+     "Năm 2010, Nyhan và Reifler công bố một loạt thí nghiệm trong đó người tham gia đọc bài báo giả lập có phát biểu sai của chính trị gia, kèm hoặc không kèm một đoạn đính chính. Ở một số chủ đề gây chia rẽ, nhóm có lập trường bị dữ kiện thách thức không những không bớt tin, mà còn tin vào thông tin sai **mạnh hơn** sau khi đọc đính chính. Hai tác giả gọi đây là **hiệu ứng phản tác dụng** (backfire effect). [1]",
+     "Phát hiện này lan rộng vì nó có hệ quả thực tế rõ ràng: nếu đính chính làm mọi thứ tệ hơn thì nhà báo, cơ quan y tế hay doanh nghiệp nên im lặng trước tin sai."
+    ]
+   },
+   {
+    "h": "Thử lại trên quy mô lớn",
+    "p": [
+     "Wood và Porter (2019) tìm hiệu ứng này một cách có hệ thống: năm thí nghiệm, hơn 10.100 người, 52 vấn đề có khả năng gây phản tác dụng. Họ không tìm thấy đính chính nào làm niềm tin sai tăng lên, kể cả ở những vấn đề phân cực. Kết luận của họ: nhìn chung người dân tiếp nhận dữ kiện, ngay cả khi dữ kiện trái với lập trường của mình. [2]",
+     "Tổng quan của Swire-Thompson, DeGutis và Lazer (2020) đi đến nhận định tương tự: hiệu ứng phản tác dụng **không phải là một hiện tượng thực nghiệm vững chắc**. Các tác giả chỉ ra một lý do về phương pháp: nhiều nghiên cứu đo niềm tin bằng thước đo kém tin cậy, và dao động ngẫu nhiên của thước đo có thể bị đọc nhầm thành niềm tin tăng lên. [3]",
+     "Bằng chứng ngoài nước Mỹ cũng cùng chiều. Porter và Wood (2021, PNAS) làm thí nghiệm đồng thời ở Argentina, Nigeria, Nam Phi và Anh với 22 bài kiểm chứng. Bài kiểm chứng làm giảm niềm tin vào thông tin sai ít nhất 0,59 điểm trên thang 5 điểm, phần lớn tác động còn thấy được sau hơn hai tuần; trong khi việc tiếp xúc với thông tin sai chỉ làm niềm tin sai tăng chưa tới 0,07 điểm. [5]"
+    ]
+   },
+   {
+    "h": "Thứ còn sót lại sau đính chính",
+    "p": [
+     "Đính chính không phản tác dụng không có nghĩa là nó xóa sạch tin sai. Phân tích tổng hợp của Walter và Tukachinsky (2020) trên 32 nghiên cứu với 6.527 người cho thấy, tính trung bình, đính chính không loại bỏ hoàn toàn ảnh hưởng của thông tin sai. Hiện tượng này gọi là **ảnh hưởng kéo dài** (continued influence effect). [4]",
+     "Cũng phân tích ấy chỉ ra khi nào đính chính hiệu quả hơn: khi nó mạch lạc, khi nó phù hợp với thế giới quan của người nghe, và khi **chính nguồn đã phát tin sai** đứng ra sửa. Đính chính kém hiệu quả khi tin sai đến từ nguồn được tin cậy, đã được lặp lại nhiều lần, hoặc khi đính chính đến muộn. [4]",
+     "Một giới hạn khác nằm ở thái độ. Nyhan, Porter, Reifler và Wood (2020) thấy bài kiểm chứng phát biểu của một ứng viên tổng thống Mỹ năm 2016 làm người đọc hiểu đúng dữ kiện hơn, kể cả người ủng hộ ứng viên, nhưng không làm thay đổi mức thiện cảm của họ với ứng viên ấy. [6]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "«Không lặp lại được» không đồng nghĩa với «không bao giờ xảy ra». Tổng quan năm 2020 kết luận hiệu ứng không vững, chứ không khẳng định nó bất khả. [3] Phần lớn thí nghiệm đo niềm tin ngay sau khi đọc, trong khảo sát trực tuyến, nơi người tham gia buộc phải đọc đính chính; ngoài đời, người ta có thể đơn giản là không bao giờ gặp nó.",
+     "Câu chuyện này cũng là một ví dụ về cách khoa học tự sửa. Chính Nyhan và Reifler về sau cùng Wood và Porter đứng tên trong nghiên cứu cho thấy đính chính có tác dụng lên niềm tin về dữ kiện. [6]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với người phải xử lý tin sai về tổ chức hay sản phẩm, bằng chứng hiện có ủng hộ việc **cứ đính chính**, và làm sớm. Nội dung nên là một lời giải thích mạch lạc về điều đúng, không chỉ là câu phủ định; nếu tin sai xuất phát từ chính tổ chức, tổ chức nên tự sửa. [4]",
+     "Đồng thời nên đặt kỳ vọng vừa phải: mục tiêu khả thi là người nghe nắm đúng dữ kiện, còn thái độ của họ với tổ chức có thể chưa đổi. [6] Và trước khi xây cả một chiến lược truyền thông trên một phát hiện gây chú ý, nên hỏi nó đã được lặp lại trên mẫu lớn chưa. [2][3]"
+    ]
+   }
+  ],
+  "keys": [
+   "Hiệu ứng phản tác dụng, tức đính chính làm niềm tin sai mạnh thêm, không lặp lại được trong các thí nghiệm quy mô lớn.",
+   "Đính chính nhìn chung làm giảm niềm tin vào thông tin sai, ở nhiều nước và thường kéo dài hơn hai tuần.",
+   "Đính chính không xóa hết dấu vết: thông tin sai vẫn tiếp tục ảnh hưởng một phần, gọi là ảnh hưởng kéo dài.",
+   "Đính chính hiệu quả hơn khi mạch lạc, đến sớm và do chính nguồn phát tin sai đưa ra.",
+   "Sửa được niềm tin về dữ kiện không có nghĩa là đổi được thái độ đối với người hay tổ chức liên quan."
+  ],
+  "terms": [
+   {
+    "t": "Hiệu ứng phản tác dụng (backfire effect)",
+    "d": "Hiện tượng giả định trong đó một lời đính chính làm người nghe tin vào thông tin sai mạnh hơn trước."
+   },
+   {
+    "t": "Ảnh hưởng kéo dài (continued influence effect)",
+    "d": "Việc thông tin sai tiếp tục chi phối suy luận của một người ngay cả sau khi đã được đính chính."
+   },
+   {
+    "t": "Kiểm chứng thông tin (fact-checking)",
+    "d": "Hoạt động thẩm định và công bố độ chính xác của các tuyên bố đang lưu hành."
+   },
+   {
+    "t": "Nghiên cứu lặp lại (replication)",
+    "d": "Việc tiến hành lại một nghiên cứu để xem kết quả ban đầu có xuất hiện lần nữa không."
+   },
+   {
+    "t": "Độ tin cậy của thước đo (measurement reliability)",
+    "d": "Mức độ một công cụ đo cho kết quả ổn định khi đo lại cùng một thứ."
+   }
+  ],
+  "src": [
+   {
+    "c": "Nyhan, B., & Reifler, J. (2010). When corrections fail: The persistence of political misperceptions. Political Behavior, 32(2), 303–330.",
+    "u": "https://doi.org/10.1007/s11109-010-9112-2"
+   },
+   {
+    "c": "Wood, T., & Porter, E. (2019). The elusive backfire effect: Mass attitudes' steadfast factual adherence. Political Behavior, 41(1), 135–163.",
+    "u": "https://doi.org/10.1007/s11109-018-9443-y"
+   },
+   {
+    "c": "Swire-Thompson, B., DeGutis, J., & Lazer, D. (2020). Searching for the backfire effect: Measurement and design considerations. Journal of Applied Research in Memory and Cognition, 9(3), 286–299.",
+    "u": "https://doi.org/10.1016/j.jarmac.2020.06.006"
+   },
+   {
+    "c": "Walter, N., & Tukachinsky, R. (2020). A meta-analytic examination of the continued influence of misinformation in the face of correction. Communication Research, 47(2), 155–177.",
+    "u": "https://doi.org/10.1177/0093650219854600"
+   },
+   {
+    "c": "Porter, E., & Wood, T. J. (2021). The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom. Proceedings of the National Academy of Sciences, 118(37), e2104235118.",
+    "u": "https://doi.org/10.1073/pnas.2104235118"
+   },
+   {
+    "c": "Nyhan, B., Porter, E., Reifler, J., & Wood, T. J. (2020). Taking fact-checks literally but not seriously? The effects of journalistic fact-checking on factual beliefs and candidate favorability. Political Behavior, 42(3), 939–960.",
+    "u": "https://doi.org/10.1007/s11109-019-09528-x"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sau khi đọc đính chính, một người bớt tin vào tin đồn ban đầu, nhưng khi được hỏi «vì sao sự cố xảy ra» vẫn viện đến chi tiết trong tin đồn ấy. Đây là hiện tượng nào?",
+    "o": [
+     "Hiệu ứng phản tác dụng, vì đính chính làm niềm tin sai mạnh thêm",
+     "Bong bóng lọc, vì người đó không được thấy thông tin đính chính",
+     "Thiết lập chương trình nghị sự, vì tin đồn quyết định đề tài bàn",
+     "Ảnh hưởng kéo dài, vì tin sai còn chi phối suy luận sau đính chính"
+    ],
+    "a": 3,
+    "why": "Niềm tin giảm nhưng tin sai vẫn được dùng để suy luận là ảnh hưởng kéo dài. Phản tác dụng đòi hỏi niềm tin sai tăng lên sau đính chính, điều không xảy ra ở đây."
+   },
+   {
+    "q": "Kết quả chính của Wood và Porter (2019) qua năm thí nghiệm với 52 vấn đề là gì?",
+    "o": [
+     "Không tìm thấy đính chính nào làm niềm tin sai tăng lên",
+     "Phản tác dụng xuất hiện ở khoảng một nửa số vấn đề được thử",
+     "Đính chính chỉ có tác dụng với người chưa có lập trường",
+     "Đính chính làm thay đổi cả dữ kiện lẫn lập trường chính trị"
+    ],
+    "a": 0,
+    "why": "Hai tác giả không ghi nhận phản tác dụng ngay cả ở các vấn đề phân cực; người tham gia tiếp nhận dữ kiện dù trái lập trường. Nghiên cứu nói về niềm tin dữ kiện, không khẳng định lập trường chính trị thay đổi."
+   },
+   {
+    "q": "Theo Swire-Thompson, DeGutis và Lazer (2020), lý do phương pháp nào có thể khiến một nghiên cứu «thấy» hiệu ứng phản tác dụng dù nó không có thật?",
+    "o": [
+     "Người tham gia cố tình trả lời sai để tỏ ý phản đối nhóm nghiên cứu",
+     "Thước đo kém tin cậy dao động ngẫu nhiên, trông như niềm tin tăng",
+     "Đoạn đính chính được viết quá dài nên không ai đọc đến hết",
+     "Nghiên cứu được tiến hành ở quá nhiều quốc gia cùng một lúc"
+    ],
+    "a": 1,
+    "why": "Khi niềm tin được đo bằng công cụ kém ổn định, sai số ngẫu nhiên có thể tạo ra những trường hợp điểm tăng sau đính chính. Vì vậy các tác giả kêu gọi dùng thước đo tin cậy hơn và thiết kế đủ mạnh."
+   },
+   {
+    "q": "Một công ty phát hành thông cáo ghi sai số liệu an toàn sản phẩm và con số sai đang được chia sẻ. Dựa trên phân tích tổng hợp của Walter và Tukachinsky (2020), cách xử lý nào có cơ sở nhất?",
+    "o": [
+     "Im lặng để tránh nhắc lại con số sai và vô tình làm nó lan rộng hơn",
+     "Nhờ một bên thứ ba ít liên quan lên tiếng thay sau vài tuần",
+     "Công ty tự đính chính sớm, kèm giải thích mạch lạc về số đúng",
+     "Chỉ đăng một dòng ngắn nói rằng thông tin cũ không chính xác"
+    ],
+    "a": 2,
+    "why": "Đính chính hiệu quả hơn khi do chính nguồn phát tin sai đưa ra, mạch lạc, và không đến muộn. Im lặng dựa trên nỗi lo phản tác dụng, vốn không được bằng chứng lớn ủng hộ; một dòng phủ định thì thiếu lời giải thích thay thế."
+   },
+   {
+    "q": "Theo Nyhan, Porter, Reifler và Wood (2020), kỳ vọng nào về tác dụng của một bài kiểm chứng là hợp lý nhất?",
+    "o": [
+     "Người đọc vừa hiểu đúng dữ kiện hơn vừa bớt hẳn thiện cảm với người nói sai",
+     "Người đọc hiểu đúng dữ kiện hơn, còn thiện cảm với người nói có thể giữ nguyên",
+     "Người đọc không đổi niềm tin về dữ kiện nhưng đổi hẳn thiện cảm với người nói sai",
+     "Người ủng hộ người nói sai sẽ tin vào thông tin sai mạnh hơn trước khi đọc"
+    ],
+    "a": 1,
+    "why": "Nghiên cứu thấy niềm tin về dữ kiện được cải thiện, kể cả ở người ủng hộ, nhưng mức thiện cảm với ứng viên không đổi. Đây là giới hạn của đính chính chứ không phải phản tác dụng."
+   },
+   {
+    "q": "Bạn đọc được một nghiên cứu đơn lẻ, mẫu nhỏ, có kết luận gây sốc và rất hợp để đưa vào chiến lược truyền thông. Câu chuyện về hiệu ứng phản tác dụng gợi ý cách ứng xử nào?",
+    "o": [
+     "Áp dụng ngay vì nghiên cứu đã qua bình duyệt nên chắc chắn đúng",
+     "Bỏ qua hoàn toàn vì mọi nghiên cứu mẫu nhỏ đều không có giá trị tham khảo",
+     "Áp dụng nếu kết luận trùng với kinh nghiệm cá nhân của bản thân",
+     "Coi là giả thuyết đáng chú ý cho đến khi được lặp lại trên mẫu lớn"
+    ],
+    "a": 3,
+    "why": "Phát hiện năm 2010 đã qua bình duyệt nhưng không lặp lại được khi thử trên hơn mười nghìn người. Bình duyệt không thay cho việc lặp lại; mẫu nhỏ cũng không vô giá trị, chỉ là chưa đủ để xây chiến lược."
+   }
+  ],
+  "think": {
+   "q": "Giả sử có một thông tin sai về tổ chức, sản phẩm hoặc lĩnh vực chuyên môn của bạn đang lan trong khách hàng hay đồng nghiệp. Hãy phác thảo lời đính chính: ai nói, khi nào, nói gì, và bạn sẽ đo kết quả bằng gì.",
+   "pts": [
+    "Quyết định đính chính thay vì im lặng, và giải thích dựa trên bằng chứng rằng phản tác dụng hiếm khi xảy ra.",
+    "Chọn người nói phù hợp, ưu tiên chính nguồn đã phát thông tin sai nếu có thể, và đính chính sớm.",
+    "Nội dung đưa ra lời giải thích mạch lạc về điều đúng, không chỉ phủ định điều sai.",
+    "Phân biệt hai mục tiêu: người nghe hiểu đúng dữ kiện và người nghe đổi thái độ; không kỳ vọng mục tiêu thứ hai tự đến.",
+    "Dự liệu ảnh hưởng kéo dài: cần nhắc lại hoặc theo dõi sau một thời gian."
+   ]
+  }
+ },
+ {
+  "id": "tt-06",
+  "dom": "tt",
+  "title": "Tiêm chủng nhận thức: tập nhận ra thủ thuật trước khi gặp tin sai",
+  "q": "Đính chính luôn đi sau tin sai một bước. Liệu có thể giúp người đọc «miễn dịch» từ trước? Và khi một người nghi ngờ nhiều hơn, họ có thật sự phân biệt đúng sai giỏi hơn không?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Đi trước thay vì chạy theo",
+    "p": [
+     "Kiểm chứng và đính chính có một điểm yếu cố hữu: chúng chỉ xuất hiện sau khi tin sai đã lan. Điều này dẫn đến ý tưởng đảo thứ tự: chuẩn bị cho người đọc trước khi họ gặp tin sai, thường gọi là **bác bỏ trước** (prebunking).",
+     "Ý tưởng này không mới. Nó bắt nguồn từ một lý thuyết tâm lý học xã hội đầu thập niên 1960, mượn hình ảnh của vắc-xin."
+    ]
+   },
+   {
+    "h": "Lý thuyết tiêm chủng của McGuire",
+    "p": [
+     "McGuire và Papageorgis (1961) nghiên cứu những niềm tin mà gần như không ai chất vấn, kiểu «nên đánh răng sau mỗi bữa ăn». Vì chưa từng bị tấn công, người tin không có sẵn lập luận để bảo vệ chúng. Hai ông so sánh hai cách phòng thủ: cung cấp thêm lý lẽ ủng hộ, hoặc cho người ta tiếp xúc trước với một phản bác ở dạng yếu kèm lời bác lại. Khi niềm tin sau đó bị tấn công thật, cách thứ hai giúp giữ vững niềm tin tốt hơn. [1] Đó là **lý thuyết tiêm chủng** (inoculation theory): một liều yếu của lập luận tấn công kích hoạt «kháng thể» nhận thức.",
+     "Phân tích tổng hợp của Banas và Rains (2010) trên 54 trường hợp xác nhận thông điệp tiêm chủng tạo sức kháng cự tốt hơn cả thông điệp ủng hộ lẫn không can thiệp. Cũng phân tích này cho thấy sức kháng cự suy giảm sau khoảng hai tuần. [2]"
+    ]
+   },
+   {
+    "h": "Từ từng tin sai sang thủ thuật",
+    "p": [
+     "Không ai đoán trước được từng tin sai cụ thể. Nhóm nghiên cứu ở Đại học Cambridge vì thế chuyển sang tiêm chủng theo **thủ thuật**: dạy người đọc nhận ra các kỹ thuật thao túng lặp đi lặp lại ở nhiều tin sai khác nhau.",
+     "Roozenbeek và van der Linden (2019) thiết kế trò chơi trực tuyến Bad News, trong đó người chơi đóng vai người sản xuất tin giả và học sáu thủ thuật: gây phân cực, khơi cảm xúc, lan truyền thuyết âm mưu, khiêu khích, đánh lạc hướng trách nhiệm và mạo danh. Đánh giá trên 15.151 người theo thiết kế so sánh trước và sau khi chơi cho thấy người chơi chấm các tin dùng thủ thuật là kém tin cậy hơn. [3]",
+     "Năm 2022, nhóm này cùng cộng sự thử năm video ngắn giải thích các thủ thuật như ngôn từ thao túng cảm xúc, lập luận thiếu nhất quán, song đề giả, tìm vật tế thần và công kích cá nhân. Qua sáu thí nghiệm có đối chứng ngẫu nhiên (6.464 người) và một nghiên cứu thực địa trên YouTube (22.632 người), họ báo cáo người xem nhận ra thủ thuật tốt hơn và phân biệt nội dung đáng tin với không đáng tin tốt hơn. [4]"
+    ]
+   },
+   {
+    "h": "Phản biện: nghi ngờ nhiều hơn hay phân biệt giỏi hơn?",
+    "p": [
+     "Phản biện nặng ký nhất đến từ Modirrousta-Galian và Higham (2023). Họ phân tích lại năm nghiên cứu về hai trò chơi Bad News và Go Viral! bằng đường cong ROC, một công cụ của lý thuyết phát hiện tín hiệu cho phép tách hai thứ: **năng lực phân biệt** tin đúng với tin sai, và **thiên hướng trả lời**, tức xu hướng chung nghiêng về «đúng» hay «sai». Kết quả: khi dùng các tin đúng và tin sai tương đương nhau, trò chơi không cải thiện năng lực phân biệt, mà khiến người chơi chấm mọi tin là kém tin cậy hơn, kể cả tin đúng. [6]",
+     "Nếu kết luận này đúng, can thiệp tạo ra sự nghi ngờ đại trà chứ không tạo ra con mắt tinh hơn, và nghi ngờ cả tin đúng cũng là một tổn thất. Lưu ý rằng phân tích lại này xét các trò chơi; còn nghiên cứu video năm 2022 có báo cáo cải thiện khả năng phân biệt. [4][6] Tranh luận vì thế chưa ngã ngũ.",
+     "Độ bền cũng là vấn đề. Maertens và cộng sự (2021) thấy hiệu quả của Bad News giữ được ít nhất ba tháng khi người tham gia được kiểm tra định kỳ, nhưng khi không có các lần kiểm tra ấy, hiệu quả phai đi trong vòng hai tháng đến mức không còn ý nghĩa thống kê. [5]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với tổ chức, logic tiêm chủng gợi ý cảnh báo trước về những lập luận sai có thể dự đoán được, ví dụ trước một đợt thay đổi chính sách, bằng cách nêu phản bác ở dạng yếu kèm lời giải thích, và nhắc lại định kỳ vì hiệu quả phai dần. [1][2][5]",
+     "Khi đánh giá bất kỳ chương trình huấn luyện nhận diện tin giả hay lừa đảo nào, câu hỏi rút ra từ cuộc tranh luận trên là: sau huấn luyện, người học phân biệt tốt hơn, hay chỉ nghi ngờ mọi thứ nhiều hơn? Muốn biết, bài kiểm tra phải có cả mẫu thật lẫn mẫu giả. [6]"
+    ]
+   }
+  ],
+  "keys": [
+   "Tiêm chủng nhận thức là cho người ta tiếp xúc trước với dạng yếu của lập luận sai kèm lời bác lại, để họ kháng cự tốt hơn về sau.",
+   "Các can thiệp hiện đại dạy nhận diện thủ thuật thao túng dùng chung cho nhiều tin sai, thay vì bác từng tin một.",
+   "Cần tách hai thứ: năng lực phân biệt đúng sai và xu hướng nghi ngờ mọi thứ; chỉ thứ nhất mới là mục tiêu.",
+   "Một phân tích lại cho thấy trò chơi tiêm chủng có thể chỉ làm người chơi nghi ngờ cả tin đúng; tranh luận còn tiếp diễn.",
+   "Hiệu quả tiêm chủng phai dần trong vài tuần đến vài tháng nếu không được nhắc lại."
+  ],
+  "terms": [
+   {
+    "t": "Lý thuyết tiêm chủng (inoculation theory)",
+    "d": "Lý thuyết cho rằng tiếp xúc trước với dạng yếu của một lập luận tấn công giúp tăng sức kháng cự trước sự thuyết phục."
+   },
+   {
+    "t": "Bác bỏ trước (prebunking)",
+    "d": "Việc cảnh báo và giải thích về thông tin sai hoặc thủ thuật thao túng trước khi người ta gặp chúng."
+   },
+   {
+    "t": "Năng lực phân biệt (discernment)",
+    "d": "Khả năng đánh giá tin đúng là đáng tin hơn tin sai, không phụ thuộc vào mức nghi ngờ chung."
+   },
+   {
+    "t": "Thiên hướng trả lời (response bias)",
+    "d": "Xu hướng chung nghiêng về một kiểu trả lời, ví dụ coi mọi tin là sai, bất kể nội dung."
+   },
+   {
+    "t": "Đường cong ROC (receiver operating characteristic)",
+    "d": "Công cụ thống kê đo năng lực phân biệt tách biệt khỏi thiên hướng trả lời."
+   }
+  ],
+  "src": [
+   {
+    "c": "McGuire, W. J., & Papageorgis, D. (1961). The relative efficacy of various types of prior belief-defense in producing immunity against persuasion. Journal of Abnormal and Social Psychology, 62(2), 327–337.",
+    "u": "https://doi.org/10.1037/h0042026"
+   },
+   {
+    "c": "Banas, J. A., & Rains, S. A. (2010). A meta-analysis of research on inoculation theory. Communication Monographs, 77(3), 281–311.",
+    "u": "https://doi.org/10.1080/03637751003758193"
+   },
+   {
+    "c": "Roozenbeek, J., & van der Linden, S. (2019). Fake news game confers psychological resistance against online misinformation. Palgrave Communications, 5, 65.",
+    "u": "https://doi.org/10.1057/s41599-019-0279-9"
+   },
+   {
+    "c": "Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S., & Lewandowsky, S. (2022). Psychological inoculation improves resilience against misinformation on social media. Science Advances, 8(34), eabo6254.",
+    "u": "https://doi.org/10.1126/sciadv.abo6254"
+   },
+   {
+    "c": "Maertens, R., Roozenbeek, J., Basol, M., & van der Linden, S. (2021). Long-term effectiveness of inoculation against misinformation: Three longitudinal experiments. Journal of Experimental Psychology: Applied, 27(1), 1–16.",
+    "u": "https://doi.org/10.1037/xap0000315"
+   },
+   {
+    "c": "Modirrousta-Galian, A., & Higham, P. A. (2023). Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis. Journal of Experimental Psychology: General, 152(9), 2411–2437.",
+    "u": "https://doi.org/10.1037/xge0001395"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Điểm khác biệt cốt lõi giữa bác bỏ trước (prebunking) và đính chính thông thường là gì?",
+    "o": [
+     "Bác bỏ trước do chuyên gia thực hiện, đính chính do nhà báo",
+     "Bác bỏ trước chỉ áp dụng được cho tin sai về sức khỏe và y tế",
+     "Bác bỏ trước diễn ra trước khi người đọc tiếp xúc với tin sai",
+     "Bác bỏ trước không cần nhắc tới lập luận sai ở bất kỳ dạng nào"
+    ],
+    "a": 2,
+    "why": "Khác biệt nằm ở thời điểm: can thiệp trước khi gặp tin sai thay vì sau. Tiêm chủng thật ra có nêu lập luận sai, ở dạng yếu và kèm lời bác lại, nên lựa chọn cuối trái với lý thuyết."
+   },
+   {
+    "q": "Theo McGuire và Papageorgis (1961), vì sao những niềm tin hiển nhiên, chưa từng bị chất vấn lại dễ lung lay khi bị tấn công?",
+    "o": [
+     "Vì người tin chưa bao giờ phải xây dựng lập luận để bảo vệ chúng",
+     "Vì những niềm tin đó thường sai nên dễ bị lập luận bác bỏ",
+     "Vì người tin đã nghe quá nhiều lập luận phản bác từ trước",
+     "Vì những niềm tin đó không quan trọng với cuộc sống của họ"
+    ],
+    "a": 0,
+    "why": "Niềm tin chưa từng bị thách thức thì không có «kháng thể», tức không có sẵn lý lẽ phòng thủ. Vấn đề không nằm ở việc niềm tin sai hay không quan trọng, mà ở chỗ thiếu luyện tập bảo vệ nó."
+   },
+   {
+    "q": "Lý do thực tế nào khiến các can thiệp gần đây chuyển từ tiêm chủng chống từng tin sai sang tiêm chủng chống thủ thuật thao túng?",
+    "o": [
+     "Thủ thuật thao túng dễ gây cười nên người học thích thú hơn",
+     "Tin sai cụ thể không đoán trước được, còn thủ thuật thì lặp lại",
+     "Tiêm chủng chống từng tin sai đã được chứng minh là vô hiệu",
+     "Luật ở nhiều nước cấm nhắc lại nguyên văn nội dung của tin sai cụ thể"
+    ],
+    "a": 1,
+    "why": "Không thể chuẩn bị trước cho từng tin sai chưa xuất hiện, trong khi các kỹ thuật như khơi cảm xúc hay song đề giả xuất hiện ở rất nhiều tin. Tiêm chủng theo từng lập luận vẫn có hiệu quả trong phân tích tổng hợp, chỉ là khó mở rộng."
+   },
+   {
+    "q": "Sau một trò chơi huấn luyện, người chơi chấm tin giả là kém tin cậy hơn, đồng thời chấm tin thật cũng kém tin cậy hơn với mức tương đương. Theo cách phân tích của Modirrousta-Galian và Higham (2023), nên gọi kết quả này là gì?",
+    "o": [
+     "Năng lực phân biệt tăng, vì tin giả đã bị chấm điểm thấp hơn",
+     "Hiệu ứng phản tác dụng, vì người chơi tin vào tin giả mạnh hơn",
+     "Ảnh hưởng kéo dài, vì tin giả tiếp tục chi phối suy luận",
+     "Thiên hướng trả lời thay đổi, còn năng lực phân biệt thì không"
+    ],
+    "a": 3,
+    "why": "Nếu điểm của tin thật và tin giả cùng giảm như nhau thì khoảng cách giữa chúng không đổi: người chơi chỉ nghi ngờ nhiều hơn. Chỉ nhìn điểm tin giả giảm mà kết luận phân biệt tốt hơn là lỗi mà phân tích ROC giúp tránh."
+   },
+   {
+    "q": "Phòng nhân sự muốn biết khóa huấn luyện nhận diện email lừa đảo có thật sự hiệu quả không. Thiết kế đánh giá nào phù hợp nhất với bài học từ cuộc tranh luận về tiêm chủng?",
+    "o": [
+     "Chỉ gửi email giả sau khóa học và đếm số người báo cáo cho bộ phận kỹ thuật",
+     "Hỏi học viên tự đánh giá mức độ tự tin của mình sau khi học xong khóa",
+     "Kiểm tra bằng email thật lẫn email giả và so độ phân biệt trước sau",
+     "Đếm số email mà học viên từ chối mở trong tuần đầu sau khóa học"
+    ],
+    "a": 2,
+    "why": "Chỉ khi có cả mẫu thật lẫn mẫu giả mới tách được năng lực phân biệt khỏi xu hướng nghi ngờ đại trà. Ba cách còn lại sẽ chấm điểm cao cho một người từ chối mọi email, kể cả email công việc hợp lệ."
+   },
+   {
+    "q": "Kết quả của Maertens và cộng sự (2021) về độ bền của hiệu quả tiêm chủng dẫn tới khuyến nghị thực tế nào?",
+    "o": [
+     "Chỉ cần huấn luyện một lần vì hiệu quả kéo dài suốt đời",
+     "Cần nhắc lại định kỳ vì hiệu quả phai đi trong vài tháng",
+     "Không nên huấn luyện vì hiệu quả mất ngay sau vài phút",
+     "Nên huấn luyện thật dài một lần thay vì chia nhiều đợt ngắn"
+    ],
+    "a": 1,
+    "why": "Hiệu quả giữ được ba tháng khi có kiểm tra định kỳ nhưng phai trong vòng hai tháng khi không có, gợi ý rằng các lần nhắc lại đóng vai trò như «mũi tăng cường». Nghiên cứu không ủng hộ cả hai thái cực «vĩnh viễn» và «vô ích»."
+   }
+  ],
+  "think": {
+   "q": "Nơi bạn làm việc hoặc gia đình bạn sắp phải đối mặt với một loại thông tin sai có thể đoán trước (tin đồn khi tái cấu trúc, lừa đảo mùa quyết toán, quảng cáo thổi phồng…). Hãy thiết kế một «mũi tiêm chủng» ngắn và cách kiểm tra xem nó có tác dụng thật không.",
+   "pts": [
+    "Xác định thủ thuật hoặc lập luận sai có thể dự đoán, thay vì cố đoán từng tin cụ thể.",
+    "Thông điệp gồm cảnh báo trước, một ví dụ ở dạng yếu và lời giải thích vì sao nó sai.",
+    "Có kế hoạch nhắc lại định kỳ vì hiệu quả phai dần.",
+    "Cách kiểm tra dùng cả thông tin thật lẫn thông tin giả để đo năng lực phân biệt, không chỉ đo mức nghi ngờ.",
+    "Nêu rủi ro của việc làm mọi người nghi ngờ cả thông tin chính thống."
+   ]
+  }
+ },
+ {
+  "id": "tt-07",
+  "dom": "tt",
+  "title": "Khủng hoảng truyền thông: xin lỗi không phải lúc nào cũng là nước đi đúng",
+  "q": "Lời khuyên quen thuộc là gặp khủng hoảng thì xin lỗi thật nhanh. Vì sao nghiên cứu lại khuyên chọn cách phản hồi theo mức trách nhiệm mà công chúng quy cho tổ chức, và vì sao thời điểm lên tiếng có khi nặng ký hơn lời lẽ?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Một công thức cho mọi tình huống?",
+    "p": [
+     "Khi sự cố nổ ra, hai phản xạ phổ biến là phủ nhận cho xong hoặc xin lỗi cho nhanh. Cả hai đều coi khủng hoảng là một loại duy nhất và chỉ cần một công thức.",
+     "Nghiên cứu về truyền thông khủng hoảng trong ba thập kỷ qua đi theo hướng khác: phản hồi nên được chọn theo cách **công chúng giải thích nguyên nhân** của sự cố. Một lời xin lỗi không cần thiết có thể khiến tổ chức gánh trách nhiệm mà trước đó không ai quy cho mình; một lời phủ nhận sai chỗ thì làm mọi thứ tệ hơn."
+    ]
+   },
+   {
+    "h": "Lý thuyết SCCT: bắt đầu từ sự quy kết",
+    "p": [
+     "Benoit (1997) hệ thống hóa các lựa chọn lời lẽ của một tổ chức bị chỉ trích thành năm nhóm: phủ nhận, né tránh trách nhiệm, giảm mức độ nghiêm trọng, hành động khắc phục, và nhận lỗi xin tha thứ. [2] Danh mục này cho biết có thể nói gì, nhưng chưa cho biết khi nào nên nói gì.",
+     "**Lý thuyết truyền thông khủng hoảng theo tình huống** (Situational Crisis Communication Theory, SCCT) của Coombs (2007) trả lời câu hỏi đó. Theo Coombs, điều đe dọa danh tiếng là mức trách nhiệm mà công chúng quy cho tổ chức. Ông chia khủng hoảng thành ba cụm. Cụm **nạn nhân**: tổ chức cũng là bên bị hại, như thiên tai, tin đồn thất thiệt, sản phẩm bị kẻ xấu phá hoại. Cụm **tai nạn**: sự cố không chủ ý, như lỗi kỹ thuật. Cụm **có thể ngăn ngừa**: lỗi con người hoặc sai phạm có chủ ý của tổ chức. Trách nhiệm bị quy tăng dần từ cụm đầu đến cụm cuối. [1]",
+     "Hai yếu tố đẩy mức quy kết lên cao hơn: tổ chức từng có khủng hoảng tương tự, và danh tiếng trước đó vốn đã xấu. [1] Tương ứng, Coombs xếp các chiến lược thành nhóm phủ nhận, nhóm giảm nhẹ và nhóm tái thiết (bồi thường, xin lỗi), và khuyến nghị càng bị quy trách nhiệm nặng thì càng cần chiến lược nhận trách nhiệm nhiều hơn. Trước mọi chiến lược bảo vệ danh tiếng, tổ chức phải cung cấp thông tin giúp người bị ảnh hưởng tự bảo vệ và ứng phó. [1]"
+    ]
+   },
+   {
+    "h": "Bằng chứng: việc đã làm nặng hơn lời nói",
+    "p": [
+     "Ma và Zhan (2016) tổng hợp 35 khảo sát thực nghiệm từ 24 công trình về SCCT công bố từ năm 1990 đến tháng 3 năm 2015. Mức trách nhiệm bị quy kết tương quan mạnh với danh tiếng, ở mức −0,54. Việc dùng chiến lược phản hồi khớp với mức trách nhiệm chỉ tương quan yếu với danh tiếng, ở mức 0,23. [5]",
+     "Nói cách khác, phần lớn số phận danh tiếng được định đoạt bởi việc công chúng cho rằng tổ chức có lỗi đến đâu; lời lẽ phản hồi có tác dụng, nhưng ở mức khiêm tốn."
+    ]
+   },
+   {
+    "h": "Thời điểm: tự nói trước",
+    "p": [
+     "Một biến số khác là ai công bố tin xấu trước. Arpan và Roskos-Ewoldsen (2005) thử nghiệm chiến lược **tự công bố trước** (stealing thunder), mượn từ nghiên cứu về tranh tụng: tổ chức tự nói ra sự cố trước khi báo chí hay bên thứ ba phanh phui. Tổ chức tự công bố được đánh giá là đáng tin hơn; phân tích đường dẫn của họ còn liên hệ việc tự công bố với nhận định rằng khủng hoảng ít nghiêm trọng hơn. [3]",
+     "Claeys và Cauberghe (2012) ghép hai biến số trong một thí nghiệm với 137 người. Khi sự cố bị bên ngoài công bố trước, tổ chức cần thêm một chiến lược phục hồi danh tiếng bên cạnh thông tin khách quan. Khi tổ chức tự công bố trước, chiến lược ấy không còn cần thiết. Theo các tác giả, thời điểm và nội dung phải được tính cùng nhau. [4]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Phần lớn bằng chứng đến từ thí nghiệm dùng tình huống giả định trên giấy, đo danh tiếng ngay sau khi đọc. Chính phân tích của Ma và Zhan cho thấy kết quả thay đổi theo loại tình huống mẫu, cách đo danh tiếng và thành phần người tham gia. [5] Khủng hoảng thật kéo dài nhiều tuần, có nhiều bên cùng lên tiếng, và công chúng có thể đổi cách quy kết khi tình tiết mới xuất hiện.",
+     "Chiến lược tái thiết cũng có giá của nó. Coombs lưu ý rằng càng nhận trách nhiệm thì chi phí tài chính càng cao, nên dùng chiến lược mạnh hơn mức cần thiết là không hợp lý. [1]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Các nghiên cứu trên gợi ý một trình tự. Việc đầu tiên là thông tin giúp người bị ảnh hưởng tự bảo vệ. [1] Tiếp theo là xác định công chúng, chứ không phải ban lãnh đạo, đang xếp sự cố vào cụm nào, có tính cả tiền sử và danh tiếng sẵn có. [1] Sau đó mới chọn mức nhận trách nhiệm tương ứng. Và nếu tổ chức biết tin xấu trước người ngoài, bằng chứng nghiêng về việc tự công bố. [3][4]"
+    ]
+   }
+  ],
+  "keys": [
+   "Danh tiếng trong khủng hoảng phụ thuộc trước hết vào mức trách nhiệm mà công chúng quy cho tổ chức.",
+   "SCCT chia khủng hoảng thành ba cụm nạn nhân, tai nạn và có thể ngăn ngừa, với trách nhiệm bị quy tăng dần.",
+   "Tiền sử khủng hoảng và danh tiếng xấu từ trước làm tăng mức trách nhiệm bị quy kết.",
+   "Tự công bố tin xấu trước khi bị phanh phui làm tăng độ tin cậy và giảm nhu cầu dùng chiến lược phục hồi danh tiếng.",
+   "Lời lẽ phản hồi phù hợp có tác dụng nhưng khiêm tốn; thông tin bảo vệ người bị ảnh hưởng luôn phải đi trước."
+  ],
+  "terms": [
+   {
+    "t": "Lý thuyết truyền thông khủng hoảng theo tình huống (SCCT)",
+    "d": "Lý thuyết của Coombs cho rằng nên chọn chiến lược phản hồi theo mức trách nhiệm công chúng quy cho tổ chức."
+   },
+   {
+    "t": "Quy kết trách nhiệm (attribution of responsibility)",
+    "d": "Nhận định của công chúng về việc tổ chức phải chịu trách nhiệm đến mức nào đối với sự cố."
+   },
+   {
+    "t": "Tự công bố trước (stealing thunder)",
+    "d": "Việc tổ chức chủ động công bố tin bất lợi về mình trước khi bên khác tiết lộ."
+   },
+   {
+    "t": "Chiến lược tái thiết (rebuild strategies)",
+    "d": "Nhóm phản hồi gồm xin lỗi và bồi thường, trong đó tổ chức nhận trách nhiệm ở mức cao."
+   },
+   {
+    "t": "Phục hồi hình ảnh (image repair)",
+    "d": "Khung phân loại của Benoit về các cách một tổ chức hay cá nhân dùng lời lẽ để sửa hình ảnh bị tổn hại."
+   }
+  ],
+  "src": [
+   {
+    "c": "Coombs, W. T. (2007). Protecting organization reputations during a crisis: The development and application of situational crisis communication theory. Corporate Reputation Review, 10(3), 163–176.",
+    "u": "https://doi.org/10.1057/palgrave.crr.1550049"
+   },
+   {
+    "c": "Benoit, W. L. (1997). Image repair discourse and crisis communication. Public Relations Review, 23(2), 177–186.",
+    "u": "https://doi.org/10.1016/S0363-8111(97)90023-0"
+   },
+   {
+    "c": "Arpan, L. M., & Roskos-Ewoldsen, D. R. (2005). Stealing thunder: Analysis of the effects of proactive disclosure of crisis information. Public Relations Review, 31(3), 425–433.",
+    "u": "https://doi.org/10.1016/j.pubrev.2005.05.003"
+   },
+   {
+    "c": "Claeys, A.-S., & Cauberghe, V. (2012). Crisis response and crisis timing strategies, two sides of the same coin. Public Relations Review, 38(1), 83–88.",
+    "u": "https://doi.org/10.1016/j.pubrev.2011.09.001"
+   },
+   {
+    "c": "Ma, L., & Zhan, M. (2016). Effects of attributed responsibility and response strategies on organizational reputation: A meta-analysis of situational crisis communication theory research. Journal of Public Relations Research, 28(2), 102–119.",
+    "u": "https://doi.org/10.1080/1062726X.2016.1166367"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một cơn bão làm ngập kho hàng khiến công ty giao hàng trễ hàng loạt. Công ty chưa từng có sự cố tương tự. Theo SCCT, hướng phản hồi nào phù hợp nhất?",
+    "o": [
+     "Xin lỗi toàn diện và nhận hoàn toàn trách nhiệm về sự chậm trễ này",
+     "Cung cấp thông tin hướng dẫn, cập nhật tình hình cho khách hàng",
+     "Phủ nhận rằng việc giao hàng trễ có gây thiệt hại cho khách",
+     "Giữ im lặng cho đến khi mọi đơn hàng được giao xong xuôi"
+    ],
+    "a": 1,
+    "why": "Thiên tai thuộc cụm nạn nhân, mức trách nhiệm bị quy thấp, nên thông tin giúp khách hàng ứng phó là đủ nền tảng. Nhận hoàn toàn trách nhiệm là dùng chiến lược mạnh hơn mức cần thiết; phủ nhận thiệt hại hay im lặng bỏ qua nghĩa vụ thông tin cơ bản."
+   },
+   {
+    "q": "Báo chí phát hiện ban lãnh đạo một công ty đã biết sản phẩm có lỗi nguy hiểm nhưng vẫn tiếp tục bán. Theo SCCT, đây là cụm khủng hoảng nào và cần chiến lược gì?",
+    "o": [
+     "Cụm tai nạn; nên giải thích rằng sự cố nằm ngoài chủ ý của công ty",
+     "Cụm nạn nhân; nên nhấn mạnh rằng công ty cũng bị thiệt hại nặng",
+     "Cụm tai nạn; nên phủ nhận và phản bác lại nguồn tin của báo chí",
+     "Cụm có thể ngăn ngừa; nên nhận trách nhiệm, xin lỗi, bồi thường"
+    ],
+    "a": 3,
+    "why": "Sai phạm có chủ ý của tổ chức thuộc cụm có thể ngăn ngừa, nơi trách nhiệm bị quy cao nhất và cần chiến lược tái thiết. Dùng lời lẽ giảm nhẹ hay phủ nhận ở đây là không khớp với cách công chúng quy kết."
+   },
+   {
+    "q": "Phân tích tổng hợp của Ma và Zhan (2016) cho hai hệ số: −0,54 giữa trách nhiệm bị quy kết và danh tiếng; 0,23 giữa chiến lược phản hồi phù hợp và danh tiếng. Diễn giải nào đúng?",
+    "o": [
+     "Mức trách nhiệm bị quy kết gắn với danh tiếng chặt hơn lời lẽ phản hồi",
+     "Lời lẽ phản hồi quyết định danh tiếng mạnh hơn gấp đôi trách nhiệm",
+     "Chiến lược phản hồi phù hợp làm danh tiếng xấu đi ở mức vừa phải",
+     "Trách nhiệm bị quy kết càng cao thì danh tiếng càng được cải thiện"
+    ],
+    "a": 0,
+    "why": "Xét độ lớn, 0,54 mạnh hơn nhiều so với 0,23; dấu âm nghĩa là trách nhiệm bị quy càng cao thì danh tiếng càng thấp. Hệ số 0,23 là dương: phản hồi phù hợp có giúp, nhưng ít."
+   },
+   {
+    "q": "Bộ phận kiểm soát nội bộ phát hiện một sai sót dữ liệu khách hàng mà chưa ai bên ngoài biết. Theo các nghiên cứu về «tự công bố trước», lựa chọn nào có bằng chứng ủng hộ?",
+    "o": [
+     "Chờ xem báo chí có phát hiện không rồi mới chuẩn bị phản hồi",
+     "Chỉ lên tiếng nếu có khách hàng khiếu nại chính thức",
+     "Chủ động công bố sự cố trước khi bên thứ ba tiết lộ",
+     "Công bố sau khi đã chuẩn bị xong một lời xin lỗi thật dài"
+    ],
+    "a": 2,
+    "why": "Tổ chức tự công bố được đánh giá là đáng tin hơn so với khi để bên khác tiết lộ trước. Theo Claeys và Cauberghe, khi đã tự công bố thì chiến lược phục hồi danh tiếng như lời xin lỗi còn không nhất thiết phải có."
+   },
+   {
+    "q": "Hai công ty gặp cùng một lỗi kỹ thuật không chủ ý. Công ty A lần đầu gặp sự cố; công ty B đã có hai sự cố tương tự trong ba năm. Theo SCCT, điều gì khác nhau?",
+    "o": [
+     "Không khác gì, vì cùng một loại sự cố thì mức trách nhiệm bị quy như nhau",
+     "Công ty B bị quy trách nhiệm nặng hơn nên cần nhận trách nhiệm nhiều hơn",
+     "Công ty A bị quy trách nhiệm nặng hơn vì công chúng chưa quen",
+     "Công ty B được thông cảm hơn vì đã có kinh nghiệm xử lý sự cố"
+    ],
+    "a": 1,
+    "why": "Tiền sử khủng hoảng là yếu tố làm tăng mức quy kết: cùng một tai nạn, tổ chức tái phạm bị nhìn như thể thuộc cụm nặng hơn. Vì vậy không thể chọn chiến lược chỉ dựa vào loại sự cố."
+   },
+   {
+    "q": "Một nhà máy rò rỉ hóa chất ra khu dân cư. Theo Coombs (2007), nội dung nào phải xuất hiện trước tiên trong phát ngôn của doanh nghiệp?",
+    "o": [
+     "Lời khẳng định về lịch sử an toàn lâu năm của doanh nghiệp",
+     "Lời giải thích rằng nguyên nhân là do nhà thầu phụ gây ra",
+     "Lời xin lỗi kèm cam kết bồi thường cho cổ đông bị thiệt hại",
+     "Thông tin giúp người dân tự bảo vệ và ứng phó với sự cố"
+    ],
+    "a": 3,
+    "why": "SCCT đặt thông tin bảo vệ và hỗ trợ người bị ảnh hưởng lên trước mọi chiến lược về danh tiếng. Ba lựa chọn còn lại đều lo cho hình ảnh của doanh nghiệp trước khi lo cho an toàn của người dân."
+   }
+  ],
+  "think": {
+   "q": "Chọn một sự cố đã hoặc có thể xảy ra ở tổ chức của bạn (giao hàng lỗi, lộ dữ liệu, phát ngôn gây tranh cãi của nhân viên…). Phân tích theo SCCT: công chúng sẽ xếp nó vào cụm nào, điều gì làm họ quy trách nhiệm nặng hơn, và bạn sẽ nói gì, vào lúc nào?",
+   "pts": [
+    "Xác định cụm khủng hoảng theo cách nhìn của công chúng, không theo cách tổ chức tự đánh giá.",
+    "Tính đến tiền sử sự cố và danh tiếng sẵn có như các yếu tố làm tăng mức quy kết.",
+    "Đặt thông tin giúp người bị ảnh hưởng tự bảo vệ lên trước mọi thông điệp về danh tiếng.",
+    "Chọn mức nhận trách nhiệm tương ứng với mức quy kết, có cân nhắc chi phí của chiến lược quá mạnh hoặc quá yếu.",
+    "Cân nhắc việc tự công bố trước và nêu giới hạn của bằng chứng (phần lớn từ thí nghiệm tình huống giả định)."
+   ]
+  }
+ }
+]

@@ -1,0 +1,58 @@
+# Một quy trình làm cả hai việc: lấy tin mới rồi phát trang lên GitHub Pages.
+# Vì sao gộp: commit do GITHUB_TOKEN đẩy lên KHÔNG kích hoạt quy trình khác, nên "lấy tin" và "phát trang" phải nằm chung.
+# Chạy khi: có người đẩy mã lên main, theo lịch 4 lần mỗi ngày (giờ Việt Nam: 06:10, 11:10, 16:10, 21:10), hoặc bấm Run workflow.
+name: Lay tin va phat trang
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '10 23 * * *'
+    - cron: '10 4 * * *'
+    - cron: '10 9 * * *'
+    - cron: '10 14 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+  cancel-in-progress: false
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Kiem tra bai hoc
+        run: python -I -B scripts/validate_lessons.py
+      - name: Lay tin moi
+        # Hỏng mạng hay báo đổi địa chỉ RSS thì giữ bản tin cũ, vẫn phát trang.
+        run: python -I -B scripts/fetch_news.py || echo "::warning::Khong lay duoc tin moi, giu ban cu"
+      - name: Luu ban tin vao kho
+        run: |
+          if ! git diff --quiet -- data/news.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/news.json
+            git commit -m "Cap nhat ban tin $(TZ=Asia/Ho_Chi_Minh date '+%Y-%m-%d %H:%M')"
+            git pull --rebase --autostash origin main || true
+            git push || echo "::warning::Chua day duoc ban tin (se thu lai lan sau)"
+          fi
+      - name: Gom tep cua trang
+        run: |
+          mkdir _site
+          cp -r index.html manifest.webmanifest css js data assets _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

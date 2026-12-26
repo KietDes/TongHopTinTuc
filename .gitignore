@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.claude/
+_site/
+backup/
+desktop.ini
+Thumbs.db
+.DS_Store

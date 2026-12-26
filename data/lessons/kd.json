@@ -1,0 +1,1198 @@
+[
+ {
+  "id": "kd-01",
+  "dom": "kd",
+  "title": "Vì sao công ty «vĩ đại» trong sách kinh doanh hay tụt lại sau khi sách ra?",
+  "q": "Những cuốn sách quản trị bán chạy nhất rút «công thức thành công» từ các công ty dẫn đầu. Vậy vì sao chính các công ty ấy thường không giữ được vị trí chỉ vài năm sau?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: công thức thành công có hạn sử dụng?",
+    "p": [
+     "Năm 1982, Peters và Waterman chọn 43 công ty Mỹ «xuất sắc» và rút ra tám nguyên tắc quản trị [6]. Năm 2001, Jim Collins sàng lọc 1.435 công ty để tìm 11 doanh nghiệp nhảy vọt «từ tốt đến vĩ đại», có lợi suất cổ phiếu tích lũy trong 15 năm cao gấp nhiều lần thị trường [5]. Cả hai cuốn bán được hàng triệu bản và đến nay vẫn nằm trong danh mục đọc của nhiều nhà quản lý.",
+     "Điều ít được nhắc đến là số phận của các công ty mẫu mực ấy. Trong 11 công ty của Collins, Circuit City nộp đơn phá sản năm 2008, còn Fannie Mae bị chính phủ Mỹ tiếp quản cùng năm. Nếu công thức là đúng, vì sao những người áp dụng nó giỏi nhất lại tụt lại?"
+    ]
+   },
+   {
+    "h": "Hiệu ứng hào quang: dữ liệu bị nhiễm bởi chính kết quả",
+    "p": [
+     "Phil Rosenzweig chỉ ra rằng phần lớn dữ liệu của các nghiên cứu kiểu này là phỏng vấn lãnh đạo, bài báo và tình huống giảng dạy, tức những mô tả được viết ra **sau khi kết quả kinh doanh đã rõ** [1][2]. Ở đây xuất hiện hiệu ứng hào quang (halo effect), hiện tượng được nhà tâm lý học Thorndike mô tả từ năm 1920: ấn tượng chung về một đối tượng chi phối cách ta chấm từng mặt riêng lẻ của nó.",
+     "Khi doanh thu và giá cổ phiếu tăng, người quan sát gọi chiến lược là «tập trung», văn hóa là «mạnh», lãnh đạo là «có tầm nhìn». Khi kết quả xấu đi, cũng chính những đặc điểm ấy được gọi là «cứng nhắc» và «ngạo mạn». Rosenzweig dẫn trường hợp Cisco: trước và sau khi bong bóng công nghệ vỡ vào đầu thập niên 2000, báo chí kinh doanh mô tả cùng một công ty, cùng một tổng giám đốc theo hai cách trái ngược nhau [2]. Hệ quả là «văn hóa mạnh» hay «lấy khách hàng làm trọng tâm» trong các nghiên cứu này không phải nguyên nhân độc lập của kết quả, mà là cái bóng của kết quả. Thu thập thêm thật nhiều dữ liệu cùng loại không làm kết luận chắc hơn."
+    ]
+   },
+   {
+    "h": "Chọn theo kết quả và hồi quy về trung bình",
+    "p": [
+     "Lỗi thứ hai là chọn mẫu theo kết quả. Nếu chỉ nhìn người thắng, ta không biết những công ty thất bại có làm y như vậy hay không; đây là thiên kiến kẻ sống sót (survivorship bias). Niendorf và Beck (2008) cho rằng cách làm của Collins là khai phá dữ liệu (data mining): tìm mẫu hình trong quá khứ rồi coi đó là quy luật, đồng thời nhầm tương quan với nhân quả. Khi kiểm tra giai đoạn sau, họ thấy lợi suất cổ phiếu của 11 công ty không khác biệt có ý nghĩa thống kê so với chỉ số S&P 500 [3].",
+     "Lỗi thứ ba là bỏ qua hồi quy về trung bình (regression to the mean). Kết quả kinh doanh là tổng của năng lực và may rủi. Một nhóm được chọn vì kết quả cực cao thì tính trung bình đã gặp may nhiều hơn mức thường, và kỳ sau vận may ấy không lặp lại. Rosenzweig tính lại: trong 35 công ty «xuất sắc» có dữ liệu, năm năm sau chỉ 12 công ty có lợi suất cổ phiếu vượt S&P 500, còn 30 công ty giảm khả năng sinh lời [1][2]."
+    ]
+   },
+   {
+    "h": "Phản biện: không phải mọi thứ đều là may rủi",
+    "p": [
+     "Phê bình trên không có nghĩa quản trị là vô ích. Henderson, Raynor và Ahmed (2012) phân tích dữ liệu công ty Mỹ giai đoạn 1965–2008 và thấy số doanh nghiệp duy trì kết quả vượt trội **nhiều hơn** con số mà một quá trình thuần ngẫu nhiên tạo ra, nghĩa là năng lực thật có tồn tại. Tuy vậy, họ cũng cho thấy số trường hợp «giỏi giả» do may mắn đủ nhiều để đánh lừa người quan sát, nên phải dùng ngưỡng rất khắt khe về số năm dẫn đầu mới tách được hai loại [4].",
+     "Về phía mình, Collins lập luận trong cuốn How the Mighty Fall (2009) rằng các công ty sa sút vì rời bỏ nguyên tắc, không phải vì nguyên tắc sai. Theo lô-gích của Rosenzweig, lập luận này khó kiểm chứng chừng nào việc «rời bỏ nguyên tắc» vẫn chỉ được nhận diện sau khi kết quả đã xấu đi [2]."
+    ]
+   },
+   {
+    "h": "Vận dụng: bốn câu hỏi trước khi tin một «bài học thành công»",
+    "p": [
+     "Từ các phê bình trên có thể rút ra bốn câu hỏi kiểm tra [1][3]. Một, dữ liệu về cách quản trị có được thu thập **trước khi** biết kết quả, hay là hồi tưởng? Hai, có nhóm đối chứng gồm những công ty làm tương tự mà thất bại không? Ba, phát hiện có được kiểm định trên một giai đoạn khác hoặc một mẫu khác không? Bốn, mức vượt trội có đủ dài để loại trừ may rủi không?",
+     "Cùng lô-gích ấy áp dụng cho việc nội bộ: khi tổng kết một dự án thắng lớn hay đánh giá một quản lý vừa vượt chỉ tiêu, mô tả về «cách làm» rất dễ bị kết quả tô màu. Rosenzweig đề nghị đánh giá quyết định theo chất lượng thông tin và lập luận tại thời điểm ra quyết định, tách khỏi kết quả sau cùng [2]."
+    ]
+   }
+  ],
+  "keys": [
+   "Mô tả về văn hóa, chiến lược, lãnh đạo được thu sau khi biết kết quả thường là cái bóng của kết quả, không phải nguyên nhân của nó.",
+   "Chỉ nghiên cứu người thắng thì không thể biết kẻ thua có làm đúng những điều ấy hay không.",
+   "Nhóm được chọn vì kết quả cực cao gần như chắc chắn sẽ kém đi ở kỳ sau do hồi quy về trung bình.",
+   "Năng lực vượt trội bền vững có thật, nhưng hiếm hơn và khó phân biệt với may mắn hơn nhiều so với ấn tượng từ sách bán chạy."
+  ],
+  "terms": [
+   {
+    "t": "Hiệu ứng hào quang (halo effect)",
+    "d": "Xu hướng để ấn tượng chung, ở đây là kết quả tài chính, chi phối đánh giá về từng đặc điểm riêng của một công ty hay một người."
+   },
+   {
+    "t": "Thiên kiến kẻ sống sót (survivorship bias)",
+    "d": "Sai lệch khi kết luận chỉ dựa trên những trường hợp còn tồn tại hoặc thành công, bỏ sót các trường hợp đã thất bại."
+   },
+   {
+    "t": "Hồi quy về trung bình (regression to the mean)",
+    "d": "Hiện tượng một kết quả cực đoan thường được nối tiếp bằng kết quả gần mức trung bình hơn, vì phần may rủi không lặp lại."
+   },
+   {
+    "t": "Khai phá dữ liệu (data mining) theo nghĩa phê bình",
+    "d": "Việc dò tìm mẫu hình trong dữ liệu quá khứ rồi trình bày như quy luật mà không kiểm định trên dữ liệu độc lập."
+   }
+  ],
+  "src": [
+   {
+    "c": "Rosenzweig, P. (2007). Misunderstanding the Nature of Company Performance: The Halo Effect and Other Business Delusions. California Management Review, 49(4)."
+   },
+   {
+    "c": "Rosenzweig, P. (2007). The Halo Effect… and the Eight Other Business Delusions That Deceive Managers. New York: Free Press."
+   },
+   {
+    "c": "Niendorf, B., & Beck, K. (2008). Good to Great, or Just Good? Academy of Management Perspectives, 22(4), 13–20."
+   },
+   {
+    "c": "Henderson, A. D., Raynor, M. E., & Ahmed, M. (2012). How long must a firm be great to rule out chance? Benchmarking sustained superior performance without being fooled by randomness. Strategic Management Journal, 33(4), 387–406."
+   },
+   {
+    "c": "Collins, J. (2001). Good to Great: Why Some Companies Make the Leap… and Others Don't. New York: HarperBusiness."
+   },
+   {
+    "c": "Peters, T. J., & Waterman, R. H. (1982). In Search of Excellence: Lessons from America's Best-Run Companies. New York: Harper & Row."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một tạp chí phỏng vấn nhân viên của 20 công ty tăng trưởng nhanh nhất năm và thấy họ đều mô tả «văn hóa cởi mở». Theo Rosenzweig, vì sao chưa thể kết luận văn hóa cởi mở tạo ra tăng trưởng?",
+    "o": [
+     "Vì 20 công ty là cỡ mẫu quá nhỏ để chạy phép thống kê",
+     "Vì lời mô tả văn hóa có thể đã bị kết quả tốt tô màu",
+     "Vì nhân viên thường không hiểu rõ văn hóa của công ty mình",
+     "Vì văn hóa là thứ không thể đo bằng phỏng vấn được"
+    ],
+    "a": 1,
+    "why": "Vấn đề cốt lõi là hiệu ứng hào quang: khi công ty đang thắng, người trong cuộc mô tả mọi mặt tích cực hơn. Tăng cỡ mẫu không sửa được lỗi này vì dữ liệu vẫn nhiễm cùng một kiểu."
+   },
+   {
+    "q": "Công ty chọn 10 chi nhánh có doanh số cao nhất quý này để «nhân rộng mô hình». Quý sau, 7 trong 10 chi nhánh giảm hạng. Giải thích nào cần được xét đầu tiên?",
+    "o": [
+     "Các chi nhánh sinh chủ quan sau khi được biểu dương",
+     "Đối thủ đã sao chép mô hình của các chi nhánh ấy",
+     "Phần may rủi của quý trước không lặp lại ở quý sau",
+     "Chỉ tiêu doanh số quý sau được giao cao hơn hẳn quý trước"
+    ],
+    "a": 2,
+    "why": "Nhóm được chọn vì kết quả cực cao luôn chứa nhiều may mắn hơn trung bình, nên hồi quy về trung bình là giải thích mặc định. Chủ quan hay đối thủ có thể đúng nhưng cần bằng chứng riêng."
+   },
+   {
+    "q": "Thiết kế nghiên cứu nào khắc phục trực tiếp thiên kiến kẻ sống sót?",
+    "o": [
+     "Phỏng vấn sâu hơn các lãnh đạo công ty thành công",
+     "Tăng số công ty thành công trong mẫu lên gấp đôi",
+     "Chỉ dùng số liệu tài chính đã kiểm toán của nhóm dẫn đầu",
+     "Đưa vào mẫu những công ty làm tương tự mà thất bại"
+    ],
+    "a": 3,
+    "why": "Chỉ khi so với các công ty thất bại mới biết một đặc điểm có phân biệt được người thắng với kẻ thua hay không. Ba phương án còn lại vẫn chỉ nhìn người thắng."
+   },
+   {
+    "q": "Kết quả của Henderson, Raynor và Ahmed (2012) hàm ý điều gì?",
+    "o": [
+     "Có năng lực vượt trội thật, nhưng dễ nhầm với may mắn",
+     "Thành công dài hạn của công ty hoàn toàn do may rủi",
+     "Mọi công ty dẫn đầu trên 5 năm đều thật sự xuất sắc",
+     "Lợi nhuận trên tài sản không đo được năng lực quản trị"
+    ],
+    "a": 0,
+    "why": "Họ thấy số công ty vượt trội bền vững nhiều hơn mức ngẫu nhiên, nhưng số «giỏi giả» cũng đủ nhiều để đánh lừa. Kết luận «hoàn toàn may rủi» đi quá xa so với dữ liệu."
+   },
+   {
+    "q": "Niendorf và Beck phê bình Good to Great chủ yếu ở điểm nào?",
+    "o": [
+     "Số liệu giá cổ phiếu mà Collins dùng bị ghi sai",
+     "Mẫu hình tìm trong quá khứ không được kiểm định độc lập",
+     "Các công ty được chọn đều thuộc cùng một ngành",
+     "Collins không phỏng vấn đủ số lãnh đạo cấp cao"
+    ],
+    "a": 1,
+    "why": "Họ gọi đó là khai phá dữ liệu kết hợp nhầm tương quan với nhân quả; ở giai đoạn sau, 11 công ty không vượt S&P 500 một cách có ý nghĩa. Họ không cho rằng số liệu gốc bị ghi sai."
+   },
+   {
+    "q": "Một giám đốc ký hợp đồng lớn dựa trên phân tích kỹ, nhưng khách hàng phá sản vì một sự cố không ai lường được. Theo hướng Rosenzweig đề nghị, nên đánh giá quyết định ấy thế nào?",
+    "o": [
+     "Là quyết định tồi vì kết quả cuối cùng gây thiệt hại lớn",
+     "Chưa đánh giá được cho đến khi có thêm vài hợp đồng",
+     "Theo chất lượng thông tin và lập luận lúc quyết định",
+     "Là quyết định tốt vì người ký có nhiều kinh nghiệm"
+    ],
+    "a": 2,
+    "why": "Đánh giá theo kết quả sau cùng là để hào quang (hoặc bóng tối) của kết quả chi phối. Kinh nghiệm của người ký cũng không thay được việc xem xét quá trình ra quyết định."
+   }
+  ],
+  "think": {
+   "q": "Hãy nhớ lại một «bài học thành công» mà tổ chức của bạn từng rút ra từ một dự án, một chi nhánh hoặc một công ty khác. Áp bốn câu hỏi kiểm tra của bài vào đó: bài học ấy còn đứng vững đến đâu?",
+   "pts": [
+    "Xác định mô tả về «cách làm» được ghi nhận trước hay sau khi biết kết quả.",
+    "Tìm ít nhất một trường hợp làm tương tự nhưng thất bại, hoặc thừa nhận là chưa từng tìm.",
+    "Ước lượng phần may rủi và khả năng hồi quy về trung bình trong kết quả được ca ngợi.",
+    "Đề xuất cách kiểm định lại bài học trên một giai đoạn hoặc một đơn vị khác."
+   ]
+  }
+ },
+ {
+  "id": "kd-02",
+  "dom": "kd",
+  "title": "Nếu thị trường hiệu quả, vì sao cần công ty? Chi phí giao dịch và tự làm hay thuê ngoài",
+  "q": "Bên trong doanh nghiệp, không ai đấu giá để quyết định phòng nào làm việc gì. Vậy điều gì quyết định việc nào nên làm trong nhà, việc nào nên mua ngoài thị trường?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: hòn đảo mệnh lệnh giữa biển thị trường",
+    "p": [
+     "Kinh tế học dạy rằng giá cả điều phối nguồn lực tốt hơn mệnh lệnh. Thế nhưng bên trong mỗi công ty, công việc được phân bổ bằng phân công của cấp trên chứ không bằng mua bán. Năm 1937, Ronald Coase đặt câu hỏi: nếu thị trường tốt như vậy, vì sao doanh nghiệp tồn tại? Và ngược lại, nếu điều hành bằng mệnh lệnh tốt như vậy, vì sao cả nền kinh tế không gộp thành một công ty khổng lồ? [1]",
+     "Câu hỏi nghe trừu tượng nhưng chính là câu hỏi mà nhà quản lý gặp hằng ngày: tự làm hay thuê ngoài, mua lại nhà cung cấp hay ký hợp đồng, tuyển nhân viên hay thuê dịch vụ."
+    ]
+   },
+   {
+    "h": "Coase: dùng thị trường không miễn phí",
+    "p": [
+     "Câu trả lời của Coase: mỗi lần dùng thị trường đều tốn chi phí, gồm tìm đối tác và dò giá, thương lượng, soạn hợp đồng, rồi giám sát việc thực hiện. Ông gọi chung là chi phí của việc sử dụng cơ chế giá, về sau được gọi là **chi phí giao dịch** (transaction costs). Doanh nghiệp tồn tại khi tổ chức một hoạt động trong nội bộ rẻ hơn mua nó ngoài thị trường. Nhưng tổ chức nội bộ cũng có chi phí, và chi phí này tăng khi quy mô lớn dần. Vì thế doanh nghiệp mở rộng đến điểm mà chi phí tổ chức thêm một giao dịch trong nhà ngang bằng chi phí thực hiện nó qua thị trường [1]."
+    ]
+   },
+   {
+    "h": "Williamson: khi nào chi phí giao dịch tăng vọt",
+    "p": [
+     "Oliver Williamson biến ý tưởng này thành dự đoán kiểm chứng được. Theo ông, con người có lý trí giới hạn nên hợp đồng luôn bất toàn, và một số bên sẽ hành xử cơ hội khi có dịp. Chi phí giao dịch cao khi giao dịch có ba thuộc tính: đòi hỏi **tài sản chuyên biệt** (asset specificity), có nhiều bất định, và lặp lại thường xuyên [2].",
+     "Tài sản chuyên biệt là khoản đầu tư mất phần lớn giá trị nếu đem dùng cho đối tác khác, ví dụ một bộ khuôn chỉ dập được chi tiết cho một hãng xe. Sau khi một bên đã bỏ tiền, bên kia có thể đòi sửa giá vì biết đối phương khó rút lui; đây là vấn đề chèn ép (hold-up). Klein, Crawford và Alchian (1978) lập luận rằng lo ngại bị chèn ép khiến doanh nghiệp chọn tích hợp dọc hoặc hợp đồng dài hạn thay cho mua bán từng lần [3]. Dự đoán rút ra: hàng tiêu chuẩn, nhiều nhà cung cấp thì nên mua ngoài; hoạt động càng chuyên biệt và càng bất định thì càng nên giữ trong nhà."
+    ]
+   },
+   {
+    "h": "Bằng chứng: ủng hộ một phần, tranh cãi vẫn còn",
+    "p": [
+     "David và Han (2004) rà soát có hệ thống 308 kiểm định thống kê trong 63 bài báo. Kết quả lẫn lộn: vai trò của tài sản chuyên biệt được ủng hộ tương đối tốt, nhưng các dự đoán về bất định và về hiệu quả hoạt động nhận mức ủng hộ thấp [5].",
+     "Ngay ví dụ kinh điển cũng bị xét lại. Klein và đồng tác giả kể rằng General Motors mua trọn Fisher Body năm 1926 vì bị nhà cung cấp thân xe này chèn ép [3]. Năm 2000, chính Coase xem lại tư liệu và kết luận không có bằng chứng về sự chèn ép đó; Klein phản hồi trong cùng số tạp chí rằng dữ kiện vẫn phù hợp với cách giải thích ban đầu [4]. Tranh luận này chưa ngã ngũ.",
+     "Một phê bình khác đến từ Ghoshal và Moran (1996): nếu nhà quản lý mặc định đối tác và nhân viên là cơ hội rồi siết kiểm soát, lòng tin bị xói mòn và hành vi cơ hội tăng lên, tức lý thuyết có thể tự ứng nghiệm. Theo họ, tổ chức có lợi thế riêng trong việc nuôi dưỡng hợp tác và học hỏi, không chỉ là phương án thay thế khi thị trường trục trặc [6]."
+    ]
+   },
+   {
+    "h": "Vận dụng: ba câu hỏi cho quyết định tự làm hay thuê ngoài",
+    "p": [
+     "Khung của Williamson gợi ý ba câu hỏi [2]. Thứ nhất, hoạt động này có buộc ta hoặc đối tác đầu tư vào thứ chỉ dùng được cho quan hệ này không? Nếu có, ai sẽ bị khóa sau khi đầu tư? Thứ hai, yêu cầu có thay đổi khó lường đến mức hợp đồng không thể viết trước không? Thứ ba, giao dịch có lặp lại đủ nhiều để bõ công dựng bộ máy nội bộ không?",
+     "Hệ quả thực hành: so sánh báo giá thuê ngoài với giá thành nội bộ là chưa đủ. Phải cộng thêm chi phí tìm kiếm, đàm phán, giám sát và rủi ro bị đòi sửa giá về sau. Ngược lại, giữ mọi thứ trong nhà cũng trả giá bằng bộ máy cồng kềnh và động lực yếu hơn so với sức ép thị trường [1][2]. Giữa hai cực còn có các dạng lai như hợp đồng dài hạn, liên doanh, nhượng quyền, vốn được thiết kế để chia sẻ rủi ro bị khóa [2]."
+    ]
+   }
+  ],
+  "keys": [
+   "Doanh nghiệp tồn tại vì dùng thị trường có chi phí: tìm kiếm, thương lượng, soạn và giám sát hợp đồng.",
+   "Tài sản càng chuyên biệt và môi trường càng bất định thì rủi ro bị chèn ép càng lớn, và lý do giữ hoạt động trong nhà càng mạnh.",
+   "So sánh tự làm với thuê ngoài phải tính cả chi phí giao dịch và chi phí bộ máy, không chỉ báo giá.",
+   "Bằng chứng thực nghiệm ủng hộ vai trò của tài sản chuyên biệt rõ hơn các dự đoán khác; ví dụ GM – Fisher Body vẫn còn tranh cãi."
+  ],
+  "terms": [
+   {
+    "t": "Chi phí giao dịch (transaction costs)",
+    "d": "Chi phí để thực hiện một trao đổi qua thị trường ngoài giá mua, gồm tìm kiếm, thương lượng, soạn thảo và giám sát hợp đồng."
+   },
+   {
+    "t": "Tài sản chuyên biệt (asset specificity)",
+    "d": "Khoản đầu tư có giá trị cao trong một quan hệ giao dịch cụ thể nhưng mất phần lớn giá trị nếu chuyển sang dùng cho đối tác khác."
+   },
+   {
+    "t": "Vấn đề chèn ép (hold-up)",
+    "d": "Tình huống một bên lợi dụng việc bên kia đã đầu tư chuyên biệt và khó rút lui để đòi thay đổi điều khoản có lợi cho mình."
+   },
+   {
+    "t": "Hợp đồng bất toàn (incomplete contract)",
+    "d": "Hợp đồng không thể lường trước và quy định hết mọi tình huống, do giới hạn về thông tin và khả năng dự liệu của con người."
+   },
+   {
+    "t": "Tích hợp dọc (vertical integration)",
+    "d": "Việc một doanh nghiệp tự thực hiện các công đoạn liền kề trong chuỗi giá trị thay vì mua từ nhà cung cấp hay bán qua nhà phân phối độc lập."
+   }
+  ],
+  "src": [
+   {
+    "c": "Coase, R. H. (1937). The Nature of the Firm. Economica, 4(16), 386–405.",
+    "u": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x"
+   },
+   {
+    "c": "Williamson, O. E. (1985). The Economic Institutions of Capitalism: Firms, Markets, Relational Contracting. New York: Free Press."
+   },
+   {
+    "c": "Klein, B., Crawford, R. G., & Alchian, A. A. (1978). Vertical Integration, Appropriable Rents, and the Competitive Contracting Process. Journal of Law and Economics, 21(2), 297–326."
+   },
+   {
+    "c": "Coase, R. H. (2000). The Acquisition of Fisher Body by General Motors. Journal of Law and Economics, 43(1); cùng số có phản hồi của Klein, B. (2000). Fisher–General Motors and the Nature of the Firm, 105–141."
+   },
+   {
+    "c": "David, R. J., & Han, S.-K. (2004). A systematic assessment of the empirical support for transaction cost economics. Strategic Management Journal, 25(1), 39–58."
+   },
+   {
+    "c": "Ghoshal, S., & Moran, P. (1996). Bad for Practice: A Critique of the Transaction Cost Theory. Academy of Management Review, 21(1), 13–47."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Theo Coase, một doanh nghiệp sẽ ngừng mở rộng phạm vi hoạt động tại điểm nào?",
+    "o": [
+     "Khi doanh thu của hoạt động mới thấp hơn doanh thu cũ",
+     "Khi tổ chức thêm trong nhà đắt ngang mua qua thị trường",
+     "Khi số nhân viên vượt quá khả năng quản lý của ban giám đốc",
+     "Khi thị trường không còn nhà cung cấp nào để mua lại"
+    ],
+    "a": 1,
+    "why": "Coase lập luận ở biên: mở rộng đến khi chi phí tổ chức thêm một giao dịch nội bộ bằng chi phí làm việc đó qua thị trường. Giới hạn quản lý là một nguồn của chi phí nội bộ, nhưng không phải tiêu chí dừng."
+   },
+   {
+    "q": "Trường hợp nào có tài sản chuyên biệt cao nhất?",
+    "o": [
+     "Xưởng in mua máy in khổ lớn nhận việc của mọi khách",
+     "Công ty thuê văn phòng ở tòa nhà trung tâm thành phố",
+     "Nhà cung cấp mua đội xe tải để giao hàng cho nhiều siêu thị",
+     "Nhà cung cấp xây kho lạnh sát cổng nhà máy của một khách"
+    ],
+    "a": 3,
+    "why": "Kho lạnh đặt sát một khách hàng duy nhất mất phần lớn giá trị nếu quan hệ chấm dứt. Máy in, xe tải, văn phòng đều dễ chuyển sang phục vụ đối tác khác."
+   },
+   {
+    "q": "Một công ty thấy báo giá thuê ngoài rẻ hơn giá thành nội bộ 10% và định chuyển ngay. Theo bài, phép so sánh này thiếu gì?",
+    "o": [
+     "Chi phí tìm, đàm phán, giám sát và rủi ro bị sửa giá",
+     "Mức thuế giá trị gia tăng áp cho dịch vụ thuê ngoài",
+     "Lợi thế quy mô mà nhà cung cấp có được nhờ đơn hàng",
+     "Chi phí khấu hao thiết bị đang dùng ở bộ phận sản xuất nội bộ"
+    ],
+    "a": 0,
+    "why": "Báo giá chỉ là giá mua; chi phí giao dịch và rủi ro chèn ép sau khi đã phụ thuộc mới là phần hay bị bỏ sót. Lợi thế quy mô của nhà cung cấp đã nằm sẵn trong báo giá."
+   },
+   {
+    "q": "Phê bình của Ghoshal và Moran đối với kinh tế học chi phí giao dịch nhấn vào điều gì?",
+    "o": [
+     "Lý thuyết không dùng đủ mô hình toán học chặt chẽ",
+     "Lý thuyết bỏ qua vai trò của giá cả trên thị trường",
+     "Mặc định đối tác cơ hội có thể tự tạo ra hành vi cơ hội",
+     "Lý thuyết chỉ đúng với doanh nghiệp sản xuất ô tô"
+    ],
+    "a": 2,
+    "why": "Họ cho rằng kiểm soát dựa trên giả định cơ hội làm xói mòn lòng tin và khiến hành vi cơ hội tăng lên, tức lý thuyết tự ứng nghiệm. Họ không phê bình về toán hay về phạm vi ngành."
+   },
+   {
+    "q": "Tổng quan của David và Han (2004) cho thấy điều gì về bằng chứng thực nghiệm?",
+    "o": [
+     "Mọi dự đoán của lý thuyết đều được dữ liệu xác nhận rất mạnh",
+     "Tài sản chuyên biệt được ủng hộ rõ hơn các yếu tố khác",
+     "Không dự đoán nào của lý thuyết được dữ liệu ủng hộ",
+     "Yếu tố bất định là dự đoán được dữ liệu ủng hộ mạnh nhất"
+    ],
+    "a": 1,
+    "why": "Kết quả là lẫn lộn: tài sản chuyên biệt có mức ủng hộ tương đối tốt, còn bất định và hiệu quả hoạt động thì thấp. Hai kết luận cực đoan đều không khớp với tổng quan."
+   },
+   {
+    "q": "Doanh nghiệp cần một phần mềm lõi được viết riêng, yêu cầu thay đổi liên tục và khó mô tả trước. Khung Williamson nghiêng về lựa chọn nào?",
+    "o": [
+     "Đấu thầu lại mỗi quý để luôn có mức giá thấp nhất",
+     "Mua phần mềm đóng gói phổ thông rồi dùng nguyên trạng lâu dài",
+     "Thuê nhiều nhà thầu nhỏ, mỗi bên làm một hạng mục",
+     "Giữ trong nhà hoặc dùng quan hệ dài hạn ràng buộc chặt"
+    ],
+    "a": 3,
+    "why": "Chuyên biệt cao cộng bất định cao làm hợp đồng ngắn hạn dễ đổ vỡ và dễ bị chèn ép, nên lý thuyết dự đoán tích hợp hoặc dạng lai dài hạn. Đấu thầu lại liên tục phù hợp với hàng tiêu chuẩn."
+   }
+  ],
+  "think": {
+   "q": "Chọn một hoạt động mà đơn vị bạn đang thuê ngoài (hoặc đang tự làm). Phân tích lại quyết định đó bằng ba thuộc tính của Williamson: nếu quyết định lại từ đầu, bạn có giữ nguyên không?",
+   "pts": [
+    "Nêu rõ khoản đầu tư chuyên biệt (nếu có) và bên nào sẽ bị khóa sau khi đầu tư.",
+    "Đánh giá mức bất định của yêu cầu và khả năng viết hợp đồng bao quát được.",
+    "Liệt kê các chi phí giao dịch và chi phí bộ máy chưa được tính trong lần quyết định trước.",
+    "Cân nhắc một dạng lai (hợp đồng dài hạn, chia sẻ đầu tư) và vai trò của lòng tin, uy tín."
+   ]
+  }
+ },
+ {
+  "id": "kd-03",
+  "dom": "kd",
+  "title": "Thế lưỡng nan của nhà đổi mới: lý thuyết nổi tiếng nhất đúng được bao nhiêu phần?",
+  "q": "«Đột phá» (disruption) là từ được dùng nhiều bậc nhất trong kinh doanh. Nhưng khi kiểm tra lại chính các ví dụ gốc, lý thuyết của Christensen khớp với thực tế đến mức nào?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: thất bại vì quản trị tốt?",
+    "p": [
+     "Cách hiểu thông thường cho rằng công ty lớn thua vì chủ quan, chậm chạp, không nghe khách hàng. Năm 1997, Clayton Christensen đưa ra một luận điểm ngược hẳn: nhiều công ty dẫn đầu sụp đổ **chính vì** họ làm đúng mọi điều sách quản trị dạy, tức lắng nghe khách hàng tốt nhất và dồn vốn vào nơi biên lợi nhuận cao nhất [1].",
+     "Ngày nay gần như mọi sản phẩm mới đều tự gọi mình là «đột phá». Vì vậy cần hỏi hai điều: lý thuyết gốc thật ra nói gì, và bằng chứng ủng hộ nó mạnh đến đâu."
+    ]
+   },
+   {
+    "h": "Lý thuyết gốc nói gì",
+    "p": [
+     "Christensen phân biệt hai loại đổi mới. Đổi mới duy trì (sustaining innovation) làm sản phẩm tốt hơn theo tiêu chí mà khách hàng chính đang coi trọng; công ty dẫn đầu gần như luôn thắng ở loại này. Đổi mới đột phá (disruptive innovation) lúc đầu **kém hơn** theo chính tiêu chí ấy, nhưng rẻ hơn, đơn giản hơn hoặc tiện hơn, nên chỉ hấp dẫn nhóm khách hàng ở đáy thị trường hoặc người trước đó chưa từng mua [1].",
+     "Cơ chế gồm ba bước. Một, công nghệ cải tiến nhanh hơn nhu cầu của khách hàng, nên sản phẩm của người dẫn đầu dần vượt quá mức đa số cần. Hai, quy trình phân bổ vốn của người dẫn đầu loại bỏ dự án phục vụ thị trường nhỏ, biên lợi nhuận thấp; về mặt tài chính đó là quyết định hợp lý. Ba, kẻ mới vào cải tiến dần từ đáy lên cho đến khi «đủ tốt» với thị trường chính, lúc đó người dẫn đầu đã chậm chân. Các ví dụ gốc gồm ngành ổ đĩa cứng và các lò thép mini [1]."
+    ]
+   },
+   {
+    "h": "Kiểm tra lại các ví dụ",
+    "p": [
+     "King và Baatartogtokh (2015) khảo sát và phỏng vấn 79 chuyên gia về 77 trường hợp mà Christensen nêu trong hai cuốn sách chính. Họ kiểm tra bốn yếu tố của lý thuyết: người dẫn đầu đang cải tiến theo hướng duy trì; mức cải tiến vượt quá nhu cầu khách hàng; người dẫn đầu có năng lực ứng phó; và người dẫn đầu chao đảo vì kẻ đột phá. Chỉ khoảng **9%** số trường hợp khớp cả bốn yếu tố [2]. Hai tác giả lưu ý đây là đánh giá của chuyên gia, không phải con số chính xác tuyệt đối.",
+     "Nhà sử học Jill Lepore (2014) phê bình từ hướng khác: các ví dụ được chọn bằng tay, và một số công ty bị mô tả là nạn nhân, như Seagate trong ngành ổ đĩa, về sau vẫn dẫn đầu ngành [3].",
+     "Nhà kinh tế Mitsuru Igami (2017) ước lượng một mô hình cấu trúc trên chính ngành ổ đĩa cứng giai đoạn 1981–1998. Ông thấy hiện tượng người dẫn đầu chậm đổi mới là có thật, và nỗi lo sản phẩm mới ăn vào doanh thu sản phẩm cũ (cannibalization) giải thích ít nhất 57% khoảng cách đổi mới giữa người dẫn đầu và kẻ mới vào [5]. Kết quả này ủng hộ phần cốt lõi của Christensen, tức sự chậm trễ có lý do hợp lý, nhưng quy nó về một động cơ kinh tế quen thuộc hơn là về việc quá chiều khách hàng."
+    ]
+   },
+   {
+    "h": "Phản hồi của Christensen và giới hạn của khái niệm",
+    "p": [
+     "Christensen, Raynor và McDonald (2015) đáp rằng nhiều phê bình nhắm vào cách dùng lỏng lẻo của công chúng chứ không phải lý thuyết. Theo định nghĩa của họ, đột phá là một **quá trình** bắt đầu từ đáy thị trường hoặc từ thị trường mới. Vì vậy Uber, dù làm rung chuyển ngành taxi, không phải đổi mới đột phá: hãng khởi đầu ngay ở thị trường chính với dịch vụ không hề kém hơn [4].",
+     "Trong bài tổng kết năm 2018, nhóm Christensen thừa nhận lý thuyết đã dịch chuyển từ mô tả sang khuyến nghị, và việc dùng «đột phá» như từ đồng nghĩa với mọi mối đe dọa làm mất ý nghĩa chính xác của nó [6]. Điểm còn tranh luận: nếu định nghĩa hẹp như vậy thì lý thuyết khớp với ít trường hợp, và khả năng dự báo trước, chứ không chỉ giải thích sau, vẫn chưa được chứng minh thuyết phục [2][3]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Từ các nguồn trên có thể rút ra cách dùng thận trọng. Trước khi gọi một đối thủ là «đột phá», hãy kiểm tra bốn yếu tố của King và Baatartogtokh thay vì dựa vào cảm giác [2]. Khi là người dẫn đầu, hãy rà quy trình duyệt đầu tư: nó có tự động loại mọi dự án biên lợi nhuận thấp và dự án ăn vào doanh thu hiện tại không [1][5]? Và khi một mối đe dọa không khớp mô hình, điều đó không có nghĩa nó vô hại: phần lớn các trường hợp người dẫn đầu gặp khó trong mẫu của King và Baatartogtokh có nguyên nhân khác, không phải cơ chế đột phá [2]."
+    ]
+   }
+  ],
+  "keys": [
+   "Theo Christensen, đổi mới đột phá khởi đầu kém hơn theo tiêu chí của thị trường chính và đi lên từ đáy thị trường hoặc từ nhóm chưa từng mua.",
+   "Người dẫn đầu bỏ qua nó vì quy trình phân bổ vốn hợp lý về tài chính, không phải vì kém cỏi.",
+   "Khi chuyên gia rà lại 77 ví dụ gốc, chỉ khoảng 9% khớp đủ bốn yếu tố của lý thuyết.",
+   "Nghiên cứu định lượng trên ngành ổ đĩa cho thấy nỗi lo tự ăn vào doanh thu cũ giải thích phần lớn sự chậm trễ của người dẫn đầu.",
+   "Không phải mọi kẻ làm rung chuyển một ngành đều là «đột phá» theo nghĩa lý thuyết, và mối đe dọa không khớp mô hình vẫn có thể nguy hiểm."
+  ],
+  "terms": [
+   {
+    "t": "Đổi mới duy trì (sustaining innovation)",
+    "d": "Cải tiến làm sản phẩm tốt hơn theo những tiêu chí mà khách hàng chính hiện tại đang coi trọng."
+   },
+   {
+    "t": "Đổi mới đột phá (disruptive innovation)",
+    "d": "Sản phẩm ban đầu kém hơn theo tiêu chí chính nhưng rẻ hoặc tiện hơn, bám rễ ở đáy thị trường hay thị trường mới rồi cải tiến dần lên."
+   },
+   {
+    "t": "Vượt quá nhu cầu (overshoot)",
+    "d": "Tình trạng sản phẩm được cải tiến nhanh hơn mức mà đa số khách hàng cần hoặc sẵn lòng trả tiền."
+   },
+   {
+    "t": "Tự ăn doanh thu (cannibalization)",
+    "d": "Việc sản phẩm mới của một công ty lấy mất doanh thu từ chính sản phẩm cũ của công ty đó."
+   }
+  ],
+  "src": [
+   {
+    "c": "Christensen, C. M. (1997). The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail. Boston: Harvard Business School Press."
+   },
+   {
+    "c": "King, A. A., & Baatartogtokh, B. (2015). How Useful Is the Theory of Disruptive Innovation? MIT Sloan Management Review, 57(1), 77–90."
+   },
+   {
+    "c": "Lepore, J. (2014, 23 tháng 6). The Disruption Machine: What the gospel of innovation gets wrong. The New Yorker."
+   },
+   {
+    "c": "Christensen, C. M., Raynor, M. E., & McDonald, R. (2015). What Is Disruptive Innovation? Harvard Business Review, 93(12), 44–53."
+   },
+   {
+    "c": "Igami, M. (2017). Estimating the Innovator's Dilemma: Structural Analysis of Creative Destruction in the Hard Disk Drive Industry, 1981–1998. Journal of Political Economy, 125(3), 798–847.",
+    "u": "https://doi.org/10.1086/691524"
+   },
+   {
+    "c": "Christensen, C. M., McDonald, R., Altman, E. J., & Palmer, J. E. (2018). Disruptive Innovation: An Intellectual History and Directions for Future Research. Journal of Management Studies, 55(7), 1043–1078.",
+    "u": "https://doi.org/10.1111/joms.12349"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một hãng mới tung ra máy đo huyết áp chính xác hơn, đắt hơn, nhắm thẳng vào các bệnh viện lớn. Theo định nghĩa của Christensen, đây là loại đổi mới nào?",
+    "o": [
+     "Đột phá, vì sản phẩm do một hãng mới gia nhập tung ra",
+     "Đột phá, vì nó đe dọa trực tiếp vị thế các hãng dẫn đầu",
+     "Duy trì, vì nó tốt hơn theo tiêu chí của khách chính",
+     "Duy trì, vì nó có giá bán cao hơn sản phẩm đang có"
+    ],
+    "a": 2,
+    "why": "Tiêu chí phân loại là sản phẩm tốt hơn hay kém hơn theo thước đo của thị trường chính, không phải ai tung ra hay giá bao nhiêu. Tốt hơn và nhắm vào khách hàng chính là đổi mới duy trì."
+   },
+   {
+    "q": "Vì sao Christensen và đồng tác giả cho rằng Uber không phải đổi mới đột phá?",
+    "o": [
+     "Vì Uber khởi đầu ở thị trường chính, dịch vụ không kém hơn",
+     "Vì Uber chưa có lợi nhuận trong suốt nhiều năm đầu hoạt động",
+     "Vì ngành taxi không có công ty dẫn đầu nào đủ lớn để bị lật",
+     "Vì Uber dùng công nghệ có sẵn chứ không tự phát minh"
+    ],
+    "a": 0,
+    "why": "Định nghĩa đòi hỏi điểm khởi đầu ở đáy thị trường hoặc thị trường mới với sản phẩm ban đầu kém hơn. Lợi nhuận hay nguồn gốc công nghệ không nằm trong định nghĩa."
+   },
+   {
+    "q": "Theo lý thuyết gốc, vì sao người dẫn đầu thường không đầu tư vào sản phẩm đột phá khi nó mới xuất hiện?",
+    "o": [
+     "Vì họ không có kỹ sư đủ giỏi để làm ra sản phẩm đó",
+     "Vì họ không hề biết đến sự tồn tại của công nghệ mới",
+     "Vì luật cạnh tranh ngăn họ bước vào phân khúc giá thấp",
+     "Vì quy trình duyệt vốn ưu tiên nơi biên lợi nhuận cao hơn"
+    ],
+    "a": 3,
+    "why": "Luận điểm trung tâm là người dẫn đầu thường có đủ công nghệ và biết rõ sản phẩm mới, nhưng quy trình phân bổ vốn hợp lý về tài chính lại loại dự án thị trường nhỏ, biên thấp."
+   },
+   {
+    "q": "Con số 9% trong nghiên cứu của King và Baatartogtokh nên được hiểu thế nào?",
+    "o": [
+     "9% công ty dẫn đầu trên thế giới bị đột phá mỗi năm",
+     "Khoảng 9% ví dụ gốc khớp đủ bốn yếu tố, theo chuyên gia",
+     "Lý thuyết dự báo sai tương lai trong 91% trường hợp được xét",
+     "9% chuyên gia được hỏi đồng ý với lý thuyết đột phá"
+    ],
+    "a": 1,
+    "why": "Đó là tỷ lệ trong 77 trường hợp do chính Christensen nêu, dựa trên đánh giá của 79 chuyên gia. Nó không đo tần suất đột phá trong nền kinh tế, cũng không phải tỷ lệ dự báo sai."
+   },
+   {
+    "q": "Kết quả của Igami (2017) bổ sung gì cho cách giải thích của Christensen?",
+    "o": [
+     "Người dẫn đầu chậm chân vì thiếu thông tin về công nghệ mới",
+     "Người dẫn đầu thật ra đổi mới nhanh hơn kẻ mới vào",
+     "Nỗi lo tự ăn doanh thu cũ giải thích phần lớn sự chậm trễ",
+     "Chi phí sản xuất cao là lý do chính khiến họ chậm chân đổi mới"
+    ],
+    "a": 2,
+    "why": "Igami ước lượng cannibalization giải thích ít nhất 57% khoảng cách đổi mới, dù người dẫn đầu có lợi thế chi phí. Sự chậm trễ là có thật và có lý do kinh tế, không phải do thiếu thông tin."
+   },
+   {
+    "q": "Một đối thủ mới không khớp mô hình đột phá (không đi từ đáy lên, sản phẩm không kém hơn). Kết luận nào hợp với bằng chứng trong bài?",
+    "o": [
+     "Đối thủ ấy không thể gây thiệt hại đáng kể nào cho người dẫn đầu",
+     "Vẫn phải đánh giá riêng, vì đa số ca gặp khó có nguyên nhân khác",
+     "Người dẫn đầu nên lập tức mở một công ty con tách biệt để đối phó",
+     "Lý thuyết đột phá cần được mở rộng định nghĩa để bao gồm đối thủ ấy"
+    ],
+    "a": 1,
+    "why": "Trong mẫu của King và Baatartogtokh, phần lớn trường hợp người dẫn đầu gặp khó không theo cơ chế đột phá. Không khớp mô hình chỉ có nghĩa là cần một phân tích khác, không có nghĩa là an toàn."
+   }
+  ],
+  "think": {
+   "q": "Trong ngành của bạn, hãy chọn một đối thủ hoặc công nghệ đang được gọi là «đột phá». Kiểm tra nó bằng bốn yếu tố của King và Baatartogtokh, rồi xem quy trình duyệt đầu tư ở tổ chức bạn sẽ xử lý một dự án tương tự ra sao.",
+   "pts": [
+    "Xác định sản phẩm ấy khởi đầu ở đáy thị trường, thị trường mới hay ngay thị trường chính, và ban đầu kém hay tốt hơn theo tiêu chí chính.",
+    "Đánh giá sản phẩm của người dẫn đầu có đang vượt quá nhu cầu của đa số khách hàng không.",
+    "Chỉ ra tiêu chí duyệt vốn nào (biên lợi nhuận, quy mô thị trường, lo ăn vào doanh thu cũ) có thể loại dự án tương tự.",
+    "Nếu không khớp mô hình, nêu một cách giải thích khác cho mối đe dọa và phản ứng phù hợp."
+   ]
+  }
+ },
+ {
+  "id": "kd-04",
+  "dom": "kd",
+  "title": "Vì sao ai cũng bận mà hệ thống vẫn chậm? Lý thuyết ràng buộc và cái giá của «bận 100%»",
+  "q": "Nếu mọi bộ phận đều đạt hiệu suất tối đa thì cả công ty phải nhanh nhất chứ? Vì sao tối ưu từng khâu lại có thể làm toàn hệ thống chậm đi?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: hiệu suất cục bộ và kết quả toàn cục",
+    "p": [
+     "Phần lớn hệ thống đo lường trong doanh nghiệp chấm điểm từng bộ phận: máy chạy bao nhiêu phần trăm thời gian, nhân viên xử lý bao nhiêu hồ sơ mỗi ngày. Suy luận ngầm là nếu khâu nào cũng đạt hiệu suất cao thì toàn bộ sẽ tốt.",
+     "Năm 1984, Eliyahu Goldratt bác bỏ suy luận đó trong cuốn The Goal. Theo ông, sản lượng của một chuỗi công đoạn phụ thuộc nhau do **khâu chậm nhất** quyết định; cải thiện bất kỳ khâu nào khác không làm hệ thống ra thêm sản phẩm, mà chỉ làm tăng hàng dở dang [1]."
+    ]
+   },
+   {
+    "h": "Lập luận của Goldratt",
+    "p": [
+     "Lý thuyết ràng buộc (Theory of Constraints, TOC) cho rằng trong mọi hệ thống luôn có rất ít điểm giới hạn, gọi là ràng buộc hay điểm nghẽn (bottleneck). Một giờ mất ở điểm nghẽn là một giờ mất của cả hệ thống. Một giờ tiết kiệm ở khâu không nghẽn thì không tạo thêm đầu ra nào [1].",
+     "Từ đó Goldratt đề xuất năm bước: xác định ràng buộc; khai thác nó triệt để (không để nó chờ việc, không cho nó làm hàng lỗi); bắt các khâu khác **làm theo nhịp** của nó; nâng công suất của nó; rồi quay lại tìm ràng buộc mới. Bước thứ ba là bước trái trực giác nhất: khâu không nghẽn phải chấp nhận có lúc ngồi không. Nếu khâu trước cứ chạy hết công suất, bán thành phẩm sẽ dồn đống trước điểm nghẽn, chôn vốn và kéo dài thời gian giao hàng [1]."
+    ]
+   },
+   {
+    "h": "Toán hàng đợi giải thích vì sao «bận 100%» là nguy hiểm",
+    "p": [
+     "Lập luận của Goldratt có nền tảng trong lý thuyết hàng đợi, vốn có từ trước đó. Với mô hình một trạm phục vụ đơn giản nhất, thời gian chờ trung bình bằng thời gian xử lý nhân với u/(1 − u), trong đó u là mức sử dụng công suất. Ở mức 80%, thời gian chờ gấp 4 lần thời gian xử lý; ở 90% là 9 lần; ở 95% là 19 lần [3]. Quan hệ này **không tuyến tính**: vài điểm phần trăm «hiệu suất» cuối cùng phải trả bằng thời gian chờ tăng vọt.",
+     "Công thức xấp xỉ của Kingman (1961) cho trường hợp tổng quát cho thấy thêm một yếu tố: thời gian chờ tỷ lệ với mức biến động của thời điểm việc đến và của thời gian xử lý [2]. Hopp và Spearman tổng kết thành nguyên tắc: biến động luôn phải được «đệm» bằng một trong ba thứ là tồn kho, công suất dự phòng hoặc thời gian chờ của khách [3]. Một hệ thống không chừa công suất dự phòng thì sẽ trả bằng hai thứ còn lại. Điều này áp dụng cho nhà máy, và cũng cho phòng pháp chế, nhóm lập trình hay quầy giao dịch."
+    ]
+   },
+   {
+    "h": "Bằng chứng và giới hạn",
+    "p": [
+     "Mabin và Balderstone (2003) tổng hợp các trường hợp áp dụng TOC đã công bố. Họ ghi nhận thời gian giao hàng và chu kỳ sản xuất giảm khoảng hai phần ba đến ba phần tư, tồn kho giảm khoảng một nửa [4]. Giới hạn của bằng chứng này nằm ngay trong tên bài báo: đó là các ca **thành công** được công bố, lấy từ tình huống và bài tường thuật, không có nhóm đối chứng. Con số vì vậy cho biết TOC có thể đạt được gì, không cho biết xác suất thành công.",
+     "Về mặt học thuật, một số công cụ cụ thể của TOC bị phê bình. Balakrishnan và Cheng (2000) chỉ ra rằng quy tắc chọn cơ cấu sản phẩm theo «lợi nhuận trên mỗi đơn vị ràng buộc» không cho kết quả tối ưu trong mọi trường hợp, và quy hoạch tuyến tính là công cụ tốt hơn để tăng đầu ra khi bài toán phức tạp [5]. Ngoài ra, mô hình gốc giả định điểm nghẽn tương đối ổn định; khi cơ cấu đơn hàng thay đổi liên tục, điểm nghẽn có thể di chuyển, đúng như cơ chế biến động mà Hopp và Spearman mô tả [3]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Ba việc có thể làm ngay theo khung của Goldratt [1]. Một, tìm điểm nghẽn bằng cách xem việc đang dồn đống trước khâu nào, chứ không phải khâu nào kêu bận nhất. Hai, bảo vệ thời gian của điểm nghẽn: nếu mọi hợp đồng phải chờ một người duyệt, đừng để người đó làm những việc người khác làm được. Ba, xem lại chỉ số: đo mức sử dụng công suất ở từng khâu sẽ khuyến khích sản xuất thừa; chỉ số nên gắn với đầu ra của cả chuỗi và thời gian hoàn thành.",
+     "Với công việc tri thức, hàm ý từ toán hàng đợi là nên chủ động giữ một phần công suất trống ở các khâu then chốt và giới hạn số việc làm dở cùng lúc, nếu thời gian phản hồi là thứ khách hàng coi trọng [3]."
+    ]
+   }
+  ],
+  "keys": [
+   "Đầu ra của một chuỗi công đoạn phụ thuộc nhau do khâu chậm nhất quyết định; cải thiện khâu khác chỉ tạo thêm hàng dở dang.",
+   "Khâu không nghẽn nên chạy theo nhịp của điểm nghẽn, kể cả khi điều đó nghĩa là có lúc ngồi không.",
+   "Thời gian chờ tăng phi tuyến theo mức sử dụng công suất: từ 80% lên 95%, thời gian chờ trong mô hình cơ bản tăng từ 4 lên 19 lần thời gian xử lý.",
+   "Biến động luôn phải được đệm bằng tồn kho, công suất dự phòng hoặc thời gian chờ; không chọn thì hệ thống tự chọn.",
+   "Bằng chứng về hiệu quả của TOC chủ yếu là các ca thành công đã công bố, nên cho biết tiềm năng chứ chưa cho biết xác suất."
+  ],
+  "terms": [
+   {
+    "t": "Ràng buộc, điểm nghẽn (constraint, bottleneck)",
+    "d": "Nguồn lực có công suất thấp nhất so với nhu cầu đặt lên nó, quyết định đầu ra của cả hệ thống."
+   },
+   {
+    "t": "Đầu ra hệ thống (throughput)",
+    "d": "Tốc độ hệ thống tạo ra tiền thông qua bán hàng, khác với sản lượng làm ra nhưng chưa bán được."
+   },
+   {
+    "t": "Mức sử dụng công suất (utilization)",
+    "d": "Tỷ lệ giữa khối lượng việc đến và công suất xử lý của một nguồn lực trong cùng khoảng thời gian."
+   },
+   {
+    "t": "Hàng dở dang (work in process, WIP)",
+    "d": "Công việc đã bắt đầu nhưng chưa hoàn thành, đang nằm chờ hoặc đang được xử lý giữa các khâu."
+   },
+   {
+    "t": "Đệm biến động (variability buffering)",
+    "d": "Nguyên tắc rằng biến động trong hệ thống luôn được hấp thụ bằng tồn kho, công suất dự phòng hoặc thời gian chờ."
+   }
+  ],
+  "src": [
+   {
+    "c": "Goldratt, E. M., & Cox, J. (1984). The Goal: A Process of Ongoing Improvement. Croton-on-Hudson, NY: North River Press."
+   },
+   {
+    "c": "Kingman, J. F. C. (1961). The single server queue in heavy traffic. Mathematical Proceedings of the Cambridge Philosophical Society, 57(4), 902–904.",
+    "u": "https://doi.org/10.1017/S0305004100036094"
+   },
+   {
+    "c": "Hopp, W. J., & Spearman, M. L. (2011). Factory Physics (3rd ed.). Long Grove, IL: Waveland Press."
+   },
+   {
+    "c": "Mabin, V. J., & Balderstone, S. J. (2003). The performance of the theory of constraints methodology: Analysis and discussion of successful TOC applications. International Journal of Operations & Production Management, 23(6), 568–595.",
+    "u": "https://doi.org/10.1108/01443570310476636"
+   },
+   {
+    "c": "Balakrishnan, J., & Cheng, C. H. (2000). Theory of constraints and linear programming: A re-examination. International Journal of Production Research, 38(6), 1459–1463.",
+    "u": "https://doi.org/10.1080/002075400188951"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Dây chuyền có ba khâu với công suất 100, 60 và 90 sản phẩm mỗi giờ. Công ty đầu tư nâng khâu thứ nhất lên 130. Đầu ra của cả dây chuyền thay đổi thế nào?",
+    "o": [
+     "Tăng lên 130 vì khâu đầu quyết định lượng đưa vào",
+     "Tăng lên 90 vì khâu cuối quyết định lượng xuất ra",
+     "Tăng khoảng 30%, tương ứng với mức công suất đầu tư thêm",
+     "Vẫn là 60, và hàng dở dang trước khâu hai tăng lên"
+    ],
+    "a": 3,
+    "why": "Khâu hai (60) là điểm nghẽn nên đầu ra không đổi. Khâu một chạy nhanh hơn chỉ làm bán thành phẩm dồn lại nhiều hơn trước điểm nghẽn."
+   },
+   {
+    "q": "Trong mô hình hàng đợi cơ bản, một bộ phận đang chạy ở 90% công suất được giao thêm việc để lên 95%. Thời gian chờ trung bình thay đổi ra sao?",
+    "o": [
+     "Tăng hơn gấp đôi, từ 9 lên 19 lần thời gian xử lý",
+     "Tăng khoảng 5%, tương ứng với mức tăng công suất sử dụng",
+     "Hầu như không đổi vì vẫn còn 5% công suất trống",
+     "Giảm nhẹ vì bộ phận ít thời gian ngồi không hơn"
+    ],
+    "a": 0,
+    "why": "Hệ số u/(1 − u) là 9 ở mức 90% và 19 ở mức 95%. Người chưa quen thường nghĩ quan hệ là tuyến tính nên chọn mức tăng 5%."
+   },
+   {
+    "q": "Bước «các khâu khác làm theo nhịp của ràng buộc» có nghĩa thực tế là gì?",
+    "o": [
+     "Chuyển bớt nhân sự từ điểm nghẽn sang các khâu khác",
+     "Chấp nhận khâu không nghẽn có lúc ngồi không",
+     "Yêu cầu mọi khâu đạt cùng một mức sử dụng công suất",
+     "Cho khâu không nghẽn làm trước để dự trữ thật nhiều"
+    ],
+    "a": 1,
+    "why": "Khâu không nghẽn chỉ nên làm đủ lượng mà điểm nghẽn tiêu thụ được; làm trước để dự trữ chính là sản xuất thừa mà Goldratt cảnh báo."
+   },
+   {
+    "q": "Mọi báo giá của công ty phải qua một kỹ sư trưởng duyệt và đang ùn lại ở đó. Theo năm bước của Goldratt, việc nào nên làm trước khi tuyển thêm kỹ sư?",
+    "o": [
+     "Yêu cầu bộ phận kinh doanh gửi nhiều báo giá hơn nữa",
+     "Đo mức bận rộn của từng nhân viên kinh doanh mỗi ngày",
+     "Gỡ khỏi kỹ sư trưởng những việc người khác làm được",
+     "Thưởng cho nhân viên nào soạn báo giá nhanh nhất"
+    ],
+    "a": 2,
+    "why": "Bước «khai thác» ràng buộc đi trước bước «nâng công suất»: bảo đảm điểm nghẽn chỉ làm việc mà chỉ nó làm được. Đẩy thêm việc vào hay thưởng tốc độ ở khâu trước chỉ làm hàng đợi dài hơn."
+   },
+   {
+    "q": "Vì sao kết quả của Mabin và Balderstone (2003) chưa đủ để kết luận «áp dụng TOC thì chắc chắn rút ngắn thời gian giao hàng»?",
+    "o": [
+     "Vì nghiên cứu chỉ gồm các doanh nghiệp ở New Zealand",
+     "Vì các con số được đo bằng đơn vị không thống nhất",
+     "Vì thời gian giao hàng không phải mục tiêu của TOC",
+     "Vì mẫu là các ca thành công đã công bố, thiếu đối chứng"
+    ],
+    "a": 3,
+    "why": "Mẫu lấy từ tình huống và bài tường thuật về ứng dụng thành công, nên các ca thất bại không có mặt. Đây là vấn đề chọn mẫu, không phải vấn đề địa lý hay đơn vị đo."
+   },
+   {
+    "q": "Theo nguyên tắc đệm biến động của Hopp và Spearman, một trung tâm chăm sóc khách hàng không giữ nhân sự dự phòng và không cho khách chờ lâu thì hệ quả tất yếu là gì?",
+    "o": [
+     "Chi phí vận hành sẽ luôn ở mức thấp nhất có thể đạt được",
+     "Biến động của lượng cuộc gọi sẽ tự triệt tiêu dần theo thời gian",
+     "Cam kết về thời gian chờ sẽ không giữ được khi tải dao động",
+     "Chất lượng tư vấn sẽ tăng lên vì nhân viên luôn luôn bận rộn"
+    ],
+    "a": 2,
+    "why": "Dịch vụ không thể tồn kho, nên biến động chỉ còn được đệm bằng công suất dự phòng hoặc thời gian chờ. Bỏ công suất dự phòng thì thời gian chờ buộc phải tăng khi tải dao động."
+   }
+  ],
+  "think": {
+   "q": "Chọn một quy trình ở nơi bạn làm việc mà khách hàng hoặc đồng nghiệp hay phàn nàn là chậm. Điểm nghẽn thật sự nằm ở đâu, và các chỉ số đang dùng có khuyến khích các khâu khác làm điều có hại cho cả chuỗi không?",
+   "pts": [
+    "Xác định điểm nghẽn bằng dấu hiệu việc dồn đống, không bằng cảm nhận ai bận nhất.",
+    "Chỉ ra điểm nghẽn đang mất thời gian vào việc gì mà người khác làm được.",
+    "Nêu một chỉ số cục bộ đang khuyến khích làm thừa hoặc đẩy việc dồn về điểm nghẽn.",
+    "Đề xuất cách đệm biến động (công suất dự phòng, giới hạn việc dở dang) và cái giá phải trả."
+   ]
+  }
+ },
+ {
+  "id": "kd-05",
+  "dom": "kd",
+  "title": "Thưởng cho A mà mong B: mặt trái có hệ thống của KPI và lương theo kết quả",
+  "q": "Tiền thưởng theo chỉ tiêu có làm người ta cố gắng hơn không? Có. Vậy vì sao nhiều hệ thống KPI lại tạo ra đúng hành vi mà tổ chức không muốn?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: động lực mạnh không đồng nghĩa với đúng hướng",
+    "p": [
+     "Khi kết quả không như ý, phản xạ quen thuộc là gắn thêm chỉ tiêu và tiền thưởng. Giả định ngầm: thưởng càng mạnh, người ta càng làm tốt việc tổ chức cần.",
+     "Năm 1975, Steven Kerr mô tả một hiện tượng lặp lại ở bệnh viện, quân đội, trường đại học và doanh nghiệp: tổ chức **thưởng cho hành vi A trong khi mong hành vi B**. Mong hợp tác nhưng thưởng theo thành tích cá nhân; mong tăng trưởng dài hạn nhưng thưởng theo lợi nhuận quý [1]. Người lao động phản ứng với thứ được thưởng, không phải với thứ được mong."
+    ]
+   },
+   {
+    "h": "Khung lý thuyết: người ủy quyền, người đại diện và bài toán nhiều nhiệm vụ",
+    "p": [
+     "Jensen và Meckling (1976) mô hình hóa quan hệ giữa người ủy quyền (principal), như chủ sở hữu hay cấp trên, và người đại diện (agent), như giám đốc hay nhân viên. Hai bên có lợi ích khác nhau và người ủy quyền không quan sát được hết nỗ lực của người đại diện. Phần giá trị mất đi vì thế, cộng với chi phí giám sát và ràng buộc, được gọi là chi phí đại diện [2]. Gắn thu nhập với kết quả là cách kinh điển để kéo lợi ích hai bên lại gần nhau.",
+     "Holmström và Milgrom (1991) chỉ ra chỗ gãy của giải pháp ấy. Hầu hết công việc gồm nhiều nhiệm vụ, trong đó có việc đo được dễ (số lượng, doanh số) và việc khó đo (chất lượng, hỗ trợ đồng nghiệp, giữ gìn tài sản). Khi thưởng mạnh theo phần đo được, người lao động hợp lý sẽ **dồn nỗ lực** sang phần đó và rút khỏi phần còn lại. Kết luận của họ: nếu phần khó đo đủ quan trọng, mức thưởng tối ưu theo phần đo được có thể rất thấp, thậm chí lương cố định là tốt nhất [3]. Điều này giải thích vì sao lương cố định vẫn phổ biến ở những công việc mà chất lượng khó kiểm đếm."
+    ]
+   },
+   {
+    "h": "Bằng chứng: thưởng có tác dụng, kể cả tác dụng không mong muốn",
+    "p": [
+     "Trường hợp thuận lợi: Lazear (2000) nghiên cứu hãng lắp kính ô tô Safelite khi hãng chuyển từ lương giờ sang lương theo sản phẩm. Sản lượng mỗi công nhân tăng 44%; khoảng một nửa đến từ nỗ lực cao hơn, phần còn lại đến từ việc hãng thu hút và giữ được người làm giỏi hơn [4]. Điều kiện ở đây khá đặc biệt: công việc cá nhân, đầu ra đếm được, và lỗi lắp đặt truy được về đúng người làm.",
+     "Trường hợp không thuận lợi: Larkin (2014) phân tích dữ liệu của một hãng phần mềm doanh nghiệp lớn có hoa hồng lũy tiến theo quý. Nhân viên bán hàng dồn thời điểm chốt hợp đồng vào quý có lợi cho mình và chấp nhận giảm giá sâu để chốt kịp; việc định giá sai này làm hãng mất 6–8% doanh thu [5].",
+     "Trường hợp cực đoan: năm 2016, Cục Bảo vệ Tài chính Người tiêu dùng Mỹ (CFPB) phạt Wells Fargo 100 triệu USD. Theo cơ quan này, dưới sức ép chỉ tiêu bán chéo và cơ chế thưởng, nhân viên đã mở hơn hai triệu tài khoản tiền gửi và thẻ tín dụng có thể không được khách hàng cho phép [6]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Các bằng chứng trên không cho phép kết luận rằng thưởng theo kết quả là sai. Kết quả của Lazear cho thấy hiệu ứng tích cực có thể rất lớn khi công việc đơn nhiệm và chất lượng kiểm soát được [4]. Điều mà mô hình nhiều nhiệm vụ dự đoán là một sự **đánh đổi**: chỉ tiêu càng hẹp và thưởng càng mạnh thì nỗ lực càng lệch khỏi phần không đo [3].",
+     "Giới hạn của bằng chứng cũng cần nêu rõ. Nghiên cứu của Lazear và của Larkin đều là nghiên cứu một doanh nghiệp, nên mức độ khái quát hóa sang ngành khác là chưa chắc chắn. Vụ Wells Fargo là một trường hợp điển hình chứ không phải ước lượng thống kê về tần suất gian lận do chỉ tiêu gây ra."
+    ]
+   },
+   {
+    "h": "Vận dụng: kiểm tra một hệ thống chỉ tiêu",
+    "p": [
+     "Trước khi ban hành một chỉ tiêu có gắn tiền, có thể đặt bốn câu hỏi rút từ các nguồn trên. Một, nếu ai đó muốn đạt chỉ số này bằng cách rẻ nhất, họ sẽ làm gì, và ta có muốn điều đó không [1]? Hai, phần việc quan trọng nào không nằm trong chỉ số, và nó có bị bỏ rơi không [3]? Ba, cấu trúc thưởng có ngưỡng hay bậc thang khiến người ta dịch chuyển thời điểm ghi nhận kết quả không [5]? Bốn, có cơ chế kiểm tra chất lượng độc lập với người hưởng thưởng không [4][6]?",
+     "Khi phần khó đo là cốt lõi của công việc, mô hình của Holmström và Milgrom gợi ý giảm cường độ thưởng theo chỉ số, và dựa nhiều hơn vào đánh giá tổng hợp của người quản lý trực tiếp cùng thiết kế công việc [3]."
+    ]
+   }
+  ],
+  "keys": [
+   "Người lao động phản ứng với thứ được thưởng, không phải với thứ tổ chức tuyên bố là mong muốn.",
+   "Khi công việc có nhiều nhiệm vụ, thưởng mạnh theo phần đo được sẽ kéo nỗ lực khỏi phần khó đo.",
+   "Lương theo kết quả hiệu quả nhất khi công việc đơn nhiệm, đầu ra đếm được và chất lượng truy được về cá nhân.",
+   "Thưởng theo ngưỡng và theo kỳ khuyến khích dịch chuyển thời điểm và hy sinh giá bán, gây thiệt hại đo được cho doanh nghiệp.",
+   "Nếu phần khó đo là cốt lõi, giảm cường độ thưởng theo chỉ số có thể là thiết kế tối ưu chứ không phải sự dễ dãi."
+  ],
+  "terms": [
+   {
+    "t": "Vấn đề người ủy quyền – người đại diện (principal–agent problem)",
+    "d": "Xung đột phát sinh khi một bên hành động thay cho bên khác trong khi lợi ích hai bên khác nhau và thông tin không cân xứng."
+   },
+   {
+    "t": "Chi phí đại diện (agency costs)",
+    "d": "Tổng chi phí giám sát, chi phí ràng buộc và phần giá trị mất đi do người đại diện không hành động hoàn toàn vì lợi ích người ủy quyền."
+   },
+   {
+    "t": "Bài toán nhiều nhiệm vụ (multitasking problem)",
+    "d": "Tình huống khuyến khích mạnh theo nhiệm vụ đo được làm người lao động phân bổ lại nỗ lực, bỏ bê nhiệm vụ khó đo."
+   },
+   {
+    "t": "Lách chỉ tiêu (gaming)",
+    "d": "Hành vi đạt chỉ số bằng cách không phục vụ mục tiêu thật mà chỉ số định đại diện, ví dụ dịch chuyển thời điểm ghi nhận doanh số."
+   },
+   {
+    "t": "Hiệu ứng sàng lọc (sorting effect)",
+    "d": "Việc một cơ chế trả lương thu hút và giữ lại kiểu người lao động nhất định, tách biệt với tác động lên nỗ lực của từng người."
+   }
+  ],
+  "src": [
+   {
+    "c": "Kerr, S. (1975). On the Folly of Rewarding A, While Hoping for B. Academy of Management Journal, 18(4), 769–783."
+   },
+   {
+    "c": "Jensen, M. C., & Meckling, W. H. (1976). Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure. Journal of Financial Economics, 3(4), 305–360.",
+    "u": "https://doi.org/10.1016/0304-405X(76)90026-X"
+   },
+   {
+    "c": "Holmström, B., & Milgrom, P. (1991). Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design. Journal of Law, Economics, & Organization, 7 (Special Issue), 24–52."
+   },
+   {
+    "c": "Lazear, E. P. (2000). Performance Pay and Productivity. American Economic Review, 90(5), 1346–1361.",
+    "u": "https://doi.org/10.1257/aer.90.5.1346"
+   },
+   {
+    "c": "Larkin, I. (2014). The Cost of High-Powered Incentives: Employee Gaming in Enterprise Software Sales. Journal of Labor Economics, 32(2), 199–227.",
+    "u": "https://doi.org/10.1086/673371"
+   },
+   {
+    "c": "Consumer Financial Protection Bureau (2016, 8 tháng 9). Enforcement action: Wells Fargo Bank, N.A. (Consent Order về việc mở tài khoản không được phép).",
+    "u": "https://www.consumerfinance.gov/enforcement/actions/wells-fargo-bank-2016/"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Tổng đài chăm sóc khách hàng thưởng theo «số cuộc gọi xử lý mỗi giờ». Mô hình nhiều nhiệm vụ của Holmström và Milgrom dự đoán điều gì?",
+    "o": [
+     "Nhân viên gọi nhanh hơn mà chất lượng giải quyết không đổi",
+     "Nhân viên rút nỗ lực khỏi việc giải quyết dứt điểm vấn đề",
+     "Nhân viên không phản ứng vì tiền thưởng quá nhỏ",
+     "Nhân viên tự cân bằng giữa tốc độ và chất lượng"
+    ],
+    "a": 1,
+    "why": "Giải quyết dứt điểm là nhiệm vụ khó đo và cạnh tranh thời gian với số cuộc gọi, nên thưởng mạnh theo số cuộc sẽ kéo nỗ lực khỏi nó. Phương án «chất lượng không đổi» bỏ qua sự đánh đổi này."
+   },
+   {
+    "q": "Vì sao lương theo sản phẩm ở Safelite cho kết quả tốt, theo các điều kiện nêu trong bài?",
+    "o": [
+     "Vì công nhân Safelite có tay nghề cao hơn mặt bằng ngành",
+     "Vì hãng kết hợp thêm nhiều chỉ tiêu về thái độ phục vụ khách",
+     "Vì đầu ra cá nhân đếm được và lỗi truy về đúng người",
+     "Vì mức lương theo sản phẩm thấp hơn lương giờ cũ"
+    ],
+    "a": 2,
+    "why": "Công việc đơn nhiệm, đầu ra đếm được, chất lượng truy được về cá nhân nên phần «khó đo» nhỏ. Đây chính là điều kiện mà lý thuyết dự đoán thưởng mạnh sẽ hiệu quả."
+   },
+   {
+    "q": "Một công ty phần mềm trả hoa hồng tăng vọt khi nhân viên vượt ngưỡng doanh số quý. Dựa trên nghiên cứu của Larkin, rủi ro cụ thể nào đáng lo nhất?",
+    "o": [
+     "Nhân viên dồn hợp đồng về quý có lợi và giảm giá sâu",
+     "Nhân viên từ chối bán cho khách hàng doanh nghiệp lớn",
+     "Nhân viên giỏi nhất bỏ sang công ty trả lương cố định",
+     "Nhân viên ngừng bán hàng sau khi đã vượt ngưỡng"
+    ],
+    "a": 0,
+    "why": "Larkin thấy nhân viên điều chỉnh thời điểm chốt và chấp nhận giá thấp hơn đáng kể để kịp kỳ có lợi, làm hãng mất 6–8% doanh thu. Các phương án khác không phải phát hiện của nghiên cứu này."
+   },
+   {
+    "q": "Kết luận nào về thưởng theo kết quả phù hợp nhất với toàn bộ bằng chứng trong bài?",
+    "o": [
+     "Thưởng theo kết quả luôn phản tác dụng với mọi loại công việc",
+     "Thưởng theo kết quả luôn hiệu quả nếu mức thưởng đủ cao",
+     "Thưởng chỉ có tác dụng với lao động chân tay giản đơn",
+     "Thưởng có tác dụng mạnh, nên chỉ số lệch thì hành vi lệch"
+    ],
+    "a": 3,
+    "why": "Cả Lazear lẫn Larkin đều cho thấy người lao động phản ứng mạnh với thưởng; khác biệt nằm ở chỗ chỉ số có bao quát đúng điều tổ chức cần hay không. Hai kết luận «luôn luôn» đều trái bằng chứng."
+   },
+   {
+    "q": "Theo Holmström và Milgrom, khi nào lương cố định có thể là thiết kế tối ưu?",
+    "o": [
+     "Khi doanh nghiệp không đủ ngân sách để trả thưởng",
+     "Khi phần việc khó đo quan trọng và dễ bị bỏ bê",
+     "Khi người lao động không quan tâm đến thu nhập",
+     "Khi mọi kết quả công việc đều đo được chính xác"
+    ],
+    "a": 1,
+    "why": "Nếu thưởng theo phần đo được sẽ kéo nỗ lực khỏi phần khó đo nhưng quan trọng, thì giảm cường độ thưởng là tối ưu. Khi mọi thứ đều đo được chính xác, lý thuyết lại ủng hộ thưởng mạnh."
+   },
+   {
+    "q": "Câu hỏi nào kiểm tra trực tiếp nhất nguy cơ «thưởng A mong B» của một chỉ tiêu mới?",
+    "o": [
+     "Chỉ tiêu này có cao hơn mức của năm trước không?",
+     "Đối thủ cạnh tranh có dùng chỉ tiêu tương tự không?",
+     "Cách rẻ nhất để đạt chỉ tiêu có phải điều ta muốn không?",
+     "Phần mềm hiện có đã tính tự động được chỉ tiêu chưa?"
+    ],
+    "a": 2,
+    "why": "Kerr cho thấy người lao động tìm đường ngắn nhất đến phần thưởng, nên phải hình dung trước đường ngắn nhất ấy. Các câu hỏi còn lại liên quan đến mức độ hay kỹ thuật, không liên quan đến hướng hành vi."
+   }
+  ],
+  "think": {
+   "q": "Chọn một KPI có gắn thưởng hoặc xếp loại mà bạn đang chịu (hoặc đang đặt cho người khác). Cách «rẻ nhất» để đạt nó là gì, phần việc quan trọng nào nằm ngoài nó, và bạn sẽ sửa thiết kế ra sao?",
+   "pts": [
+    "Mô tả cụ thể hành vi đạt chỉ số với nỗ lực thấp nhất và so với hành vi tổ chức thật sự cần.",
+    "Chỉ ra ít nhất một nhiệm vụ khó đo đang cạnh tranh thời gian với chỉ số đó.",
+    "Nhận diện ngưỡng, bậc thang hoặc mốc kỳ hạn có thể khiến người ta dịch chuyển thời điểm ghi nhận.",
+    "Đề xuất điều chỉnh: giảm cường độ thưởng, thêm kiểm tra chất lượng độc lập, hoặc dùng đánh giá tổng hợp.",
+    "Nêu cái giá của điều chỉnh ấy, ví dụ động lực yếu hơn hoặc chi phí giám sát cao hơn."
+   ]
+  }
+ },
+ {
+  "id": "kd-06",
+  "dom": "kd",
+  "title": "Vì sao kế hoạch luôn trễ và đội vốn? Ngụy biện lập kế hoạch và dự báo theo lớp tham chiếu",
+  "q": "Người lập kế hoạch biết rõ các dự án trước đều trễ, vậy mà vẫn tin dự án lần này sẽ đúng hạn. Đó là lỗi nhận thức, là tính toán có chủ đích, hay cả hai, và sửa bằng cách nào?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: biết quá khứ mà vẫn lạc quan",
+    "p": [
+     "Kahneman và Lovallo (1993) kể lại một trải nghiệm của chính Kahneman. Nhóm soạn giáo trình của ông ước tính cần khoảng hai năm để xong. Một thành viên giàu kinh nghiệm, khi được hỏi về các nhóm tương tự, nhớ ra rằng những nhóm ấy mất từ bảy đến mười năm, và khoảng 40% không bao giờ hoàn thành. Dù vậy, nhóm vẫn tiếp tục với ước tính cũ [1]. Theo lời kể sau này của Kahneman trong cuốn Thinking, Fast and Slow (2011), cuối cùng dự án mất tám năm.",
+     "Điều đáng chú ý không phải là sự thiếu hiểu biết. Thông tin về các dự án tương tự **có sẵn** trong đầu người lập kế hoạch nhưng không được dùng. Hiện tượng này được Kahneman và Tversky đặt tên là ngụy biện lập kế hoạch (planning fallacy) từ năm 1979."
+    ]
+   },
+   {
+    "h": "Cơ chế: góc nhìn bên trong và góc nhìn bên ngoài",
+    "p": [
+     "Kahneman và Lovallo phân biệt hai cách dự báo. Góc nhìn bên trong (inside view) tập trung vào chính dự án: các bước, nguồn lực, trở ngại hình dung được. Góc nhìn bên ngoài (outside view) bỏ qua chi tiết và hỏi: những dự án cùng loại trước đây đã diễn ra thế nào? Con người gần như mặc định dùng góc nhìn bên trong, và kịch bản dựng nên thường là kịch bản suôn sẻ, vì những trục trặc chưa xảy ra thì khó hình dung cụ thể [1].",
+     "Buehler, Griffin và Ross (1994) kiểm chứng bằng thực nghiệm. Sinh viên năm cuối dự đoán mất trung bình 33,9 ngày để hoàn thành khóa luận; thực tế họ mất 55,5 ngày, và chỉ khoảng 30% xong đúng thời hạn tự đặt. Người tham gia thừa nhận trước đây mình thường trễ, nhưng coi những lần đó là do hoàn cảnh riêng nên không liên quan đến lần này [2]."
+    ]
+   },
+   {
+    "h": "Quy mô vấn đề ở dự án lớn và cách sửa",
+    "p": [
+     "Flyvbjerg, Holm và Buhl (2002) phân tích 258 dự án hạ tầng giao thông ở nhiều nước, tổng trị giá khoảng 90 tỷ USD. Chín trên mười dự án đội vốn; mức đội vốn trung bình là 28%, riêng đường sắt khoảng 45%, cầu và hầm khoảng 34%, đường bộ khoảng 20%. Sai số này **không giảm** trong suốt 70 năm mà dữ liệu bao phủ, tức kinh nghiệm tích lũy không tự sửa được dự báo [3].",
+     "Giải pháp mà Kahneman, Lovallo và Flyvbjerg đề xuất là dự báo theo lớp tham chiếu (reference class forecasting), tức thể chế hóa góc nhìn bên ngoài. Cách làm gồm ba bước: chọn một nhóm dự án tương tự đã hoàn thành; lập phân phối kết quả thực tế của nhóm đó, ví dụ mức đội vốn; rồi đặt dự án của mình vào phân phối ấy và điều chỉnh ước tính ban đầu [4][5]. Theo Flyvbjerg (2006), phương pháp này đã được cơ quan quản lý ở Anh đưa vào quy trình thẩm định dự án giao thông [4]."
+    ]
+   },
+   {
+    "h": "Phản biện: lạc quan, nói dối, hay đo sai?",
+    "p": [
+     "Nguyên nhân của sai lệch còn tranh cãi. Chính Flyvbjerg và đồng tác giả cho rằng sai số một chiều kéo dài như vậy không thể chỉ do lỗi nhận thức; cách giải thích tốt nhất theo họ là **trình bày sai có chủ đích** (strategic misrepresentation): người đề xuất hạ thấp chi phí để dự án được duyệt [3]. Nếu đúng, chỉ huấn luyện về thiên kiến là không đủ; phải đổi cơ chế trách nhiệm.",
+     "Love và Ahiaga-Dagbui (2018) phản bác cả hai cách giải thích. Họ cho rằng việc chia nguyên nhân thành «sai sót hay nói dối» là một lưỡng phân giả, bỏ qua thay đổi phạm vi và quá trình dự án tiến hóa một cách chính đáng, và rằng mức đội vốn phụ thuộc nhiều vào việc chọn mốc dự toán nào để so sánh [6]. Nhóm Flyvbjerg đã phản hồi trên cùng tạp chí trong năm 2018, và tranh luận này chưa khép lại.",
+     "Bản thân phương pháp lớp tham chiếu cũng có điểm yếu được chính những người đề xuất thừa nhận: kết quả phụ thuộc vào việc chọn lớp nào là «tương tự», và lựa chọn ấy có thể bị điều khiển [4][5]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Không cần cơ sở dữ liệu lớn mới dùng được góc nhìn bên ngoài. Lovallo và Kahneman (2003) gợi ý: trước khi chốt một kế hoạch, hãy liệt kê năm đến mười việc tương tự mà tổ chức đã làm, ghi lại dự kiến và thực tế, rồi lấy tỷ lệ chênh trung bình để hiệu chỉnh ước tính mới [5]. Nên để một người không có lợi ích trong việc dự án được duyệt làm bước này, vì cả lạc quan lẫn động cơ đều kéo ước tính về cùng một hướng [3][5].",
+     "Khi nhận một bản kế hoạch từ người khác, câu hỏi hữu ích không phải là «các bước đã hợp lý chưa» mà là «những việc như thế này thường mất bao lâu và tốn bao nhiêu» [1]."
+    ]
+   }
+  ],
+  "keys": [
+   "Ngụy biện lập kế hoạch là việc ước tính lạc quan cho việc trước mắt dù biết rõ các việc tương tự trong quá khứ đều trễ.",
+   "Góc nhìn bên trong dựng kịch bản từ chi tiết dự án; góc nhìn bên ngoài hỏi các dự án cùng loại đã thật sự diễn ra thế nào.",
+   "Ở 258 dự án giao thông, chín trên mười dự án đội vốn và sai số không giảm suốt 70 năm.",
+   "Dự báo theo lớp tham chiếu hiệu chỉnh ước tính bằng phân phối kết quả của các dự án tương tự đã hoàn thành.",
+   "Nguyên nhân còn tranh cãi giữa lạc quan nhận thức, trình bày sai có chủ đích và cách đo; mỗi nguyên nhân đòi một cách sửa khác nhau."
+  ],
+  "terms": [
+   {
+    "t": "Ngụy biện lập kế hoạch (planning fallacy)",
+    "d": "Xu hướng đánh giá thấp thời gian, chi phí và rủi ro của việc sắp làm, dù biết các việc tương tự trước đây thường vượt dự kiến."
+   },
+   {
+    "t": "Góc nhìn bên trong (inside view)",
+    "d": "Cách dự báo dựa trên đặc điểm và kế hoạch chi tiết của chính trường hợp đang xét."
+   },
+   {
+    "t": "Góc nhìn bên ngoài (outside view)",
+    "d": "Cách dự báo dựa trên kết quả thống kê của một nhóm trường hợp tương tự đã xảy ra."
+   },
+   {
+    "t": "Dự báo theo lớp tham chiếu (reference class forecasting)",
+    "d": "Phương pháp ba bước dùng phân phối kết quả của các dự án tương tự để hiệu chỉnh ước tính cho dự án mới."
+   },
+   {
+    "t": "Trình bày sai có chủ đích (strategic misrepresentation)",
+    "d": "Việc cố ý hạ thấp chi phí hoặc thổi phồng lợi ích trong dự báo nhằm giúp dự án được phê duyệt."
+   }
+  ],
+  "src": [
+   {
+    "c": "Kahneman, D., & Lovallo, D. (1993). Timid Choices and Bold Forecasts: A Cognitive Perspective on Risk Taking. Management Science, 39(1), 17–31.",
+    "u": "https://doi.org/10.1287/mnsc.39.1.17"
+   },
+   {
+    "c": "Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the «Planning Fallacy»: Why People Underestimate Their Task Completion Times. Journal of Personality and Social Psychology, 67(3), 366–381.",
+    "u": "https://doi.org/10.1037/0022-3514.67.3.366"
+   },
+   {
+    "c": "Flyvbjerg, B., Holm, M. S., & Buhl, S. (2002). Underestimating Costs in Public Works Projects: Error or Lie? Journal of the American Planning Association, 68(3), 279–295.",
+    "u": "https://doi.org/10.1080/01944360208976273"
+   },
+   {
+    "c": "Flyvbjerg, B. (2006). From Nobel Prize to Project Management: Getting Risks Right. Project Management Journal, 37(3), 5–15."
+   },
+   {
+    "c": "Lovallo, D., & Kahneman, D. (2003). Delusions of Success: How Optimism Undermines Executives' Decisions. Harvard Business Review, 81(7), 56–63."
+   },
+   {
+    "c": "Love, P. E. D., & Ahiaga-Dagbui, D. D. (2018). Debunking fake news in a post-truth era: The plausible untruths of cost underestimation in transport infrastructure projects. Transportation Research Part A: Policy and Practice, 113, 357–368."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trưởng dự án nói: «Ba lần triển khai trước đều trễ hai tháng, nhưng lần này đội đã rút kinh nghiệm và kế hoạch chi tiết hơn nhiều nên sẽ đúng hạn.» Lập luận này minh họa điều gì?",
+    "o": [
+     "Góc nhìn bên ngoài, vì có nhắc đến các lần trước",
+     "Dự báo theo lớp tham chiếu với mẫu ba dự án",
+     "Góc nhìn bên trong lấn át dữ liệu quá khứ sẵn có",
+     "Trình bày sai có chủ đích để dự án dễ được duyệt hơn"
+    ],
+    "a": 2,
+    "why": "Người nói biết dữ liệu quá khứ nhưng coi nó không liên quan vì «lần này khác», đúng như Buehler và cộng sự mô tả. Nhắc đến quá khứ chưa phải là dùng góc nhìn bên ngoài nếu không để nó điều chỉnh ước tính."
+   },
+   {
+    "q": "Bước nào KHÔNG thuộc quy trình dự báo theo lớp tham chiếu?",
+    "o": [
+     "Chọn nhóm dự án tương tự đã hoàn thành để so sánh",
+     "Lập phân phối kết quả thực tế của nhóm dự án ấy",
+     "Đặt dự án mới vào phân phối để hiệu chỉnh ước tính",
+     "Chia nhỏ dự án thành thật nhiều hạng mục chi tiết"
+    ],
+    "a": 3,
+    "why": "Chia nhỏ hạng mục là kỹ thuật của góc nhìn bên trong. Phương pháp lớp tham chiếu cố ý bỏ qua chi tiết dự án để dựa vào kết quả thực tế của các dự án tương tự."
+   },
+   {
+    "q": "Phát hiện «sai số dự toán không giảm trong 70 năm» của Flyvbjerg và cộng sự hàm ý gì quan trọng nhất?",
+    "o": [
+     "Kinh nghiệm tích lũy không tự sửa được dự báo",
+     "Kỹ thuật dự toán ngày nay kém hơn 70 năm trước",
+     "Các dự án ngày nay phức tạp hơn nên khó dự báo",
+     "Sai số dự toán là ngẫu nhiên nên không sửa được"
+    ],
+    "a": 0,
+    "why": "Nếu sai số chỉ do thiếu kinh nghiệm thì nó phải giảm dần theo thời gian. Sai số một chiều, không giảm cho thấy vấn đề mang tính hệ thống, không ngẫu nhiên."
+   },
+   {
+    "q": "Nếu nguyên nhân chính của đội vốn là trình bày sai có chủ đích chứ không phải lạc quan, biện pháp nào phù hợp hơn?",
+    "o": [
+     "Tập huấn cho người lập dự án về thiên kiến nhận thức",
+     "Giao thẩm định cho bên không hưởng lợi từ dự án",
+     "Yêu cầu người lập dự án viết kế hoạch chi tiết hơn",
+     "Khuyến khích nhóm dự án tự tin hơn vào ước tính"
+    ],
+    "a": 1,
+    "why": "Trình bày sai có chủ đích là vấn đề động cơ, nên phải đổi cơ chế trách nhiệm và thẩm định độc lập. Tập huấn về thiên kiến chỉ có ích khi sai lệch là vô ý."
+   },
+   {
+    "q": "Phê bình của Love và Ahiaga-Dagbui (2018) nhắm vào điểm nào?",
+    "o": [
+     "Mẫu 258 dự án là quá nhỏ để rút ra kết luận có ý nghĩa",
+     "Dự án giao thông trên thực tế hiếm khi đội vốn đáng kể",
+     "Lưỡng phân «sai sót hay nói dối» bỏ qua thay đổi phạm vi",
+     "Góc nhìn bên trong luôn cho dự báo chính xác hơn bên ngoài"
+    ],
+    "a": 2,
+    "why": "Họ cho rằng đó là lưỡng phân giả, bỏ qua việc dự án tiến hóa và thay đổi phạm vi chính đáng, và mức đội vốn phụ thuộc mốc dự toán được chọn. Họ không phủ nhận việc đội vốn xảy ra."
+   },
+   {
+    "q": "Điểm yếu nào của dự báo theo lớp tham chiếu được chính những người đề xuất thừa nhận?",
+    "o": [
+     "Nó chỉ dùng được cho dự án hạ tầng của nhà nước",
+     "Nó luôn cho ước tính thấp hơn góc nhìn bên trong",
+     "Nó đòi hỏi phần mềm thống kê đắt tiền để chạy",
+     "Kết quả phụ thuộc cách chọn nhóm dự án «tương tự»"
+    ],
+    "a": 3,
+    "why": "Chọn lớp tham chiếu nào là một phán đoán, và phán đoán ấy có thể bị điều khiển để ra kết quả mong muốn. Phương pháp này không giới hạn ở hạ tầng công và thường cho ước tính cao hơn, không phải thấp hơn."
+   }
+  ],
+  "think": {
+   "q": "Lấy một kế hoạch bạn sắp trình hoặc sắp duyệt (ra mắt sản phẩm, triển khai phần mềm, mở điểm bán). Hãy lập nhanh một lớp tham chiếu từ kinh nghiệm của tổ chức và so với ước tính hiện có.",
+   "pts": [
+    "Liệt kê được các việc tương tự đã làm, kèm thời gian và chi phí dự kiến so với thực tế.",
+    "Tính mức chênh điển hình và áp vào ước tính hiện tại để có con số hiệu chỉnh.",
+    "Giải thích vì sao chọn nhóm so sánh đó và thừa nhận lựa chọn ấy có thể thiên lệch.",
+    "Phân biệt phần sai lệch do lạc quan với phần do động cơ muốn kế hoạch được duyệt.",
+    "Đề xuất ai nên là người thẩm định độc lập ước tính."
+   ]
+  }
+ },
+ {
+  "id": "kd-07",
+  "dom": "kd",
+  "title": "Quản trị có đo được không, và có thật sự tạo ra năng suất?",
+  "q": "Hai nhà máy cùng ngành, cùng máy móc, có thể chênh nhau nhiều lần về năng suất. Phần chênh ấy có bao nhiêu là do «cách quản lý», và làm sao biết đó là nhân quả chứ không chỉ là tương quan?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: thứ ai cũng nói đến nhưng hiếm ai đo",
+    "p": [
+     "Các nhà kinh tế từ lâu ghi nhận chênh lệch năng suất rất lớn giữa các doanh nghiệp cùng ngành, cùng quốc gia. Công nghệ và vốn không giải thích hết. «Chất lượng quản trị» thường được nêu ra như phần còn lại, nhưng trong nhiều thập niên nó bị coi là thứ không đo được, chỉ mô tả được qua tình huống.",
+     "Câu hỏi của bài này gồm hai tầng. Một, có thể đo quản trị bằng con số so sánh được giữa hàng nghìn doanh nghiệp không? Hai, nếu đo được và thấy doanh nghiệp quản trị tốt có năng suất cao, đó là **nhân quả** hay chỉ vì doanh nghiệp làm ăn tốt mới có điều kiện quản trị bài bản?"
+    ]
+   },
+   {
+    "h": "Đo quản trị: Khảo sát Quản trị Thế giới",
+    "p": [
+     "Bloom và Van Reenen (2007) xây dựng một công cụ phỏng vấn chấm 18 thực hành quản trị trên thang 1 đến 5, thuộc ba nhóm: theo dõi hoạt động, đặt mục tiêu, và khuyến khích nhân sự. Phỏng vấn được thiết kế «mù đôi»: quản lý nhà máy không biết mình đang được chấm điểm, người phỏng vấn không biết kết quả tài chính của doanh nghiệp. Mẫu đầu tiên gồm 732 doanh nghiệp sản xuất cỡ vừa ở Mỹ, Anh, Pháp và Đức [1].",
+     "Kết quả: điểm quản trị tương quan chặt với năng suất, lợi nhuận và khả năng tồn tại. Phân phối điểm có một «đuôi dài» các doanh nghiệp quản trị kém. Hai yếu tố gắn với quản trị kém là **cạnh tranh yếu** trên thị trường sản phẩm và doanh nghiệp gia đình trao quyền điều hành cho con trai trưởng; theo các tác giả, hai yếu tố này giải thích khoảng một nửa đuôi dài ấy [1]. Khi mở rộng sang hơn 11.000 doanh nghiệp ở 34 nước, Bloom, Sadun và Van Reenen (2016) ước tính khác biệt về quản trị ứng với khoảng 30% chênh lệch năng suất nhân tố tổng hợp giữa các nước [4]."
+    ]
+   },
+   {
+    "h": "Từ tương quan đến nhân quả: thực nghiệm ở Ấn Độ",
+    "p": [
+     "Tương quan chưa trả lời được tầng thứ hai. Để kiểm tra nhân quả, Bloom và cộng sự (2013) làm một thực nghiệm ngẫu nhiên có đối chứng với các nhà máy dệt lớn ở Ấn Độ. Nhóm can thiệp được một hãng tư vấn quốc tế hướng dẫn miễn phí các thực hành cơ bản như kiểm soát chất lượng, quản lý tồn kho, bảo trì định kỳ. Năng suất của nhóm này tăng 17% trong năm đầu, và trong vòng ba năm các doanh nghiệp mở thêm nhà máy [2].",
+     "Vì sao chủ doanh nghiệp không tự áp dụng những thực hành sinh lời ấy từ trước? Theo các tác giả, rào cản chính là thông tin: nhiều chủ doanh nghiệp không biết đến chúng, hoặc không tin chúng có lợi trong hoàn cảnh của mình [2].",
+     "Chín năm sau, nhóm nghiên cứu quay lại. Khoảng một nửa số thực hành đã áp dụng vẫn được duy trì, và chênh lệch năng suất giữa nhóm can thiệp và nhóm đối chứng vẫn còn đáng kể. Thực hành lan sang các nhà máy khác **trong cùng doanh nghiệp**, nhưng hầu như không lan sang doanh nghiệp khác. Thực hành dễ bị bỏ khi người quản lý nhà máy thay đổi [3]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, thực nghiệm Ấn Độ có mẫu nhỏ, trong một ngành, một vùng; các tác giả tự nêu giới hạn này [2]. Thứ hai, bằng chứng từ các chương trình khác kém ấn tượng hơn nhiều. McKenzie và Woodruff (2014) tổng quan các đánh giá chương trình đào tạo kinh doanh cho doanh nghiệp nhỏ ở các nước đang phát triển và thấy tác động lên doanh thu, lợi nhuận thường khiêm tốn; nhiều nghiên cứu có mẫu quá nhỏ để phát hiện tác động và chỉ đo trong vòng một năm [5]. Như vậy, tư vấn chuyên sâu tại chỗ cho doanh nghiệp lớn và lớp học ngắn cho hộ kinh doanh là hai can thiệp rất khác nhau.",
+     "Thứ ba, thang đo coi một bộ thực hành (theo dõi, mục tiêu, khuyến khích) là «tốt» ở mọi nơi. Chính Bloom, Sadun và Van Reenen nêu quan điểm đối lập, gọi là quản trị như thiết kế (management as design), theo đó thực hành tối ưu tùy vào hoàn cảnh từng doanh nghiệp; họ cho rằng dữ liệu nghiêng về quan điểm coi quản trị như một công nghệ, nhưng không loại hẳn quan điểm kia [4]. Thang đo cũng không bao quát chiến lược, đổi mới hay phẩm chất lãnh đạo."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Ba hàm ý có thể rút ra từ các nghiên cứu trên. Một, những thực hành «nhàm chán» như ghi nhận lỗi, theo dõi tồn kho, họp rà soát chỉ số định kỳ có tác động đo được; không biết đến chúng là rào cản thật sự chứ không phải chuyện hiển nhiên [2]. Hai, tự chấm điểm thường lệch: thiết kế mù đôi của khảo sát tồn tại chính vì người quản lý khó đánh giá khách quan đơn vị mình, nên một đánh giá từ bên ngoài theo thang có mô tả cụ thể sẽ đáng tin hơn [1]. Ba, áp dụng được chưa phải là giữ được: việc khoảng một nửa thực hành mất đi sau chín năm, nhất là khi đổi người quản lý, cho thấy cần gắn thực hành vào quy trình và việc bàn giao, không gắn vào một cá nhân [3]."
+    ]
+   }
+  ],
+  "keys": [
+   "Thực hành quản trị có thể chấm điểm có hệ thống qua phỏng vấn mù đôi, và điểm số tương quan chặt với năng suất, lợi nhuận, khả năng tồn tại.",
+   "Cạnh tranh yếu và việc trao quyền điều hành theo huyết thống gắn với đuôi dài các doanh nghiệp quản trị kém.",
+   "Thực nghiệm ngẫu nhiên ở các nhà máy dệt Ấn Độ cho thấy cải thiện quản trị làm tăng năng suất 17% trong năm đầu, tức có quan hệ nhân quả.",
+   "Rào cản chính của việc áp dụng thực hành tốt là thông tin, và khoảng một nửa thực hành mất đi sau chín năm.",
+   "Bằng chứng mạnh cho tư vấn chuyên sâu ở doanh nghiệp lớn, yếu hơn nhiều cho các lớp đào tạo kinh doanh ngắn."
+  ],
+  "terms": [
+   {
+    "t": "Khảo sát Quản trị Thế giới (World Management Survey)",
+    "d": "Chương trình nghiên cứu chấm điểm thực hành quản trị của doanh nghiệp qua phỏng vấn có cấu trúc, so sánh được giữa các ngành và quốc gia."
+   },
+   {
+    "t": "Phỏng vấn mù đôi (double-blind interview)",
+    "d": "Thiết kế trong đó người được phỏng vấn không biết mình bị chấm điểm và người phỏng vấn không biết kết quả kinh doanh của doanh nghiệp."
+   },
+   {
+    "t": "Năng suất nhân tố tổng hợp (total factor productivity, TFP)",
+    "d": "Phần sản lượng không giải thích được bằng lượng vốn và lao động đầu vào, phản ánh hiệu quả sử dụng các đầu vào ấy."
+   },
+   {
+    "t": "Thực nghiệm ngẫu nhiên có đối chứng (randomized controlled trial)",
+    "d": "Thiết kế phân ngẫu nhiên đối tượng vào nhóm can thiệp và nhóm đối chứng để tách tác động nhân quả khỏi tương quan."
+   },
+   {
+    "t": "Quản trị như công nghệ (management as a technology)",
+    "d": "Quan điểm cho rằng một số thực hành quản trị làm tăng năng suất ở hầu hết doanh nghiệp, tương tự một tiến bộ kỹ thuật."
+   }
+  ],
+  "src": [
+   {
+    "c": "Bloom, N., & Van Reenen, J. (2007). Measuring and Explaining Management Practices Across Firms and Countries. Quarterly Journal of Economics, 122(4), 1351–1408.",
+    "u": "https://doi.org/10.1162/qjec.2007.122.4.1351"
+   },
+   {
+    "c": "Bloom, N., Eifert, B., Mahajan, A., McKenzie, D., & Roberts, J. (2013). Does Management Matter? Evidence from India. Quarterly Journal of Economics, 128(1), 1–51.",
+    "u": "https://doi.org/10.1093/qje/qjs044"
+   },
+   {
+    "c": "Bloom, N., Mahajan, A., McKenzie, D., & Roberts, J. (2020). Do Management Interventions Last? Evidence from India. American Economic Journal: Applied Economics, 12(2), 198–219.",
+    "u": "https://doi.org/10.1257/app.20180369"
+   },
+   {
+    "c": "Bloom, N., Sadun, R., & Van Reenen, J. (2016, sửa đổi 2017). Management as a Technology? NBER Working Paper No. 22327.",
+    "u": "https://www.nber.org/papers/w22327"
+   },
+   {
+    "c": "McKenzie, D., & Woodruff, C. (2014). What Are We Learning from Business Training and Entrepreneurship Evaluations around the Developing World? World Bank Research Observer, 29(1), 48–82."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao Bloom và Van Reenen không cho người phỏng vấn biết kết quả tài chính của doanh nghiệp được chấm?",
+    "o": [
+     "Để bảo mật số liệu tài chính nội bộ của doanh nghiệp",
+     "Để rút ngắn thời gian của mỗi cuộc phỏng vấn",
+     "Để điểm quản trị không bị kết quả kinh doanh tô màu",
+     "Để doanh nghiệp sẵn lòng nhận lời tham gia khảo sát hơn"
+    ],
+    "a": 2,
+    "why": "Nếu biết doanh nghiệp đang lãi lớn, người chấm dễ cho điểm quản trị cao hơn, tạo tương quan giả với năng suất. Thiết kế mù nhằm loại nguồn sai lệch này, không nhằm bảo mật."
+   },
+   {
+    "q": "Khảo sát thấy doanh nghiệp có điểm quản trị cao thì năng suất cao. Vì sao riêng phát hiện này chưa chứng minh quản trị tốt tạo ra năng suất?",
+    "o": [
+     "Vì doanh nghiệp làm ăn tốt có thể mới quản trị bài bản",
+     "Vì năng suất không thể đo được chính xác ở cấp doanh nghiệp",
+     "Vì mẫu khảo sát chỉ gồm các doanh nghiệp sản xuất",
+     "Vì thang điểm 1 đến 5 quá thô để tính tương quan"
+    ],
+    "a": 0,
+    "why": "Tương quan có thể do nhân quả ngược hoặc do yếu tố thứ ba. Đây là lý do cần thực nghiệm ngẫu nhiên; các phương án còn lại là giới hạn về phạm vi hay đo lường, không phải vấn đề nhân quả."
+   },
+   {
+    "q": "Trong thực nghiệm Ấn Độ, lý do chính khiến chủ doanh nghiệp không tự áp dụng các thực hành sinh lời từ trước là gì?",
+    "o": [
+     "Họ không đủ vốn để đầu tư vào việc thay đổi cách quản trị",
+     "Người lao động phản đối mạnh mẽ các thực hành quản trị mới",
+     "Quy định pháp luật cản trở việc thay đổi quy trình sản xuất",
+     "Họ không biết hoặc không tin các thực hành ấy có lợi"
+    ],
+    "a": 3,
+    "why": "Các tác giả xác định rào cản thông tin là chính: chủ doanh nghiệp không biết đến thực hành hoặc không tin nó phù hợp với mình. Các thực hành này tốn ít vốn nên thiếu vốn không phải lời giải thích chính."
+   },
+   {
+    "q": "Phát hiện nào từ lần quay lại sau chín năm có ý nghĩa thực hành nhất với một công ty muốn duy trì cải tiến quản trị?",
+    "o": [
+     "Thực hành tốt tự lan nhanh sang các doanh nghiệp khác",
+     "Thực hành dễ bị bỏ khi người quản lý nhà máy thay đổi",
+     "Mọi thực hành đã áp dụng đều được giữ nguyên vẹn",
+     "Chênh lệch năng suất giữa hai nhóm đã hoàn toàn mất đi"
+    ],
+    "a": 1,
+    "why": "Khoảng một nửa thực hành mất đi, đặc biệt khi đổi quản lý, nên cần gắn thực hành vào quy trình và bàn giao. Thực hành hầu như không lan sang doanh nghiệp khác, và chênh lệch năng suất vẫn còn."
+   },
+   {
+    "q": "Một tổ chức định mở lớp tập huấn quản trị hai ngày cho 500 hộ kinh doanh và kỳ vọng năng suất tăng 17% như ở Ấn Độ. Bằng chứng trong bài nói gì về kỳ vọng này?",
+    "o": [
+     "Hợp lý, vì thực nghiệm Ấn Độ đã chứng minh nhân quả",
+     "Hợp lý, vì hộ nhỏ dễ thay đổi hơn doanh nghiệp lớn",
+     "Thiếu cơ sở, vì lớp ngắn thường cho tác động khiêm tốn",
+     "Thiếu cơ sở, vì quản trị không ảnh hưởng gì đến năng suất"
+    ],
+    "a": 2,
+    "why": "Con số 17% đến từ tư vấn chuyên sâu tại chỗ cho nhà máy lớn. Tổng quan của McKenzie và Woodruff cho thấy đào tạo kinh doanh ngắn cho doanh nghiệp nhỏ thường chỉ có tác động khiêm tốn."
+   },
+   {
+    "q": "Quan điểm «quản trị như thiết kế» khác «quản trị như công nghệ» ở điểm nào?",
+    "o": [
+     "Nó cho rằng quản trị không thể đo được bằng phỏng vấn",
+     "Nó cho rằng thực hành tối ưu tùy hoàn cảnh từng doanh nghiệp",
+     "Nó cho rằng chỉ doanh nghiệp lớn mới cần đến quản trị",
+     "Nó cho rằng quản trị tốt làm giảm năng suất ngắn hạn"
+    ],
+    "a": 1,
+    "why": "«Thiết kế» coi khác biệt về thực hành là lựa chọn tối ưu theo hoàn cảnh, còn «công nghệ» coi một số thực hành là tốt hơn ở hầu hết mọi nơi. Hai quan điểm không tranh cãi về việc có đo được hay không."
+   }
+  ],
+  "think": {
+   "q": "Nếu một người phỏng vấn độc lập chấm đơn vị của bạn theo ba nhóm theo dõi hoạt động, đặt mục tiêu và khuyến khích nhân sự, bạn dự đoán điểm nào thấp nhất? Thực hành nào đã từng được áp dụng rồi lặng lẽ biến mất, và vì sao?",
+   "pts": [
+    "Mô tả bằng chứng cụ thể cho mức điểm tự dự đoán, thay vì ấn tượng chung.",
+    "Thừa nhận khả năng tự đánh giá lệch và nêu cách có một góc nhìn bên ngoài.",
+    "Kể một thực hành đã mất và xác định nguyên nhân, ví dụ đổi người quản lý hay không gắn vào quy trình.",
+    "Đề xuất một thực hành cơ bản nên khôi phục hoặc đưa vào, kèm cách giữ nó khi nhân sự thay đổi.",
+    "Cân nhắc liệu thực hành ấy có thật sự phù hợp hoàn cảnh đơn vị hay không."
+   ]
+  }
+ }
+]

@@ -1,0 +1,1200 @@
+[
+ {
+  "id": "cn-01",
+  "dom": "cn",
+  "title": "Internet «trên mây» thực ra nằm dưới đáy biển",
+  "q": "Ta quen nói dữ liệu nằm «trên mây» và hình dung tín hiệu bay qua vệ tinh. Vậy vì sao một chiếc neo tàu thả nhầm chỗ lại có thể làm chậm mạng của cả một quốc gia?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: đám mây không ở trên trời",
+    "p": [
+     "Chữ «đám mây» (cloud) khiến nhiều người nghĩ dữ liệu di chuyển trong không trung. Thực tế, khi một người ở Hà Nội mở một trang web đặt máy chủ tại Mỹ, gần như chắc chắn tín hiệu đi qua những sợi cáp quang nằm dưới đáy đại dương. Theo hãng nghiên cứu TeleGeography, tính đến đầu năm 2025 thế giới có khoảng 570 hệ thống cáp quang biển đang hoạt động, tổng chiều dài hơn 1,48 triệu km [1].",
+     "Điều ít người để ý là hạ tầng ấy mỏng manh đến mức nào. Báo cáo của Ủy ban Bảo vệ Cáp Quốc tế (ICPC) và Chương trình Môi trường Liên Hợp Quốc mô tả: ở vùng biển sâu, một tuyến cáp viễn thông chỉ có đường kính khoảng 17–21 mm, cỡ một chiếc vòi tưới vườn, và nằm trần trên đáy biển; chỉ ở vùng nước nông gần bờ cáp mới được bọc thép và chôn xuống [2]."
+    ]
+   },
+   {
+    "h": "Vì sao không dùng vệ tinh",
+    "p": [
+     "Theo TeleGeography, lý do nằm ở dung lượng và chi phí: cáp quang biển chở được lượng dữ liệu lớn hơn rất nhiều với giá thấp hơn rất nhiều so với vệ tinh [1]. Vệ tinh có giá trị ở nơi cáp chưa tới như vùng sâu, hải đảo, tàu biển, máy bay, nhưng không gánh nổi trục chính giữa các châu lục. Chính vì thế những công ty nội dung lớn như Google, Meta, Microsoft và Amazon đã trở thành nhà đầu tư lớn vào cáp biển trong thập kỷ qua [1]."
+    ]
+   },
+   {
+    "h": "Bằng chứng: điểm nghẽn là vật lý và địa lý",
+    "p": [
+     "Theo ICPC, mỗi năm thế giới ghi nhận khoảng 150–200 sự cố cáp biển, và khoảng 70–80% trong số đó là do hoạt động vô ý của con người, chủ yếu là lưới kéo đáy của tàu cá và neo tàu [3]. Con số này trái với hình dung phổ biến rằng mối nguy chính là phá hoại có chủ đích.",
+     "Mạng toàn cầu chịu được gần 200 lần đứt mỗi năm vì có **dự phòng**: lưu lượng được chuyển sang tuyến khác. Hệ quả là mức tổn thương phụ thuộc vào số tuyến độc lập mà một nước có. Tháng 1/2022, vụ phun trào núi lửa làm đứt tuyến cáp quốc tế duy nhất của Tonga; theo số đo của Cloudflare, quốc đảo này gần như mất kết nối Internet 38 ngày [4].",
+     "Việt Nam là một ví dụ gần hơn. Đầu năm 2023, cả 5 tuyến cáp biển quốc tế mà Việt Nam đang khai thác khi đó lần lượt gặp sự cố. Theo số liệu của Cục Viễn thông (Bộ Thông tin và Truyền thông) được báo Nhân Dân dẫn lại, ở thời điểm nghiêm trọng nhất khoảng 75% dung lượng đi quốc tế qua cáp biển bị ảnh hưởng; các nhà mạng phải bù bằng cáp đất liền và chia sẻ dung lượng cho nhau [5]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn của bằng chứng",
+    "p": [
+     "Thứ nhất, tỷ lệ 70–80% là số gộp toàn cầu trong nhiều năm; nó không loại trừ khả năng một sự cố cụ thể là cố ý, và việc xác định nguyên nhân từng vụ thường khó vì cáp nằm ở vùng biển xa. Thứ hai, số tuyến cáp và tổng chiều dài thay đổi liên tục khi có tuyến mới và tuyến cũ ngừng khai thác, nên chính TeleGeography lưu ý các con số chỉ đúng tại thời điểm thống kê [1].",
+     "Thứ ba, số liệu 75% của Việt Nam là con số do cơ quan quản lý công bố qua báo chí, không phải một nghiên cứu có bình duyệt, và chỉ nói về dung lượng bị ảnh hưởng chứ không đo trải nghiệm thực của người dùng [5]. Cuối cùng, đếm số tuyến chưa đủ để kết luận về độ bền: nhiều tuyến cùng cập một bãi biển hay cùng đi qua một eo biển hẹp thì vẫn có thể hỏng cùng lúc. Đây là lý do Liên minh Viễn thông Quốc tế (ITU) cùng ICPC lập một ban cố vấn quốc tế về khả năng chống chịu của cáp biển [3]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với doanh nghiệp, bằng chứng trên gợi ra ba câu hỏi cụ thể. Dịch vụ của mình phụ thuộc vào máy chủ đặt ở nước ngoài đến đâu? Nhà cung cấp đường truyền và đám mây đi qua những tuyến nào, có độc lập về địa lý không? Khi kết nối quốc tế suy giảm nhiều tuần như đầu năm 2023, phần nào của công việc vẫn chạy được nhờ máy chủ hoặc bản sao dữ liệu đặt trong nước? Với cá nhân, hiểu rằng «mạng chậm do đứt cáp» là một rủi ro vật lý lặp lại hằng năm giúp ta chủ động hơn: lưu sẵn tài liệu quan trọng để dùng ngoại tuyến thay vì trông vào kết nối luôn sẵn sàng."
+    ]
+   }
+  ],
+  "keys": [
+   "Gần như toàn bộ lưu lượng Internet liên lục địa đi qua cáp quang biển, không phải vệ tinh, vì cáp có dung lượng lớn hơn nhiều với chi phí thấp hơn nhiều.",
+   "Theo ICPC, mỗi năm có khoảng 150–200 sự cố cáp biển và 70–80% là do tàu cá và neo tàu vô ý gây ra.",
+   "Mạng toàn cầu bền vững nhờ dự phòng, nên nước càng ít tuyến độc lập về địa lý thì càng dễ tổn thương.",
+   "Đầu năm 2023, cả 5 tuyến cáp biển của Việt Nam gặp sự cố, làm ảnh hưởng khoảng 75% dung lượng quốc tế qua cáp biển ở thời điểm xấu nhất."
+  ],
+  "terms": [
+   {
+    "t": "Cáp quang biển (submarine cable)",
+    "d": "Tuyến cáp chứa sợi quang đặt dưới đáy biển, truyền dữ liệu giữa các quốc gia và châu lục bằng ánh sáng."
+   },
+   {
+    "t": "Dự phòng (redundancy)",
+    "d": "Việc có sẵn nhiều tuyến hoặc thiết bị thay thế để hệ thống vẫn chạy khi một thành phần hỏng."
+   },
+   {
+    "t": "Trạm cập bờ (cable landing station)",
+    "d": "Nơi cáp biển lên bờ và nối vào mạng mặt đất của một quốc gia."
+   },
+   {
+    "t": "Điểm nghẽn (chokepoint)",
+    "d": "Vị trí địa lý hẹp mà nhiều tuyến hạ tầng cùng phải đi qua, nên một sự cố tại đó ảnh hưởng nhiều tuyến cùng lúc."
+   }
+  ],
+  "src": [
+   {
+    "c": "TeleGeography (2025). Submarine Cable Frequently Asked Questions. TeleGeography Research.",
+    "u": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+   },
+   {
+    "c": "Carter, L., Burnett, D., Drew, S., Marle, G., Hagadorn, L., Bartlett-McNeil, D., & Irvine, N. (2009). Submarine Cables and the Oceans: Connecting the World. UNEP-WCMC Biodiversity Series No. 31, ICPC/UNEP/UNEP-WCMC."
+   },
+   {
+    "c": "International Cable Protection Committee (ICPC), số liệu thống kê sự cố cáp biển hằng năm; và International Telecommunication Union (2025). Submarine cable resilience (ITU backgrounder).",
+    "u": "https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx"
+   },
+   {
+    "c": "Cloudflare (2022). Internet is back in Tonga after 38 days of outage. The Cloudflare Blog, 22/2/2022.",
+    "u": "https://blog.cloudflare.com/internet-is-back-in-tonga-after-38-days-of-outage"
+   },
+   {
+    "c": "Báo Nhân Dân (2023). Ứng phó sự cố đứt cáp quang biển (dẫn số liệu của Cục Viễn thông, Bộ Thông tin và Truyền thông về sự cố tháng 1–2/2023)."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một công ty Việt Nam thuê hai đường truyền quốc tế của hai nhà mạng khác nhau để «dự phòng». Theo bài, điều gì quyết định việc dự phòng này có thật hay không?",
+    "o": [
+     "Hai đường truyền có đi qua các tuyến cáp độc lập về địa lý hay không",
+     "Hai nhà mạng có thương hiệu và hợp đồng dịch vụ khác nhau hay không",
+     "Tổng băng thông cam kết của hai đường có vượt nhu cầu đỉnh hay không",
+     "Hai đường truyền có dùng cùng một chuẩn thiết bị đầu cuối hay không"
+    ],
+    "a": 0,
+    "why": "Dự phòng chỉ có ý nghĩa khi các tuyến không hỏng cùng lúc. Hai nhà mạng khác tên vẫn có thể thuê dung lượng trên cùng một tuyến cáp hoặc cùng đi qua một điểm nghẽn."
+   },
+   {
+    "q": "Theo số liệu ICPC nêu trong bài, nguyên nhân chiếm phần lớn các sự cố cáp biển hằng năm là gì?",
+    "o": [
+     "Động đất và núi lửa phun trào dưới đáy biển",
+     "Phá hoại có chủ đích trong các cuộc xung đột",
+     "Hoạt động vô ý của tàu cá và neo tàu",
+     "Sinh vật biển cắn phá lớp vỏ bọc của cáp"
+    ],
+    "a": 2,
+    "why": "ICPC ước tính 70–80% sự cố đến từ hoạt động vô ý của con người, chủ yếu là lưới kéo và neo. Phá hoại và thiên tai có xảy ra nhưng chiếm phần nhỏ trong thống kê gộp."
+   },
+   {
+    "q": "Vì sao Tonga mất kết nối 38 ngày năm 2022 trong khi thế giới chịu được gần 200 sự cố cáp mỗi năm mà hầu như không ai nhận ra?",
+    "o": [
+     "Vì cáp của Tonga dùng công nghệ cũ nên thời gian hàn nối kéo dài hơn",
+     "Vì Tonga chỉ có một tuyến cáp quốc tế nên không còn đường để chuyển lưu lượng",
+     "Vì núi lửa làm hỏng vệ tinh viễn thông phủ sóng khu vực Thái Bình Dương",
+     "Vì các nhà mạng quốc tế tạm ngừng cung cấp dịch vụ cho vùng thiên tai"
+    ],
+    "a": 1,
+    "why": "Khác biệt nằm ở dự phòng: nơi có nhiều tuyến thì lưu lượng được chuyển hướng, còn Tonga chỉ có một tuyến quốc tế. Công nghệ cáp không phải nguyên nhân."
+   },
+   {
+    "q": "Nhận định nào phù hợp nhất với vai trò của vệ tinh theo nguồn dẫn trong bài?",
+    "o": [
+     "Vệ tinh sẽ sớm thay cáp biển vì không bị neo tàu và lưới kéo làm đứt",
+     "Vệ tinh hiện chở phần lớn lưu lượng liên lục địa của các nước đảo lớn",
+     "Vệ tinh chỉ còn dùng cho truyền hình, không dùng cho dữ liệu Internet",
+     "Vệ tinh hữu ích ở nơi cáp chưa tới nhưng không gánh nổi trục chính"
+    ],
+    "a": 3,
+    "why": "Theo TeleGeography, cáp có dung lượng lớn hơn nhiều với chi phí thấp hơn nhiều; vệ tinh bổ sung cho vùng xa chứ không thay được trục liên lục địa."
+   },
+   {
+    "q": "Con số «75% dung lượng bị ảnh hưởng» của Việt Nam đầu năm 2023 nên được hiểu thế nào cho đúng?",
+    "o": [
+     "Tốc độ truy cập mọi trang web của người dùng giảm đúng 75%",
+     "Ba phần tư số người dùng Internet trong nước bị mất kết nối",
+     "Phần dung lượng quốc tế qua cáp biển gặp sự cố ở lúc xấu nhất",
+     "Ba phần tư lưu lượng trong nước bị chuyển hướng ra nước ngoài"
+    ],
+    "a": 2,
+    "why": "Đây là số liệu của cơ quan quản lý về dung lượng cáp biển bị ảnh hưởng ở thời điểm nghiêm trọng nhất. Nó không đo trải nghiệm người dùng, vì nhà mạng đã bù bằng cáp đất liền."
+   },
+   {
+    "q": "Một nước có 10 tuyến cáp biển nhưng 8 tuyến cùng cập bờ tại một bãi biển. Lập luận nào trong bài áp dụng trực tiếp vào tình huống này?",
+    "o": [
+     "Số tuyến nhiều chưa bảo đảm độ bền nếu chúng chung một điểm nghẽn",
+     "Số tuyến càng nhiều thì xác suất mất kết nối càng giảm theo tỷ lệ thuận",
+     "Cáp gần bờ được bọc thép nên điểm cập bờ là nơi an toàn nhất",
+     "Tuyến cáp mới luôn bền hơn tuyến cũ nên chỉ cần đếm tuyến mới"
+    ],
+    "a": 0,
+    "why": "Bài nêu rõ đếm số tuyến là chưa đủ: các tuyến chung bãi cập bờ hoặc chung eo biển có thể hỏng cùng lúc, nên điều cần xét là tính độc lập địa lý."
+   }
+  ],
+  "think": {
+   "q": "Hãy liệt kê ba công cụ hoặc dịch vụ trực tuyến mà công việc của bạn phụ thuộc nhiều nhất. Nếu kết nối quốc tế suy giảm mạnh trong ba tuần như đầu năm 2023, việc nào dừng hẳn, việc nào chỉ chậm đi, và bạn có thể chuẩn bị gì từ bây giờ?",
+   "pts": [
+    "Xác định được dịch vụ nào đặt máy chủ ở nước ngoài và dịch vụ nào có máy chủ hoặc bản sao trong nước.",
+    "Phân biệt việc cần kết nối liên tục với việc có thể làm ngoại tuyến rồi đồng bộ sau.",
+    "Nêu được ít nhất một biện pháp dự phòng cụ thể, chẳng hạn bản sao dữ liệu cục bộ hoặc đường truyền thứ hai độc lập về tuyến.",
+    "Nhận ra giới hạn của biện pháp đó, ví dụ hai nhà mạng vẫn có thể dùng chung một tuyến cáp."
+   ]
+  }
+ },
+ {
+  "id": "cn-02",
+  "dom": "cn",
+  "title": "Máy càng tiết kiệm điện, trung tâm dữ liệu càng tốn điện?",
+  "q": "Suốt nhiều thập kỷ, lượng tính toán làm được trên mỗi số điện tăng gấp đôi sau khoảng một năm rưỡi. Vậy vì sao điện cho trung tâm dữ liệu có giai đoạn gần như đi ngang, rồi lại tăng vọt?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: một nghịch lý từ thời máy hơi nước",
+    "p": [
+     "Năm 1865, nhà kinh tế học người Anh William Stanley Jevons ghi nhận một điều trái trực giác: máy hơi nước ngày càng dùng than hiệu quả hơn, nhưng tổng lượng than nước Anh tiêu thụ lại tăng chứ không giảm. Theo ông, hiệu suất cao hơn làm cho việc dùng than rẻ hơn, nên người ta dùng nó vào nhiều việc hơn [1]. Hiện tượng này về sau được gọi là **nghịch lý Jevons**.",
+     "Ngành máy tính là phép thử khắc nghiệt nhất cho nghịch lý ấy. Nghiên cứu của Jonathan Koomey và cộng sự (2011) cho thấy từ thập niên 1940, số phép tính thực hiện được trên mỗi kWh điện tăng gấp đôi sau khoảng một năm rưỡi [2]. Nếu nghịch lý Jevons luôn đúng, điện cho tính toán phải bùng nổ không ngừng. Số liệu thực tế phức tạp hơn thế."
+    ]
+   },
+   {
+    "h": "Giai đoạn 2010–2018: nhu cầu tăng vọt, điện gần như đi ngang",
+    "p": [
+     "Nghiên cứu của Eric Masanet và cộng sự đăng trên tạp chí Science (2020) ước tính năm 2018 các trung tâm dữ liệu toàn cầu dùng khoảng 205 TWh, tức khoảng 1% điện năng thế giới. Con số này chỉ cao hơn năm 2010 khoảng 6%, trong khi khối lượng tính toán (đo bằng số phiên bản tính toán) tăng khoảng 550% trong cùng giai đoạn [3].",
+     "Nhóm tác giả nêu ba lý do. Điện cho mỗi phép tính của một máy chủ điển hình giảm khoảng bốn lần. Công việc được dồn từ những phòng máy nhỏ, kém hiệu quả của từng doanh nghiệp sang các trung tâm siêu quy mô. Và phần điện dành cho làm mát, phân phối điện trong các trung tâm này giảm mạnh [3]. Trong tám năm ấy, hiệu suất đã chạy nhanh gần bằng nhu cầu."
+    ]
+   },
+   {
+    "h": "Giai đoạn sau 2020: đường cong bẻ lên",
+    "p": [
+     "Báo cáo «Energy and AI» của Cơ quan Năng lượng Quốc tế (IEA, 2025) ước tính năm 2024 trung tâm dữ liệu toàn cầu dùng khoảng 415 TWh, tương đương khoảng 1,5% điện năng thế giới. Kịch bản cơ sở của IEA dự phóng con số này lên khoảng 945 TWh vào năm 2030, gần 3% điện năng toàn cầu [4].",
+     "Tại Mỹ, báo cáo của Phòng thí nghiệm Quốc gia Lawrence Berkeley (2024) ước tính trung tâm dữ liệu dùng khoảng 176 TWh năm 2023, tức khoảng 4,4% điện năng cả nước, và có thể lên 325–580 TWh vào năm 2028. Báo cáo cho biết động lực chính là các máy chủ gắn nhiều bộ xử lý đồ họa phục vụ trí tuệ nhân tạo [5]. Khi một loại nhu cầu mới xuất hiện và tăng nhanh hơn mức cải thiện hiệu suất, tổng điện năng đi lên, đúng như Jevons mô tả."
+    ]
+   },
+   {
+    "h": "Phản biện: hiệu ứng dội không phải lúc nào cũng nuốt hết phần tiết kiệm",
+    "p": [
+     "Giới kinh tế năng lượng phân biệt hai mức. **Hiệu ứng dội** (rebound) là khi một phần lượng tiết kiệm bị bù lại do dùng nhiều hơn. «Phản tác dụng» (backfire) là khi tổng tiêu thụ tăng lên, tức nghịch lý Jevons theo nghĩa chặt. Bài tổng quan của Gillingham, Rapson và Wagner (2016) kết luận rằng hiệu ứng dội là có thật, nhưng với phần lớn trường hợp đo được, nó không đủ lớn để xóa hết phần tiết kiệm; phản tác dụng là ngoại lệ chứ không phải quy luật [6].",
+     "Số liệu trung tâm dữ liệu khớp với cách nhìn hai mức này: 2010–2018 là dội một phần, giai đoạn sau là tổng tiêu thụ tăng. Cũng cần nhớ giới hạn của bằng chứng. Các con số trên đều là ước tính bằng mô hình, vì nhiều nhà vận hành không công bố điện năng tiêu thụ. Chính IEA đưa ra khoảng dự phóng rất rộng cho năm 2035, từ 700 đến 1.700 TWh tùy kịch bản [4]. Tỷ trọng toàn cầu vài phần trăm cũng che đi tính tập trung: trung tâm dữ liệu dồn về một số ít khu vực, nên áp lực lên lưới điện địa phương lớn hơn nhiều so với con số trung bình [4]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Bài học vượt ra ngoài chuyện điện. Khi một công cụ làm cho việc gì đó rẻ đi, câu hỏi cần đặt ra không phải là «tiết kiệm được bao nhiêu» mà là «nhu cầu sẽ co giãn đến đâu». Một doanh nghiệp chuyển lên đám mây vì giá mỗi đơn vị tính toán thấp hơn có thể thấy tổng hóa đơn tăng, vì các nhóm chạy nhiều tác vụ hơn. Vì vậy chỉ tiêu hiệu suất (chi phí cho mỗi đơn vị) cần đi kèm chỉ tiêu tổng lượng (tổng chi phí, tổng điện năng). Khi đọc tin về điện cho trung tâm dữ liệu, nên hỏi ba điều: số liệu của năm nào, đo hay ước tính, và là tỷ trọng toàn cầu hay của một vùng cụ thể."
+    ]
+   }
+  ],
+  "keys": [
+   "Nghịch lý Jevons: hiệu suất cao hơn làm chi phí sử dụng giảm, nên tổng tiêu thụ có thể tăng thay vì giảm.",
+   "Giai đoạn 2010–2018, khối lượng tính toán tăng khoảng 550% nhưng điện cho trung tâm dữ liệu chỉ tăng khoảng 6% nhờ hiệu suất cải thiện gần kịp nhu cầu.",
+   "Theo IEA, trung tâm dữ liệu dùng khoảng 415 TWh năm 2024 và có thể lên khoảng 945 TWh năm 2030 theo kịch bản cơ sở.",
+   "Hiệu ứng dội là phổ biến nhưng phản tác dụng hoàn toàn là ngoại lệ; nó xảy ra khi nhu cầu mới tăng nhanh hơn hiệu suất.",
+   "Chỉ tiêu hiệu suất trên mỗi đơn vị luôn phải được đọc cùng chỉ tiêu tổng lượng."
+  ],
+  "terms": [
+   {
+    "t": "Nghịch lý Jevons (Jevons paradox)",
+    "d": "Hiện tượng tổng tiêu thụ một tài nguyên tăng lên sau khi hiệu suất sử dụng tài nguyên đó được cải thiện."
+   },
+   {
+    "t": "Hiệu ứng dội (rebound effect)",
+    "d": "Phần lượng tiết kiệm nhờ hiệu suất bị bù lại do người dùng tiêu thụ nhiều hơn khi chi phí giảm."
+   },
+   {
+    "t": "Trung tâm dữ liệu siêu quy mô (hyperscale data center)",
+    "d": "Trung tâm dữ liệu rất lớn do các hãng đám mây vận hành, thường có hiệu suất năng lượng cao hơn phòng máy doanh nghiệp."
+   },
+   {
+    "t": "TWh (terawatt giờ)",
+    "d": "Đơn vị điện năng bằng một tỷ kWh, thường dùng để đo tiêu thụ điện ở quy mô quốc gia hoặc toàn cầu."
+   }
+  ],
+  "src": [
+   {
+    "c": "Jevons, W. S. (1865). The Coal Question: An Inquiry Concerning the Progress of the Nation, and the Probable Exhaustion of Our Coal-Mines. London: Macmillan."
+   },
+   {
+    "c": "Koomey, J., Berard, S., Sanchez, M., & Wong, H. (2011). Implications of historical trends in the electrical efficiency of computing. IEEE Annals of the History of Computing, 33(3), 46–54."
+   },
+   {
+    "c": "Masanet, E., Shehabi, A., Lei, N., Smith, S., & Koomey, J. (2020). Recalibrating global data center energy-use estimates. Science, 367(6481), 984–986.",
+    "u": "https://doi.org/10.1126/science.aba3758"
+   },
+   {
+    "c": "International Energy Agency (2025). Energy and AI. Paris: IEA.",
+    "u": "https://www.iea.org/reports/energy-and-ai"
+   },
+   {
+    "c": "Shehabi, A., và cộng sự (2024). 2024 United States Data Center Energy Usage Report. Lawrence Berkeley National Laboratory, LBNL-2001637."
+   },
+   {
+    "c": "Gillingham, K., Rapson, D., & Wagner, G. (2016). The rebound effect and energy efficiency policy. Review of Environmental Economics and Policy, 10(1), 68–88."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một công ty thay toàn bộ máy chủ bằng loại tiết kiệm điện gấp đôi. Một năm sau, hóa đơn điện phòng máy tăng 20%. Cách giải thích nào khớp với nghịch lý Jevons?",
+    "o": [
+     "Máy chủ mới bị lỗi thiết kế nên tiêu thụ nhiều điện hơn hẳn thông số công bố",
+     "Chi phí mỗi tác vụ giảm nên các nhóm chạy nhiều tác vụ hơn hẳn trước",
+     "Giá điện bán lẻ tăng mạnh nên hóa đơn tăng dù lượng điện tiêu thụ đã giảm",
+     "Hệ thống làm mát cũ không tương thích với thế hệ máy chủ mới"
+    ],
+    "a": 1,
+    "why": "Jevons mô tả cơ chế cầu: hiệu suất làm chi phí sử dụng giảm nên lượng sử dụng tăng. Lỗi máy hay giá điện là nguyên nhân khác, không liên quan đến phản ứng của nhu cầu."
+   },
+   {
+    "q": "Giai đoạn 2010–2018 theo Masanet và cộng sự nên được xếp vào loại nào?",
+    "o": [
+     "Hiệu ứng dội một phần: nhu cầu tăng mạnh nhưng điện gần như đi ngang",
+     "Phản tác dụng hoàn toàn: điện tăng nhanh hơn cả khối lượng tính toán",
+     "Không có hiệu ứng dội: nhu cầu tính toán không đổi trong tám năm",
+     "Tiết kiệm tuyệt đối: tổng điện năng giảm mạnh so với năm 2010"
+    ],
+    "a": 0,
+    "why": "Điện tăng khoảng 6% trong khi khối lượng tính toán tăng khoảng 550%: nhu cầu có tăng do rẻ hơn, nhưng hiệu suất bù lại gần hết, nên không phải phản tác dụng."
+   },
+   {
+    "q": "Điểm khác nhau giữa «hiệu ứng dội» và «phản tác dụng» là gì?",
+    "o": [
+     "Hiệu ứng dội xảy ra với than, phản tác dụng chỉ xảy ra với điện",
+     "Hiệu ứng dội là ngắn hạn, phản tác dụng là hiện tượng dài hạn",
+     "Hiệu ứng dội do doanh nghiệp gây ra, phản tác dụng do hộ gia đình",
+     "Hiệu ứng dội bù một phần tiết kiệm, phản tác dụng làm tổng lượng tăng"
+    ],
+    "a": 3,
+    "why": "Hai khái niệm khác nhau về mức độ: dội là mất một phần lượng tiết kiệm, phản tác dụng là tổng tiêu thụ cao hơn trước. Chúng không phân theo loại nhiên liệu hay thời hạn."
+   },
+   {
+    "q": "Một bài báo viết: «Trung tâm dữ liệu chỉ chiếm khoảng 1,5% điện toàn cầu nên không phải vấn đề với lưới điện». Theo bài, lập luận này bỏ sót điều gì?",
+    "o": [
+     "Số liệu 1,5% là của năm 2010 nên đã quá cũ để dùng cho lưới điện hiện nay",
+     "Trung tâm dữ liệu lớn tự phát điện nên không nối vào lưới điện quốc gia",
+     "Trung tâm dữ liệu tập trung ở ít khu vực nên áp lực cục bộ rất lớn",
+     "Tỷ trọng toàn cầu luôn cao hơn tỷ trọng tính riêng tại từng quốc gia"
+    ],
+    "a": 2,
+    "why": "IEA lưu ý tính tập trung địa lý: tỷ trọng trung bình toàn cầu nhỏ nhưng tại một số vùng, phụ tải của trung tâm dữ liệu rất lớn so với lưới địa phương. Tại Mỹ, tỷ trọng năm 2023 đã là 4,4%."
+   },
+   {
+    "q": "Vì sao bài khuyên đọc các con số điện năng của trung tâm dữ liệu một cách thận trọng?",
+    "o": [
+     "Vì các tổ chức công bố số liệu đều có lợi ích thương mại trực tiếp trong ngành",
+     "Vì đơn vị TWh không quy đổi được sang đơn vị đo lường thông dụng",
+     "Vì các con số chỉ tính điện làm mát mà bỏ qua điện cho máy chủ",
+     "Vì đó là ước tính bằng mô hình và khoảng dự phóng tương lai rất rộng"
+    ],
+    "a": 3,
+    "why": "Nhiều nhà vận hành không công bố tiêu thụ thực nên số liệu là ước tính; IEA đưa khoảng 700–1.700 TWh cho năm 2035, cho thấy mức bất định lớn."
+   },
+   {
+    "q": "Một phòng công nghệ đặt mục tiêu «giảm 30% chi phí cho mỗi giao dịch xử lý». Theo bài, cần bổ sung chỉ tiêu nào để tránh bất ngờ kiểu Jevons?",
+    "o": [
+     "Một chỉ tiêu về số lượng nhà cung cấp dịch vụ đám mây",
+     "Một chỉ tiêu về tổng chi phí hoặc tổng tài nguyên tiêu thụ",
+     "Một chỉ tiêu về tốc độ phản hồi trung bình của toàn hệ thống",
+     "Một chỉ tiêu về số giờ đào tạo cho nhân viên vận hành"
+    ],
+    "a": 1,
+    "why": "Chi phí mỗi đơn vị giảm có thể kéo số đơn vị tăng. Chỉ khi theo dõi cả tổng lượng thì mới thấy được hiệu ứng dội."
+   }
+  ],
+  "think": {
+   "q": "Hãy nghĩ về một công cụ đã làm cho một việc trong công việc của bạn rẻ hoặc nhanh hơn hẳn (thư điện tử, họp trực tuyến, lưu trữ đám mây, công cụ tự động hóa). Tổng thời gian hoặc chi phí dành cho việc đó sau đấy giảm hay tăng? Vì sao?",
+   "pts": [
+    "Nêu được một ví dụ cụ thể và phân biệt chi phí trên mỗi đơn vị với tổng chi phí.",
+    "Giải thích được cơ chế cầu: việc rẻ hơn nên được làm nhiều hơn hoặc dùng cho mục đích mới.",
+    "Đánh giá được đây là dội một phần hay phản tác dụng hoàn toàn, có số liệu hoặc ước lượng đi kèm.",
+    "Đề xuất được một chỉ tiêu tổng lượng để theo dõi song song với chỉ tiêu hiệu suất."
+   ]
+  }
+ },
+ {
+  "id": "cn-03",
+  "dom": "cn",
+  "title": "Định luật Moore vẫn chạy, thứ đã gãy là định luật Dennard",
+  "q": "Số transistor trên chip vẫn tiếp tục tăng, vậy vì sao tốc độ xung nhịp của bộ xử lý gần như đứng yên từ giữa thập niên 2000? Hai quy luật thường bị gộp làm một thực ra khác nhau ở đâu?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: hai quy luật bị gộp làm một",
+    "p": [
+     "Năm 1965, Gordon Moore quan sát rằng số linh kiện trên một mạch tích hợp, ở mức chi phí thấp nhất cho mỗi linh kiện, tăng gấp đôi mỗi năm; về sau ông điều chỉnh nhịp này thành khoảng hai năm [1]. Đáng chú ý, đây là một nhận định về **kinh tế sản xuất**, không phải một định luật vật lý, và nó chỉ nói về số lượng linh kiện, không nói gì về tốc độ.",
+     "Việc máy tính nhanh lên đều đặn qua mỗi thế hệ dựa vào một quy luật khác, ít được nhắc tới hơn. Năm 1974, Robert Dennard và các đồng nghiệp tại IBM chỉ ra rằng khi thu nhỏ transistor và giảm điện áp theo cùng tỷ lệ, mật độ công suất trên một đơn vị diện tích chip giữ nguyên [2]. Nghĩa là transistor nhỏ hơn thì chạy nhanh hơn mà chip không nóng hơn. Chính **định luật co giãn Dennard** (Dennard scaling) biến «nhiều transistor hơn» thành «nhanh hơn» gần như miễn phí."
+    ]
+   },
+   {
+    "h": "Bằng chứng: điều gì xảy ra khi Dennard gãy",
+    "p": [
+     "Theo John Hennessy và David Patterson (2019), định luật Dennard ngừng đúng vào giữa thập niên 2000: điện áp không thể giảm tiếp theo tỷ lệ vì dòng rò tăng, nên transistor càng dày đặc thì chip càng nóng. Hệ quả đo được trên bộ đo chuẩn cho xử lý đơn nhân: hiệu năng tăng khoảng 52% mỗi năm trong giai đoạn 1986–2003, rồi chậm dần và chỉ còn khoảng 3,5% mỗi năm trong giai đoạn 2015–2018 [3].",
+     "Ngành công nghiệp đối phó bằng cách ngừng tăng xung nhịp và chuyển sang nhiều nhân trên một chip. Nhưng hướng đi này cũng có trần. Nghiên cứu của Hadi Esmaeilzadeh và cộng sự (2011) đưa ra khái niệm **silicon tối** (dark silicon): vì giới hạn công suất, một phần chip phải tắt tại mỗi thời điểm. Mô hình của họ dự phóng ở thế hệ 22 nm khoảng 21% diện tích chip phải tắt, và ở thế hệ 8 nm là hơn 50% [4].",
+     "Bản thân nhịp Moore cũng ngày càng đắt. Nghiên cứu của Nicholas Bloom và cộng sự trên American Economic Review (2020) ước tính số nhà nghiên cứu cần có để duy trì nhịp tăng gấp đôi mật độ chip hiện lớn hơn 18 lần so với đầu thập niên 1970 [5]. Định luật Moore tiếp tục không phải vì nó tự nhiên, mà vì ngành bán dẫn đổ vào đó ngày càng nhiều nguồn lực."
+    ]
+   },
+   {
+    "h": "Lối ra: «còn nhiều chỗ ở phía trên»",
+    "p": [
+     "Charles Leiserson và cộng sự (Science, 2020) lập luận rằng khi «phía dưới» (thu nhỏ linh kiện) cạn dần, hiệu năng phải đến từ «phía trên»: phần mềm, thuật toán và kiến trúc phần cứng. Ví dụ của họ: một chương trình nhân hai ma trận viết bằng Python, sau khi được viết lại bằng C, chạy song song và tận dụng đặc tính của bộ xử lý, nhanh hơn trên 60.000 lần trên cùng một máy [6]. Hàng chục năm phần cứng tự nhanh lên đã cho phép phần mềm lãng phí.",
+     "Hennessy và Patterson nêu hướng thứ hai: **kiến trúc chuyên dụng theo lĩnh vực** (domain-specific architecture), tức chip thiết kế riêng cho một lớp bài toán, chẳng hạn bộ xử lý đồ họa hay chip tăng tốc cho mạng nơ-ron, đổi tính đa dụng lấy hiệu suất [3]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Chính Leiserson và cộng sự lưu ý rằng lợi ích từ «phía trên» sẽ không đều đặn như thời Moore: chúng đến theo từng cơ hội, không đồng đều giữa các lĩnh vực, và tối ưu một phần mềm thường tốn công kỹ sư hơn nhiều so với chờ chip mới [6]. Con số 3,5% mỗi năm đo hiệu năng đơn nhân trên một bộ đo chuẩn; nó không phản ánh những bài toán chạy song song tốt, vốn vẫn hưởng lợi từ số nhân và chip chuyên dụng [3]. Dự phóng về silicon tối là kết quả mô hình năm 2011 với giả định về công nghệ thời đó, không phải số đo thực tế [4]. Còn ước tính «18 lần» của Bloom và cộng sự phụ thuộc vào cách quy đổi chi tiêu nghiên cứu thành số nhà nghiên cứu [5]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với người quản lý sản phẩm và hệ thống, hệ quả thực tế là: không còn có thể trông chờ thế hệ phần cứng kế tiếp tự giải quyết vấn đề hiệu năng của phần mềm đa dụng. Khi một hệ thống chậm, ba câu hỏi theo thứ tự chi phí là: thuật toán và cách tổ chức dữ liệu đã hợp lý chưa, phần mềm đã tận dụng nhiều nhân chưa, và bài toán có đủ lớn, đủ ổn định để đáng dùng phần cứng chuyên dụng không. Khi đọc tin về chip «thế hệ mới», nên tách hai câu hỏi mà bài này phân biệt: mật độ transistor tăng bao nhiêu, và hiệu năng trên đúng loại công việc của mình tăng bao nhiêu."
+    ]
+   }
+  ],
+  "keys": [
+   "Định luật Moore nói về số linh kiện trên chip ở chi phí thấp nhất; nó là quan sát kinh tế, không nói về tốc độ.",
+   "Định luật co giãn Dennard mới là thứ biến transistor nhỏ hơn thành chip nhanh hơn mà không nóng hơn, và nó ngừng đúng từ giữa thập niên 2000.",
+   "Hiệu năng đơn nhân tăng khoảng 52% mỗi năm giai đoạn 1986–2003 nhưng chỉ còn khoảng 3,5% mỗi năm giai đoạn 2015–2018.",
+   "Duy trì nhịp Moore ngày càng đắt: cần số nhà nghiên cứu gấp hơn 18 lần so với đầu thập niên 1970.",
+   "Hiệu năng tương lai đến chủ yếu từ phần mềm, thuật toán và chip chuyên dụng, nhưng không đều và tốn công hơn."
+  ],
+  "terms": [
+   {
+    "t": "Định luật Moore (Moore's law)",
+    "d": "Quan sát rằng số linh kiện trên một mạch tích hợp ở chi phí tối ưu tăng gấp đôi sau khoảng hai năm."
+   },
+   {
+    "t": "Định luật co giãn Dennard (Dennard scaling)",
+    "d": "Quy tắc cho rằng khi thu nhỏ transistor và giảm điện áp tương ứng thì mật độ công suất của chip không đổi."
+   },
+   {
+    "t": "Silicon tối (dark silicon)",
+    "d": "Phần diện tích chip không thể cấp điện cùng lúc với phần còn lại vì giới hạn công suất và tản nhiệt."
+   },
+   {
+    "t": "Kiến trúc chuyên dụng theo lĩnh vực (domain-specific architecture)",
+    "d": "Bộ xử lý thiết kế riêng cho một lớp bài toán để đạt hiệu suất cao hơn chip đa dụng."
+   },
+   {
+    "t": "Dòng rò (leakage current)",
+    "d": "Dòng điện vẫn chảy qua transistor khi nó ở trạng thái tắt, gây hao phí điện và sinh nhiệt."
+   }
+  ],
+  "src": [
+   {
+    "c": "Moore, G. E. (1965). Cramming more components onto integrated circuits. Electronics, 38(8), 114–117; và Moore, G. E. (1975). Progress in digital integrated electronics. IEEE International Electron Devices Meeting, Technical Digest."
+   },
+   {
+    "c": "Dennard, R. H., Gaensslen, F. H., Yu, H.-N., Rideout, V. L., Bassous, E., & LeBlanc, A. R. (1974). Design of ion-implanted MOSFET's with very small physical dimensions. IEEE Journal of Solid-State Circuits, 9(5), 256–268."
+   },
+   {
+    "c": "Hennessy, J. L., & Patterson, D. A. (2019). A new golden age for computer architecture. Communications of the ACM, 62(2), 48–60.",
+    "u": "https://doi.org/10.1145/3282307"
+   },
+   {
+    "c": "Esmaeilzadeh, H., Blem, E., St. Amant, R., Sankaralingam, K., & Burger, D. (2011). Dark silicon and the end of multicore scaling. Proceedings of the 38th Annual International Symposium on Computer Architecture (ISCA '11)."
+   },
+   {
+    "c": "Bloom, N., Jones, C. I., Van Reenen, J., & Webb, M. (2020). Are ideas getting harder to find? American Economic Review, 110(4), 1104–1144.",
+    "u": "https://doi.org/10.1257/aer.20180338"
+   },
+   {
+    "c": "Leiserson, C. E., Thompson, N. C., Emer, J. S., Kuszmaul, B. C., Lampson, B. W., Sanchez, D., & Schardl, T. B. (2020). There's plenty of room at the Top: What will drive computer performance after Moore's law? Science, 368(6495), eaam9744.",
+    "u": "https://doi.org/10.1126/science.aam9744"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một bài báo viết: «Định luật Moore nói rằng tốc độ máy tính tăng gấp đôi sau mỗi hai năm». Theo bài, phát biểu này sai ở đâu?",
+    "o": [
+     "Moore nói về số linh kiện trên chip, còn tốc độ là hệ quả của quy luật khác",
+     "Moore nói về tốc độ tăng gấp đôi sau mỗi năm chứ không phải sau mỗi hai năm",
+     "Moore nói về giá bán máy tính giảm một nửa sau mỗi chu kỳ hai năm",
+     "Moore nói về dung lượng bộ nhớ, không liên quan gì đến bộ xử lý của máy tính"
+    ],
+    "a": 0,
+    "why": "Quan sát của Moore là về số linh kiện ở chi phí thấp nhất. Tốc độ tăng đều là nhờ định luật co giãn Dennard, nên khi Dennard gãy thì tốc độ chững lại dù Moore vẫn tiếp diễn."
+   },
+   {
+    "q": "Vì sao các hãng chip chuyển sang bộ xử lý nhiều nhân từ giữa thập niên 2000?",
+    "o": [
+     "Vì người dùng bắt đầu chạy nhiều chương trình cùng lúc hơn trước",
+     "Vì sản xuất nhiều nhân nhỏ rẻ hơn sản xuất một nhân lớn",
+     "Vì không thể tăng xung nhịp tiếp mà không làm chip quá nóng",
+     "Vì phần mềm thời đó đã được viết sẵn để chạy song song"
+    ],
+    "a": 2,
+    "why": "Khi điện áp không giảm tiếp được, tăng xung nhịp làm mật độ công suất vượt khả năng tản nhiệt. Nhiều nhân là cách dùng số transistor tăng thêm mà không tăng xung nhịp; phần mềm song song khi đó còn hiếm."
+   },
+   {
+    "q": "Khái niệm «silicon tối» mô tả giới hạn nào?",
+    "o": [
+     "Một phần transistor bị lỗi trong quá trình sản xuất nên không dùng được",
+     "Một phần chip phải tắt tại mỗi thời điểm vì giới hạn công suất",
+     "Một phần chip được hãng khóa lại để bán nâng cấp về sau",
+     "Một phần bộ nhớ đệm không được hệ điều hành nhận diện và sử dụng"
+    ],
+    "a": 1,
+    "why": "Silicon tối là hệ quả của việc Dennard gãy: có thể chế tạo nhiều transistor hơn mức có thể cấp điện cùng lúc. Đây không phải lỗi sản xuất hay chính sách thương mại."
+   },
+   {
+    "q": "Ví dụ nhân ma trận nhanh hơn trên 60.000 lần của Leiserson và cộng sự chứng minh điều gì?",
+    "o": [
+     "Ngôn ngữ Python không phù hợp cho bất kỳ ứng dụng thực tế nào",
+     "Phần cứng hiện đại đã đạt giới hạn vật lý cuối cùng về tốc độ",
+     "Chip chuyên dụng luôn nhanh hơn chip đa dụng hàng chục nghìn lần",
+     "Phần mềm còn dư địa hiệu năng rất lớn trên cùng một phần cứng"
+    ],
+    "a": 3,
+    "why": "Mức tăng đến từ việc viết lại phần mềm trên cùng một máy, cho thấy dư địa ở «phía trên». Ví dụ không dùng chip chuyên dụng và không kết luận gì về giá trị chung của Python."
+   },
+   {
+    "q": "Một công ty có hệ thống báo cáo chạy chậm và định chờ thế hệ máy chủ mới để giải quyết. Theo bài, vì sao kế hoạch này kém chắc chắn hơn so với 25 năm trước?",
+    "o": [
+     "Vì máy chủ mới không còn tương thích với phần mềm viết từ trước",
+     "Vì giá máy chủ mới tăng nhanh hơn ngân sách công nghệ thông tin",
+     "Vì hiệu năng đơn nhân nay chỉ tăng vài phần trăm mỗi năm",
+     "Vì các hãng chip đã ngừng tăng số transistor trên mỗi chip"
+    ],
+    "a": 2,
+    "why": "Thời 1986–2003 hiệu năng đơn nhân tăng khoảng 52% mỗi năm nên chờ là hợp lý; nay chỉ còn khoảng 3,5%. Số transistor vẫn tăng, nhưng phần mềm phải được viết lại mới hưởng lợi."
+   },
+   {
+    "q": "Kết quả «cần số nhà nghiên cứu gấp hơn 18 lần» của Bloom và cộng sự hàm ý gì về định luật Moore?",
+    "o": [
+     "Nhịp Moore được duy trì nhờ đầu tư ngày càng lớn chứ không tự nhiên",
+     "Nhịp Moore đã dừng hẳn từ đầu thập niên 1970 theo số liệu thực",
+     "Nhịp Moore tăng tốc gấp 18 lần so với dự đoán ban đầu năm 1965",
+     "Nhịp Moore chỉ đúng với các hãng có trên 18 phòng nghiên cứu"
+    ],
+    "a": 0,
+    "why": "Nghiên cứu đo năng suất nghiên cứu: cùng một nhịp tăng gấp đôi nhưng cần nhiều nguồn lực hơn hẳn. Nó không nói nhịp đã dừng hay tăng tốc."
+   }
+  ],
+  "think": {
+   "q": "Chọn một phần mềm hoặc hệ thống chậm mà bạn dùng trong công việc. Nếu không thể trông vào phần cứng nhanh hơn, bạn sẽ đặt những câu hỏi nào cho nhóm kỹ thuật hoặc nhà cung cấp, và theo thứ tự nào?",
+   "pts": [
+    "Phân biệt được chậm do thuật toán và cách tổ chức dữ liệu với chậm do thiếu tài nguyên phần cứng.",
+    "Hỏi được phần mềm có tận dụng nhiều nhân hay chỉ chạy trên một nhân.",
+    "Cân nhắc chi phí công kỹ sư để tối ưu so với chi phí mua thêm phần cứng.",
+    "Nêu được điều kiện để phần cứng chuyên dụng là đáng đầu tư: bài toán đủ lớn, ổn định và song song hóa được."
+   ]
+  }
+ },
+ {
+  "id": "cn-04",
+  "dom": "cn",
+  "title": "Vì sao pin mặt trời rẻ đi 90% còn điện hạt nhân thì không?",
+  "q": "Cả hai đều là công nghệ năng lượng được xây dựng suốt nhiều thập kỷ. Vì sao một bên càng làm càng rẻ, bên kia càng làm càng đắt? «Kinh nghiệm» có thật sự là nguyên nhân làm chi phí giảm?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: hai đường chi phí ngược chiều",
+    "p": [
+     "Theo Cơ quan Năng lượng Tái tạo Quốc tế (IRENA), chi phí quy dẫn bình quân toàn cầu của điện mặt trời quy mô lớn giảm khoảng 90% từ năm 2010 đến năm 2023, còn khoảng 0,044 USD cho mỗi kWh [1]. Trong khi đó, nghiên cứu của Arnulf Grubler (2010) về chương trình điện hạt nhân của Pháp, vốn được coi là thành công nhất thế giới về tiêu chuẩn hóa, cho thấy chi phí xây dựng thực tế của các lò phản ứng tăng dần qua từng thế hệ. Ông gọi đây là trường hợp **«học âm»**: càng tích lũy kinh nghiệm, chi phí càng cao [2].",
+     "Hai kết quả này đặt ra câu hỏi về một niềm tin phổ biến trong quản trị và chính sách: cứ sản xuất nhiều là sẽ rẻ đi."
+    ]
+   },
+   {
+    "h": "Định luật Wright: chi phí giảm theo sản lượng tích lũy",
+    "p": [
+     "Năm 1936, kỹ sư hàng không Theodore Wright công bố một quan sát từ các nhà máy chế tạo máy bay: mỗi khi tổng số máy bay đã sản xuất tăng gấp đôi, chi phí để làm ra một chiếc giảm đi một tỷ lệ gần như cố định [3]. Quan hệ này về sau được gọi là **định luật Wright** hay đường cong kinh nghiệm. Điểm khác với định luật Moore là biến số: Moore gắn tiến bộ với thời gian, Wright gắn với sản lượng tích lũy.",
+     "Béla Nagy, Doyne Farmer, Quan Bui và Jessika Trancik (2013) kiểm định sáu quy luật dự báo chi phí trên dữ liệu của 62 công nghệ. Kết quả: định luật Wright dự báo tốt nhất, định luật Moore bám sát ngay sau [4]."
+    ]
+   },
+   {
+    "h": "Mổ xẻ đường cong: «học» thực ra gồm những gì",
+    "p": [
+     "Tên gọi «đường cong học tập» dễ gây hiểu lầm rằng công nhân làm quen tay là nguyên nhân chính. Nghiên cứu của Goksin Kavlak, James McNerney và Jessika Trancik (2018) tách riêng từng nguyên nhân làm giá tấm pin mặt trời giảm trong giai đoạn 1980–2012. Ở cấp kỹ thuật, việc tăng hiệu suất chuyển đổi của tấm pin là yếu tố lớn nhất, đóng góp gần 25% mức giảm. Ở cấp cơ chế, nghiên cứu và phát triển do nhà nước và tư nhân tài trợ là quan trọng nhất trong cả giai đoạn; từ sau năm 2001, **kinh tế theo quy mô** của các nhà máy lớn vươn lên gần ngang. «Học qua làm» theo nghĩa hẹp đóng góp ít hơn hai cơ chế kia [5].",
+     "Nói cách khác, sản lượng tích lũy trên trục hoành của đường cong Wright là đại diện cho một gói nguyên nhân: nghiên cứu, quy mô nhà máy và kinh nghiệm sản xuất. Các chính sách kích cầu thị trường có vai trò vì chúng kéo theo nghiên cứu tư nhân và quy mô [5]."
+    ]
+   },
+   {
+    "h": "Vì sao hạt nhân đi ngược",
+    "p": [
+     "Abhishek Malhotra và Tobias Schmidt (2020) đề xuất phân loại công nghệ theo hai trục: độ phức tạp của thiết kế và mức độ phải tùy biến theo từng địa điểm, từng khách hàng. Công nghệ đơn giản, chuẩn hóa và sản xuất hàng loạt như tấm pin mặt trời có tốc độ giảm chi phí nhanh. Công nghệ phức tạp và phải thiết kế lại cho từng dự án thì giảm chậm hoặc không giảm [6]. Trường hợp Pháp khớp với khung này: theo Grubler, độ phức tạp của thiết kế và của công tác xây dựng tăng dần qua các thế hệ lò đã triệt tiêu lợi ích lẽ ra có từ tiêu chuẩn hóa [2]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Định luật Wright là một tương quan thống kê, chưa phải bằng chứng nhân quả. Chiều ngược lại cũng hợp lý: chi phí giảm vì lý do khác làm nhu cầu tăng, kéo sản lượng tích lũy tăng theo. Chính Nagy và cộng sự chỉ ra rằng khi sản lượng tăng theo hàm mũ, định luật Wright và định luật Moore cho dự báo gần như không phân biệt được, nên dữ liệu không cho biết sản lượng hay thời gian mới là động lực. Sai số dự báo của họ cũng lớn dần theo tầm nhìn dự báo [4].",
+     "Kết quả về hạt nhân dựa trên dữ liệu của một quốc gia; Grubler không khẳng định mọi chương trình hạt nhân đều «học âm» [2]. Con số 90% của IRENA là bình quân toàn cầu của các dự án mới và đo chi phí tại nhà máy điện, chưa gồm chi phí lưu trữ hay nâng cấp lưới [1]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi ai đó lập luận «cứ tăng quy mô thì giá sẽ giảm», khung của Malhotra và Schmidt gợi ra hai câu hỏi kiểm tra: sản phẩm có đủ đơn giản và chuẩn hóa để lặp lại y nguyên hàng triệu lần không, và mỗi lần triển khai có phải thiết kế lại theo địa điểm hay khách hàng không. Một sản phẩm phần cứng chuẩn hóa và một dự án triển khai phải tùy biến cho từng khách hàng có triển vọng giảm chi phí rất khác nhau, dù cùng gọi là «tích lũy kinh nghiệm». Với kế hoạch dài hạn, nên ghi rõ chi phí được kỳ vọng giảm nhờ cơ chế nào trong ba cơ chế: nghiên cứu, quy mô hay thuần thục quy trình."
+    ]
+   }
+  ],
+  "keys": [
+   "Định luật Wright: mỗi lần sản lượng tích lũy tăng gấp đôi, chi phí đơn vị giảm một tỷ lệ gần cố định.",
+   "Với pin mặt trời, nghiên cứu và kinh tế theo quy mô đóng góp nhiều hơn «học qua làm» theo nghĩa hẹp.",
+   "Công nghệ đơn giản, chuẩn hóa, sản xuất hàng loạt giảm chi phí nhanh; công nghệ phức tạp và phải tùy biến theo địa điểm giảm chậm hoặc tăng.",
+   "Đường cong kinh nghiệm là tương quan, chưa phải nhân quả: chi phí giảm cũng có thể là nguyên nhân làm sản lượng tăng."
+  ],
+  "terms": [
+   {
+    "t": "Định luật Wright (Wright's law)",
+    "d": "Quan hệ thực nghiệm cho thấy chi phí đơn vị giảm theo hàm lũy thừa của sản lượng tích lũy."
+   },
+   {
+    "t": "Tỷ lệ học tập (learning rate)",
+    "d": "Phần trăm chi phí đơn vị giảm đi sau mỗi lần sản lượng tích lũy tăng gấp đôi."
+   },
+   {
+    "t": "Chi phí quy dẫn (levelized cost of electricity, LCOE)",
+    "d": "Chi phí trung bình để sản xuất một đơn vị điện tính trên cả vòng đời nhà máy."
+   },
+   {
+    "t": "Kinh tế theo quy mô (economies of scale)",
+    "d": "Chi phí đơn vị giảm khi quy mô sản xuất của một nhà máy hoặc doanh nghiệp tăng lên."
+   },
+   {
+    "t": "Học âm (negative learning)",
+    "d": "Hiện tượng chi phí đơn vị tăng lên khi kinh nghiệm tích lũy tăng, do Grubler mô tả ở điện hạt nhân Pháp."
+   }
+  ],
+  "src": [
+   {
+    "c": "International Renewable Energy Agency (2024). Renewable Power Generation Costs in 2023. Abu Dhabi: IRENA.",
+    "u": "https://www.irena.org/Publications/2024/Sep/Renewable-Power-Generation-Costs-in-2023"
+   },
+   {
+    "c": "Grubler, A. (2010). The costs of the French nuclear scale-up: A case of negative learning by doing. Energy Policy, 38(9), 5174–5188."
+   },
+   {
+    "c": "Wright, T. P. (1936). Factors affecting the cost of airplanes. Journal of the Aeronautical Sciences, 3(4), 122–128."
+   },
+   {
+    "c": "Nagy, B., Farmer, J. D., Bui, Q. M., & Trancik, J. E. (2013). Statistical basis for predicting technological progress. PLoS ONE, 8(2), e52669.",
+    "u": "https://doi.org/10.1371/journal.pone.0052669"
+   },
+   {
+    "c": "Kavlak, G., McNerney, J., & Trancik, J. E. (2018). Evaluating the causes of cost reduction in photovoltaic modules. Energy Policy, 123, 700–710."
+   },
+   {
+    "c": "Malhotra, A., & Schmidt, T. S. (2020). Accelerating low-carbon innovation. Joule, 4(11), 2259–2267."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Điểm khác nhau cốt lõi giữa định luật Wright và định luật Moore khi dùng để dự báo chi phí là gì?",
+    "o": [
+     "Wright chỉ áp dụng cho máy bay, Moore chỉ áp dụng cho chip bán dẫn",
+     "Wright dự báo chi phí tăng dần, Moore dự báo chi phí giảm dần",
+     "Wright gắn tiến bộ với sản lượng tích lũy, Moore gắn với thời gian",
+     "Wright dựa trên lý thuyết vật lý, Moore dựa trên số liệu thống kê"
+    ],
+    "a": 2,
+    "why": "Hai quy luật khác nhau ở biến giải thích: sản lượng tích lũy so với thời gian. Cả hai đều là quy luật thực nghiệm và đã được kiểm định trên nhiều công nghệ."
+   },
+   {
+    "q": "Theo Kavlak và cộng sự, điều gì đóng góp nhiều nhất ở cấp cơ chế vào việc giá tấm pin mặt trời giảm giai đoạn 1980–2012?",
+    "o": [
+     "Nghiên cứu và phát triển do nhà nước và tư nhân tài trợ",
+     "Công nhân thao tác nhanh và ít lỗi hơn nhờ làm lặp lại",
+     "Giá nhân công tại các nước sản xuất giảm mạnh theo thời gian",
+     "Thuế nhập khẩu tấm pin được cắt giảm ở các thị trường lớn"
+    ],
+    "a": 0,
+    "why": "Nghiên cứu cho thấy R&D là cơ chế quan trọng nhất, kinh tế theo quy mô vươn lên sau năm 2001, còn «học qua làm» theo nghĩa hẹp đóng góp ít hơn. Tên gọi «đường cong học tập» dễ khiến người ta chọn nhầm phương án về công nhân."
+   },
+   {
+    "q": "Một công ty khởi nghiệp nói: «Sau khi lắp 100 hệ thống, chi phí mỗi hệ thống của chúng tôi sẽ giảm một nửa nhờ đường cong kinh nghiệm». Mỗi hệ thống phải thiết kế lại theo nhà xưởng của khách. Theo khung Malhotra–Schmidt, nhận định nào hợp lý nhất?",
+    "o": [
+     "Kỳ vọng hợp lý vì đường cong kinh nghiệm đúng với mọi công nghệ",
+     "Kỳ vọng quá thấp vì sản phẩm tùy biến học nhanh hơn sản phẩm chuẩn",
+     "Kỳ vọng chỉ đúng nếu công ty có trên 62 dòng sản phẩm khác nhau",
+     "Kỳ vọng đáng ngờ vì mức tùy biến cao thường làm chi phí giảm chậm"
+    ],
+    "a": 3,
+    "why": "Khung này cho thấy công nghệ phải tùy biến theo địa điểm và khách hàng giảm chi phí chậm hơn nhiều so với sản phẩm chuẩn hóa sản xuất hàng loạt."
+   },
+   {
+    "q": "Vì sao bài nói định luật Wright «chưa phải bằng chứng nhân quả»?",
+    "o": [
+     "Vì nó chỉ được kiểm định trên một công nghệ duy nhất là máy bay",
+     "Vì chi phí giảm cũng có thể là nguyên nhân làm sản lượng tăng lên",
+     "Vì nó được công bố trước khi có phương pháp thống kê hiện đại",
+     "Vì các nhà sản xuất thường khai sai sản lượng tích lũy của mình"
+    ],
+    "a": 1,
+    "why": "Quan hệ có thể chạy hai chiều: sản xuất nhiều làm rẻ đi, nhưng rẻ đi cũng làm cầu và sản lượng tăng. Định luật đã được kiểm định trên 62 công nghệ, nên phương án đầu sai."
+   },
+   {
+    "q": "Trường hợp điện hạt nhân Pháp theo Grubler cho thấy điều gì?",
+    "o": [
+     "Tiêu chuẩn hóa thiết kế luôn bảo đảm chi phí xây dựng giảm dần",
+     "Mọi chương trình hạt nhân trên thế giới đều có chi phí tăng dần",
+     "Độ phức tạp tăng dần có thể triệt tiêu lợi ích của kinh nghiệm",
+     "Chi phí vận hành lò phản ứng tăng nhanh hơn chi phí xây dựng"
+    ],
+    "a": 2,
+    "why": "Grubler ghi nhận chi phí xây dựng thực tăng qua các thế hệ lò dù chương trình được tiêu chuẩn hóa cao, do độ phức tạp tăng. Ông không khái quát cho mọi nước."
+   },
+   {
+    "q": "Con số «giảm khoảng 90%» của IRENA cần được đọc với lưu ý nào?",
+    "o": [
+     "Nó đo chi phí tại nhà máy điện, chưa gồm lưu trữ và nâng cấp lưới",
+     "Nó chỉ tính các dự án tại châu Âu trong giai đoạn 2010–2023",
+     "Nó là giá bán lẻ điện cho hộ gia đình sau khi đã trừ các khoản trợ giá",
+     "Nó là dự báo cho năm 2030 chứ không phải số liệu đã ghi nhận"
+    ],
+    "a": 0,
+    "why": "Chi phí quy dẫn là bình quân toàn cầu của các dự án mới, tính tại nhà máy. Chi phí tích hợp vào hệ thống điện như lưu trữ và lưới không nằm trong con số này."
+   }
+  ],
+  "think": {
+   "q": "Chọn một sản phẩm hoặc dịch vụ mà tổ chức của bạn cung cấp. Khi quy mô tăng gấp đôi, chi phí đơn vị có giảm không? Nếu có, nhờ cơ chế nào; nếu không, điều gì cản trở?",
+   "pts": [
+    "Xếp được sản phẩm vào khung hai trục: độ phức tạp thiết kế và mức tùy biến theo khách hàng hoặc địa điểm.",
+    "Tách được ba cơ chế giảm chi phí: nghiên cứu cải tiến, kinh tế theo quy mô, thuần thục quy trình.",
+    "Nêu được bằng chứng từ số liệu chi phí thực tế của tổ chức thay vì chỉ suy đoán.",
+    "Đề xuất được một cách giảm mức tùy biến hoặc chuẩn hóa một phần để đường chi phí dốc hơn."
+   ]
+  }
+ },
+ {
+  "id": "cn-05",
+  "dom": "cn",
+  "title": "Hạ tầng số nghìn tỷ đô do vài người làm ngoài giờ bảo trì",
+  "q": "Phần lớn phần mềm trên thế giới được dựng trên những thư viện mã nguồn mở miễn phí. Ai đang trả công cho những người giữ các thư viện ấy chạy ổn định, và điều gì xảy ra khi không ai trả?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: con đường ai cũng đi mà không ai trả phí",
+    "p": [
+     "Một ứng dụng ngân hàng, một trang thương mại điện tử hay phần mềm trong ô tô hiếm khi được viết từ con số không. Chúng được lắp ghép từ hàng trăm thư viện **mã nguồn mở** (open source) mà ai cũng được dùng miễn phí. Trong báo cáo «Roads and Bridges» do Quỹ Ford xuất bản (2016), Nadia Eghbal ví các thư viện này với đường sá và cầu cống: mọi hoạt động kinh tế đều chạy trên đó, nhưng khác với đường thật, hầu như không có cơ chế chung nào trả tiền duy tu [1].",
+     "Nghiên cứu của Manuel Hoffmann, Frank Nagle và Yanuo Zhou tại Trường Kinh doanh Harvard (2024) thử định lượng khoảng chênh ấy. Chi phí để viết lại một lần toàn bộ số phần mềm nguồn mở được dùng rộng rãi ước khoảng 4,15 tỷ USD. Nhưng nếu mỗi doanh nghiệp đang dùng phải tự viết lấy cho mình, tổng chi phí sẽ vào khoảng 8,8 nghìn tỷ USD; doanh nghiệp sẽ phải chi cho phần mềm gấp khoảng 3,5 lần hiện nay. Nghiên cứu cũng cho thấy phần lớn giá trị này, trên 90%, do khoảng 5% số lập trình viên nguồn mở tạo ra [2]."
+    ]
+   },
+   {
+    "h": "Bằng chứng: ba sự cố, một cấu trúc",
+    "p": [
+     "Năm 2014, lỗi Heartbleed được phát hiện trong OpenSSL, thư viện mã hóa được phần lớn máy chủ web khi đó sử dụng. Theo tường thuật của Eghbal, vào thời điểm ấy dự án chỉ có một người làm toàn thời gian và nhận khoảng 2.000 USD tiền quyên góp mỗi năm [1].",
+     "Tháng 12/2021, một lỗ hổng nghiêm trọng được công bố trong Log4j, thư viện ghi nhật ký của Java do tình nguyện viên duy trì. Hội đồng Rà soát An toàn Không gian mạng của Mỹ (CSRB, 2022) gọi đây là «lỗ hổng lưu cữu», dự báo các bản chưa vá sẽ còn tồn tại trong hệ thống nhiều năm, có thể một thập kỷ hoặc hơn, và nhận xét rằng người phát triển nguồn mở thường không được trả công để bảo trì [3].",
+     "Tháng 3/2024, kỹ sư Andres Freund tình cờ phát hiện một cửa hậu trong xz, công cụ nén có mặt trên hầu hết bản Linux, khi tìm hiểu vì sao một thao tác đăng nhập chậm đi khoảng nửa giây. Theo dòng thời gian do Russ Cox tổng hợp, một tài khoản tên «Jia Tan» đã kiên trì đóng góp cho dự án từ cuối năm 2021, dần được người bảo trì duy nhất, vốn đang quá tải, trao quyền phát hành, rồi cài mã độc vào tháng 2/2024 [4]. Ở cả ba trường hợp, một thành phần mà rất nhiều hệ thống phụ thuộc lại dựa trên sức của một vài người."
+    ]
+   },
+   {
+    "h": "Lập luận: vì sao thị trường không tự sửa",
+    "p": [
+     "Eghbal mô tả đây là bài toán **hàng hóa công**: vì ai cũng dùng được miễn phí, từng doanh nghiệp có lý do để chờ người khác đóng góp. Viết tính năng mới mang lại danh tiếng cho người viết, còn việc bảo trì âm thầm như rà lỗi, trả lời câu hỏi, cập nhật thì ít ai nhìn thấy [1]. Khảo sát của công ty Tidelift (2024) ghi nhận khoảng 60% người bảo trì trả lời rằng họ không được trả công cho việc này [5].",
+     "Niềm tin trấn an thường được viện dẫn là điều Eric Raymond gọi là «định luật Linus»: có đủ nhiều con mắt thì mọi lỗi đều lộ ra [6]. Các sự cố trên cho thấy điều kiện «đủ nhiều con mắt» không tự động được thỏa mãn: số người dùng một thư viện rất lớn, nhưng số người thực sự đọc mã của nó có thể rất nhỏ."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Con số 8,8 nghìn tỷ USD là chi phí thay thế dưới giả định mỗi doanh nghiệp tự viết lại toàn bộ, không phải giá trị thị trường hay doanh thu bị mất; các tác giả trình bày nó như một ước tính theo phương pháp đó [2]. Khảo sát của Tidelift do một công ty kinh doanh chính dịch vụ trả tiền cho người bảo trì thực hiện, với mẫu là người tự nguyện trả lời, nên không đại diện cho toàn bộ giới nguồn mở [5].",
+     "Cũng có bằng chứng theo chiều ngược lại. Cửa hậu xz bị phát hiện trước khi lan tới các bản Linux phổ biến dùng cho máy chủ, chính nhờ mã nguồn và lịch sử thay đổi công khai để người ngoài kiểm tra [4]; với phần mềm đóng, việc truy vết tương tự khó hơn nhiều. Ba sự cố nổi tiếng cũng không cho biết tỷ lệ rủi ro chung, vì các dự án vận hành ổn định không lên báo."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "CSRB khuyến nghị các tổ chức lập và duy trì danh mục những thành phần phần mềm mình đang dùng, đồng thời khuyến nghị khu vực công và tư cùng đầu tư cho những dự án nguồn mở trọng yếu [3]. Với một doanh nghiệp, điều đó quy về ba câu hỏi: sản phẩm của mình phụ thuộc vào những thư viện nào, mỗi thư viện có bao nhiêu người bảo trì đang hoạt động, và mình đã đóng góp gì (tiền tài trợ, giờ công kỹ sư, báo lỗi) cho những thư viện mà nếu hỏng thì sản phẩm dừng. «Miễn phí» ở đây là miễn phí bản quyền, không phải miễn chi phí duy trì; chi phí ấy chỉ đang do người khác gánh."
+    ]
+   }
+  ],
+  "keys": [
+   "Phần mềm nguồn mở vận hành như hạ tầng công cộng: mọi người cùng dùng nhưng ít cơ chế chung trả tiền duy tu.",
+   "Ước tính của Hoffmann, Nagle và Zhou (2024): viết lại một lần tốn khoảng 4,15 tỷ USD, nhưng nếu mỗi doanh nghiệp tự viết thì tốn khoảng 8,8 nghìn tỷ USD.",
+   "Heartbleed, Log4j và xz có chung cấu trúc: thành phần được dùng rất rộng nhưng dựa vào một vài người bảo trì.",
+   "Số người dùng đông không có nghĩa là số người đọc và kiểm tra mã đông.",
+   "Miễn phí bản quyền không có nghĩa là không có chi phí duy trì; doanh nghiệp cần biết mình phụ thuộc vào thư viện nào."
+  ],
+  "terms": [
+   {
+    "t": "Mã nguồn mở (open source software)",
+    "d": "Phần mềm có mã nguồn công khai, cho phép mọi người dùng, sửa và phân phối lại theo giấy phép."
+   },
+   {
+    "t": "Hàng hóa công (public good)",
+    "d": "Thứ mà mọi người cùng dùng được và không thể loại ai ra, nên dễ bị dùng mà không đóng góp."
+   },
+   {
+    "t": "Người bảo trì (maintainer)",
+    "d": "Người chịu trách nhiệm duyệt thay đổi, sửa lỗi và phát hành các phiên bản của một dự án phần mềm."
+   },
+   {
+    "t": "Phụ thuộc phần mềm (software dependency)",
+    "d": "Thư viện hoặc thành phần bên ngoài mà một phần mềm cần có để chạy được."
+   },
+   {
+    "t": "Chi phí thay thế (replacement cost)",
+    "d": "Số tiền phải bỏ ra để tự làm lại một tài sản nếu tài sản đó không tồn tại."
+   }
+  ],
+  "src": [
+   {
+    "c": "Eghbal, N. (2016). Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure. New York: Ford Foundation."
+   },
+   {
+    "c": "Hoffmann, M., Nagle, F., & Zhou, Y. (2024). The Value of Open Source Software. Harvard Business School Strategy Unit Working Paper No. 24-038.",
+    "u": "https://ssrn.com/abstract=4693148"
+   },
+   {
+    "c": "Cyber Safety Review Board (2022). Review of the December 2021 Log4j Event. U.S. Department of Homeland Security, 11/7/2022.",
+    "u": "https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf"
+   },
+   {
+    "c": "Cox, R. (2024). Timeline of the xz open source attack. research.swtch.com; lỗ hổng mang mã CVE-2024-3094 trong cơ sở dữ liệu National Vulnerability Database (NIST).",
+    "u": "https://research.swtch.com/xz-timeline"
+   },
+   {
+    "c": "Tidelift (2024). The 2024 Tidelift State of the Open Source Maintainer Report. Tidelift, Inc."
+   },
+   {
+    "c": "Raymond, E. S. (1999). The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary. Sebastopol, CA: O'Reilly."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao Eghbal ví thư viện nguồn mở với đường sá và cầu cống?",
+    "o": [
+     "Vì chúng do nhà nước xây dựng và quản lý hoàn toàn bằng ngân sách công",
+     "Vì chúng chỉ phục vụ các doanh nghiệp trong ngành vận tải và hậu cần",
+     "Vì chúng cũ kỹ và cần được thay bằng hạ tầng thương mại",
+     "Vì mọi hoạt động đều chạy trên đó nhưng ít ai trả tiền duy tu"
+    ],
+    "a": 3,
+    "why": "Phép ví nhấn vào tính hạ tầng dùng chung và sự thiếu cơ chế trả tiền bảo trì. Khác với đường thật, phần lớn thư viện nguồn mở không do nhà nước tài trợ."
+   },
+   {
+    "q": "Con số 8,8 nghìn tỷ USD trong nghiên cứu của Hoffmann, Nagle và Zhou đo điều gì?",
+    "o": [
+     "Doanh thu hằng năm của các công ty kinh doanh phần mềm nguồn mở",
+     "Chi phí nếu mỗi doanh nghiệp đang dùng phải tự viết lại phần mềm",
+     "Thiệt hại do các lỗ hổng trong phần mềm nguồn mở gây ra mỗi năm",
+     "Tổng tiền tài trợ mà các dự án nguồn mở đã nhận được đến nay"
+    ],
+    "a": 1,
+    "why": "Đây là chi phí thay thế phía người dùng: giả định không có nguồn mở và từng doanh nghiệp tự viết. Nó không phải doanh thu, thiệt hại hay tiền tài trợ."
+   },
+   {
+    "q": "Điểm chung về cấu trúc giữa ba sự cố Heartbleed, Log4j và xz là gì?",
+    "o": [
+     "Thành phần dùng rất rộng nhưng dựa vào rất ít người bảo trì",
+     "Ba vụ đều do cùng một nhóm tấn công có tổ chức đứng sau thực hiện",
+     "Ba vụ đều xảy ra với phần mềm đóng của các tập đoàn công nghệ lớn",
+     "Thành phần ít người dùng nên không ai quan tâm kiểm tra mã nguồn"
+    ],
+    "a": 0,
+    "why": "Cả ba là thư viện nguồn mở có mặt trong vô số hệ thống nhưng chỉ có một vài người duy trì. Hai vụ đầu là lỗi vô ý, chỉ vụ xz là cài cắm có chủ đích."
+   },
+   {
+    "q": "Một giám đốc nói: «Thư viện này có hàng triệu lượt tải nên chắc chắn đã có rất nhiều người kiểm tra mã». Bài chỉ ra lỗ hổng nào trong lập luận ấy?",
+    "o": [
+     "Lượt tải nhiều chứng tỏ thư viện đã quá cũ và sắp bị thay thế",
+     "Thư viện càng phổ biến thì càng chắc chắn có mã độc cài sẵn",
+     "Số người dùng lớn không đồng nghĩa với số người đọc mã lớn",
+     "Kiểm tra mã chỉ có giá trị khi do cơ quan nhà nước thực hiện"
+    ],
+    "a": 2,
+    "why": "«Định luật Linus» cần đủ nhiều người thực sự đọc mã. Các sự cố cho thấy thư viện rất phổ biến vẫn có thể chỉ có một vài người xem xét kỹ."
+   },
+   {
+    "q": "Vì sao bài đề nghị thận trọng với con số «60% người bảo trì không được trả công»?",
+    "o": [
+     "Vì khảo sát được thực hiện từ trước khi xảy ra sự cố Heartbleed",
+     "Vì con số chỉ tính những người bảo trì đang làm việc tại nước Mỹ",
+     "Vì các tác giả đã rút lại kết quả sau khi bị phản biện",
+     "Vì khảo sát do công ty có lợi ích liên quan làm, mẫu tự nguyện"
+    ],
+    "a": 3,
+    "why": "Tidelift kinh doanh dịch vụ trả tiền cho người bảo trì và mẫu là người tự nguyện trả lời, nên kết quả có thể không đại diện. Điều này không có nghĩa con số sai, chỉ là cần đọc kèm giới hạn."
+   },
+   {
+    "q": "Vụ xz được bài dùng làm bằng chứng cho cả hai phía của tranh luận. Phía «ủng hộ tính mở» dựa vào chi tiết nào?",
+    "o": [
+     "Kẻ tấn công phải mất hơn hai năm kiên trì mới chiếm được lòng tin của dự án",
+     "Mã và lịch sử thay đổi công khai giúp người ngoài phát hiện và truy vết",
+     "Người bảo trì ban đầu đã từ chối mọi đóng góp đến từ người lạ",
+     "Các bản Linux thương mại đã chặn được cửa hậu nhờ hợp đồng hỗ trợ"
+    ],
+    "a": 1,
+    "why": "Cửa hậu bị một kỹ sư bên ngoài phát hiện và dòng thời gian được dựng lại nhờ mọi thay đổi đều công khai. Chi tiết kẻ tấn công kiên trì hơn hai năm là bằng chứng cho phía rủi ro."
+   }
+  ],
+  "think": {
+   "q": "Sản phẩm, trang web hoặc quy trình làm việc của tổ chức bạn đang dựa vào những phần mềm miễn phí nào? Nếu một trong số đó ngừng được bảo trì vào ngày mai, ai trong tổ chức sẽ biết, và tổ chức đã đóng góp gì cho nó?",
+   "pts": [
+    "Kể tên được ít nhất hai phần mềm hoặc thư viện nguồn mở mà tổ chức phụ thuộc.",
+    "Nhận ra tổ chức có hay chưa có danh mục các thành phần phần mềm đang dùng.",
+    "Phân biệt miễn phí bản quyền với chi phí duy trì do người khác gánh.",
+    "Đề xuất được một hình thức đóng góp khả thi: tài trợ, giờ công kỹ sư, báo lỗi hoặc viết tài liệu."
+   ]
+  }
+ },
+ {
+  "id": "cn-06",
+  "dom": "cn",
+  "title": "Máy tính ở khắp nơi, trừ trong số liệu năng suất",
+  "q": "Doanh nghiệp đã chi hàng nghìn tỷ đô cho công nghệ số, nhưng tăng trưởng năng suất ở các nước giàu lại chậm đi từ giữa thập niên 2000. Tiền ấy đi đâu, và lịch sử của điện khí hóa gợi ý điều gì?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: câu nói năm 1987 vẫn còn nguyên",
+    "p": [
+     "Năm 1987, nhà kinh tế học đoạt giải Nobel Robert Solow viết trong một bài điểm sách rằng người ta thấy thời đại máy tính ở khắp nơi, trừ trong số liệu thống kê năng suất [1]. Nhận xét ấy được gọi là **nghịch lý năng suất** (productivity paradox). Erik Brynjolfsson (1993) tổng hợp bốn nhóm giải thích đã được đưa ra: đo lường sai đầu ra, độ trễ do phải học và điều chỉnh, lợi ích chỉ được chia lại giữa các doanh nghiệp chứ không tạo thêm, và quản lý kém việc ứng dụng công nghệ [2].",
+     "Nghịch lý tưởng đã khép lại khi năng suất Mỹ tăng tốc vào cuối thập niên 1990. Nhưng theo số liệu Chad Syverson (2017) dẫn lại, năng suất lao động của Mỹ tăng bình quân 2,8% mỗi năm giai đoạn 1995–2004 rồi chỉ còn 1,3% mỗi năm giai đoạn 2005–2015, đúng lúc điện thoại thông minh, mạng xã hội và điện toán đám mây lan rộng [3]. Nghịch lý quay lại lần thứ hai."
+    ]
+   },
+   {
+    "h": "Giả thuyết một: thống kê đo thiếu",
+    "p": [
+     "Lời giải thích phổ biến nhất là số liệu GDP không ghi nhận được giá trị của những dịch vụ số miễn phí như tìm kiếm, bản đồ hay mạng xã hội. Syverson kiểm tra giả thuyết này theo bốn cách độc lập và thấy nó khó đứng vững. Sự chậm lại xuất hiện ở hàng chục nước, với mức độ không liên quan đến việc nước đó dùng công nghệ số nhiều hay ít. Và nếu năng suất giữ nhịp cũ, GDP của Mỹ năm 2015 lẽ ra cao hơn khoảng 2,7 nghìn tỷ USD; các ước tính hiện có về giá trị thặng dư từ dịch vụ số nhỏ hơn con số ấy rất xa [3]."
+    ]
+   },
+   {
+    "h": "Giả thuyết hai: độ trễ và vốn vô hình",
+    "p": [
+     "Nhà sử học kinh tế Paul David (1990) chỉ ra một tiền lệ. Các nhà máy điện trung tâm đầu tiên ra đời đầu thập niên 1880, nhưng phải đến thập niên 1920 động cơ điện mới chiếm quá nửa công suất cơ khí trong các nhà máy Mỹ, và năng suất công nghiệp mới tăng tốc rõ rệt. Lý do: ban đầu các nhà máy chỉ thay một động cơ hơi nước lớn bằng một động cơ điện lớn và giữ nguyên hệ trục truyền động. Lợi ích chỉ đến khi người ta gắn động cơ riêng cho từng máy, nhờ đó bố trí lại toàn bộ dây chuyền và kiến trúc nhà xưởng [4]. Thay công nghệ thì nhanh; thay cách tổ chức sản xuất mất cả một thế hệ.",
+     "Brynjolfsson, Daniel Rock và Syverson (2021) hình thức hóa ý này thành **đường cong J của năng suất**. Một công nghệ đa dụng đòi doanh nghiệp đầu tư lớn vào những thứ không hiện trên sổ sách: quy trình mới, đào tạo, dữ liệu, cách tổ chức. Ở giai đoạn đầu, chi phí ấy được ghi nhận còn «tài sản vô hình» tạo ra thì không, nên năng suất đo được thấp hơn thực tế. Về sau, khi vốn vô hình sinh lợi mà không còn tốn thêm chi phí tương ứng, năng suất đo được lại cao hơn thực tế [5]."
+    ]
+   },
+   {
+    "h": "Giả thuyết ba: công nghệ số kém quan trọng hơn ta nghĩ",
+    "p": [
+     "Robert Gordon (2016) đưa ra cách đọc bi quan hơn. Theo ông, những phát minh của giai đoạn 1870–1970 như điện, động cơ đốt trong, nước sạch và hóa chất đã thay đổi gần như mọi mặt đời sống, còn cách mạng số tác động mạnh nhưng trong phạm vi hẹp hơn, chủ yếu là giải trí, truyền thông và xử lý thông tin; phần lợi ích năng suất lớn nhất của nó đã được thu trong khoảng mười năm, từ giữa thập niên 1990 đến giữa thập niên 2000 [6]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Các giả thuyết trên chưa phân thắng bại và không loại trừ nhau. Mô hình đường cong J phụ thuộc vào cách ước lượng vốn vô hình, vốn không quan sát trực tiếp được; và phép so sánh với điện khí hóa là một tiền lệ lịch sử, không bảo đảm lần này cũng diễn ra như vậy [4][5]. Lập luận của Gordon là một phán đoán về tương lai của đổi mới, vốn không thể kiểm chứng trước [6]. Bác bỏ của Syverson nhằm vào giả thuyết đo thiếu như lời giải thích cho toàn bộ sự chậm lại; nó không phủ nhận rằng có đo thiếu ở mức nhỏ hơn [3]. Các số liệu chính đều là của Mỹ, nên cần thận trọng khi suy ra cho những nền kinh tế đang ở giai đoạn bắt kịp."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Ở cấp doanh nghiệp, bài học từ David và nhóm Brynjolfsson khá cụ thể: mua công nghệ là phần rẻ và nhanh, còn thiết kế lại quy trình, phân quyền và đào tạo mới là phần quyết định lợi ích. Một dự án số hóa chỉ «gắn động cơ điện vào hệ trục cũ», tức giữ nguyên quy trình giấy tờ rồi chuyển lên màn hình, sẽ khó tạo ra thay đổi về năng suất. Khi đánh giá một khoản đầu tư công nghệ, nên dự trù riêng ngân sách và thời gian cho phần thay đổi tổ chức, và chấp nhận rằng các chỉ số có thể xấu đi ở giai đoạn đầu trước khi tốt lên, đúng như hình chữ J."
+    ]
+   }
+  ],
+  "keys": [
+   "Nghịch lý năng suất: đầu tư lớn vào công nghệ số không đi kèm tăng trưởng năng suất tương ứng trong số liệu thống kê.",
+   "Giả thuyết «đo thiếu» không đủ giải thích: sự chậm lại xảy ra ở nhiều nước bất kể mức dùng công nghệ, và khoảng thiếu hụt quá lớn.",
+   "Điện khí hóa mất khoảng bốn thập kỷ mới nâng năng suất, vì lợi ích chỉ đến khi nhà máy được tổ chức lại.",
+   "Đường cong J: đầu tư vào vốn vô hình làm năng suất đo được thấp ở giai đoạn đầu và cao lên về sau.",
+   "Mua công nghệ là phần dễ; thay đổi quy trình và tổ chức mới là phần tạo ra năng suất."
+  ],
+  "terms": [
+   {
+    "t": "Nghịch lý năng suất (productivity paradox)",
+    "d": "Hiện tượng đầu tư mạnh vào công nghệ thông tin không thể hiện thành tăng trưởng năng suất trong số liệu thống kê."
+   },
+   {
+    "t": "Năng suất lao động (labor productivity)",
+    "d": "Lượng sản phẩm tạo ra trên mỗi giờ lao động."
+   },
+   {
+    "t": "Công nghệ đa dụng (general purpose technology)",
+    "d": "Công nghệ dùng được trong hầu hết các ngành và kéo theo nhiều đổi mới bổ trợ, như điện hay máy tính."
+   },
+   {
+    "t": "Vốn vô hình (intangible capital)",
+    "d": "Tài sản không có hình thái vật chất như quy trình, kỹ năng, dữ liệu và cách tổ chức, thường không được ghi trên sổ sách."
+   },
+   {
+    "t": "Đường cong J của năng suất (productivity J-curve)",
+    "d": "Mô hình cho thấy năng suất đo được giảm ở giai đoạn đầu ứng dụng công nghệ mới rồi tăng lên sau đó."
+   }
+  ],
+  "src": [
+   {
+    "c": "Solow, R. M. (1987). We'd better watch out. The New York Times Book Review, 12/7/1987, tr. 36."
+   },
+   {
+    "c": "Brynjolfsson, E. (1993). The productivity paradox of information technology. Communications of the ACM, 36(12), 66–77."
+   },
+   {
+    "c": "Syverson, C. (2017). Challenges to mismeasurement explanations for the US productivity slowdown. Journal of Economic Perspectives, 31(2), 165–186.",
+    "u": "https://doi.org/10.1257/jep.31.2.165"
+   },
+   {
+    "c": "David, P. A. (1990). The dynamo and the computer: An historical perspective on the modern productivity paradox. American Economic Review, 80(2), 355–361."
+   },
+   {
+    "c": "Brynjolfsson, E., Rock, D., & Syverson, C. (2021). The productivity J-curve: How intangibles complement general purpose technologies. American Economic Journal: Macroeconomics, 13(1), 333–372."
+   },
+   {
+    "c": "Gordon, R. J. (2016). The Rise and Fall of American Growth: The U.S. Standard of Living since the Civil War. Princeton, NJ: Princeton University Press."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Theo Paul David, vì sao động cơ điện mất khoảng bốn thập kỷ mới làm năng suất nhà máy tăng rõ rệt?",
+    "o": [
+     "Vì giá điện trong những thập kỷ đầu cao hơn giá than rất nhiều",
+     "Vì động cơ điện thời kỳ đầu yếu hơn hẳn động cơ hơi nước",
+     "Vì lợi ích chỉ đến khi dây chuyền và nhà xưởng được bố trí lại",
+     "Vì công nhân phản đối việc thay thế máy hơi nước bằng máy điện"
+    ],
+    "a": 2,
+    "why": "Ban đầu nhà máy chỉ thay nguồn động lực và giữ hệ trục cũ. Năng suất tăng khi mỗi máy có động cơ riêng, cho phép tổ chức lại sản xuất; đó là thay đổi tổ chức, không phải giới hạn kỹ thuật."
+   },
+   {
+    "q": "Một công ty triển khai hệ thống quản trị mới. Trong hai năm đầu, chi phí tăng và năng suất đo được giảm; từ năm thứ ba, năng suất tăng mạnh. Mô hình nào trong bài mô tả đúng diễn biến này?",
+    "o": [
+     "Đường cong J của năng suất do đầu tư vào vốn vô hình",
+     "Giả thuyết đo thiếu giá trị của các dịch vụ số miễn phí",
+     "Giả thuyết của Gordon về phạm vi hẹp của cách mạng số",
+     "Giả thuyết lợi ích chỉ được chia lại giữa các doanh nghiệp"
+    ],
+    "a": 0,
+    "why": "Chi phí đào tạo và thiết kế lại quy trình được ghi nhận ngay, còn tài sản vô hình tạo ra thì không, nên năng suất đo được giảm trước rồi tăng sau. Đây chính là hình chữ J."
+   },
+   {
+    "q": "Bằng chứng nào của Syverson gây khó khăn nhất cho giả thuyết «năng suất không chậm lại, chỉ là thống kê đo thiếu dịch vụ số»?",
+    "o": [
+     "Các cơ quan thống kê đã ngừng công bố số liệu năng suất từ năm 2005",
+     "Người dùng thực ra phải trả tiền cho phần lớn các dịch vụ số",
+     "Năng suất ngành công nghệ giảm nhanh hơn các ngành còn lại",
+     "Sự chậm lại xảy ra ở nhiều nước bất kể mức dùng công nghệ số"
+    ],
+    "a": 3,
+    "why": "Nếu đo thiếu dịch vụ số là nguyên nhân, nước dùng công nghệ số nhiều phải chậm lại nhiều hơn. Syverson không thấy mối liên hệ ấy, và khoảng thiếu hụt 2,7 nghìn tỷ USD lớn hơn nhiều các ước tính giá trị dịch vụ số."
+   },
+   {
+    "q": "Điểm khác nhau căn bản giữa cách giải thích của Gordon và của nhóm Brynjolfsson là gì?",
+    "o": [
+     "Gordon tin vào số liệu thống kê, nhóm Brynjolfsson bác bỏ hoàn toàn",
+     "Gordon cho rằng lợi ích lớn đã qua, nhóm kia cho rằng nó còn ở phía trước",
+     "Gordon nghiên cứu châu Âu, nhóm Brynjolfsson chỉ nghiên cứu nước Mỹ",
+     "Gordon nói về doanh nghiệp nhỏ, nhóm kia nói về tập đoàn lớn"
+    ],
+    "a": 1,
+    "why": "Gordon cho rằng cách mạng số có phạm vi hẹp và phần lợi ích chính đã thu xong. Mô hình đường cong J hàm ý lợi ích bị trễ và sẽ hiện ra khi vốn vô hình sinh lợi."
+   },
+   {
+    "q": "Một doanh nghiệp quét toàn bộ biểu mẫu giấy thành tệp điện tử nhưng giữ nguyên số bước ký duyệt. Theo bài, tình huống này giống hình ảnh nào?",
+    "o": [
+     "Xây nhà máy phát điện trung tâm đầu tiên vào đầu thập niên 1880",
+     "Gắn động cơ riêng cho từng máy và bố trí lại dây chuyền",
+     "Thay động cơ hơi nước bằng động cơ điện nhưng giữ hệ trục cũ",
+     "Đo thiếu giá trị của các dịch vụ số được cung cấp miễn phí"
+    ],
+    "a": 2,
+    "why": "Công nghệ được thay nhưng cách tổ chức công việc giữ nguyên, giống các nhà máy thời đầu điện khí hóa. Theo David, cách làm này không tạo ra bước nhảy năng suất."
+   },
+   {
+    "q": "Nhận định nào phản ánh đúng mức độ chắc chắn của bằng chứng theo bài?",
+    "o": [
+     "Giới kinh tế đã thống nhất rằng độ trễ là lời giải thích duy nhất",
+     "Giả thuyết đo thiếu đã được chứng minh là hoàn toàn không tồn tại",
+     "Các giả thuyết còn tranh luận và có thể cùng đúng một phần",
+     "Số liệu của Mỹ áp dụng nguyên vẹn được cho mọi nền kinh tế"
+    ],
+    "a": 2,
+    "why": "Bài nêu rõ các giả thuyết chưa phân thắng bại và không loại trừ nhau; Syverson chỉ bác bỏ việc đo thiếu giải thích toàn bộ sự chậm lại, và số liệu chủ yếu là của Mỹ."
+   }
+  ],
+  "think": {
+   "q": "Hãy nhớ lại một lần tổ chức của bạn đưa vào một công cụ số mới (phần mềm quản lý, hệ thống báo cáo, công cụ cộng tác). Quy trình và cách phân công có thay đổi theo không, hay chỉ chuyển việc cũ lên công cụ mới? Kết quả ra sao sau một đến hai năm?",
+   "pts": [
+    "Mô tả được cụ thể điều gì đã thay đổi về công nghệ và điều gì giữ nguyên về quy trình, phân quyền.",
+    "Liên hệ được với hình ảnh «động cơ điện trên hệ trục cũ» hoặc đường cong J.",
+    "Nêu được các khoản đầu tư vô hình đã có hoặc còn thiếu: đào tạo, thiết kế lại quy trình, dữ liệu.",
+    "Đề xuất được một thay đổi về tổ chức có thể giúp công cụ ấy phát huy tác dụng."
+   ]
+  }
+ },
+ {
+  "id": "cn-07",
+  "dom": "cn",
+  "title": "Thêm người vào dự án phần mềm trễ hạn: vì sao càng trễ thêm?",
+  "q": "Xây nhà chậm tiến độ thì thêm thợ. Vì sao cùng cách làm ấy với phần mềm lại thường phản tác dụng, và vì sao những dự án phần mềm lớn hay trượt xa đến vậy?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: đơn vị «tháng công» đánh lừa người lập kế hoạch",
+    "p": [
+     "Khi một dự án chậm, phản xạ quản lý quen thuộc là bổ sung người. Năm 1975, Frederick Brooks, người từng chỉ huy việc phát triển hệ điều hành OS/360 của IBM, đúc kết kinh nghiệm thành một câu về sau mang tên **định luật Brooks**: thêm người vào một dự án phần mềm đang trễ sẽ làm nó trễ hơn [1].",
+     "Lập luận của Brooks nhằm vào đơn vị đo «tháng công» (man-month). Người và tháng chỉ hoán đổi được cho nhau khi công việc chia nhỏ được mà các phần không cần trao đổi với nhau, như hái bông. Phần mềm không như vậy vì ba lý do. Người mới cần thời gian để hiểu hệ thống, và người hướng dẫn chính là những người đang làm việc hiệu quả nhất. Số kênh trao đổi giữa n người là n(n−1)/2, tăng nhanh hơn nhiều so với số người. Và có những việc về bản chất không chia được, như ông ví: mang thai mất chín tháng, bất kể giao cho bao nhiêu người [1]."
+    ]
+   },
+   {
+    "h": "Bằng chứng: rủi ro nằm ở đuôi phân phối",
+    "p": [
+     "Bent Flyvbjerg và Alexander Budzier (2011) phân tích 1.471 dự án công nghệ thông tin. Mức đội vốn trung bình là 27%, không quá tệ so với các loại dự án khác. Nhưng con số trung bình che đi điều đáng sợ: cứ sáu dự án thì có một dự án thuộc nhóm «thiên nga đen», với mức đội vốn bình quân 200% và trễ tiến độ gần 70% [2]. Rủi ro của dự án phần mềm không nằm ở chỗ thường xuyên trượt một ít, mà ở chỗ một phần đáng kể trượt rất xa."
+    ]
+   },
+   {
+    "h": "Hai cơ chế làm phần mềm chậm dần",
+    "p": [
+     "Cơ chế thứ nhất là **nợ kỹ thuật** (technical debt), ẩn dụ do Ward Cunningham đưa ra năm 1992. Đưa ra một đoạn mã chưa hoàn chỉnh để kịp hạn giống như vay nợ: một khoản nợ nhỏ giúp đi nhanh hơn, miễn là được trả sớm bằng cách viết lại. Nếu không trả, mỗi thay đổi về sau phải trả «lãi» dưới dạng thời gian vòng tránh những chỗ làm tạm, và đến một lúc cả nhóm chỉ còn đủ sức trả lãi [3].",
+     "Cơ chế thứ hai là điều Melvin Conway nêu năm 1968, về sau gọi là **định luật Conway**: tổ chức nào thiết kế hệ thống thì hệ thống ấy sẽ có cấu trúc sao chép cấu trúc giao tiếp của chính tổ chức đó [4]. Alan MacCormack, Carliss Baldwin và John Rusnak (2012) kiểm định giả thuyết này bằng cách so sánh từng cặp phần mềm cùng chức năng, một bên do công ty với đội ngũ gắn kết chặt phát triển, một bên do cộng đồng nguồn mở phân tán phát triển. Ở mọi cặp, sản phẩm của tổ chức phân tán có tính mô-đun cao hơn; chênh lệch về khả năng một thay đổi lan sang các thành phần khác lên tới sáu lần [5].",
+     "Hai cơ chế này giải thích vì sao thêm người càng khó phát huy: hệ thống càng nhiều nợ và càng ràng buộc chằng chịt thì người mới càng lâu hiểu, và càng ít việc có thể chia ra làm độc lập."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Chính Brooks viết rằng phát biểu của mình là một sự đơn giản hóa quá mức. Trong ấn bản kỷ niệm 20 năm, ông ghi nhận các nghiên cứu mô phỏng về sau cho thấy thêm người vào dự án trễ luôn làm dự án **tốn kém hơn**, nhưng không phải lúc nào cũng làm nó trễ hơn; kết quả phụ thuộc vào thời điểm bổ sung và cách chia việc [1].",
+     "Dữ liệu từ nguồn mở còn đi ngược hẳn. Charles Schweik và cộng sự (2008) phân tích một tập lớn dự án trên SourceForge và thấy dự án có thêm lập trình viên thì xác suất thành công cao hơn [6]. Một cách dung hòa khớp với kết quả của MacCormack và cộng sự: khi kiến trúc đủ mô-đun, công việc chia được và chi phí trao đổi thấp, nên điều kiện của định luật Brooks không còn giữ [5]. Cần lưu ý thêm: mẫu của Flyvbjerg và Budzier gồm chủ yếu các dự án lớn, không đại diện cho dự án nhỏ [2]; còn nợ kỹ thuật là một ẩn dụ, chưa có cách đo thống nhất [3]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với người quản lý không viết mã, các kết quả trên gợi ra mấy câu hỏi nên đặt khi một dự án phần mềm báo trễ. Việc còn lại có chia được thành các phần độc lập không, hay phụ thuộc lẫn nhau? Nếu bổ sung người, ai sẽ hướng dẫn họ và tiến độ của người đó bị ảnh hưởng thế nào? Thu hẹp phạm vi hoặc lùi hạn có rẻ hơn thêm người không? Vì rủi ro nằm ở đuôi, Flyvbjerg và Budzier khuyên chia dự án lớn thành những phần nhỏ, ngắn, có giá trị độc lập, để một phần trượt không kéo sập cả chương trình [2]. Và khi thiết kế một hệ thống mới, định luật Conway nhắc rằng sơ đồ tổ chức của nhóm cũng là một quyết định kiến trúc."
+    ]
+   }
+  ],
+  "keys": [
+   "Định luật Brooks: thêm người vào dự án phần mềm đang trễ thường làm nó trễ hơn, vì chi phí đào tạo và số kênh trao đổi tăng theo n(n−1)/2.",
+   "Rủi ro dự án công nghệ thông tin nằm ở đuôi: một trong sáu dự án đội vốn bình quân 200% dù mức trung bình chung chỉ là 27%.",
+   "Nợ kỹ thuật: làm tạm để kịp hạn giống vay nợ, không trả sớm thì mỗi thay đổi về sau phải trả lãi.",
+   "Định luật Conway: cấu trúc hệ thống sao chép cấu trúc giao tiếp của tổ chức làm ra nó.",
+   "Định luật Brooks không tuyệt đối: với kiến trúc mô-đun và công việc chia được, thêm người có thể giúp ích."
+  ],
+  "terms": [
+   {
+    "t": "Định luật Brooks (Brooks's law)",
+    "d": "Nhận định rằng bổ sung nhân lực cho một dự án phần mềm đang trễ sẽ làm dự án trễ thêm."
+   },
+   {
+    "t": "Tháng công (man-month)",
+    "d": "Đơn vị ước lượng khối lượng công việc bằng số người nhân với số tháng, ngầm giả định người và thời gian hoán đổi được cho nhau."
+   },
+   {
+    "t": "Nợ kỹ thuật (technical debt)",
+    "d": "Chi phí phải trả về sau do chọn giải pháp nhanh nhưng chưa hoàn chỉnh ở hiện tại."
+   },
+   {
+    "t": "Định luật Conway (Conway's law)",
+    "d": "Nhận định rằng thiết kế của một hệ thống phản chiếu cấu trúc giao tiếp của tổ chức tạo ra nó."
+   },
+   {
+    "t": "Tính mô-đun (modularity)",
+    "d": "Mức độ một hệ thống được chia thành các phần ít phụ thuộc nhau, có thể thay đổi riêng rẽ."
+   }
+  ],
+  "src": [
+   {
+    "c": "Brooks, F. P., Jr. (1995). The Mythical Man-Month: Essays on Software Engineering (Anniversary Edition; bản đầu 1975). Reading, MA: Addison-Wesley."
+   },
+   {
+    "c": "Flyvbjerg, B., & Budzier, A. (2011). Why your IT project may be riskier than you think. Harvard Business Review, 89(9).",
+    "u": "https://arxiv.org/abs/1304.0265"
+   },
+   {
+    "c": "Cunningham, W. (1992). The WyCash portfolio management system. Addendum to the Proceedings of OOPSLA '92 (Experience Report). ACM."
+   },
+   {
+    "c": "Conway, M. E. (1968). How do committees invent? Datamation, 14(4), 28–31."
+   },
+   {
+    "c": "MacCormack, A., Baldwin, C., & Rusnak, J. (2012). Exploring the duality between product and organizational architectures: A test of the «mirroring» hypothesis. Research Policy, 41(8), 1309–1324.",
+    "u": "https://doi.org/10.1016/j.respol.2012.04.011"
+   },
+   {
+    "c": "Schweik, C. M., English, R. C., Kitsing, M., & Haire, S. (2008). Brooks' versus Linus' law: An empirical test of open source projects. Proceedings of the 2008 International Conference on Digital Government Research (dg.o 2008)."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một nhóm 5 người tăng lên 10 người. Theo công thức Brooks dùng, số kênh trao đổi tiềm năng giữa các thành viên thay đổi thế nào?",
+    "o": [
+     "Tăng từ 5 lên 10 kênh, tức gấp đôi theo số người",
+     "Tăng từ 10 lên 20 kênh, tức gấp đôi so với trước",
+     "Tăng từ 10 lên 45 kênh, tức gấp bốn lần rưỡi",
+     "Tăng từ 25 lên 100 kênh, tức gấp bốn lần trước"
+    ],
+    "a": 2,
+    "why": "n(n−1)/2 cho 5 người là 10 kênh, cho 10 người là 45 kênh. Số người gấp đôi nhưng chi phí phối hợp tiềm năng tăng 4,5 lần, đó là lý do năng lực không tăng tuyến tính."
+   },
+   {
+    "q": "Vì sao theo Brooks, người mới gia nhập dự án trễ lại làm chậm chính những người giỏi nhất?",
+    "o": [
+     "Vì người giỏi phải bỏ việc đang làm để hướng dẫn người mới",
+     "Vì người giỏi thường nghỉ việc khi nhóm có thêm thành viên",
+     "Vì người mới được giao những phần việc quan trọng nhất",
+     "Vì người mới luôn viết mã kém hơn người cũ rất nhiều"
+    ],
+    "a": 0,
+    "why": "Chi phí đào tạo rơi vào những người hiểu hệ thống nhất, làm giảm sản lượng của họ đúng lúc dự án cần nhất. Lập luận không dựa trên việc người mới kém năng lực."
+   },
+   {
+    "q": "Một lãnh đạo nói: «Dự án công nghệ thông tin chỉ đội vốn trung bình 27% nên cứ dự phòng 30% là an toàn». Theo Flyvbjerg và Budzier, điều gì sai trong cách nghĩ này?",
+    "o": [
+     "Mức trung bình thực tế cao hơn 27% rất nhiều ở mọi ngành",
+     "Con số 27% chỉ đúng với các dự án xây dựng hạ tầng",
+     "Dự phòng ngân sách không có tác dụng với dự án phần mềm",
+     "Trung bình che đi nhóm một phần sáu dự án đội vốn cỡ 200%"
+    ],
+    "a": 3,
+    "why": "Phân phối có đuôi dày: phần lớn dự án trượt ít nhưng một phần sáu trượt rất xa. Dự phòng theo mức trung bình không bảo vệ được trước các trường hợp cực đoan."
+   },
+   {
+    "q": "Tình huống nào là ví dụ đúng nhất về «trả lãi» nợ kỹ thuật theo ẩn dụ của Cunningham?",
+    "o": [
+     "Nhóm phải mua thêm máy chủ vì số người dùng tăng nhanh",
+     "Mỗi tính năng mới mất thêm thời gian để vòng tránh chỗ làm tạm",
+     "Nhóm dành một tuần viết lại mô-đun đã làm vội trước đó",
+     "Công ty trả phí bản quyền hằng năm cho một thư viện thương mại"
+    ],
+    "a": 1,
+    "why": "«Lãi» là chi phí lặp lại ở mỗi thay đổi do giải pháp tạm còn đó. Viết lại mô-đun là «trả gốc», còn mua máy chủ hay phí bản quyền là chi phí vận hành thông thường."
+   },
+   {
+    "q": "Một công ty có ba phòng ban ít trao đổi với nhau cùng xây một hệ thống. Theo định luật Conway, hệ thống nhiều khả năng sẽ có đặc điểm gì?",
+    "o": [
+     "Gồm ba khối lớn với ranh giới trùng ranh giới ba phòng ban",
+     "Gồm một khối thống nhất không có ranh giới bên trong",
+     "Gồm rất nhiều mô-đun nhỏ độc lập hoàn toàn với nhau",
+     "Gồm các phần được chia theo từng ngôn ngữ lập trình được sử dụng"
+    ],
+    "a": 0,
+    "why": "Cấu trúc hệ thống phản chiếu cấu trúc giao tiếp: nơi các nhóm ít trao đổi sẽ thành ranh giới giữa các khối, với giao diện hẹp ở giữa."
+   },
+   {
+    "q": "Kết quả từ dự án nguồn mở (thêm lập trình viên thì xác suất thành công cao hơn) được bài dung hòa với định luật Brooks như thế nào?",
+    "o": [
+     "Lập trình viên nguồn mở có trình độ cao hơn nên không cần đào tạo",
+     "Dự án nguồn mở không có thời hạn nên không thể coi là trễ",
+     "Kiến trúc mô-đun cho phép chia việc và giảm chi phí trao đổi",
+     "Định luật Brooks chỉ đúng với phần mềm viết trước năm 1975"
+    ],
+    "a": 2,
+    "why": "Brooks nêu điều kiện: công việc không chia được và cần trao đổi nhiều. MacCormack và cộng sự cho thấy sản phẩm của tổ chức phân tán có tính mô-đun cao hơn, nên điều kiện ấy yếu đi."
+   }
+  ],
+  "think": {
+   "q": "Hãy nhớ lại một dự án (không nhất thiết là phần mềm) mà bạn tham gia đã bị trễ và được bổ sung người. Điều gì đã xảy ra? Nếu được quyết định lại, bạn sẽ chọn thêm người, thu hẹp phạm vi hay lùi hạn, và dựa trên tiêu chí nào?",
+   "pts": [
+    "Xác định được phần việc còn lại khi đó chia được độc lập hay phụ thuộc lẫn nhau.",
+    "Tính đến chi phí đào tạo người mới và ai phải gánh chi phí đó.",
+    "So sánh được ba lựa chọn: thêm người, giảm phạm vi, lùi hạn, kèm cái giá của từng lựa chọn.",
+    "Liên hệ được cấu trúc nhóm với cấu trúc sản phẩm theo định luật Conway.",
+    "Nêu được cách chia dự án thành phần nhỏ có giá trị độc lập để giảm rủi ro đuôi."
+   ]
+  }
+ }
+]

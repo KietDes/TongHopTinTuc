@@ -1,0 +1,1213 @@
+[
+ {
+  "id": "thue-01",
+  "dom": "thue",
+  "title": "Lên bậc thuế có làm lương thực nhận giảm? Thuế suất biên và thuế suất trung bình",
+  "q": "Vì sao có người từ chối khoản thưởng vì sợ «nhảy bậc thuế», và trong biểu thuế hiện hành, có khi nào kiếm thêm một đồng mà mất nhiều hơn một đồng không?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: nỗi sợ «nhảy bậc»",
+    "p": [
+     "Nhiều người đi làm tin rằng được tăng lương mà «nhảy» sang bậc thuế cao hơn thì tiền thực nhận có thể giảm. Có người xin dời khoản thưởng sang năm sau, có người từ chối việc làm thêm. Niềm tin này trộn lẫn hai khái niệm: **thuế suất biên** (marginal tax rate), tức thuế suất đánh lên đồng thu nhập tăng thêm, và **thuế suất trung bình** (average tax rate), tức tổng số thuế chia cho tổng thu nhập.",
+     "Đây không chỉ là chuyện tính toán. Người lấy thuế suất trung bình để ước lượng lợi ích của việc làm thêm, hoặc lấy thuế suất của bậc cao nhất để ước lượng tổng thuế cả năm, đều đang ra quyết định trên một con số sai."
+    ]
+   },
+   {
+    "h": "Biểu thuế lũy tiến từng phần vận hành thế nào",
+    "p": [
+     "Luật Thuế thu nhập cá nhân số 109/2025/QH15 rút biểu thuế đối với tiền lương, tiền công của cá nhân cư trú từ 7 bậc xuống 5 bậc, tính trên thu nhập tính thuế mỗi tháng: đến 10 triệu đồng chịu 5%; trên 10 đến 30 triệu chịu 10%; trên 30 đến 60 triệu chịu 20%; trên 60 đến 100 triệu chịu 30%; trên 100 triệu chịu 35%. Luật có hiệu lực từ 1/7/2026, riêng quy định về tiền lương, tiền công và thu nhập kinh doanh của cá nhân cư trú áp dụng từ kỳ tính thuế năm 2026 [1].",
+     "Chữ quan trọng là «từng phần»: mỗi mức thuế suất chỉ áp vào phần thu nhập nằm trong bậc đó. Thu nhập tính thuế lại là phần còn lại sau khi trừ bảo hiểm bắt buộc và giảm trừ gia cảnh: 15,5 triệu đồng mỗi tháng cho bản thân và 6,2 triệu đồng cho mỗi người phụ thuộc, theo Nghị quyết 110/2025/UBTVQH15, áp dụng từ kỳ tính thuế năm 2026 [2].",
+     "Ví dụ: một người có thu nhập tính thuế 30 triệu đồng một tháng nộp 10 × 5% + 20 × 10% = 2,5 triệu đồng. Thuế suất trung bình trên thu nhập tính thuế là khoảng 8,3%, dù người này đã đứng ở đỉnh của bậc 10%. Nếu được tăng thêm 1 triệu, chỉ riêng 1 triệu đó chịu 20%, tức thêm 0,2 triệu tiền thuế; tiền thực nhận vẫn tăng 0,8 triệu. Trong biểu lũy tiến từng phần, thuế suất biên luôn thấp hơn 100%, nên **thu nhập sau thuế không thể giảm chỉ vì lên bậc**."
+    ]
+   },
+   {
+    "h": "Bằng chứng: người nộp thuế hiểu sai ra sao",
+    "p": [
+     "Rees-Jones và Taubinsky (2020) khảo sát người nộp thuế Mỹ, yêu cầu họ ước lượng số thuế ở nhiều mức thu nhập khác nhau. Các tác giả ước tính khoảng bốn phần mười số người dùng lối tắt «san phẳng» (ironing): lấy thuế suất trung bình của chính mình áp cho mọi mức thu nhập, do đó đánh giá thấp mức thuế trên đồng thu nhập tăng thêm [4].",
+     "Saez (2010) tìm dấu vết phản ứng tại các «điểm gãy» (kink point), nơi thuế suất biên đổi bậc. Trong dữ liệu tờ khai thuế Mỹ, hiện tượng thu nhập dồn cụm ngay trước điểm gãy chỉ thấy rõ ở người tự kinh doanh tại một điểm gãy của khoản tín dụng thuế cho người lao động thu nhập thấp; ở người làm công ăn lương gần như không thấy [5]. Nói cách khác, phần lớn người làm công không tinh chỉnh, hoặc không thể tinh chỉnh, thu nhập quanh ranh giới các bậc thuế."
+    ]
+   },
+   {
+    "h": "Phản biện: khi nào «thêm một đồng, mất nhiều đồng» là có thật",
+    "p": [
+     "Ngộ nhận về bậc thuế không có nghĩa là hệ thống thuế không có «vách đá». Kinh tế học phân biệt điểm gãy, nơi chỉ thuế suất biên thay đổi, với **bậc thềm** (notch), nơi vượt ngưỡng một đồng làm thay đổi nghĩa vụ trên toàn bộ thu nhập. Kleven và Waseem (2013) cho thấy ở Pakistan, nơi biểu thuế thu nhập từng được thiết kế theo kiểu bậc thềm, thu nhập kê khai dồn cụm rõ rệt ngay dưới các ngưỡng [6].",
+     "Pháp luật Việt Nam cũng có những điều kiện dạng ngưỡng. Chẳng hạn, một người thân chỉ được tính là người phụ thuộc khi thu nhập của người đó không vượt mức trần do nghị định quy định (3 triệu đồng một tháng theo các bản tóm tắt Nghị định 253/2026/NĐ-CP); vượt trần một chút là người nộp thuế mất trọn khoản giảm trừ 6,2 triệu đồng mỗi tháng [3]. Vì vậy cần phân biệt «bậc thuế», vốn không gây thiệt, với «ngưỡng điều kiện», vốn có thể gây thiệt.",
+     "Giới hạn của bằng chứng: hai nghiên cứu hành vi nêu trên dùng dữ liệu Mỹ. Bài này không tìm thấy nghiên cứu có bình duyệt đo mức độ phổ biến của ngộ nhận này ở người nộp thuế Việt Nam."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi cân nhắc một khoản thu nhập tăng thêm (thưởng, việc phụ), hãy dùng thuế suất biên của bậc mình đang đứng. Khi lập ngân sách cả năm hoặc so sánh hai lời mời làm việc, hãy dùng thuế suất trung bình tính trên tổng thu nhập thực tế. Cũng cần biết Luật 109/2025/QH15 đưa tiền lương làm việc ban đêm, làm thêm giờ theo quy định của pháp luật vào diện thu nhập được miễn thuế [1], nên không phải khoản tăng thêm nào cũng chịu thuế suất biên.",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Trong biểu thuế lũy tiến từng phần, mỗi thuế suất chỉ áp vào phần thu nhập nằm trong bậc đó, nên lên bậc không làm thu nhập sau thuế giảm.",
+   "Thuế suất biên dùng để quyết định về đồng thu nhập tăng thêm; thuế suất trung bình dùng để ước lượng tổng gánh nặng thuế.",
+   "Biểu thuế theo Luật 109/2025/QH15 có 5 bậc từ 5% đến 35%; giảm trừ gia cảnh từ kỳ tính thuế 2026 là 15,5 triệu và 6,2 triệu đồng mỗi tháng.",
+   "«Vách đá» thật sự nằm ở các ngưỡng điều kiện kiểu bậc thềm, nơi vượt một đồng làm mất trọn một quyền lợi, chứ không nằm ở ranh giới bậc thuế."
+  ],
+  "terms": [
+   {
+    "t": "Thuế suất biên (marginal tax rate)",
+    "d": "Tỷ lệ thuế đánh lên đồng thu nhập tính thuế tăng thêm cuối cùng."
+   },
+   {
+    "t": "Thuế suất trung bình (average tax rate)",
+    "d": "Tổng số thuế phải nộp chia cho tổng thu nhập trong cùng kỳ."
+   },
+   {
+    "t": "Biểu thuế lũy tiến từng phần",
+    "d": "Biểu thuế chia thu nhập tính thuế thành các bậc, mỗi bậc chịu một thuế suất riêng chỉ trên phần thu nhập thuộc bậc đó."
+   },
+   {
+    "t": "Điểm gãy (kink point)",
+    "d": "Mức thu nhập tại đó thuế suất biên thay đổi nhưng số thuế trên phần thu nhập trước đó giữ nguyên."
+   },
+   {
+    "t": "Bậc thềm (notch)",
+    "d": "Ngưỡng mà khi vượt qua, nghĩa vụ thuế hoặc quyền lợi thay đổi đột ngột trên toàn bộ thu nhập chứ không chỉ trên phần vượt."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2025). Luật Thuế thu nhập cá nhân số 109/2025/QH15, thông qua ngày 10/12/2025, có hiệu lực từ 1/7/2026 (quy định về thu nhập kinh doanh và tiền lương, tiền công của cá nhân cư trú áp dụng từ kỳ tính thuế 2026)."
+   },
+   {
+    "c": "Ủy ban Thường vụ Quốc hội (2025). Nghị quyết số 110/2025/UBTVQH15 ngày 17/10/2025 về điều chỉnh mức giảm trừ gia cảnh của thuế thu nhập cá nhân, áp dụng từ kỳ tính thuế năm 2026."
+   },
+   {
+    "c": "Chính phủ (2026). Nghị định số 253/2026/NĐ-CP ngày 30/6/2026 quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập cá nhân, có hiệu lực từ 1/7/2026."
+   },
+   {
+    "c": "Rees-Jones, A., & Taubinsky, D. (2020). Measuring «Schmeduling». The Review of Economic Studies, 87(5), 2399–2438.",
+    "u": "https://doi.org/10.1093/restud/rdz045"
+   },
+   {
+    "c": "Saez, E. (2010). Do Taxpayers Bunch at Kink Points? American Economic Journal: Economic Policy, 2(3), 180–212.",
+    "u": "https://doi.org/10.1257/pol.2.3.180"
+   },
+   {
+    "c": "Kleven, H. J., & Waseem, M. (2013). Using Notches to Uncover Optimization Frictions and Structural Elasticities: Theory and Evidence from Pakistan. The Quarterly Journal of Economics, 128(2), 669–723.",
+    "u": "https://doi.org/10.1093/qje/qjt004"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Thu nhập tính thuế của chị Lan tăng từ 30 triệu lên 32 triệu đồng một tháng. Theo biểu 5 bậc của Luật 109/2025/QH15, số thuế mỗi tháng của chị tăng thêm bao nhiêu?",
+    "o": [
+     "Tăng 0,2 triệu, vì chỉ 2 triệu tăng thêm chịu 10%",
+     "Tăng 0,4 triệu, vì chỉ 2 triệu tăng thêm chịu 20%",
+     "Tăng 3,9 triệu, vì toàn bộ 32 triệu chịu thuế 20%",
+     "Tăng 0,6 triệu, vì chỉ 2 triệu tăng thêm chịu 30%"
+    ],
+    "a": 1,
+    "why": "Chỉ phần vượt 30 triệu rơi vào bậc 20%: 2 × 20% = 0,4 triệu. Phương án 3,9 triệu là ngộ nhận điển hình, coi cả thu nhập bị đánh theo thuế suất của bậc mới."
+   },
+   {
+    "q": "Anh Minh muốn biết nhận thêm một việc phụ trả 5 triệu mỗi tháng thì giữ lại được bao nhiêu. Anh nên dùng con số nào?",
+    "o": [
+     "Thuế suất trung bình của cả năm trước",
+     "Thuế suất của bậc thấp nhất trong biểu thuế",
+     "Thuế suất biên của bậc anh đang đứng",
+     "Thuế suất cao nhất của biểu thuế là 35%"
+    ],
+    "a": 2,
+    "why": "Quyết định về thu nhập tăng thêm phụ thuộc vào thuế trên chính phần tăng thêm đó, tức thuế suất biên. Dùng thuế suất trung bình là lối «san phẳng» mà Rees-Jones và Taubinsky (2020) ghi nhận, khiến đánh giá thấp số thuế tăng thêm."
+   },
+   {
+    "q": "Điều nào phân biệt đúng «điểm gãy» với «bậc thềm» trong thiết kế thuế?",
+    "o": [
+     "Điểm gãy đổi thuế suất trên phần vượt, bậc thềm đổi nghĩa vụ trên toàn bộ",
+     "Điểm gãy chỉ có ở thuế gián thu, bậc thềm chỉ có ở thuế trực thu",
+     "Điểm gãy áp cho doanh nghiệp, bậc thềm áp cho cá nhân có thu nhập từ tiền lương",
+     "Điểm gãy làm giảm thuế phải nộp, bậc thềm làm tăng thuế phải nộp"
+    ],
+    "a": 0,
+    "why": "Tại điểm gãy chỉ thuế suất biên thay đổi; tại bậc thềm, vượt ngưỡng một đồng làm thay đổi nghĩa vụ hoặc quyền lợi trên toàn bộ thu nhập. Hai khái niệm này không gắn với loại thuế hay loại người nộp thuế."
+   },
+   {
+    "q": "Một người có thu nhập tính thuế 30 triệu đồng một tháng nói: «Tôi đang đóng thuế 10% trên thu nhập». Nhận định nào chính xác hơn?",
+    "o": [
+     "Đúng, vì người này đang đứng ở bậc thuế suất 10%",
+     "Sai, thuế suất trung bình của người này khoảng 8,3%",
+     "Sai, người này đóng 20% vì đã chạm ngưỡng 30 triệu",
+     "Đúng, vì thuế suất biên luôn bằng thuế suất trung bình"
+    ],
+    "a": 1,
+    "why": "Số thuế là 10 × 5% + 20 × 10% = 2,5 triệu, bằng khoảng 8,3% của 30 triệu. Trong biểu lũy tiến, thuế suất trung bình luôn thấp hơn thuế suất biên của bậc đang đứng (trừ bậc đầu tiên)."
+   },
+   {
+    "q": "Saez (2010) hầu như không thấy thu nhập của người làm công ăn lương dồn cụm tại các điểm gãy của biểu thuế Mỹ. Cách diễn giải nào phù hợp với kết quả đó?",
+    "o": [
+     "Người làm công ăn lương ở Mỹ không phải chịu thuế thu nhập theo biểu lũy tiến",
+     "Thuế suất biên không ảnh hưởng tới hành vi của bất kỳ ai trong nền kinh tế",
+     "Người làm công ít khả năng hoặc ít chủ động tinh chỉnh thu nhập quanh bậc thuế",
+     "Dữ liệu tờ khai thuế mà ông dùng không ghi nhận thu nhập từ tiền lương, tiền công"
+    ],
+    "a": 2,
+    "why": "Kết quả cho thấy người làm công khó hoặc không tinh chỉnh thu nhập theo ranh giới bậc thuế; chính nghiên cứu này vẫn thấy dồn cụm ở người tự kinh doanh, nên không thể kết luận thuế suất biên vô tác dụng với mọi người."
+   },
+   {
+    "q": "Mẹ của anh Tú có một khoản thu nhập hằng tháng xấp xỉ mức trần để được coi là người phụ thuộc. Vì sao đây là tình huống cần tính kỹ hơn chuyện «nhảy bậc thuế»?",
+    "o": [
+     "Vì vượt trần thì anh Tú mất trọn khoản giảm trừ cho người phụ thuộc",
+     "Vì thu nhập của mẹ sẽ bị cộng vào thu nhập tính thuế của anh Tú",
+     "Vì thuế suất biên của anh Tú sẽ tự động tăng lên bậc cao nhất",
+     "Vì mẹ anh Tú sẽ phải nộp thuế theo biểu lũy tiến thay cho anh"
+    ],
+    "a": 0,
+    "why": "Điều kiện về thu nhập của người phụ thuộc là một ngưỡng kiểu bậc thềm: vượt ngưỡng là mất toàn bộ khoản giảm trừ 6,2 triệu đồng mỗi tháng, khác với bậc thuế chỉ tác động lên phần thu nhập vượt."
+   }
+  ],
+  "think": {
+   "q": "Lấy bảng lương gần nhất của bạn, tính thuế suất biên và thuế suất trung bình hiện tại. Với một quyết định thu nhập bạn đang cân nhắc (nhận việc phụ, đàm phán tăng lương, nhận thưởng), con số nào mới là con số cần dùng và kết quả thay đổi ra sao so với ước lượng ban đầu của bạn?",
+   "pts": [
+    "Tính đúng thu nhập tính thuế: thu nhập chịu thuế trừ bảo hiểm bắt buộc và các khoản giảm trừ gia cảnh.",
+    "Xác định bậc đang đứng, từ đó nêu thuế suất biên và tính thuế suất trung bình trên tổng thu nhập.",
+    "Dùng thuế suất biên cho quyết định về khoản tăng thêm và giải thích vì sao thuế suất trung bình cho kết quả sai.",
+    "Rà xem bản thân có đang đứng gần một ngưỡng điều kiện kiểu bậc thềm nào không (ví dụ điều kiện người phụ thuộc)."
+   ]
+  }
+ },
+ {
+  "id": "thue-02",
+  "dom": "thue",
+  "title": "Bị khấu trừ 10% rồi là xong? Khấu trừ tại nguồn và quyết toán thuế thu nhập cá nhân",
+  "q": "Vì sao cùng bị khấu trừ 10% trên một khoản thù lao, có người cuối năm phải nộp thêm, có người lại được hoàn toàn bộ, và vì sao nhà nước vẫn chọn cách thu «thô» như vậy?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: con số 10% không phải là thuế suất của bạn",
+    "p": [
+     "Một người nhận thù lao giảng dạy 20 triệu đồng, bị nơi chi trả giữ lại 2 triệu, thường nghĩ rằng nghĩa vụ thuế với khoản đó đã xong. Thực ra 10% chỉ là mức **khấu trừ tại nguồn** (withholding), một khoản tạm thu. Nghĩa vụ thật của cá nhân cư trú với tiền lương, tiền công được xác định trên tổng thu nhập cả năm, sau khi trừ các khoản giảm trừ và áp biểu lũy tiến từng phần [1].",
+     "Vì thế cùng một khoản khấu trừ 10% có thể là quá ít với người này và quá nhiều với người khác. Người không hiểu điểm này dễ rơi vào một trong hai thái cực: bị truy thu kèm tiền chậm nộp, hoặc bỏ mất tiền thuế lẽ ra được hoàn."
+    ]
+   },
+   {
+    "h": "Cơ chế: tạm thu trong năm, tính lại cuối năm",
+    "p": [
+     "Với người có hợp đồng lao động từ ba tháng trở lên, nơi trả lương khấu trừ hằng tháng theo biểu lũy tiến và có tính giảm trừ gia cảnh. Với cá nhân cư trú không ký hợp đồng lao động hoặc ký hợp đồng dưới ba tháng, theo các bản tóm tắt Nghị định 253/2026/NĐ-CP, nơi chi trả khấu trừ 10% trên mỗi lần chi từ 5 triệu đồng trở lên (ngưỡng trước đó là 2 triệu đồng) [2].",
+     "Hai ví dụ. Anh A có lương chính với thu nhập tính thuế 40 triệu đồng một tháng, tức đang ở bậc 20%, và có thêm 100 triệu đồng thù lao trong năm, đã bị khấu trừ 10 triệu. Khi cộng vào thu nhập cả năm, 100 triệu này chịu thuế suất 20%, nên anh phải nộp thêm khoảng 10 triệu. Chị B chỉ có thu nhập thời vụ 150 triệu đồng cả năm, đã bị khấu trừ 15 triệu. Riêng giảm trừ cho bản thân đã là 15,5 triệu đồng một tháng, tức 186 triệu đồng một năm [1], nên thu nhập tính thuế của chị bằng không và chị được hoàn 15 triệu nếu làm quyết toán.",
+     "Theo Nghị định 252/2026/NĐ-CP hướng dẫn Luật Quản lý thuế số 108/2025/QH15, cá nhân trực tiếp quyết toán nộp hồ sơ chậm nhất vào ngày cuối cùng của tháng thứ tư kể từ khi kết thúc năm dương lịch [3]."
+    ]
+   },
+   {
+    "h": "Bằng chứng: vì sao thu qua bên thứ ba",
+    "p": [
+     "Kleven và cộng sự (2011) làm thí nghiệm kiểm tra thuế ngẫu nhiên trên hơn 40.000 người nộp thuế Đan Mạch. Với thu nhập đã được bên thứ ba báo cáo cho cơ quan thuế (lương, lãi), tỷ lệ khai thiếu gần bằng không; với thu nhập tự khai, tỷ lệ khai thiếu cao hơn hẳn [4]. Kết quả này giải thích vì sao các hệ thống thuế hiện đại dồn việc thu vào nơi trả thu nhập: tuân thủ cao không phải vì người làm công trung thực hơn, mà vì họ **không có cơ hội** khai khác đi.",
+     "Mặt hành vi cũng được nghiên cứu. Jones (2012) cho thấy ở Mỹ, phần lớn người nộp thuế bị khấu trừ thừa trong năm và chậm điều chỉnh mức khấu trừ khi hoàn cảnh thay đổi, một dạng quán tính [5]. Khấu trừ thừa thực chất là khoản cho ngân sách vay không lãi."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Khấu trừ tại nguồn chỉ chính xác khi người nộp thuế có một nguồn thu nhập. Mức cố định 10% không biết gì về tổng thu nhập, số người phụ thuộc hay các khoản giảm trừ khác của người nhận. Pháp luật có vài cơ chế giảm sai lệch: theo các bản tóm tắt Nghị định 253/2026/NĐ-CP, người chỉ có thu nhập thuộc diện khấu trừ 10% và ước tính tổng thu nhập chưa đến mức phải nộp thuế được làm cam kết để tạm chưa bị khấu trừ; người có số thuế phải nộp nhỏ hơn số đã tạm nộp mà không đề nghị hoàn thì không buộc phải quyết toán [2]. Dù vậy, phần chênh lệch còn lại vẫn do người nộp thuế tự xử lý.",
+     "Hai nghiên cứu trên dùng dữ liệu Đan Mạch và Mỹ, nơi cơ quan thuế có dữ liệu bên thứ ba rất đầy đủ. Mức độ đúng với Việt Nam phụ thuộc vào độ phủ dữ liệu của cơ quan thuế, điều mà Luật Quản lý thuế 2025 đang hướng tới nhưng bài này không có số liệu đánh giá."
+    ]
+   },
+   {
+    "h": "Vận dụng: bốn lỗi hay gặp",
+    "p": [
+     "Một, coi 10% là thuế cuối cùng khi thuế suất biên của mình cao hơn 10%. Hai, đăng ký cùng một người phụ thuộc cho hai người nộp thuế; nguyên tắc của luật là mỗi người phụ thuộc chỉ được tính giảm trừ một lần vào một người nộp thuế [1]. Ba, vẫn kê khai người phụ thuộc khi thu nhập của người đó đã vượt mức trần quy định. Bốn, không quyết toán khi bị khấu trừ thừa, hoặc bỏ sót các khoản giảm trừ mới về chi phí y tế, giáo dục và đào tạo mà Luật 109/2025/QH15 bổ sung; mức trần và điều kiện chứng từ của các khoản này cần tra trực tiếp tại Nghị định 253/2026/NĐ-CP và Thông tư 87/2026/TT-BTC [2].",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Khấu trừ tại nguồn là khoản tạm thu; nghĩa vụ thuế với tiền lương, tiền công của cá nhân cư trú được tính trên thu nhập cả năm.",
+   "Khoản khấu trừ 10% là thiếu với người có thuế suất biên trên 10% và là thừa với người có thu nhập thấp hơn mức giảm trừ.",
+   "Tuân thủ thuế cao ở thu nhập do bên thứ ba báo cáo chủ yếu vì người nộp thuế không có cơ hội khai khác đi (Kleven và cộng sự, 2011).",
+   "Mỗi người phụ thuộc chỉ được tính giảm trừ một lần vào một người nộp thuế, và phải đáp ứng điều kiện về thu nhập."
+  ],
+  "terms": [
+   {
+    "t": "Khấu trừ tại nguồn (withholding)",
+    "d": "Việc nơi trả thu nhập giữ lại một phần tiền để nộp thuế thay người nhận trước khi chi trả."
+   },
+   {
+    "t": "Quyết toán thuế",
+    "d": "Việc tính lại nghĩa vụ thuế của cả năm, so với số đã tạm nộp hoặc đã khấu trừ để nộp thêm hoặc được hoàn."
+   },
+   {
+    "t": "Giảm trừ gia cảnh",
+    "d": "Khoản được trừ vào thu nhập chịu thuế cho bản thân người nộp thuế và người phụ thuộc trước khi tính thuế."
+   },
+   {
+    "t": "Báo cáo của bên thứ ba (third-party reporting)",
+    "d": "Việc một bên không phải người nộp thuế, như nơi trả lương hay ngân hàng, cung cấp thông tin thu nhập cho cơ quan thuế."
+   },
+   {
+    "t": "Khấu trừ thừa (overwithholding)",
+    "d": "Tình trạng số thuế bị giữ lại trong năm lớn hơn nghĩa vụ thuế thực tế của cả năm."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2025). Luật Thuế thu nhập cá nhân số 109/2025/QH15, thông qua ngày 10/12/2025; mức giảm trừ gia cảnh theo Nghị quyết số 110/2025/UBTVQH15 ngày 17/10/2025 của Ủy ban Thường vụ Quốc hội."
+   },
+   {
+    "c": "Chính phủ (2026). Nghị định số 253/2026/NĐ-CP ngày 30/6/2026 hướng dẫn thi hành Luật Thuế thu nhập cá nhân; Bộ Tài chính (2026). Thông tư số 87/2026/TT-BTC ngày 30/6/2026. Có hiệu lực từ 1/7/2026."
+   },
+   {
+    "c": "Quốc hội (2025). Luật Quản lý thuế số 108/2025/QH15, thông qua ngày 10/12/2025, có hiệu lực từ 1/7/2026; Chính phủ (2026). Nghị định số 252/2026/NĐ-CP ngày 30/6/2026 quy định chi tiết thi hành Luật Quản lý thuế."
+   },
+   {
+    "c": "Kleven, H. J., Knudsen, M. B., Kreiner, C. T., Pedersen, S., & Saez, E. (2011). Unwilling or Unable to Cheat? Evidence From a Tax Audit Experiment in Denmark. Econometrica, 79(3), 651–692.",
+    "u": "https://doi.org/10.3982/ECTA9113"
+   },
+   {
+    "c": "Jones, D. (2012). Inertia and Overwithholding: Explaining the Prevalence of Income Tax Refunds. American Economic Journal: Economic Policy, 4(1), 158–185.",
+    "u": "https://doi.org/10.1257/pol.4.1.158"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Chị Hoa có lương chính ở bậc thuế 20% và nhận thêm 60 triệu đồng thù lao tư vấn trong năm, đã bị khấu trừ 10%. Khi quyết toán, điều gì nhiều khả năng xảy ra với khoản thù lao này?",
+    "o": [
+     "Không phát sinh gì vì đã khấu trừ đủ 10% tại nguồn",
+     "Được hoàn lại toàn bộ số thuế đã bị khấu trừ 10%",
+     "Phải nộp thêm vì khoản này chịu thuế suất biên 20%",
+     "Bị tính thuế riêng theo mức 35% của bậc thuế cao nhất"
+    ],
+    "a": 2,
+    "why": "Thù lao được cộng vào tổng tiền lương, tiền công cả năm và chịu thuế suất biên của chị (20%), nên 10% đã khấu trừ là chưa đủ. Coi 10% là thuế cuối cùng là lỗi phổ biến nhất."
+   },
+   {
+    "q": "Anh Nam chỉ làm thời vụ, tổng thu nhập cả năm 120 triệu đồng, đã bị khấu trừ 12 triệu. Nhận định nào đúng?",
+    "o": [
+     "Anh đã hoàn thành nghĩa vụ, không được hoàn",
+     "Anh có thể được hoàn 12 triệu nếu làm quyết toán",
+     "Anh phải nộp thêm vì chưa có hợp đồng dài hạn",
+     "Anh được hoàn một nửa vì là lao động thời vụ"
+    ],
+    "a": 1,
+    "why": "Giảm trừ bản thân 186 triệu đồng một năm lớn hơn thu nhập 120 triệu, nên thu nhập tính thuế bằng không và số đã khấu trừ là nộp thừa. Tiền chỉ được hoàn khi người nộp thuế làm thủ tục quyết toán."
+   },
+   {
+    "q": "Thí nghiệm của Kleven và cộng sự (2011) ở Đan Mạch ủng hộ kết luận nào về lý do người làm công tuân thủ thuế cao?",
+    "o": [
+     "Vì họ có đạo đức thuế cao hơn người tự kinh doanh",
+     "Vì thu nhập của họ đã được bên thứ ba báo cáo",
+     "Vì họ bị kiểm tra thuế thường xuyên hơn nhóm khác",
+     "Vì thuế suất với tiền lương thấp hơn các khoản khác"
+    ],
+    "a": 1,
+    "why": "Tỷ lệ khai thiếu gần bằng không ở thu nhập do bên thứ ba báo cáo và cao hơn hẳn ở thu nhập tự khai, cho thấy yếu tố quyết định là cơ hội khai khác đi chứ không phải đạo đức của từng nhóm."
+   },
+   {
+    "q": "Hai vợ chồng cùng đi làm và cùng đăng ký con gái là người phụ thuộc tại hai công ty khác nhau. Theo nguyên tắc của pháp luật thuế thu nhập cá nhân, việc này:",
+    "o": [
+     "Hợp lệ vì hai vợ chồng cùng có nghĩa vụ nuôi dưỡng con",
+     "Hợp lệ nếu mỗi người chỉ khai một nửa mức giảm trừ cho con",
+     "Không hợp lệ, mỗi người phụ thuộc chỉ tính cho một người",
+     "Không hợp lệ vì con cái không thuộc diện người phụ thuộc"
+    ],
+    "a": 2,
+    "why": "Mỗi người phụ thuộc chỉ được tính giảm trừ một lần vào một người nộp thuế trong năm; vợ chồng phải thỏa thuận ai đăng ký. Con chưa thành niên vẫn thuộc diện người phụ thuộc."
+   },
+   {
+    "q": "Vì sao mức khấu trừ cố định 10% được xem là công cụ «thô»?",
+    "o": [
+     "Vì nó không tính đến tổng thu nhập và giảm trừ của người nhận",
+     "Vì nó cao hơn mọi mức thuế suất trong biểu lũy tiến từng phần",
+     "Vì nó chỉ áp dụng cho người nước ngoài không cư trú tại Việt Nam",
+     "Vì nó do nơi chi trả tự quyết định theo từng hợp đồng đã ký kết"
+    ],
+    "a": 0,
+    "why": "Nơi chi trả vãng lai không biết tổng thu nhập cả năm, số người phụ thuộc hay các khoản giảm trừ của người nhận, nên 10% có thể thiếu hoặc thừa. Mức này do pháp luật ấn định, không phải do nơi chi trả tự chọn."
+   },
+   {
+    "q": "Theo Jones (2012), hiện tượng nhiều người để bị khấu trừ thừa nhiều năm liền được giải thích chủ yếu bằng:",
+    "o": [
+     "Lãi suất mà cơ quan thuế trả cho khoản tiền nộp thừa",
+     "Quán tính, chậm điều chỉnh khi hoàn cảnh thay đổi",
+     "Quy định cấm điều chỉnh mức khấu trừ trong năm",
+     "Mong muốn tăng mức đóng góp cho ngân sách nhà nước"
+    ],
+    "a": 1,
+    "why": "Nghiên cứu cho thấy người nộp thuế chậm điều chỉnh mức khấu trừ khi hoàn cảnh thay đổi. Khấu trừ thừa không sinh lãi cho người nộp thuế nên không thể giải thích bằng động cơ tài chính."
+   }
+  ],
+  "think": {
+   "q": "Liệt kê mọi nguồn tiền lương, tiền công, thù lao bạn nhận trong năm nay và số thuế mỗi nơi đã khấu trừ. Ước tính xem cuối năm bạn sẽ phải nộp thêm hay được hoàn, và bạn cần chuẩn bị những chứng từ gì ngay từ bây giờ?",
+   "pts": [
+    "Cộng toàn bộ thu nhập từ tiền lương, tiền công của cả năm thay vì xét riêng từng nơi chi trả.",
+    "Trừ đúng các khoản giảm trừ được phép và kiểm tra điều kiện của từng người phụ thuộc.",
+    "So thuế suất biên của mình với mức 10% để dự đoán hướng chênh lệch (nộp thêm hay hoàn).",
+    "Nêu các chứng từ cần giữ: chứng từ khấu trừ thuế của từng nơi, hồ sơ người phụ thuộc, hóa đơn cho các khoản giảm trừ.",
+    "Xác định thời hạn quyết toán và hệ quả của việc không quyết toán trong từng trường hợp."
+   ]
+  }
+ },
+ {
+  "id": "thue-03",
+  "dom": "thue",
+  "title": "Ai thật sự gánh thuế giá trị gia tăng? Người nộp thuế và người chịu thuế",
+  "q": "Khi thuế suất giá trị gia tăng giảm từ 10% xuống 8%, giá hàng hóa có giảm tương ứng không, và nếu không thì phần chênh lệch đã đi đâu?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: người nộp thuế chưa chắc là người gánh thuế",
+    "p": [
+     "Nghị quyết 204/2025/QH15 giảm thuế suất giá trị gia tăng (GTGT) từ 10% xuống 8% với phần lớn hàng hóa, dịch vụ đang chịu mức 10%, từ ngày 1/7/2025 đến hết ngày 31/12/2026 [2]. Nếu toàn bộ mức giảm đến tay người mua, một món hàng giá 110.000 đồng sẽ còn 108.000 đồng, tức rẻ đi khoảng 1,8%. Câu hỏi là giá có thật sự giảm chừng đó không.",
+     "Về pháp lý, Luật Thuế giá trị gia tăng số 48/2024/QH15 quy định người nộp thuế là tổ chức, cá nhân sản xuất, kinh doanh hàng hóa, dịch vụ chịu thuế và người nhập khẩu [1]. Sách giáo khoa gọi đây là thuế gián thu «do người tiêu dùng chịu». Kinh tế học tách hai câu hỏi: ai có nghĩa vụ nộp tiền vào ngân sách, và ai chịu thiệt về kinh tế. Câu hỏi thứ hai gọi là **phạm vi ảnh hưởng của thuế** (tax incidence)."
+    ]
+   },
+   {
+    "h": "Lập luận: gánh nặng chia theo độ co giãn",
+    "p": [
+     "Kết quả chuẩn của lý thuyết, được Fullerton và Metcalf (2002) tổng kết, là gánh nặng thuế chia giữa người mua và người bán theo độ co giãn tương đối của cầu và cung: bên nào khó thay đổi hành vi hơn thì gánh nhiều hơn. Trong thị trường cạnh tranh, kết quả này không phụ thuộc luật bắt bên nào nộp thuế [3].",
+     "Hệ quả: nếu người mua rất nhạy với giá còn người bán khó cắt giảm sản lượng, người bán phải «nuốt» phần lớn thuế qua biên lợi nhuận. Phần gánh nặng đó lại có thể dồn tiếp xuống tiền lương của người lao động hoặc giá mua của nhà cung cấp. Câu «thuế GTGT do người tiêu dùng chịu» vì vậy là một giả định về mức truyền dẫn vào giá (pass-through) bằng 100%, không phải một sự thật hiển nhiên."
+    ]
+   },
+   {
+    "h": "Bằng chứng thực nghiệm",
+    "p": [
+     "Benedek và cộng sự (2020) phân tích các lần thay đổi thuế GTGT ở 17 nước khu vực đồng euro giai đoạn 1999–2013. Mức truyền dẫn vào giá khác nhau rõ theo loại thay đổi: thay đổi thuế suất phổ thông được chuyển gần như trọn vẹn vào giá, thay đổi thuế suất ưu đãi chỉ chuyển khoảng 30%, còn việc chuyển một mặt hàng sang nhóm thuế suất khác hầu như không làm đổi giá [4].",
+     "Benzarti và cộng sự (2020) phát hiện sự bất đối xứng: dùng dữ liệu về dịch vụ cắt tóc ở Phần Lan và các lần thay đổi thuế GTGT trong Liên minh châu Âu, họ ước tính giá phản ứng với tăng thuế mạnh gấp khoảng hai lần so với giảm thuế [5]. Kosonen (2015) nghiên cứu riêng đợt Phần Lan giảm thuế GTGT cho dịch vụ cắt tóc năm 2007 và thấy giá chỉ giảm khoảng một nửa so với mức truyền dẫn trọn vẹn; phần còn lại ở lại với chủ tiệm [6]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, các ước lượng trên đến từ châu Âu, nơi cấu trúc thị trường và mức độ kinh tế phi chính thức khác Việt Nam. Bài này không tìm thấy nghiên cứu có bình duyệt đo mức truyền dẫn của các đợt giảm 2% thuế GTGT ở Việt Nam từ năm 2022, nên không thể khẳng định người mua trong nước được hưởng bao nhiêu phần.",
+     "Thứ hai, phạm vi ảnh hưởng thay đổi theo thời gian. Trong ngắn hạn giá thường «dính» vì chi phí đổi bảng giá và hợp đồng đã ký; về dài hạn, cạnh tranh có thể đẩy thêm phần thuế vào giá. Thứ ba, kết quả «không phụ thuộc bên nào nộp» dựa trên giả định thị trường cạnh tranh và tuân thủ đầy đủ; khi một bên dễ trốn thuế hơn, việc luật chọn ai nộp có thể làm đổi kết quả. Giới nghiên cứu vẫn tranh luận về nguyên nhân của sự bất đối xứng mà Benzarti và cộng sự ghi nhận, giữa cách giải thích bằng sức mạnh thị trường và bằng hành vi định giá."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với người làm kinh doanh: khi thuế suất thay đổi, không nên mặc định giá bán và biên lợi nhuận sẽ tự điều chỉnh đúng bằng mức thuế. Mặt hàng có cầu nhạy với giá thì người bán thường gánh nhiều hơn. Trong hợp đồng dài hạn, việc ghi rõ giá chưa thuế và thuế GTGT tính theo quy định tại thời điểm lập hóa đơn giúp tránh tranh chấp khi thuế suất đổi.",
+     "Với người đọc tin chính sách: một đợt giảm thuế gián thu «hỗ trợ người tiêu dùng» chỉ đạt mục tiêu đến mức giá thật sự giảm; lời khẳng định về lợi ích cần đi kèm số liệu về giá. Mức 8% theo Nghị quyết 204/2025/QH15 hết hạn vào ngày 31/12/2026; cần tra xem có văn bản mới cho giai đoạn sau hay không.",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Người có nghĩa vụ nộp thuế theo luật và người chịu gánh nặng kinh tế của thuế là hai khái niệm khác nhau.",
+   "Gánh nặng thuế chia theo độ co giãn tương đối của cung và cầu: bên khó thay đổi hành vi hơn gánh nhiều hơn.",
+   "Bằng chứng châu Âu cho thấy mức truyền dẫn thuế GTGT vào giá dao động từ gần như trọn vẹn đến gần bằng không tùy loại thay đổi thuế.",
+   "Giá phản ứng với tăng thuế mạnh hơn với giảm thuế, nên giảm thuế gián thu không bảo đảm người mua hưởng trọn."
+  ],
+  "terms": [
+   {
+    "t": "Phạm vi ảnh hưởng của thuế (tax incidence)",
+    "d": "Sự phân chia gánh nặng kinh tế thực tế của một sắc thuế giữa người mua, người bán, người lao động và chủ vốn."
+   },
+   {
+    "t": "Mức truyền dẫn vào giá (pass-through)",
+    "d": "Tỷ lệ của một thay đổi thuế được phản ánh vào giá mà người mua phải trả."
+   },
+   {
+    "t": "Độ co giãn (elasticity)",
+    "d": "Mức thay đổi tính theo phần trăm của lượng cầu hoặc lượng cung khi giá thay đổi một phần trăm."
+   },
+   {
+    "t": "Thuế gián thu",
+    "d": "Thuế tính trong giá hàng hóa, dịch vụ, do người bán nộp vào ngân sách thay vì người mua trực tiếp nộp."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2024). Luật Thuế giá trị gia tăng số 48/2024/QH15, thông qua ngày 26/11/2024, có hiệu lực từ 1/7/2025."
+   },
+   {
+    "c": "Quốc hội (2025). Nghị quyết số 204/2025/QH15 ngày 17/6/2025 về giảm thuế giá trị gia tăng; Chính phủ (2025). Nghị định số 174/2025/NĐ-CP quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 204/2025/QH15."
+   },
+   {
+    "c": "Fullerton, D., & Metcalf, G. E. (2002). Tax Incidence. Trong A. J. Auerbach & M. Feldstein (chủ biên), Handbook of Public Economics, tập 4, tr. 1787–1872. Elsevier."
+   },
+   {
+    "c": "Benedek, D., De Mooij, R. A., Keen, M., & Wingender, P. (2020). Varieties of VAT pass through. International Tax and Public Finance, 27, 890–930.",
+    "u": "https://doi.org/10.1007/s10797-019-09566-5"
+   },
+   {
+    "c": "Benzarti, Y., Carloni, D., Harju, J., & Kosonen, T. (2020). What Goes Up May Not Come Down: Asymmetric Incidence of Value-Added Taxes. Journal of Political Economy, 128(12), 4438–4474.",
+    "u": "https://doi.org/10.1086/710558"
+   },
+   {
+    "c": "Kosonen, T. (2015). More and cheaper haircuts after VAT cut? On the efficiency and incidence of service sector consumption taxes. Journal of Public Economics, 131, 87–100."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một mặt hàng có người mua rất nhạy với giá, trong khi người bán khó giảm sản lượng. Khi thuế GTGT tăng, lý thuyết dự đoán ai gánh phần lớn?",
+    "o": [
+     "Người mua, vì thuế tính trong giá bán",
+     "Người bán, vì phía cung kém co giãn hơn",
+     "Ngân sách, vì số thu sẽ giảm tương ứng",
+     "Chia đều, vì luật không phân biệt hai bên"
+    ],
+    "a": 1,
+    "why": "Bên kém co giãn hơn gánh phần lớn thuế; ở đây người bán khó điều chỉnh nên phải giảm giá trước thuế. «Người mua chịu vì thuế nằm trong giá» lẫn nghĩa vụ pháp lý với gánh nặng kinh tế."
+   },
+   {
+    "q": "Một bài báo viết: «Giảm 2% thuế GTGT giúp người tiêu dùng tiết kiệm đúng 2% chi tiêu». Dựa trên Benzarti và cộng sự (2020), phản biện nào xác đáng nhất?",
+    "o": [
+     "Người tiêu dùng không bao giờ được lợi gì từ các đợt giảm thuế gián thu",
+     "Giá thường giảm ít hơn mức giảm thuế vì truyền dẫn bất đối xứng",
+     "Giảm thuế luôn làm giá tăng vì nhu cầu mua sắm tăng mạnh hơn mức giảm",
+     "Thuế GTGT vốn không nằm trong giá bán lẻ của hàng hóa và dịch vụ"
+    ],
+    "a": 1,
+    "why": "Nghiên cứu cho thấy giá phản ứng với giảm thuế yếu hơn với tăng thuế, nên mức tiết kiệm thực tế thường nhỏ hơn mức giảm thuế. Nói người tiêu dùng «không bao giờ» được lợi là suy diễn quá mức so với bằng chứng."
+   },
+   {
+    "q": "Theo Benedek và cộng sự (2020), loại thay đổi thuế GTGT nào được chuyển vào giá gần như trọn vẹn?",
+    "o": [
+     "Thay đổi thuế suất phổ thông",
+     "Thay đổi các mức thuế suất ưu đãi",
+     "Chuyển mặt hàng sang nhóm thuế khác",
+     "Thay đổi ngưỡng đăng ký nộp thuế"
+    ],
+    "a": 0,
+    "why": "Thay đổi thuế suất phổ thông có mức truyền dẫn gần 100%, thuế suất ưu đãi khoảng 30%, còn tái phân loại mặt hàng gần như không đổi giá. Nghiên cứu không ước lượng tác động của ngưỡng đăng ký."
+   },
+   {
+    "q": "Phát biểu «thuế GTGT do người tiêu dùng cuối cùng chịu» nên được hiểu thế nào cho chính xác?",
+    "o": [
+     "Là quy định bắt buộc ghi trong luật thuế GTGT",
+     "Là kết quả đúng với mọi thị trường, mọi thời điểm",
+     "Là giả định mức truyền dẫn vào giá bằng 100%",
+     "Là cách nói về nghĩa vụ kê khai của người mua"
+    ],
+    "a": 2,
+    "why": "Luật chỉ quy định ai nộp thuế; việc người mua gánh trọn chỉ đúng khi toàn bộ thuế được chuyển vào giá, điều mà bằng chứng thực nghiệm cho thấy không phải lúc nào cũng xảy ra."
+   },
+   {
+    "q": "Chủ một chuỗi cà phê nhận thấy khách rất dễ chuyển sang quán khác khi giá tăng nhẹ. Nếu thuế suất GTGT tăng trở lại, chủ quán nên chuẩn bị cho kịch bản nào?",
+    "o": [
+     "Tăng giá đủ bằng mức thuế tăng thêm mà vẫn không mất khách nào",
+     "Biên lợi nhuận bị thu hẹp vì khó chuyển hết thuế vào giá",
+     "Không ảnh hưởng gì vì toàn bộ thuế do khách hàng trả",
+     "Được ngân sách hoàn lại toàn bộ phần chênh lệch thuế suất"
+    ],
+    "a": 1,
+    "why": "Cầu co giãn mạnh khiến người bán khó chuyển thuế vào giá, nên phần lớn gánh nặng rơi vào biên lợi nhuận. Lập luận «thuế do khách trả» bỏ qua phản ứng của khách hàng với giá."
+   },
+   {
+    "q": "Vì sao chưa thể kết luận người tiêu dùng Việt Nam hưởng bao nhiêu phần từ các đợt giảm thuế GTGT xuống 8%?",
+    "o": [
+     "Vì luật cấm công bố số liệu về giá bán lẻ",
+     "Vì các ước lượng hiện có chủ yếu đến từ châu Âu",
+     "Vì thuế GTGT ở Việt Nam không tính vào giá",
+     "Vì mức giảm 2% quá nhỏ nên không thể đo được"
+    ],
+    "a": 1,
+    "why": "Bằng chứng nêu trong bài đến từ khu vực đồng euro và Phần Lan; mức truyền dẫn phụ thuộc cấu trúc thị trường từng nước nên không thể áp nguyên sang Việt Nam khi chưa có nghiên cứu riêng."
+   }
+  ],
+  "think": {
+   "q": "Chọn một sản phẩm hoặc dịch vụ mà bạn bán, hoặc thường xuyên mua. Nếu thuế suất GTGT của nó thay đổi 2 điểm phần trăm, bạn dự đoán giá sẽ đổi bao nhiêu và ai gánh phần chênh lệch? Bạn dựa vào những đặc điểm nào của thị trường đó?",
+   "pts": [
+    "Tách bạch người có nghĩa vụ nộp thuế theo luật với người chịu gánh nặng kinh tế.",
+    "Đánh giá độ nhạy của người mua với giá (có hàng thay thế không) và khả năng điều chỉnh của người bán.",
+    "Nêu chiều thay đổi thuế (tăng hay giảm) và dùng bằng chứng về truyền dẫn bất đối xứng để dự đoán.",
+    "Phân biệt ngắn hạn (giá dính, hợp đồng đã ký) với dài hạn (cạnh tranh điều chỉnh giá).",
+    "Nêu rõ giới hạn: dự đoán dựa trên bằng chứng nước ngoài, cần số liệu giá thực tế để kiểm chứng."
+   ]
+  }
+ },
+ {
+  "id": "thue-04",
+  "dom": "thue",
+  "title": "Vì sao hóa đơn là xương sống của thuế GTGT: khấu trừ, tự cưỡng chế và gian lận",
+  "q": "Vì sao nhà nước thu thuế giá trị gia tăng rải ở từng khâu thay vì thu một lần khi bán lẻ, và vì sao chính cơ chế đó lại khiến một tờ hóa đơn khống có thể rút tiền từ ngân sách?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: một sắc thuế vừa tự bảo vệ vừa tự tạo lỗ hổng",
+    "p": [
+     "Thuế giá trị gia tăng (GTGT) nhằm đánh vào tiêu dùng cuối cùng. Cách đơn giản nhất là thu một lần ở khâu bán lẻ, như thuế bán hàng ở nhiều bang của Mỹ. Việt Nam và hơn 170 nước khác lại chọn cách phức tạp hơn: thu ở mọi khâu rồi cho khấu trừ. Lý do nằm ở vai trò của hóa đơn.",
+     "Chính thiết kế này cũng sinh ra loại gian lận mà thuế bán lẻ không có: chiếm đoạt tiền hoàn thuế bằng hóa đơn không có giao dịch thật."
+    ]
+   },
+   {
+    "h": "Cơ chế khấu trừ đầu vào, đầu ra",
+    "p": [
+     "Theo phương pháp khấu trừ trong Luật Thuế giá trị gia tăng số 48/2024/QH15, số thuế phải nộp bằng thuế đầu ra trừ thuế đầu vào được khấu trừ [1]. Lấy thuế suất 10%: nhà sản xuất bán 100, thu thêm 10 tiền thuế và nộp 10. Nhà bán buôn bán 150, thu 15, được trừ 10 đã trả, nộp 5. Cửa hàng bán lẻ bán 200, thu 20, được trừ 15, nộp 5. Tổng cộng ngân sách thu 20, đúng 10% giá bán cuối, nhưng thu rải qua ba khâu.",
+     "Thiết kế này có hai tác dụng. Một, nếu khâu bán lẻ không kê khai, ngân sách chỉ mất phần thuế trên giá trị tăng thêm ở khâu cuối chứ không mất tất cả. Hai, hóa đơn của người bán chính là chứng từ để người mua được khấu trừ, nên lợi ích hai bên ngược chiều nhau: người bán muốn ghi thấp, người mua muốn ghi đủ. Giới nghiên cứu gọi đây là tính **tự cưỡng chế** (self-enforcement) của thuế GTGT.",
+     "Vì vậy luật gắn quyền khấu trừ với chứng từ: phải có hóa đơn GTGT và, với hàng hóa, dịch vụ mua vào từ 5 triệu đồng trở lên đã gồm thuế, phải có chứng từ thanh toán không dùng tiền mặt theo Nghị định 181/2025/NĐ-CP [3]. Về hóa đơn điện tử, Nghị định 254/2026/NĐ-CP thay thế Nghị định 123/2020/NĐ-CP và Nghị định 70/2025/NĐ-CP từ ngày 1/7/2026."
+    ]
+   },
+   {
+    "h": "Bằng chứng: chuỗi tự cưỡng chế mạnh đến đâu",
+    "p": [
+     "Pomeranz (2015) phối hợp với cơ quan thuế Chile gửi thư cảnh báo kiểm tra cho một nhóm doanh nghiệp chọn ngẫu nhiên trong hơn 400.000 doanh nghiệp. Số thuế kê khai tăng rõ ở các giao dịch bán cho người tiêu dùng cuối, nơi không có ai cần hóa đơn để khấu trừ, và tăng ít hơn nhiều ở giao dịch giữa các doanh nghiệp, nơi dấu vết hóa đơn đã có sẵn [4]. Kết luận: dấu vết giấy tờ thay thế được một phần cho việc kiểm tra, và mắt xích yếu là người tiêu dùng cuối.",
+     "Naritomi (2019) nghiên cứu chương trình của bang São Paulo, Brazil, thưởng tiền và quay số cho người tiêu dùng yêu cầu hóa đơn có mã định danh. Doanh thu kê khai của các cơ sở bán lẻ tăng ít nhất 21% trong bốn năm [5]. Đây là cơ sở thực nghiệm cho các chính sách khuyến khích người mua lấy hóa đơn và hóa đơn khởi tạo từ máy tính tiền."
+    ]
+   },
+   {
+    "h": "Phản biện: mặt trái của quyền khấu trừ và hoàn thuế",
+    "p": [
+     "Keen và Smith (2006) chỉ ra rằng quyền khấu trừ và hoàn thuế biến hóa đơn thành thứ có giá trị như tiền: lập hóa đơn khống để tăng thuế đầu vào, hoặc lập chuỗi công ty mà một mắt xích thu thuế của người mua rồi «biến mất» trước khi nộp, kiểu gian lận quay vòng từng gây thất thu lớn ở Liên minh châu Âu [6]. Tính tự cưỡng chế cũng mất tác dụng khi người bán và người mua thông đồng. Ở Việt Nam, mua bán trái phép hóa đơn và trốn thuế là các tội danh riêng trong Bộ luật Hình sự (Điều 203 và Điều 200).",
+     "Chính sách phải cân giữa chống gian lận và bảo vệ người mua ngay tình. Luật 48/2024/QH15 từng đặt điều kiện hoàn thuế là người bán đã kê khai, nộp thuế đối với hóa đơn xuất cho cơ sở đề nghị hoàn; Luật số 149/2025/QH15, có hiệu lực từ 1/1/2026, đã bãi bỏ điều kiện này [2]. Lập luận hai phía đều có cơ sở: giữ điều kiện thì ngăn chuỗi công ty «ma», nhưng buộc người mua chịu rủi ro về hành vi của bên mà họ không kiểm soát được."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với doanh nghiệp và hộ kinh doanh nộp thuế theo phương pháp khấu trừ: hóa đơn đầu vào là tài sản có điều kiện. Cần kiểm tra tình trạng hoạt động của nhà cung cấp, thanh toán qua ngân hàng với khoản từ ngưỡng luật định và lưu chứng từ chứng minh giao dịch có thật (hợp đồng, phiếu giao nhận). Theo các bản tóm tắt Nghị định 252/2026/NĐ-CP, khi cơ quan có thẩm quyền kết luận người bán sử dụng hóa đơn không hợp pháp, người mua phải khai bổ sung.",
+     "Với người tiêu dùng: yêu cầu hóa đơn là cách duy nhất đưa giao dịch bán lẻ vào chuỗi thông tin của cơ quan thuế.",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Thuế GTGT phải nộp bằng thuế đầu ra trừ thuế đầu vào được khấu trừ, nên thuế được thu rải theo giá trị tăng thêm ở từng khâu.",
+   "Hóa đơn tạo lợi ích ngược chiều giữa người bán và người mua, giúp thuế GTGT tự cưỡng chế ở giao dịch giữa các doanh nghiệp.",
+   "Mắt xích yếu của chuỗi là khâu bán cho người tiêu dùng cuối, nơi không ai cần hóa đơn để khấu trừ.",
+   "Quyền khấu trừ và hoàn thuế khiến hóa đơn có giá trị như tiền, sinh ra gian lận hóa đơn khống và chiếm đoạt tiền hoàn thuế."
+  ],
+  "terms": [
+   {
+    "t": "Thuế GTGT đầu vào",
+    "d": "Số thuế GTGT ghi trên hóa đơn mua hàng hóa, dịch vụ dùng cho hoạt động chịu thuế của cơ sở kinh doanh."
+   },
+   {
+    "t": "Thuế GTGT đầu ra",
+    "d": "Số thuế GTGT cơ sở kinh doanh tính trên hàng hóa, dịch vụ bán ra và ghi trên hóa đơn giao cho người mua."
+   },
+   {
+    "t": "Tự cưỡng chế (self-enforcement)",
+    "d": "Đặc tính của thuế GTGT khi lợi ích đối nghịch của người bán và người mua về số ghi trên hóa đơn giúp hạn chế khai sai."
+   },
+   {
+    "t": "Gian lận thương nhân biến mất (missing trader fraud)",
+    "d": "Kiểu gian lận trong đó một công ty thu thuế GTGT từ người mua rồi ngừng hoạt động trước khi nộp vào ngân sách."
+   },
+   {
+    "t": "Hoàn thuế GTGT",
+    "d": "Việc ngân sách trả lại cho cơ sở kinh doanh phần thuế đầu vào chưa khấu trừ hết trong các trường hợp luật quy định."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2024). Luật Thuế giá trị gia tăng số 48/2024/QH15, thông qua ngày 26/11/2024, có hiệu lực từ 1/7/2025."
+   },
+   {
+    "c": "Quốc hội (2025). Luật số 149/2025/QH15 sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng, thông qua ngày 11/12/2025, có hiệu lực từ 1/1/2026."
+   },
+   {
+    "c": "Chính phủ (2025). Nghị định số 181/2025/NĐ-CP ngày 1/7/2025 quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng."
+   },
+   {
+    "c": "Pomeranz, D. (2015). No Taxation without Information: Deterrence and Self-Enforcement in the Value Added Tax. American Economic Review, 105(8), 2539–2569.",
+    "u": "https://doi.org/10.1257/aer.20130393"
+   },
+   {
+    "c": "Naritomi, J. (2019). Consumers as Tax Auditors. American Economic Review, 109(9), 3031–3072.",
+    "u": "https://doi.org/10.1257/aer.20160658"
+   },
+   {
+    "c": "Keen, M., & Smith, S. (2006). VAT Fraud and Evasion: What Do We Know and What Can Be Done? National Tax Journal, 59(4), 861–887."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trong chuỗi ba khâu của bài (bán 100, 150 và 200 chưa thuế, thuế suất 10%), nếu cửa hàng bán lẻ không kê khai doanh thu thì ngân sách mất bao nhiêu tiền thuế?",
+    "o": [
+     "Mất 20, tức toàn bộ thuế của chuỗi",
+     "Mất 5, phần thuế của khâu bán lẻ",
+     "Mất 15, phần thuế hai khâu sau",
+     "Không mất vì đã thu đủ ở khâu trước"
+    ],
+    "a": 1,
+    "why": "Hai khâu trước đã nộp 10 và 5; ngân sách chỉ mất 5 là phần thuế trên giá trị tăng thêm của khâu bán lẻ. Nếu thu một lần ở khâu bán lẻ thì trường hợp này mất cả 20."
+   },
+   {
+    "q": "Vì sao trong giao dịch giữa hai doanh nghiệp nộp thuế theo phương pháp khấu trừ, người bán khó ghi hóa đơn thấp hơn giá thật?",
+    "o": [
+     "Vì người mua cần hóa đơn ghi đủ để khấu trừ đầu vào",
+     "Vì cơ quan thuế kiểm tra từng hóa đơn trước khi phát hành",
+     "Vì giá bán do nhà nước ấn định cho từng ngành hàng",
+     "Vì người bán được hoàn thuế cao hơn khi ghi đúng giá"
+    ],
+    "a": 0,
+    "why": "Người mua chỉ được khấu trừ số thuế ghi trên hóa đơn nên có động cơ đòi ghi đủ, ngược với lợi ích ghi thấp của người bán. Đây là cơ chế tự cưỡng chế, không dựa vào việc kiểm tra từng hóa đơn."
+   },
+   {
+    "q": "Thí nghiệm của Pomeranz (2015) ở Chile cho thấy thư cảnh báo kiểm tra tác động mạnh nhất lên giao dịch nào?",
+    "o": [
+     "Giao dịch nhập khẩu nguyên vật liệu",
+     "Giao dịch giữa các doanh nghiệp lớn",
+     "Giao dịch bán cho người tiêu dùng cuối",
+     "Giao dịch thuộc diện miễn thuế GTGT"
+    ],
+    "a": 2,
+    "why": "Bán cho người tiêu dùng cuối không có bên nào cần hóa đơn để khấu trừ nên trước đó khai thiếu nhiều nhất, và phản ứng mạnh nhất khi bị cảnh báo. Giao dịch giữa doanh nghiệp đã có dấu vết hóa đơn nên tác động nhỏ hơn."
+   },
+   {
+    "q": "Công ty X mua hóa đơn khống của một công ty không có hoạt động thật để tăng thuế đầu vào. Về bản chất kinh tế, hành vi này lợi dụng đặc điểm nào của thuế GTGT?",
+    "o": [
+     "Thuế suất khác nhau giữa các nhóm hàng hóa",
+     "Quyền khấu trừ và hoàn thuế gắn với hóa đơn",
+     "Ngưỡng doanh thu không chịu thuế của hộ kinh doanh",
+     "Thời hạn nộp tờ khai thuế theo tháng hoặc quý"
+    ],
+    "a": 1,
+    "why": "Vì hóa đơn đầu vào trực tiếp làm giảm số thuế phải nộp hoặc tạo quyền được hoàn, nó có giá trị như tiền; hóa đơn khống khai thác đúng điểm này, như Keen và Smith (2006) phân tích."
+   },
+   {
+    "q": "Việc Luật 149/2025/QH15 bỏ điều kiện «người bán đã kê khai, nộp thuế» khi xét hoàn thuế cho người mua phản ánh sự đánh đổi nào?",
+    "o": [
+     "Giữa tăng thuế suất và mở rộng cơ sở thuế",
+     "Giữa chống gian lận và bảo vệ người mua ngay tình",
+     "Giữa thuế trực thu và thuế gián thu trong ngân sách",
+     "Giữa hóa đơn giấy và hóa đơn điện tử khi kê khai"
+    ],
+    "a": 1,
+    "why": "Điều kiện cũ giúp ngăn chuỗi công ty ma nhưng bắt người mua chịu rủi ro về việc nộp thuế của bên bán, điều họ không kiểm soát được; bỏ điều kiện là nghiêng về bảo vệ người mua ngay tình."
+   },
+   {
+    "q": "Chương trình thưởng cho người tiêu dùng lấy hóa đơn ở São Paulo (Naritomi, 2019) nhằm xử lý điểm yếu nào của thuế GTGT?",
+    "o": [
+     "Người mua cuối không có động cơ đòi hóa đơn",
+     "Doanh nghiệp xuất khẩu được hoàn thuế quá chậm",
+     "Thuế suất phổ thông quá cao so với khu vực",
+     "Cơ quan thuế thiếu quyền kiểm tra doanh nghiệp"
+    ],
+    "a": 0,
+    "why": "Người tiêu dùng không được khấu trừ nên không cần hóa đơn, làm đứt chuỗi tự cưỡng chế ở khâu bán lẻ; phần thưởng tạo ra động cơ còn thiếu đó và làm doanh thu kê khai bán lẻ tăng."
+   }
+  ],
+  "think": {
+   "q": "Nếu bạn (hoặc nơi bạn làm việc) nộp thuế GTGT theo phương pháp khấu trừ, hãy chọn ba hóa đơn đầu vào lớn nhất của quý gần đây: nếu cơ quan thuế hỏi, bạn chứng minh giao dịch có thật và đủ điều kiện khấu trừ bằng những gì? Nếu bạn là người tiêu dùng, hãy nghĩ về lần gần nhất bạn không lấy hóa đơn và hệ quả của nó trong chuỗi thuế.",
+   "pts": [
+    "Nêu đủ điều kiện khấu trừ: hóa đơn hợp pháp và chứng từ thanh toán không dùng tiền mặt với khoản từ ngưỡng quy định.",
+    "Liệt kê chứng cứ về giao dịch thật: hợp đồng, biên bản giao nhận, chứng từ vận chuyển, tình trạng hoạt động của bên bán.",
+    "Giải thích rủi ro của người mua khi bên bán dùng hóa đơn không hợp pháp và nghĩa vụ khai bổ sung.",
+    "Chỉ ra vai trò của người tiêu dùng cuối như mắt xích yếu trong chuỗi tự cưỡng chế."
+   ]
+  }
+ },
+ {
+  "id": "thue-05",
+  "dom": "thue",
+  "title": "Hộ kinh doanh sau thuế khoán: ngưỡng 1 tỷ đồng là điểm gãy hay bậc thềm?",
+  "q": "Khi thuế khoán bị bãi bỏ và doanh thu từ 1 tỷ đồng trở xuống không phải nộp thuế, điều gì xảy ra với một hộ có doanh thu vừa vượt ngưỡng, và hộ kinh doanh còn khác doanh nghiệp siêu nhỏ ở điểm nào?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: bỏ khoán không chỉ là đổi cách tính",
+    "p": [
+     "Trong nhiều năm, phần lớn hộ kinh doanh nộp thuế khoán: cơ quan thuế ấn định doanh thu, hộ nộp một số tiền cố định, không cần sổ sách. Nghị quyết 198/2025/QH15 chấm dứt phương pháp khoán từ ngày 1/1/2026 [1]. Từ đó, nghĩa vụ thuế của hộ phụ thuộc vào doanh thu thực tế, và câu hỏi «doanh thu của tôi nằm ở đâu so với ngưỡng» trở thành câu hỏi quan trọng nhất.",
+     "Điều ít người để ý là một ngưỡng có thể được thiết kế theo hai kiểu, và hai kiểu này tạo ra động cơ rất khác nhau cho người kinh doanh."
+    ]
+   },
+   {
+    "h": "Quy định hiện hành: ngưỡng và các nhóm doanh thu",
+    "p": [
+     "Luật Thuế thu nhập cá nhân số 109/2025/QH15 ban đầu ghi ngưỡng doanh thu không phải nộp thuế là 500 triệu đồng một năm. Luật số 09/2026/QH16 ngày 24/4/2026 bỏ con số cố định và giao Chính phủ quy định mức doanh thu, áp dụng từ 1/1/2026 [2]. Nghị định 141/2026/NĐ-CP ngày 29/4/2026, sửa đổi Nghị định 68/2026/NĐ-CP, đặt mức này là 1 tỷ đồng: hộ, cá nhân kinh doanh có doanh thu năm từ 1 tỷ đồng trở xuống không chịu thuế giá trị gia tăng (GTGT) và không phải nộp thuế thu nhập cá nhân (TNCN), nhưng vẫn phải thông báo doanh thu với cơ quan thuế [3].",
+     "Trên ngưỡng, thuế GTGT tính theo tỷ lệ phần trăm trên doanh thu tùy ngành (với phân phối, cung cấp hàng hóa là 1%). Thuế TNCN có hai phương pháp. Hộ có doanh thu đến 3 tỷ đồng được chọn nộp theo tỷ lệ trên doanh thu (với hàng hóa là 0,5%) hoặc theo thu nhập, tức doanh thu trừ chi phí, với thuế suất 15%. Hộ có doanh thu trên 3 tỷ đến 50 tỷ đồng nộp 17% trên thu nhập; trên 50 tỷ đồng nộp 20% [2]. Hộ có doanh thu trên 1 tỷ đồng phải dùng hóa đơn điện tử có mã của cơ quan thuế hoặc hóa đơn khởi tạo từ máy tính tiền [3]."
+    ]
+   },
+   {
+    "h": "Lập luận: điểm gãy và bậc thềm",
+    "p": [
+     "Với thuế TNCN theo tỷ lệ trên doanh thu, luật tính thuế trên **phần doanh thu vượt ngưỡng** [2]. Đây là một điểm gãy (kink): vượt ngưỡng 10 triệu đồng thì chỉ 10 triệu đó chịu thuế. Với thuế GTGT, theo công thức được hướng dẫn phổ biến dựa trên Nghị định 68/2026/NĐ-CP, thuế bằng tỷ lệ phần trăm nhân với toàn bộ doanh thu tính thuế [3]. Nếu đúng như vậy, đây là một bậc thềm (notch): cửa hàng bán lẻ có doanh thu 1 tỷ đồng không nộp gì, còn doanh thu 1,01 tỷ đồng phát sinh khoảng 10,1 triệu đồng thuế GTGT cộng 50 nghìn đồng thuế TNCN, tức 10 triệu đồng doanh thu tăng thêm kéo theo hơn 10 triệu đồng tiền thuế, chưa kể chi phí hóa đơn điện tử và kê khai theo quý.",
+     "Kleven và Waseem (2013) cho thấy bậc thềm tạo ra vùng thu nhập «bị thống trị», nơi người nộp thuế thiệt hơn so với dừng ngay dưới ngưỡng, và dữ liệu Pakistan cho thấy thu nhập kê khai dồn cụm rõ ngay dưới các ngưỡng [4]. Liu và cộng sự (2021) thấy doanh nghiệp Anh dồn cụm ngay dưới ngưỡng đăng ký thuế GTGT [5]. Harju và cộng sự (2019) nghiên cứu ngưỡng tương tự ở Phần Lan và kết luận sự dồn cụm chủ yếu do **chi phí tuân thủ** chứ không phải do thuế suất: khi thuế suất được làm cho tăng dần, doanh nghiệp vẫn né ngưỡng [6]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Dồn cụm dưới ngưỡng có thể là giảm quy mô thật, nhưng cũng có thể là khai thấp doanh thu hoặc tách hộ; các nghiên cứu trên không phải lúc nào cũng tách được hai hiện tượng. Hóa đơn điện tử và việc sàn thương mại điện tử khấu trừ thuế làm việc khai thấp khó hơn, nên kết quả từ Pakistan, Anh hay Phần Lan không thể chuyển nguyên sang Việt Nam. Ngưỡng 1 tỷ đồng mới áp dụng từ năm 2026 nên chưa có dữ liệu để kiểm chứng.",
+     "Ngoài ra, hộ bán cho doanh nghiệp có thể chuyển thuế GTGT vào giá, nên gánh nặng thực của bậc thềm phụ thuộc vào khách hàng của hộ."
+    ]
+   },
+   {
+    "h": "Vận dụng: hộ kinh doanh hay doanh nghiệp siêu nhỏ",
+    "p": [
+     "Khoảng cách về thuế giữa hai hình thức đã thu hẹp. Theo Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15, doanh nghiệp có tổng doanh thu năm không quá 3 tỷ đồng chịu thuế suất 15%, từ trên 3 tỷ đến 50 tỷ đồng chịu 17%, cùng bậc với hộ nộp theo thu nhập. Nghị định 141/2026/NĐ-CP cũng miễn thuế thu nhập doanh nghiệp cho doanh nghiệp có tổng doanh thu năm từ 1 tỷ đồng trở xuống [3]. Nghị quyết 43/2026/QH16 giảm 30% thuế thu nhập phải nộp của kỳ tính thuế 2026 và 2027 cho cá nhân kinh doanh và doanh nghiệp có doanh thu năm không quá 10 tỷ đồng. Vì vậy, sự khác biệt còn lại nằm chủ yếu ở trách nhiệm tài sản, chế độ kế toán và khả năng khấu trừ thuế GTGT đầu vào chứ không ở thuế suất.",
+     "Người sắp chạm ngưỡng nên tự tính số thuế và chi phí tuân thủ ở hai phía của ngưỡng, cộng doanh thu của mọi kênh bán, và tra trực tiếp Điều 3, Điều 4 Nghị định 68/2026/NĐ-CP đã sửa đổi. Luật số 33/2026/QH16 còn thay đổi ngưỡng lựa chọn phương pháp tính thuế từ kỳ tính thuế 2027.",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Thuế khoán với hộ kinh doanh chấm dứt từ 1/1/2026; nghĩa vụ thuế nay dựa trên doanh thu thực tế và hóa đơn.",
+   "Theo Nghị định 141/2026/NĐ-CP, doanh thu năm từ 1 tỷ đồng trở xuống không chịu thuế GTGT và không phải nộp thuế TNCN, nhưng vẫn phải thông báo doanh thu.",
+   "Ngưỡng kiểu điểm gãy chỉ đánh thuế phần vượt; ngưỡng kiểu bậc thềm làm phát sinh thuế trên toàn bộ doanh thu khi vượt một đồng.",
+   "Nghiên cứu quốc tế cho thấy doanh nghiệp dồn cụm dưới ngưỡng đăng ký thuế, phần lớn vì chi phí tuân thủ chứ không chỉ vì thuế suất.",
+   "Thuế suất trên thu nhập của hộ kinh doanh và doanh nghiệp nhỏ hiện cùng bậc 15%, 17%; khác biệt chính nằm ở pháp lý và kế toán."
+  ],
+  "terms": [
+   {
+    "t": "Thuế khoán",
+    "d": "Phương pháp cơ quan thuế ấn định trước doanh thu và số thuế cố định cho hộ kinh doanh, đã chấm dứt từ 1/1/2026."
+   },
+   {
+    "t": "Bậc thềm (notch)",
+    "d": "Ngưỡng mà khi vượt qua, số thuế tăng đột ngột vì thuế tính trên toàn bộ cơ sở thuế chứ không chỉ phần vượt."
+   },
+   {
+    "t": "Dồn cụm (bunching)",
+    "d": "Hiện tượng số người nộp thuế tập trung bất thường ở mức thu nhập hoặc doanh thu ngay dưới một ngưỡng thuế."
+   },
+   {
+    "t": "Chi phí tuân thủ (compliance cost)",
+    "d": "Thời gian và tiền bạc người nộp thuế bỏ ra để ghi sổ, lập hóa đơn, kê khai và nộp thuế, không kể số thuế."
+   },
+   {
+    "t": "Hóa đơn điện tử khởi tạo từ máy tính tiền",
+    "d": "Hóa đơn điện tử lập từ thiết bị hoặc phần mềm bán hàng có kết nối chuyển dữ liệu với cơ quan thuế."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2025). Nghị quyết số 198/2025/QH15 ngày 17/5/2025 về một số cơ chế, chính sách đặc biệt phát triển kinh tế tư nhân."
+   },
+   {
+    "c": "Quốc hội (2025). Luật Thuế thu nhập cá nhân số 109/2025/QH15 ngày 10/12/2025 (Điều 7), được sửa đổi bởi Luật số 09/2026/QH16 ngày 24/4/2026 sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, Luật Thuế giá trị gia tăng, Luật Thuế thu nhập doanh nghiệp và Luật Thuế tiêu thụ đặc biệt."
+   },
+   {
+    "c": "Chính phủ (2026). Nghị định số 68/2026/NĐ-CP ngày 5/3/2026 về chính sách thuế và quản lý thuế đối với hộ kinh doanh, cá nhân kinh doanh, được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CP ngày 29/4/2026."
+   },
+   {
+    "c": "Kleven, H. J., & Waseem, M. (2013). Using Notches to Uncover Optimization Frictions and Structural Elasticities: Theory and Evidence from Pakistan. The Quarterly Journal of Economics, 128(2), 669–723.",
+    "u": "https://doi.org/10.1093/qje/qjt004"
+   },
+   {
+    "c": "Liu, L., Lockwood, B., Almunia, M., & Tam, E. H. F. (2021). VAT Notches, Voluntary Registration, and Bunching: Theory and U.K. Evidence. The Review of Economics and Statistics, 103(1), 151–164."
+   },
+   {
+    "c": "Harju, J., Matikka, T., & Rauhanen, T. (2019). Compliance costs vs. tax incentives: Why do entrepreneurs respond to size-based regulations? Journal of Public Economics, 173, 139–164."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một ngưỡng thuế được gọi là «bậc thềm» khi nào?",
+    "o": [
+     "Khi vượt ngưỡng thì chỉ riêng phần vượt mới bị đánh thuế",
+     "Khi vượt ngưỡng thì thuế tính trên toàn bộ doanh thu",
+     "Khi ngưỡng được điều chỉnh hằng năm theo lạm phát",
+     "Khi ngưỡng chỉ áp dụng cho các doanh nghiệp quy mô lớn"
+    ],
+    "a": 1,
+    "why": "Bậc thềm làm nghĩa vụ thuế nhảy vọt vì thuế tính trên toàn bộ cơ sở thuế khi vượt ngưỡng. Trường hợp chỉ đánh thuế phần vượt là điểm gãy, không tạo ra cú nhảy đó."
+   },
+   {
+    "q": "Chị Thu bán tạp hóa, doanh thu 11 tháng đã đạt 980 triệu đồng. Dựa trên bài học, việc nào hợp lý nhất trước khi quyết định có nhận thêm đơn lớn trong tháng 12?",
+    "o": [
+     "Nhận ngay vì thuế chỉ tính trên phần vượt ngưỡng",
+     "Từ chối ngay vì vượt ngưỡng thì chắc chắn sẽ bị lỗ",
+     "Tính thuế và chi phí tuân thủ ở hai phía của ngưỡng",
+     "Chuyển đơn sang năm sau bằng cách lùi ngày hóa đơn"
+    ],
+    "a": 2,
+    "why": "Cần so sánh cụ thể số thuế GTGT, TNCN và chi phí hóa đơn, kê khai phát sinh với lợi nhuận của đơn hàng. Lùi ngày hóa đơn là ghi sai thời điểm giao dịch, một hành vi vi phạm chứ không phải cách xử lý."
+   },
+   {
+    "q": "Harju và cộng sự (2019) kết luận điều gì về lý do doanh nghiệp nhỏ ở Phần Lan dừng dưới ngưỡng đăng ký thuế GTGT?",
+    "o": [
+     "Chủ yếu vì thuế suất GTGT ở Phần Lan quá cao",
+     "Chủ yếu vì chi phí tuân thủ khi phải đăng ký",
+     "Chủ yếu vì thiếu vốn để mở rộng quy mô kinh doanh",
+     "Chủ yếu vì cơ quan thuế không cho vượt ngưỡng"
+    ],
+    "a": 1,
+    "why": "Khi thuế suất được làm cho tăng dần mà doanh nghiệp vẫn né ngưỡng, các tác giả kết luận chi phí tuân thủ là động cơ chính. Phương án thuế suất cao là cách giải thích trực giác nhưng không khớp với bằng chứng này."
+   },
+   {
+    "q": "Hộ kinh doanh có doanh thu năm 800 triệu đồng trong năm 2026 có nghĩa vụ gì theo Nghị định 68/2026/NĐ-CP đã sửa đổi?",
+    "o": [
+     "Không phải làm bất cứ thủ tục gì với cơ quan thuế",
+     "Nộp thuế khoán theo mức cơ quan thuế ấn định",
+     "Thông báo doanh thu dù không phải nộp thuế",
+     "Nộp thuế GTGT nhưng được miễn hẳn thuế TNCN"
+    ],
+    "a": 2,
+    "why": "Doanh thu từ 1 tỷ đồng trở xuống không chịu thuế GTGT và không phải nộp thuế TNCN, nhưng hộ vẫn phải thông báo doanh thu. Thuế khoán đã chấm dứt từ 1/1/2026."
+   },
+   {
+    "q": "Một người cân nhắc giữa giữ hình thức hộ kinh doanh và lập công ty, với doanh thu dự kiến 2,5 tỷ đồng một năm. Theo bài học, yếu tố nào còn tạo khác biệt lớn giữa hai hình thức?",
+    "o": [
+     "Thuế suất trên thu nhập chênh nhau rất xa",
+     "Trách nhiệm tài sản và chế độ kế toán",
+     "Chỉ doanh nghiệp mới phải dùng hóa đơn điện tử",
+     "Chỉ hộ kinh doanh mới phải kê khai theo quý"
+    ],
+    "a": 1,
+    "why": "Ở mức doanh thu này, hộ nộp theo thu nhập và doanh nghiệp đều chịu thuế suất 15%, và hộ trên 1 tỷ đồng cũng phải dùng hóa đơn điện tử; khác biệt còn lại chủ yếu là trách nhiệm tài sản, kế toán và khấu trừ GTGT."
+   },
+   {
+    "q": "Vì sao chưa thể khẳng định hộ kinh doanh Việt Nam sẽ dồn cụm dưới ngưỡng 1 tỷ đồng như doanh nghiệp ở Anh hay Pakistan?",
+    "o": [
+     "Vì ngưỡng mới áp dụng từ 2026 và môi trường dữ liệu thuế khác",
+     "Vì hộ kinh doanh Việt Nam không quan tâm đến số thuế phải nộp",
+     "Vì luật cấm công bố nghiên cứu về doanh thu của hộ kinh doanh",
+     "Vì ngưỡng 1 tỷ đồng cao hơn mọi ngưỡng đăng ký thuế trên thế giới"
+    ],
+    "a": 0,
+    "why": "Chưa có dữ liệu sau khi ngưỡng có hiệu lực, và hóa đơn điện tử cùng cơ chế khấu trừ qua sàn làm việc khai thấp khó hơn so với bối cảnh của các nghiên cứu nước ngoài."
+   }
+  ],
+  "think": {
+   "q": "Giả sử bạn (hoặc người thân) đang kinh doanh với doanh thu năm xấp xỉ 1 tỷ đồng. Hãy lập bảng so sánh hai kịch bản: dừng dưới ngưỡng và vượt ngưỡng 20%. Mỗi kịch bản phát sinh những loại thuế, nghĩa vụ và chi phí nào, và lựa chọn nào hợp lý về kinh tế?",
+   "pts": [
+    "Xác định đúng doanh thu tính ngưỡng: cộng mọi kênh bán và tính theo năm.",
+    "Tính riêng thuế GTGT và thuế TNCN ở kịch bản vượt ngưỡng, chỉ rõ khoản nào tính trên toàn bộ, khoản nào tính trên phần vượt.",
+    "Cộng chi phí tuân thủ: hóa đơn điện tử, sổ sách, kê khai theo quý.",
+    "So với lợi nhuận tăng thêm từ phần doanh thu vượt để kết luận.",
+    "Nêu rõ cần tra văn bản hiện hành và không dùng cách ghi sai thời điểm, tách hộ để né ngưỡng."
+   ]
+  }
+ },
+ {
+  "id": "thue-06",
+  "dom": "thue",
+  "title": "Bán hàng trên sàn: vì sao nhà nước thu thuế qua nền tảng thay vì từng người bán",
+  "q": "Vì sao sàn thương mại điện tử lại khấu trừ thuế trên từng đơn hàng khi chưa biết người bán có vượt ngưỡng chịu thuế hay không, và người bán cần hiểu gì để không nộp thừa hoặc khai thiếu?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: một cơ chế thu trước, tính lại sau",
+    "p": [
+     "Từ ngày 1/7/2025, theo Nghị định 117/2025/NĐ-CP, các sàn thương mại điện tử có chức năng đặt hàng trực tuyến và thanh toán bắt đầu khấu trừ, nộp thay thuế cho hộ, cá nhân bán hàng trên sàn. Cơ chế này được đưa lên tầm luật tại Luật Quản lý thuế số 108/2025/QH15 và được hướng dẫn tại Nghị định 252/2026/NĐ-CP từ ngày 1/7/2026 [1][2].",
+     "Điểm dễ gây thắc mắc: sàn khấu trừ trên từng giao dịch, trong khi pháp luật lại cho hộ có doanh thu năm từ 1 tỷ đồng trở xuống không phải nộp thuế giá trị gia tăng (GTGT) và thuế thu nhập cá nhân (TNCN). Sàn không biết tổng doanh thu cả năm của người bán trên mọi kênh, vậy tại sao vẫn thu?"
+    ]
+   },
+   {
+    "h": "Lập luận: doanh nghiệp là «trung gian thu thuế»",
+    "p": [
+     "Kleven, Kreiner và Saez (2016) lập luận rằng các nhà nước hiện đại thu được nhiều thuế chủ yếu vì họ thu qua doanh nghiệp lớn chứ không qua từng cá nhân. Doanh nghiệp lớn có sổ sách, có nhiều nhân viên cùng biết số liệu, nên khó thông đồng che giấu; cơ quan thuế chỉ cần giám sát một số ít đầu mối thay vì hàng triệu người [5].",
+     "Bằng chứng thực nghiệm đi cùng hướng đó. Thí nghiệm kiểm tra thuế ngẫu nhiên của Kleven và cộng sự (2011) ở Đan Mạch cho thấy thu nhập được bên thứ ba báo cáo hầu như không bị khai thiếu, còn thu nhập tự khai bị khai thiếu đáng kể [4]. Người bán hàng trực tuyến nhỏ lẻ thuộc đúng nhóm tự khai. Báo cáo của OECD (2019) về vai trò của nền tảng số trong thu thuế GTGT đề xuất các mô hình từ chia sẻ dữ liệu đến coi nền tảng là bên chịu trách nhiệm thu thuế, với cùng lý do: nền tảng nắm dữ liệu giao dịch và dòng tiền [6]."
+    ]
+   },
+   {
+    "h": "Cơ chế theo quy định hiện hành",
+    "p": [
+     "Theo Nghị định 252/2026/NĐ-CP, chủ quản nền tảng có chức năng đặt hàng và thanh toán khấu trừ thuế tại thời điểm xác nhận giao dịch thành công và chấp nhận thanh toán. Số thuế bằng tỷ lệ phần trăm theo pháp luật thuế tương ứng nhân với doanh thu của từng giao dịch; khi không xác định được giao dịch là hàng hóa hay dịch vụ thì áp dụng mức tỷ lệ cao nhất [2]. Với cá nhân cư trú bán hàng hóa, tỷ lệ theo luật là 1% thuế GTGT và 0,5% thuế TNCN trên doanh thu; dịch vụ và sản phẩm nội dung số chịu tỷ lệ cao hơn [3].",
+     "Nếu nền tảng không có đủ chức năng đặt hàng và thanh toán, chẳng hạn bán qua mạng xã hội rồi nhận chuyển khoản trực tiếp, người bán tự khai, tự nộp [1]. Dù bán qua kênh nào, ngưỡng 1 tỷ đồng được xét trên **tổng doanh thu của mọi kênh** trong năm.",
+     "Phần «tính lại» diễn ra cuối năm. Theo hướng dẫn của Cục Thuế được báo chí đưa tin tháng 11/2026, hộ có doanh thu thực tế cả năm từ 1 tỷ đồng trở xuống kê khai trên mẫu 01/TKN-CNKD tổng doanh thu, số thuế đã nộp và số thuế sàn đã khấu trừ; phần đã khấu trừ được coi là nộp thừa, hộ chọn hoàn trả hoặc bù trừ. Doanh thu trên sàn được tính gộp, trước khi trừ phí sàn, phí quảng cáo và hoa hồng tiếp thị liên kết."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thu trước rồi hoàn sau có cái giá. Người bán nhỏ bị giữ vốn lưu động trong năm và phải làm thủ tục mới lấy lại tiền; nghiên cứu về khấu trừ thừa ở các nước cho thấy nhiều người chậm hoặc không làm thủ tục này. Tỷ lệ cố định trên doanh thu cũng không phản ánh biên lợi nhuận: người bán có biên mỏng chịu gánh nặng trên lợi nhuận cao hơn người có biên dày.",
+     "Cơ chế chỉ phủ được giao dịch đi qua nền tảng có thanh toán. Nếu khấu trừ làm giá trên sàn kém cạnh tranh, một phần giao dịch có thể dịch sang kênh khó quan sát hơn; mức độ dịch chuyển này ở Việt Nam chưa có số liệu công bố mà bài này tra cứu được. Các nghiên cứu [4][5] dựa trên bối cảnh nước phát triển, nên chỉ nên xem là cơ sở lý thuyết cho thiết kế chính sách chứ không phải bằng chứng về hiệu quả tại Việt Nam."
+    ]
+   },
+   {
+    "h": "Vận dụng cho người bán và người làm nội dung",
+    "p": [
+     "Một, coi số thuế sàn khấu trừ là khoản tạm nộp: lưu báo cáo đối soát, chứng từ khấu trừ của từng sàn để cuối năm bù trừ hoặc đề nghị hoàn. Hai, tự cộng doanh thu gộp của mọi kênh (cửa hàng, các sàn, mạng xã hội, livestream) để biết mình ở phía nào của ngưỡng; doanh thu thấp trên từng sàn không có nghĩa là tổng doanh thu dưới ngưỡng. Ba, thu nhập từ quảng cáo, tiếp thị liên kết và sản phẩm nội dung số được Luật 109/2025/QH15 xếp vào thu nhập kinh doanh với tỷ lệ thuế riêng [3]; người nhận tiền từ nền tảng nước ngoài cần xác định ai là bên khấu trừ, nếu không có thì phải tự khai.",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Nền tảng có chức năng đặt hàng và thanh toán khấu trừ, khai thay và nộp thay thuế trên từng giao dịch của hộ, cá nhân kinh doanh.",
+   "Số thuế sàn khấu trừ là khoản tạm nộp; nghĩa vụ cuối cùng xét theo tổng doanh thu cả năm trên mọi kênh.",
+   "Nhà nước thu qua nền tảng vì bên thứ ba nắm dữ liệu và dòng tiền, nơi việc khai thiếu khó xảy ra hơn hẳn so với tự khai.",
+   "Doanh thu tính thuế trên sàn là doanh thu gộp, trước khi trừ phí sàn, quảng cáo và hoa hồng.",
+   "Bán qua kênh không có chức năng thanh toán thì người bán tự khai, tự nộp."
+  ],
+  "terms": [
+   {
+    "t": "Khấu trừ, nộp thay",
+    "d": "Việc chủ quản nền tảng giữ lại tiền thuế từ doanh thu của người bán và nộp vào ngân sách thay cho người bán."
+   },
+   {
+    "t": "Trung gian thu thuế (fiscal intermediary)",
+    "d": "Tổ chức đứng giữa người nộp thuế và nhà nước, thực hiện việc báo cáo thông tin hoặc thu hộ thuế."
+   },
+   {
+    "t": "Doanh thu gộp",
+    "d": "Tổng số tiền bán hàng trước khi trừ phí nền tảng, quảng cáo, hoa hồng và các chi phí khác."
+   },
+   {
+    "t": "Nền tảng có chức năng đặt hàng trực tuyến và thanh toán",
+    "d": "Nền tảng mà người mua vừa đặt hàng vừa trả tiền qua hệ thống của nền tảng, nên nền tảng kiểm soát được dòng tiền."
+   },
+   {
+    "t": "Sản phẩm nội dung số",
+    "d": "Sản phẩm và dịch vụ số như giải trí, trò chơi, phim, ảnh, nhạc, quảng cáo số, được luật xếp thành một nhóm ngành tính thuế riêng."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2025). Luật Quản lý thuế số 108/2025/QH15, thông qua ngày 10/12/2025, có hiệu lực từ 1/7/2026 (quy định về khai thuế, hóa đơn điện tử của hộ, cá nhân kinh doanh trên nền tảng thương mại điện tử có hiệu lực từ 1/1/2026)."
+   },
+   {
+    "c": "Chính phủ (2026). Nghị định số 252/2026/NĐ-CP ngày 30/6/2026 quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế (Điều 43, Điều 44), có hiệu lực từ 1/7/2026."
+   },
+   {
+    "c": "Quốc hội (2025). Luật Thuế thu nhập cá nhân số 109/2025/QH15 ngày 10/12/2025 (Điều 7); Quốc hội (2024). Luật Thuế giá trị gia tăng số 48/2024/QH15 ngày 26/11/2024."
+   },
+   {
+    "c": "Kleven, H. J., Knudsen, M. B., Kreiner, C. T., Pedersen, S., & Saez, E. (2011). Unwilling or Unable to Cheat? Evidence From a Tax Audit Experiment in Denmark. Econometrica, 79(3), 651–692.",
+    "u": "https://doi.org/10.3982/ECTA9113"
+   },
+   {
+    "c": "Kleven, H. J., Kreiner, C. T., & Saez, E. (2016). Why Can Modern Governments Tax So Much? An Agency Model of Firms as Fiscal Intermediaries. Economica, 83(330), 219–246."
+   },
+   {
+    "c": "OECD (2019). The Role of Digital Platforms in the Collection of VAT/GST on Online Sales. OECD Publishing, Paris."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Anh Quân bán hàng trên hai sàn và tại cửa hàng, tổng doanh thu cả năm 900 triệu đồng; các sàn đã khấu trừ thuế trên từng đơn. Theo cơ chế nêu trong bài, số thuế đã bị khấu trừ được xử lý thế nào?",
+    "o": [
+     "Là thuế cuối cùng, không được xem xét lại khi kê khai cuối năm",
+     "Được coi là nộp thừa, hoàn hoặc bù trừ khi kê khai cuối năm",
+     "Sàn tự động trả lại vào ví của người bán vào cuối mỗi tháng",
+     "Chuyển thành khoản phạt vì anh bán trên nhiều kênh cùng lúc"
+    ],
+    "a": 1,
+    "why": "Doanh thu cả năm từ 1 tỷ đồng trở xuống không phải nộp thuế GTGT và TNCN, nên số đã khấu trừ là nộp thừa và được hoàn hoặc bù trừ qua tờ khai cuối năm. Sàn không tự hoàn; người bán phải kê khai."
+   },
+   {
+    "q": "Vì sao sàn khấu trừ thuế ngay trên từng đơn hàng dù chưa biết người bán có vượt ngưỡng 1 tỷ đồng hay không?",
+    "o": [
+     "Vì sàn không biết tổng doanh thu cả năm trên mọi kênh của người bán",
+     "Vì ngưỡng 1 tỷ đồng không áp dụng cho hoạt động bán hàng trực tuyến trên sàn",
+     "Vì sàn được giữ lại số thuế này như một khoản phí dịch vụ thu hộ",
+     "Vì người bán trên sàn luôn bị coi là doanh nghiệp chứ không phải hộ"
+    ],
+    "a": 0,
+    "why": "Sàn chỉ thấy giao dịch trên nền tảng của mình, không biết doanh thu ở kênh khác, nên cơ chế là thu trước theo giao dịch và tính lại theo năm. Ngưỡng 1 tỷ đồng vẫn áp dụng cho người bán trực tuyến."
+   },
+   {
+    "q": "Chị Mai bán mỹ phẩm qua trang cá nhân trên mạng xã hội, khách chuyển khoản thẳng vào tài khoản của chị. Nghĩa vụ kê khai thuộc về ai?",
+    "o": [
+     "Mạng xã hội, vì là nơi diễn ra giao dịch mua bán này",
+     "Ngân hàng, vì là nơi nhận tiền thanh toán của khách",
+     "Chị Mai, vì nền tảng không có chức năng thanh toán",
+     "Người mua, vì là bên trả tiền cuối cùng cho món hàng"
+    ],
+    "a": 2,
+    "why": "Cơ chế khấu trừ, nộp thay chỉ áp dụng với nền tảng có đủ chức năng đặt hàng và thanh toán; ngoài trường hợp đó người bán tự khai, tự nộp. Ngân hàng và người mua không có nghĩa vụ khai thay."
+   },
+   {
+    "q": "Một shop có doanh thu trên sàn 1,2 tỷ đồng nhưng sau khi trừ phí sàn và quảng cáo chỉ thực nhận 950 triệu đồng. Khi xét ngưỡng chịu thuế, con số nào được dùng?",
+    "o": [
+     "950 triệu, vì là tiền shop thực nhận",
+     "1,2 tỷ, vì doanh thu tính gộp trước phí",
+     "Trung bình cộng của hai con số trên",
+     "Lợi nhuận sau khi trừ giá vốn hàng bán"
+    ],
+    "a": 1,
+    "why": "Theo hướng dẫn của cơ quan thuế nêu trong bài, doanh thu trên sàn tính gộp trước khi trừ phí sàn, quảng cáo và hoa hồng. Dùng tiền thực nhận là lỗi dễ khiến người bán tưởng mình còn dưới ngưỡng."
+   },
+   {
+    "q": "Lập luận của Kleven, Kreiner và Saez (2016) giải thích điều gì về việc giao nghĩa vụ khấu trừ cho nền tảng?",
+    "o": [
+     "Thu qua ít đầu mối lớn có sổ sách dễ giám sát hơn hàng triệu cá nhân",
+     "Nền tảng lớn có nghĩa vụ đạo đức phải đóng góp cho ngân sách nhiều hơn",
+     "Cá nhân kinh doanh nhỏ lẻ thường không có đủ tiền để tự nộp thuế",
+     "Thuế thu qua nền tảng có thuế suất thấp hơn so với thuế tự khai"
+    ],
+    "a": 0,
+    "why": "Các tác giả cho rằng doanh nghiệp lớn có nhiều người cùng biết số liệu nên khó che giấu, và cơ quan thuế chỉ cần giám sát ít đầu mối. Lập luận này nói về khả năng cưỡng chế, không phải về đạo đức hay thuế suất."
+   },
+   {
+    "q": "Hạn chế nào của cơ chế khấu trừ theo tỷ lệ cố định trên doanh thu được nêu trong bài?",
+    "o": [
+     "Không thu được thuế từ những người bán có doanh thu rất cao",
+     "Gánh nặng trên lợi nhuận nặng hơn với người bán biên mỏng",
+     "Buộc người bán phải lập công ty mới được bán hàng",
+     "Làm thuế suất tăng dần theo số lượng đơn hàng bán ra"
+    ],
+    "a": 1,
+    "why": "Tỷ lệ cố định trên doanh thu không tính đến chi phí, nên cùng một mức thuế chiếm phần lớn hơn trong lợi nhuận của người bán biên mỏng. Tỷ lệ này không tăng theo số đơn hàng."
+   }
+  ],
+  "think": {
+   "q": "Nếu bạn có thu nhập từ bán hàng trực tuyến, tiếp thị liên kết hoặc làm nội dung (hoặc đang định bắt đầu), hãy vẽ sơ đồ dòng tiền của mình: tiền đi qua những nền tảng nào, ai là bên khấu trừ thuế ở mỗi dòng, dòng nào bạn phải tự khai, và cuối năm bạn cần những dữ liệu gì để xác định đúng nghĩa vụ?",
+   "pts": [
+    "Liệt kê đủ các kênh và phân loại: nền tảng có đặt hàng và thanh toán, nền tảng nước ngoài, kênh nhận tiền trực tiếp.",
+    "Xác định bên khấu trừ ở từng kênh và phần phải tự khai.",
+    "Tính tổng doanh thu gộp mọi kênh để so với ngưỡng, không dùng tiền thực nhận sau phí.",
+    "Nêu chứng từ cần lưu: báo cáo đối soát, chứng từ khấu trừ, sao kê.",
+    "Nêu thủ tục cuối năm để bù trừ hoặc đề nghị hoàn nếu nộp thừa, hoặc nộp thêm nếu thiếu."
+   ]
+  }
+ },
+ {
+  "id": "thue-07",
+  "dom": "thue",
+  "title": "Tránh thuế, trốn thuế và mức sàn 15%: thuế tối thiểu toàn cầu đổi luật chơi ra sao",
+  "q": "Nếu một tập đoàn chuyển lợi nhuận sang nơi thuế thấp mà không phạm luật nước nào, thì vấn đề nằm ở đâu, và vì sao Việt Nam lại tự thu thêm thuế từ chính những doanh nghiệp mình đang ưu đãi?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: hợp pháp ở từng nước, bất thường trên toàn cầu",
+    "p": [
+     "**Trốn thuế** (tax evasion) là vi phạm pháp luật: che giấu doanh thu, dùng hóa đơn không hợp pháp, khai sai để giảm số thuế phải nộp. Ở Việt Nam, hành vi này bị xử lý theo pháp luật quản lý thuế và có thể bị truy cứu theo Điều 200 Bộ luật Hình sự. **Tránh thuế** (tax avoidance) thì khác: sắp xếp giao dịch đúng câu chữ của luật để nộp ít hơn mức mà nhà làm luật dự tính.",
+     "Vùng xám lớn nhất là **chuyển giá** (transfer pricing). Các công ty trong cùng tập đoàn mua bán với nhau theo giá nội bộ; chỉ cần đặt giá sao cho lợi nhuận dồn về nơi thuế thấp là gánh nặng thuế toàn cầu giảm, trong khi từng tờ khai ở từng nước đều hợp lệ về hình thức. Tørsløv, Wier và Zucman (2023) ước tính khoảng 36% lợi nhuận của các tập đoàn đa quốc gia phát sinh ngoài nước đặt trụ sở đã được chuyển về các thiên đường thuế trong năm 2015 [5]."
+    ]
+   },
+   {
+    "h": "Lớp phòng vệ thứ nhất: nguyên tắc giao dịch độc lập",
+    "p": [
+     "Công cụ truyền thống là **nguyên tắc giao dịch độc lập** (arm's length principle): giá giữa các bên liên kết phải tương đương giá giữa các bên độc lập trong điều kiện tương tự. Ở Việt Nam, Nghị định 255/2026/NĐ-CP ngày 30/6/2026 quy định về quản lý thuế đối với giao dịch liên kết, thay thế Nghị định 132/2020/NĐ-CP và áp dụng từ kỳ tính thuế thu nhập doanh nghiệp năm 2026; theo cơ quan thuế, nghị định mới kế thừa cơ bản các nguyên tắc cũ, gồm nghĩa vụ kê khai và lập hồ sơ xác định giá [3].",
+     "Giới hạn của công cụ này là thực tiễn: với tài sản vô hình như thương hiệu, bằng sáng chế, thuật toán, thường không có giao dịch độc lập nào để so sánh."
+    ]
+   },
+   {
+    "h": "Lớp phòng vệ thứ hai: mức sàn 15%",
+    "p": [
+     "Tháng 10/2021, hơn 130 nước và vùng lãnh thổ trong Diễn đàn hợp tác thực hiện BEPS của OECD/G20 đồng thuận Giải pháp hai trụ cột; Trụ cột hai đặt thuế suất thực tế tối thiểu 15% cho các tập đoàn đa quốc gia có doanh thu hợp nhất từ 750 triệu euro trở lên [4]. Ý tưởng là thay vì tranh cãi giá từng giao dịch, cứ nơi nào thuế suất thực tế dưới 15% thì có nước được quyền thu phần chênh lệch.",
+     "Việt Nam áp dụng từ năm tài chính 2024 theo Nghị quyết 107/2023/QH15, với hai quy định: thuế thu nhập doanh nghiệp bổ sung tối thiểu nội địa đạt chuẩn (QDMTT), thu từ đơn vị thuộc tập đoàn nước ngoài hoạt động tại Việt Nam có thuế suất thực tế dưới 15%, và quy định tổng hợp thu nhập chịu thuế tối thiểu (IIR), áp cho tập đoàn có công ty mẹ tại Việt Nam [1]. Nghị định 236/2025/NĐ-CP ngày 29/8/2025 hướng dẫn chi tiết [2].",
+     "Lô-gích của việc «tự thu thêm»: nếu một doanh nghiệp đang hưởng ưu đãi có thuế suất thực tế 8% mà Việt Nam không thu phần chênh lệch, nước của công ty mẹ sẽ thu thay. Ưu đãi thuế khi đó không còn giữ lại lợi ích cho nhà đầu tư mà chỉ chuyển nguồn thu sang ngân sách nước khác."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, mức sàn không xóa cạnh tranh thuế. Quy tắc cho phép loại trừ một phần thu nhập gắn với tài sản hữu hình và quỹ lương, và các nước có thể chuyển từ ưu đãi thuế sang trợ cấp, hỗ trợ chi phí. Việt Nam đã lập Quỹ Hỗ trợ đầu tư theo Nghị định 182/2024/NĐ-CP. Hiệu quả ròng của mức sàn đối với nguồn thu của nước đang phát triển vẫn là đề tài tranh luận.",
+     "Thứ hai, phạm vi không còn phổ quát. Ngày 5/1/2026, Diễn đàn công bố gói «song hành» (side-by-side), theo đó tập đoàn có công ty mẹ tại nước có chế độ thuế được công nhận đủ điều kiện, hiện chỉ có Mỹ, được miễn phần lớn quy tắc Trụ cột hai [6]. Giới chuyên môn chia rẽ: một phía coi đây là thỏa hiệp cần thiết để giữ hệ thống, phía kia cho rằng nó làm suy yếu nguyên tắc sân chơi bình đẳng.",
+     "Thứ ba, con số 36% của Tørsløv và cộng sự là ước lượng từ số liệu vĩ mô, nhạy với giả định; các nghiên cứu dùng dữ liệu vi mô thường cho mức thấp hơn. Ranh giới giữa tránh thuế và trốn thuế cũng không cố định: cùng một cấu trúc có thể bị đánh giá lại khi cơ quan thuế áp dụng nguyên tắc bản chất quyết định hình thức."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Người làm trong doanh nghiệp có vốn nước ngoài hoặc trong chuỗi cung ứng của họ nên hiểu rằng giá trị của ưu đãi thuế đã thay đổi: với tập đoàn thuộc diện áp dụng, lợi ích nằm ở các khoản hỗ trợ ngoài thuế và ở phần thu nhập được loại trừ. Người làm kế toán, tài chính ở doanh nghiệp có giao dịch với bên liên kết, kể cả doanh nghiệp trong nước, cần biết nghĩa vụ kê khai và lập hồ sơ phát sinh từ quan hệ liên kết chứ không từ quy mô.",
+     "Khi đọc tin «tập đoàn X nộp thuế rất ít», câu hỏi đúng không phải là «có phạm luật không» mà là «lợi nhuận được ghi nhận ở đâu và hoạt động thật diễn ra ở đâu».",
+     "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
+    ]
+   }
+  ],
+  "keys": [
+   "Trốn thuế là vi phạm pháp luật; tránh thuế là sắp xếp hợp lệ về hình thức để nộp ít hơn mức nhà làm luật dự tính.",
+   "Chuyển giá khai thác giá nội bộ giữa các bên liên kết; nguyên tắc giao dịch độc lập là công cụ kiểm soát truyền thống nhưng khó áp với tài sản vô hình.",
+   "Thuế tối thiểu toàn cầu đặt thuế suất thực tế sàn 15% cho tập đoàn có doanh thu hợp nhất từ 750 triệu euro, Việt Nam áp dụng từ năm tài chính 2024.",
+   "Việt Nam thu thuế bổ sung nội địa vì nếu không thu, phần chênh lệch sẽ do nước của công ty mẹ thu.",
+   "Mức sàn không chấm dứt cạnh tranh thuế: còn phần loại trừ theo hoạt động thật, trợ cấp thay ưu đãi và ngoại lệ theo gói song hành năm 2026."
+  ],
+  "terms": [
+   {
+    "t": "Trốn thuế (tax evasion)",
+    "d": "Hành vi vi phạm pháp luật nhằm không nộp hoặc nộp thiếu thuế, như che giấu doanh thu hoặc dùng chứng từ không hợp pháp."
+   },
+   {
+    "t": "Tránh thuế (tax avoidance)",
+    "d": "Việc sắp xếp giao dịch phù hợp câu chữ của luật để giảm số thuế, thường trái với mục đích của quy định."
+   },
+   {
+    "t": "Chuyển giá (transfer pricing)",
+    "d": "Việc xác định giá giao dịch giữa các bên liên kết, có thể bị dùng để dịch chuyển lợi nhuận sang nơi thuế thấp."
+   },
+   {
+    "t": "Nguyên tắc giao dịch độc lập (arm's length principle)",
+    "d": "Yêu cầu giá giữa các bên liên kết phải tương đương giá giữa các bên độc lập trong điều kiện tương tự."
+   },
+   {
+    "t": "Thuế suất thực tế (effective tax rate)",
+    "d": "Tỷ lệ giữa số thuế thu nhập thực nộp và lợi nhuận, khác với thuế suất danh nghĩa ghi trong luật."
+   },
+   {
+    "t": "QDMTT (Qualified Domestic Minimum Top-up Tax)",
+    "d": "Thuế bổ sung tối thiểu nội địa đạt chuẩn, do nước nơi phát sinh lợi nhuận tự thu phần chênh lệch đến mức 15%."
+   }
+  ],
+  "src": [
+   {
+    "c": "Quốc hội (2023). Nghị quyết số 107/2023/QH15 ngày 29/11/2023 về việc áp dụng thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu, có hiệu lực từ 1/1/2024."
+   },
+   {
+    "c": "Chính phủ (2025). Nghị định số 236/2025/NĐ-CP ngày 29/8/2025 quy định chi tiết một số điều của Nghị quyết số 107/2023/QH15, có hiệu lực từ 15/10/2025."
+   },
+   {
+    "c": "Chính phủ (2026). Nghị định số 255/2026/NĐ-CP ngày 30/6/2026 quy định về quản lý thuế đối với doanh nghiệp có giao dịch liên kết, có hiệu lực từ 1/7/2026, thay thế Nghị định số 132/2020/NĐ-CP ngày 5/11/2020."
+   },
+   {
+    "c": "OECD (2021). Statement on a Two-Pillar Solution to Address the Tax Challenges Arising from the Digitalisation of the Economy, ngày 8/10/2021. OECD/G20 Inclusive Framework on BEPS."
+   },
+   {
+    "c": "Tørsløv, T., Wier, L., & Zucman, G. (2023). The Missing Profits of Nations. The Review of Economic Studies, 90(3), 1499–1534.",
+    "u": "https://doi.org/10.1093/restud/rdac049"
+   },
+   {
+    "c": "OECD/G20 Inclusive Framework on BEPS (2026). Gói «Side-by-Side» về Trụ cột hai (Global Anti-Base Erosion Model Rules), công bố ngày 5/1/2026. OECD, Paris."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Công ty con tại Việt Nam trả phí bản quyền thương hiệu rất cao cho một công ty cùng tập đoàn đặt ở nơi thuế thấp; hợp đồng, hóa đơn và tờ khai đều đầy đủ. Xét theo các khái niệm trong bài, tình huống này trước hết thuộc về:",
+    "o": [
+     "Trốn thuế, vì số thuế nộp tại Việt Nam giảm đi rõ rệt",
+     "Vấn đề chuyển giá, cần xét theo nguyên tắc giao dịch độc lập",
+     "Hoạt động bình thường, cơ quan thuế không có quyền xem xét lại giá",
+     "Vi phạm thuế tối thiểu toàn cầu, bị phạt 15% doanh thu"
+    ],
+    "a": 1,
+    "why": "Chứng từ hợp lệ nên chưa thể gọi là trốn thuế, nhưng giá giữa các bên liên kết phải tương đương giá thị trường và cơ quan thuế có quyền điều chỉnh. Thuế tối thiểu toàn cầu là thuế bổ sung trên lợi nhuận, không phải khoản phạt trên doanh thu."
+   },
+   {
+    "q": "Một doanh nghiệp thuộc tập đoàn nước ngoài có doanh thu hợp nhất trên 750 triệu euro, đang hưởng ưu đãi nên thuế suất thực tế tại Việt Nam là 9%. Nếu Việt Nam không áp dụng thuế bổ sung nội địa thì điều gì xảy ra theo thiết kế của Trụ cột hai?",
+    "o": [
+     "Doanh nghiệp tiếp tục hưởng trọn mức 9% như trước đây",
+     "Nước của công ty mẹ có thể thu phần chênh lệch đến 15%",
+     "Doanh nghiệp buộc phải chuyển trụ sở chính ra khỏi Việt Nam",
+     "OECD thu phần chênh lệch rồi phân bổ lại cho các nước"
+    ],
+    "a": 1,
+    "why": "Quy tắc tổng hợp thu nhập cho phép nước của công ty mẹ thu phần thiếu so với 15%, nên ưu đãi không còn đến tay nhà đầu tư. OECD không phải cơ quan thu thuế; đó là lý do Việt Nam chọn tự thu."
+   },
+   {
+    "q": "Điểm khác nhau cốt lõi giữa trốn thuế và tránh thuế là gì?",
+    "o": [
+     "Trốn thuế vi phạm pháp luật, tránh thuế hợp lệ về hình thức",
+     "Trốn thuế do cá nhân làm, tránh thuế do doanh nghiệp làm",
+     "Trốn thuế liên quan thuế GTGT, tránh thuế liên quan thuế thu nhập",
+     "Trốn thuế có số tiền rất lớn, tránh thuế có số tiền nhỏ"
+    ],
+    "a": 0,
+    "why": "Ranh giới là tính hợp pháp của hành vi chứ không phải chủ thể, sắc thuế hay quy mô. Tránh thuế có thể liên quan số tiền rất lớn và vẫn có thể bị cơ quan thuế đánh giá lại."
+   },
+   {
+    "q": "Vì sao nguyên tắc giao dịch độc lập khó áp dụng với tài sản vô hình như thương hiệu hay thuật toán?",
+    "o": [
+     "Vì pháp luật không coi tài sản vô hình là tài sản",
+     "Vì hiếm có giao dịch độc lập tương tự để so sánh giá",
+     "Vì tài sản vô hình không tạo ra lợi nhuận chịu thuế",
+     "Vì chỉ áp dụng được cho giao dịch trong một nước"
+    ],
+    "a": 1,
+    "why": "Nguyên tắc này dựa trên việc so sánh với giao dịch giữa các bên độc lập, mà tài sản vô hình thường là duy nhất nên không có giá tham chiếu. Chính vì chúng tạo lợi nhuận lớn nên mới là kênh chuyển lợi nhuận phổ biến."
+   },
+   {
+    "q": "Một bài viết khẳng định: «Từ khi có thuế tối thiểu toàn cầu, các nước không còn cạnh tranh thu hút đầu tư bằng chính sách tài khóa». Phản biện nào dựa đúng vào bài học?",
+    "o": [
+     "Mức sàn 15% trên thực tế chỉ áp dụng cho các hộ kinh doanh cá thể",
+     "Còn phần thu nhập được loại trừ và trợ cấp thay cho ưu đãi thuế",
+     "Thuế tối thiểu toàn cầu đến nay vẫn chưa có nước nào áp dụng",
+     "Mức 15% vốn đã cao hơn thuế suất phổ thông của mọi quốc gia"
+    ],
+    "a": 1,
+    "why": "Quy tắc cho loại trừ thu nhập gắn với tài sản hữu hình và quỹ lương, và các nước có thể chuyển sang hỗ trợ chi phí, nên cạnh tranh đổi hình thức chứ không biến mất. Việt Nam và nhiều nước đã áp dụng từ năm 2024."
+   },
+   {
+    "q": "Gói «song hành» công bố tháng 1/2026 có ý nghĩa gì đối với phạm vi của thuế tối thiểu toàn cầu?",
+    "o": [
+     "Mở rộng mức sàn 15% cho mọi doanh nghiệp nhỏ ở các nước tham gia",
+     "Nâng thuế suất tối thiểu từ 15% lên 20% với tập đoàn có công ty mẹ ở Mỹ",
+     "Miễn phần lớn quy tắc cho tập đoàn có công ty mẹ ở nước đủ điều kiện",
+     "Bãi bỏ hoàn toàn các quy tắc của Trụ cột hai trên phạm vi toàn cầu"
+    ],
+    "a": 2,
+    "why": "Gói này miễn phần lớn quy tắc Trụ cột hai cho tập đoàn có công ty mẹ tại nước có chế độ thuế được công nhận, hiện chỉ có Mỹ; quy tắc vẫn áp dụng với các tập đoàn khác nên không phải là bãi bỏ."
+   }
+  ],
+  "think": {
+   "q": "Chọn một doanh nghiệp bạn hiểu rõ (nơi bạn làm, khách hàng hoặc đối tác) có giao dịch với công ty mẹ, công ty con hoặc bên có quan hệ sở hữu, quản lý. Lợi nhuận của nhóm công ty đó đang được ghi nhận ở đâu so với nơi hoạt động thật diễn ra, và những giao dịch nội bộ nào quyết định điều đó?",
+   "pts": [
+    "Nhận diện các bên liên kết và loại giao dịch nội bộ: mua bán hàng, phí dịch vụ, bản quyền, lãi vay.",
+    "So sánh nơi ghi nhận lợi nhuận với nơi có nhân sự, tài sản và rủi ro thực tế.",
+    "Áp dụng nguyên tắc giao dịch độc lập: giá nội bộ có tương đương giá với bên độc lập không, có dữ liệu so sánh không.",
+    "Phân biệt rõ tình huống là tránh thuế hợp lệ về hình thức hay có dấu hiệu khai sai, và nêu nghĩa vụ kê khai, lập hồ sơ.",
+    "Nếu thuộc tập đoàn lớn, nêu tác động của mức sàn 15% đến giá trị của ưu đãi thuế đang hưởng."
+   ]
+  }
+ }
+]

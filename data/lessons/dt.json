@@ -1,0 +1,1187 @@
+[
+ {
+  "id": "dt-01",
+  "dom": "dt",
+  "title": "Phần lớn cổ phiếu thua tín phiếu kho bạc, vì sao thị trường vẫn thắng?",
+  "q": "Nếu chọn ngẫu nhiên một cổ phiếu Mỹ và giữ suốt đời nó, khả năng cao là bạn thua cả tín phiếu kho bạc. Vậy khoản lợi nhuận dài hạn nổi tiếng của thị trường cổ phiếu từ đâu ra?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Nghịch lý: thị trường thắng, cổ phiếu điển hình thua",
+    "p": [
+     "Người đi làm nào quan tâm đến đầu tư cũng từng nghe: về dài hạn, cổ phiếu sinh lời cao hơn hẳn tiền gửi và trái phiếu chính phủ. Câu đó đúng với **cả thị trường gộp lại**. Nhiều người ngầm suy ra rằng một cổ phiếu «bình thường» cũng sẽ như vậy, chỉ cần đủ kiên nhẫn.",
+     "Dữ liệu gần một thế kỷ của Mỹ cho thấy suy luận ấy sai. Cổ phiếu điển hình không thắng nổi tín phiếu kho bạc kỳ hạn một tháng (Treasury bill), loại tài sản gần như phi rủi ro. Lợi nhuận của cả thị trường đến từ một nhóm rất nhỏ."
+    ]
+   },
+   {
+    "h": "Bằng chứng: 4% số công ty tạo ra toàn bộ phần giá trị ròng",
+    "p": [
+     "Hendrik Bessembinder (2018) khảo sát khoảng 26.000 cổ phiếu phổ thông từng có mặt trong cơ sở dữ liệu CRSP của Mỹ giai đoạn 1926–2016. Tính trên toàn bộ thời gian tồn tại của mỗi mã, chỉ khoảng 43% có lợi nhuận mua và giữ cao hơn tín phiếu kho bạc một tháng. Kết cục hay gặp nhất của một cổ phiếu riêng lẻ là mất gần hết giá trị. [1]",
+     "Ông đo tiếp «giá trị tạo ra» bằng tiền: phần tài sản mà cổ đông có thêm so với khi để cùng số tiền đó vào tín phiếu. Cả thị trường Mỹ tạo ra gần 35 nghìn tỷ đô la trong 90 năm, nhưng **chỉ 4% số công ty, hơn một nghìn doanh nghiệp, giải thích toàn bộ con số ròng này**; chưa đến một trăm công ty đã chiếm hơn một nửa. 96% còn lại, gộp chung, chỉ ngang tín phiếu. [1]",
+     "Kết quả lặp lại ngoài nước Mỹ. Với khoảng 64.000 cổ phiếu toàn cầu giai đoạn 1990–2020, Bessembinder và cộng sự (2023) thấy 55,2% cổ phiếu Mỹ và 57,4% cổ phiếu ngoài Mỹ thua tín phiếu kho bạc Mỹ một tháng; 2,4% số công ty tạo ra toàn bộ 75,7 nghìn tỷ đô la giá trị ròng. [2]"
+    ]
+   },
+   {
+    "h": "Cơ chế: lãi kép tạo ra phân phối lệch",
+    "p": [
+     "Nguyên nhân nằm ở số học, không phải ở âm mưu nào. Một cổ phiếu tối đa mất 100%, nhưng có thể tăng gấp trăm lần. Khi lợi nhuận được nhân dồn qua nhiều năm, phân phối kết quả bị kéo lệch mạnh về bên phải, gọi là **độ lệch dương** (positive skewness): vài kết quả khổng lồ kéo giá trị trung bình lên cao hơn hẳn trung vị. Bessembinder chỉ ra rằng độ lệch này càng rõ khi kỳ nắm giữ càng dài. [1]",
+     "Thêm vào đó, nhiều công ty không tồn tại đủ lâu để hưởng lãi kép. Fama và French (2004) ghi nhận tỷ lệ sống sót của các công ty mới niêm yết ở Mỹ giảm mạnh từ sau năm 1980, khi ngày càng nhiều doanh nghiệp lên sàn lúc lợi nhuận còn yếu. [3]",
+     "Hệ quả là «lợi nhuận trung bình của thị trường» và «lợi nhuận của cổ phiếu điển hình» là hai đại lượng khác nhau. Danh mục nắm ít mã có xác suất cao bỏ lỡ nhóm thắng lớn, nên dễ thua chỉ số dù người chọn không hề kém. Theo tác giả, đây là một lý do khiến các chiến lược tập trung thường thua thị trường, ngay cả trước khi tính phí. [1]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn của bằng chứng",
+    "p": [
+     "Thứ nhất, kết quả không nói rằng cổ phiếu là khoản đầu tư tồi. Chính nghiên cứu này khẳng định cả thị trường thắng tín phiếu rất xa; điều nó bác bỏ là niềm tin rằng mã nào cũng sẽ thắng nếu giữ đủ lâu. [1]",
+     "Thứ hai, nhóm 4% chỉ được nhận ra **sau khi mọi việc đã xảy ra**. Nghiên cứu không đưa ra cách nhận diện trước những công ty đó. Có người đọc kết quả thành lý lẽ ủng hộ chọn cổ phiếu («chỉ cần tìm đúng vài mã»); số khác đọc thành lý lẽ ủng hộ nắm rộng. Dữ liệu tự nó không phân xử, và Bessembinder ghi nhận cả hai cách đọc. [1]",
+     "Thứ ba, phần lớn dữ liệu là của Mỹ, thị trường thành công bậc nhất thế kỷ 20. Thị trường Việt Nam mới vận hành từ năm 2000, số mã ít hơn nhiều, có biên độ giá hằng ngày và tỷ lệ hủy niêm yết khác; mức độ tập trung có thể khác, và chưa thể suy thẳng các con số trên sang Việt Nam."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi nghe «cổ phiếu dài hạn luôn thắng», hãy hỏi lại: đang nói về cả thị trường hay một mã cụ thể? Khi xem thành tích một danh mục vài mã, hãy nhớ rằng kết quả phụ thuộc rất nhiều vào việc có hay không dính một vài mã thắng lớn, nên một giai đoạn ngắn nói lên rất ít về năng lực.",
+     "Khi so sánh hai cách đầu tư, hãy so cả phân phối kết quả (trung vị, xác suất thua tài sản an toàn) chứ không chỉ con số trung bình."
+    ]
+   }
+  ],
+  "keys": [
+   "Trong dữ liệu Mỹ 1926–2016, chỉ khoảng 43% cổ phiếu có lợi nhuận trọn đời cao hơn tín phiếu kho bạc một tháng.",
+   "Khoảng 4% số công ty niêm yết giải thích toàn bộ phần giá trị ròng mà thị trường cổ phiếu Mỹ tạo ra so với tín phiếu.",
+   "Lãi kép làm phân phối lợi nhuận dài hạn lệch dương, nên trung bình của thị trường cao hơn nhiều so với kết quả của cổ phiếu điển hình.",
+   "Nhóm thắng lớn chỉ nhận ra được sau khi sự việc đã xảy ra; nghiên cứu không cho cách chọn trước."
+  ],
+  "terms": [
+   {
+    "t": "Tín phiếu kho bạc (Treasury bill)",
+    "d": "Giấy nợ ngắn hạn của chính phủ, thường được dùng làm mốc lợi nhuận gần như phi rủi ro."
+   },
+   {
+    "t": "Độ lệch dương (positive skewness)",
+    "d": "Dạng phân phối có đuôi phải dài: số ít kết quả rất lớn kéo trung bình cao hơn trung vị."
+   },
+   {
+    "t": "Lợi nhuận mua và giữ (buy-and-hold return)",
+    "d": "Lợi nhuận gộp của một tài sản khi nắm liên tục suốt một giai đoạn, có tái đầu tư cổ tức."
+   },
+   {
+    "t": "Giá trị tạo ra cho cổ đông (shareholder wealth creation)",
+    "d": "Phần tài sản tính bằng tiền mà cổ đông có thêm so với khi đặt cùng số vốn vào tín phiếu kho bạc."
+   }
+  ],
+  "src": [
+   {
+    "c": "Bessembinder, H. (2018). Do stocks outperform Treasury bills? Journal of Financial Economics, 129(3), 440–457.",
+    "u": "https://doi.org/10.1016/j.jfineco.2018.06.004"
+   },
+   {
+    "c": "Bessembinder, H., Chen, T.-F., Choi, G., & Wei, K. C. J. (2023). Long-term shareholder returns: Evidence from 64,000 global stocks. Financial Analysts Journal, 79(3), 33–63.",
+    "u": "https://doi.org/10.1080/0015198X.2023.2188870"
+   },
+   {
+    "c": "Fama, E. F., & French, K. R. (2004). New lists: Fundamentals and survival rates. Journal of Financial Economics, 73(2), 229–269."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một bài báo viết: «Chỉ số chứng khoán Mỹ tăng bình quân cao hơn hẳn tín phiếu trong 90 năm, nên cổ phiếu nào giữ đủ lâu cũng sẽ thắng tín phiếu». Theo Bessembinder (2018), lỗi lập luận nằm ở đâu?",
+    "o": [
+     "Chỉ số chứng khoán thật ra không thắng được tín phiếu trong dài hạn",
+     "Trung bình của thị trường không đại diện cho cổ phiếu điển hình",
+     "Tín phiếu kho bạc thật ra rủi ro hơn cổ phiếu trong dài hạn",
+     "Dữ liệu 90 năm vẫn còn quá ngắn để kết luận về cả thị trường"
+    ],
+    "a": 1,
+    "why": "Cả thị trường thắng tín phiếu, nhưng phân phối lệch dương khiến trung bình bị vài mã thắng lớn kéo lên; đa số mã riêng lẻ lại thua. Nghiên cứu không phủ nhận việc chỉ số thắng tín phiếu."
+   },
+   {
+    "q": "Vì sao phân phối lợi nhuận dài hạn của cổ phiếu riêng lẻ lệch mạnh về bên phải?",
+    "o": [
+     "Vì cơ quan quản lý chỉ cho niêm yết những công ty tốt nhất",
+     "Vì nhà đầu tư lớn thao túng giá của một số ít cổ phiếu",
+     "Vì lỗ tối đa là 100% còn lãi nhân dồn thì không có trần",
+     "Vì cổ tức của các công ty lớn luôn tăng đều đặn qua mỗi năm"
+    ],
+    "a": 2,
+    "why": "Lãi kép qua nhiều kỳ tạo đuôi phải dài, trong khi phía lỗ bị chặn ở mức mất trắng. Đây là tính chất số học, không cần đến thao túng hay chính sách niêm yết."
+   },
+   {
+    "q": "Một người giữ danh mục 5 mã trong 20 năm và thua chỉ số. Cách đọc nào phù hợp nhất với bằng chứng trong bài?",
+    "o": [
+     "Người này chắc chắn chọn cổ phiếu kém hơn mức trung bình",
+     "Thị trường 20 năm đó hẳn đã giảm nên ai cũng thua chỉ số",
+     "Chỉ số chắc đã được tính sai vì bỏ sót các mã hủy niêm yết",
+     "Danh mục ít mã dễ lỡ nhóm thắng lớn dù chọn không hề kém"
+    ],
+    "a": 3,
+    "why": "Khi lợi nhuận thị trường dồn vào số ít mã, danh mục tập trung có xác suất cao bỏ sót chúng. Thua chỉ số vì thế chưa đủ để kết luận về năng lực."
+   },
+   {
+    "q": "Phát biểu nào KHÔNG được nghiên cứu của Bessembinder hỗ trợ?",
+    "o": [
+     "Có thể nhận diện trước nhóm 4% công ty bằng dữ liệu quá khứ",
+     "Đa số cổ phiếu Mỹ có lợi nhuận trọn đời thấp hơn tín phiếu kho bạc",
+     "Một số rất ít công ty tạo ra phần lớn giá trị cho cổ đông",
+     "Độ lệch dương rõ hơn khi kỳ nắm giữ kéo dài nhiều năm"
+    ],
+    "a": 0,
+    "why": "Nghiên cứu mô tả kết quả đã xảy ra, không đưa ra phương pháp dự báo công ty nào sẽ thuộc nhóm thắng lớn. Ba phát biểu còn lại đều là kết quả trực tiếp của bài."
+   },
+   {
+    "q": "Khi áp dụng kết quả này cho thị trường Việt Nam, thái độ nào hợp lý nhất?",
+    "o": [
+     "Dùng thẳng con số 4% vì quy luật thị trường ở đâu cũng giống nhau",
+     "Bác bỏ hoàn toàn vì thị trường Việt Nam không có lãi kép",
+     "Coi cơ chế lệch dương là chung, còn con số cụ thể cần dữ liệu riêng",
+     "Chờ đủ 90 năm dữ liệu rồi mới được phép rút ra bài học nào đó"
+    ],
+    "a": 2,
+    "why": "Cơ chế lãi kép tạo độ lệch là số học nên có tính phổ quát, và nghiên cứu toàn cầu 2023 ủng hộ điều đó. Tuy vậy tỷ lệ cụ thể phụ thuộc lịch sử và cấu trúc từng thị trường."
+   },
+   {
+    "q": "Trong nghiên cứu, «giá trị tạo ra cho cổ đông» của một công ty được đo như thế nào?",
+    "o": [
+     "Bằng mức tăng giá cổ phiếu tính theo phần trăm mỗi năm",
+     "Bằng tổng lợi nhuận kế toán công ty báo cáo qua các năm",
+     "Bằng vốn hóa của công ty tại thời điểm cuối kỳ khảo sát",
+     "Bằng số tiền cổ đông có thêm so với khi giữ tín phiếu"
+    ],
+    "a": 3,
+    "why": "Thước đo là tiền chứ không phải phần trăm, và lấy tín phiếu kho bạc làm mốc so sánh. Một công ty nhỏ tăng giá mạnh theo phần trăm vẫn có thể tạo ra ít giá trị tính bằng tiền."
+   }
+  ],
+  "think": {
+   "q": "Hãy nhớ lại một lần bạn (hoặc người quen) đánh giá một khoản đầu tư hay một dự án kinh doanh dựa trên «mức trung bình của ngành». Nếu kết quả trong ngành đó lệch dương mạnh, đánh giá ấy cần sửa lại thế nào?",
+   "pts": [
+    "Phân biệt được trung bình với trung vị và nêu vì sao hai con số tách xa nhau khi phân phối lệch dương.",
+    "Chỉ ra rằng kết quả của một lựa chọn đơn lẻ nhiều khả năng gần trung vị hơn gần trung bình.",
+    "Nêu được ít nhất một dữ kiện cần tìm thêm: xác suất thua mốc an toàn, hoặc tỷ lệ đóng góp của nhóm đứng đầu.",
+    "Thừa nhận giới hạn: nhóm thắng lớn chỉ thấy rõ sau khi sự việc đã xảy ra."
+   ]
+  }
+ },
+ {
+  "id": "dt-02",
+  "dom": "dt",
+  "title": "Số học của quản lý chủ động: vì sao đa số quỹ thua chỉ số sau phí",
+  "q": "Các nhà quản lý quỹ đều giỏi, có đội phân tích và dữ liệu riêng. Vậy vì sao năm nào thống kê cũng cho thấy đa số họ thua một chỉ số không cần ai suy nghĩ?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: người giỏi thi đấu với người giỏi",
+    "p": [
+     "Trong hầu hết các nghề, thuê chuyên gia cho kết quả tốt hơn tự làm. Đầu tư có vẻ là ngoại lệ: các bảng thống kê lặp đi lặp lại rằng phần lớn quỹ **quản lý chủ động** (active management), tức quỹ tự chọn mã và thời điểm, thua chỉ số tham chiếu của chính mình sau khi trừ phí.",
+     "Giải thích quen thuộc là «thị trường hiệu quả nên không ai thắng được». Nhưng có một lập luận mạnh hơn, không cần giả định gì về mức hiệu quả của thị trường, chỉ cần phép cộng."
+    ]
+   },
+   {
+    "h": "Lập luận: phép cộng của Sharpe",
+    "p": [
+     "William Sharpe (1991) chia mọi nhà đầu tư trong một thị trường thành hai nhóm: nhóm thụ động nắm đúng tỷ trọng của thị trường, và nhóm chủ động gồm những người còn lại. Nhóm thụ động theo định nghĩa nhận đúng lợi nhuận thị trường. Vì thị trường là tổng của hai nhóm, **đồng vốn chủ động bình quân, trước chi phí, cũng phải nhận đúng lợi nhuận thị trường**. Chủ động tốn phí cao hơn, nên sau chi phí đồng vốn chủ động bình quân chắc chắn thua đồng vốn thụ động bình quân. [1]",
+     "Điểm tinh tế: kết luận này đúng trong mọi giai đoạn và không phụ thuộc năng lực. Người chủ động này thắng thì phải có người chủ động khác thua một lượng tương ứng. Nó không nói rằng không ai thắng; nó nói rằng nhóm thắng không thể là số đông tính theo vốn."
+    ]
+   },
+   {
+    "h": "Bằng chứng thực nghiệm",
+    "p": [
+     "Fama và French (2010) kiểm tra trên các quỹ cổ phiếu Mỹ giai đoạn 1984–2006: gộp lại, danh mục của các quỹ chủ động rất gần danh mục thị trường, còn chi phí thì hiện nguyên vẹn thành phần lợi nhuận thấp hơn cho người góp vốn. Bằng mô phỏng, họ thấy số quỹ có kết quả đủ tốt để không thể quy cho may mắn là rất ít. [2]",
+     "Báo cáo SPIVA của S&P Dow Jones Indices theo dõi điều này hằng năm, có tính cả các quỹ đã giải thể hoặc sáp nhập để tránh **thiên lệch kẻ sống sót** (survivorship bias). Bản cuối năm 2025 ghi nhận 79% quỹ chủ động cổ phiếu vốn hóa lớn của Mỹ thua S&P 500 trong năm 2025, so với 65% của năm 2024; ở các kỳ dài hơn tỷ lệ thua thường cao hơn nữa. [3]",
+     "Phí nhỏ cộng dồn thành lớn. Ví dụ số học thuần túy: với lợi nhuận gộp giả định 7% mỗi năm trong 30 năm, một đồng thành khoảng 7,6 đồng; nếu mỗi năm mất 1,5 điểm phần trăm cho chi phí, kết quả còn khoảng 5 đồng, thấp hơn chừng một phần ba."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Lasse Pedersen (2018) cho rằng phép cộng của Sharpe dựa trên giả định thị trường đứng yên. Trên thực tế danh mục thị trường luôn đổi: công ty mới niêm yết, phát hành thêm, mua lại cổ phiếu, chỉ số thay thành phần. Người thụ động vì thế vẫn phải giao dịch, và có thể giao dịch ở giá bất lợi; về nguyên tắc, nhóm chủ động có thể thắng trước phí. [4]",
+     "Grossman và Stiglitz (1980) nêu một nghịch lý sâu hơn: nếu giá đã phản ánh mọi thông tin thì không ai có động cơ bỏ tiền thu thập thông tin, và khi đó giá không thể phản ánh thông tin nữa. Thị trường vì vậy phải kém hiệu quả vừa đủ để trả công cho người nghiên cứu. Quản lý chủ động có vai trò xã hội trong việc định giá, kể cả khi bình quân không thắng sau phí. [5]",
+     "Số liệu SPIVA nêu trên là của Mỹ. Ở Việt Nam, nhà đầu tư cá nhân chiếm phần lớn giá trị giao dịch, nên «nhóm chủ động» gồm cả quỹ lẫn hàng triệu cá nhân. Phép cộng của Sharpe vẫn đúng cho cả nhóm, nhưng không loại trừ khả năng tổ chức thắng nhờ phần thua của cá nhân. Chuỗi số liệu về quỹ nội địa còn ngắn, chưa đủ để kết luận chắc chắn."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi xem quảng cáo thành tích quỹ, hãy hỏi ba câu: con số đã trừ hết phí chưa; so với chỉ số nào và trong bao lâu; các quỹ đã đóng của cùng công ty có được tính không.",
+     "Khi đánh giá bất kỳ dịch vụ tài chính nào, hãy quy phí về tiền sau 20–30 năm chứ không nhìn con số phần trăm mỗi năm. Và hãy nhớ: thắng thị trường là trò chơi mà tổng trước phí bằng không, nên câu hỏi đúng là «ai đang ở phía bên kia giao dịch của mình?»."
+    ]
+   }
+  ],
+  "keys": [
+   "Theo Sharpe (1991), trước chi phí đồng vốn chủ động bình quân nhận đúng lợi nhuận thị trường; sau chi phí nó phải thua đồng vốn thụ động.",
+   "Lập luận này là phép cộng, không cần giả định thị trường hiệu quả và không phủ nhận việc có một số ít người thắng.",
+   "Thống kê thành tích quỹ phải tính cả quỹ đã đóng; nếu không sẽ mắc thiên lệch kẻ sống sót.",
+   "Chênh lệch phí vài điểm phần trăm mỗi năm, nhân dồn vài chục năm, có thể lấy đi khoảng một phần ba tài sản cuối kỳ.",
+   "Pedersen (2018) và Grossman–Stiglitz (1980) cho thấy quản lý chủ động vẫn có vai trò, vì thị trường luôn thay đổi và thông tin có giá."
+  ],
+  "terms": [
+   {
+    "t": "Quản lý chủ động (active management)",
+    "d": "Cách đầu tư tự chọn tài sản và thời điểm nhằm đạt kết quả cao hơn chỉ số tham chiếu."
+   },
+   {
+    "t": "Đầu tư thụ động (passive investing)",
+    "d": "Cách đầu tư nắm các tài sản theo đúng tỷ trọng của một chỉ số, không cố chọn mã hay thời điểm."
+   },
+   {
+    "t": "Thiên lệch kẻ sống sót (survivorship bias)",
+    "d": "Sai lệch khi chỉ thống kê những đối tượng còn tồn tại và bỏ qua những đối tượng đã bị loại."
+   },
+   {
+    "t": "Chỉ số tham chiếu (benchmark)",
+    "d": "Rổ tài sản chuẩn dùng làm mốc để so sánh kết quả của một danh mục."
+   },
+   {
+    "t": "Nghịch lý Grossman–Stiglitz",
+    "d": "Thị trường không thể hiệu quả tuyệt đối, vì khi đó không ai còn động cơ trả tiền để thu thập thông tin."
+   }
+  ],
+  "src": [
+   {
+    "c": "Sharpe, W. F. (1991). The arithmetic of active management. Financial Analysts Journal, 47(1), 7–9.",
+    "u": "https://doi.org/10.2469/faj.v47.n1.7"
+   },
+   {
+    "c": "Fama, E. F., & French, K. R. (2010). Luck versus skill in the cross-section of mutual fund returns. The Journal of Finance, 65(5), 1915–1947.",
+    "u": "https://doi.org/10.1111/j.1540-6261.2010.01598.x"
+   },
+   {
+    "c": "S&P Dow Jones Indices (2026). SPIVA U.S. Scorecard, Year-End 2025. S&P Global."
+   },
+   {
+    "c": "Pedersen, L. H. (2018). Sharpening the arithmetic of active management. Financial Analysts Journal, 74(1), 21–36.",
+    "u": "https://doi.org/10.2469/faj.v74.n1.4"
+   },
+   {
+    "c": "Grossman, S. J., & Stiglitz, J. E. (1980). On the impossibility of informationally efficient markets. The American Economic Review, 70(3), 393–408."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Lập luận của Sharpe (1991) cần giả định nào để đứng vững?",
+    "o": [
+     "Thị trường là tổng của nhóm thụ động và nhóm chủ động",
+     "Giá cổ phiếu luôn phản ánh đầy đủ mọi thông tin hiện có",
+     "Các nhà quản lý quỹ không có năng lực phân tích thực sự",
+     "Nhà đầu tư cá nhân luôn giao dịch kém hơn các tổ chức"
+    ],
+    "a": 0,
+    "why": "Đây là phép cộng: tổng bằng thị trường, một phần bằng thị trường thì phần còn lại cũng vậy. Nó không cần thị trường hiệu quả, điều mà nhiều người hay nhầm là tiền đề."
+   },
+   {
+    "q": "Trong một năm, quỹ A thắng chỉ số 5 điểm phần trăm trước phí. Theo phép cộng của Sharpe, điều gì chắc chắn đúng?",
+    "o": [
+     "Quỹ A sẽ tiếp tục thắng chỉ số trong các năm tiếp theo",
+     "Chỉ số tham chiếu của năm đó đã bị tính toán sai lệch",
+     "Có những đồng vốn chủ động khác thua chỉ số trước phí",
+     "Nhóm thụ động năm đó nhận lợi nhuận thấp hơn thị trường"
+    ],
+    "a": 2,
+    "why": "Phần thắng của người chủ động này phải được bù bởi phần thua của người chủ động khác, vì nhóm thụ động luôn nhận đúng lợi nhuận thị trường. Phép cộng không nói gì về việc thành tích có lặp lại hay không."
+   },
+   {
+    "q": "Một công ty quảng cáo: «90% quỹ đang hoạt động của chúng tôi thắng chỉ số trong 10 năm». Điểm cần hỏi lại trước tiên là gì?",
+    "o": [
+     "Tên của các nhà quản lý phụ trách từng quỹ trong 10 năm",
+     "Số quỹ đã bị đóng hoặc sáp nhập trong cùng giai đoạn đó",
+     "Tổng tài sản mà công ty đang quản lý tại thời điểm này",
+     "Số giải thưởng mà các quỹ nhận được trong 10 năm qua"
+    ],
+    "a": 1,
+    "why": "Quỹ kém thường bị đóng hoặc sáp nhập, nên thống kê chỉ trên quỹ còn sống sẽ đẹp hơn thực tế. Đây chính là thiên lệch kẻ sống sót mà SPIVA phải hiệu chỉnh."
+   },
+   {
+    "q": "Phê bình của Pedersen (2018) nhắm vào điểm nào trong lập luận của Sharpe?",
+    "o": [
+     "Sharpe tính sai mức phí bình quân của các quỹ chủ động",
+     "Sharpe bỏ qua thuế mà nhà đầu tư phải nộp khi bán ra",
+     "Sharpe dùng dữ liệu của một giai đoạn thị trường quá ngắn",
+     "Sharpe giả định danh mục thị trường không bao giờ thay đổi"
+    ],
+    "a": 3,
+    "why": "Vì có phát hành mới, mua lại và đổi thành phần chỉ số, người thụ động vẫn phải giao dịch và có thể chịu giá bất lợi. Bài của Sharpe là lập luận logic nên không dựa vào dữ liệu hay mức phí cụ thể."
+   },
+   {
+    "q": "Hai phương án có cùng lợi nhuận gộp 7% mỗi năm; phương án X tốn chi phí 1,5 điểm phần trăm mỗi năm, phương án Y gần như không. Sau 30 năm, nhận định nào đúng?",
+    "o": [
+     "X thấp hơn Y khoảng 1,5% vì phí chỉ là một con số nhỏ",
+     "X thấp hơn Y khoảng 45% vì phí cộng thẳng qua 30 năm",
+     "X thấp hơn Y khoảng một phần ba do phí bị nhân dồn",
+     "X và Y gần bằng nhau vì lãi kép bù lại được phần phí"
+    ],
+    "a": 2,
+    "why": "1,07 mũ 30 xấp xỉ 7,6 còn 1,055 mũ 30 xấp xỉ 5,0, thấp hơn chừng 35%. Người chưa quen lãi kép hay nghĩ phí chỉ lấy đi 1,5%, hoặc cộng thẳng 1,5 nhân 30."
+   },
+   {
+    "q": "Nghịch lý Grossman–Stiglitz hàm ý điều gì về quản lý chủ động?",
+    "o": [
+     "Thị trường cần kém hiệu quả vừa đủ để trả công cho người tìm thông tin",
+     "Quản lý chủ động là vô ích vì giá đã phản ánh hết mọi thông tin hiện có",
+     "Mọi nhà đầu tư nên chuyển hẳn sang thụ động để thị trường hiệu quả hơn nữa",
+     "Quỹ chủ động bình quân sẽ thắng chỉ số sau phí nếu xét trong dài hạn"
+    ],
+    "a": 0,
+    "why": "Nếu ai cũng thụ động thì không còn ai đưa thông tin vào giá; vì thế luôn phải có phần thưởng cho việc nghiên cứu. Điều này không có nghĩa là bình quân nhóm chủ động thắng sau phí."
+   }
+  ],
+  "think": {
+   "q": "Hãy chọn một dịch vụ tài chính bạn đang dùng hoặc đang được mời dùng (quỹ, bảo hiểm liên kết đầu tư, ủy thác, môi giới). Bạn có biết tổng chi phí mỗi năm của nó không, và nếu quy ra tiền sau 20 năm thì là bao nhiêu?",
+   "pts": [
+    "Liệt kê được các lớp chi phí: phí quản lý, phí mua bán, phí ẩn trong giá giao dịch.",
+    "Tự tính được tác động của phí qua lãi kép thay vì nhìn con số phần trăm mỗi năm.",
+    "Nêu được mốc so sánh phù hợp và hỏi liệu thành tích được quảng cáo đã trừ phí, đã tính quỹ đã đóng hay chưa.",
+    "Nhận ra câu hỏi «ai ở phía bên kia giao dịch» khi kỳ vọng thắng thị trường."
+   ]
+  }
+ },
+ {
+  "id": "dt-03",
+  "dom": "dt",
+  "title": "Giao dịch càng nhiều, lãi càng ít: bán vội mã lãi, ôm mãi mã lỗ",
+  "q": "Vì sao người chăm chỉ theo dõi bảng giá và ra vào liên tục lại thường có kết quả kém hơn người ít làm gì? Và vì sao ta dễ bán cổ phiếu đang lãi hơn cổ phiếu đang lỗ?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: nỗ lực không được trả công",
+    "p": [
+     "Ở phần lớn công việc, chăm chỉ hơn thì kết quả tốt hơn. Trên thị trường chứng khoán, dữ liệu tài khoản thật của hàng chục nghìn người lại cho thấy điều ngược lại: nhóm giao dịch nhiều nhất là nhóm có lợi nhuận ròng thấp nhất.",
+     "Câu hỏi đáng nghĩ là vì sao. Do chọn mã kém, do chi phí, hay do một thói quen tâm lý có tính hệ thống?"
+    ]
+   },
+   {
+    "h": "Bằng chứng từ tài khoản thật",
+    "p": [
+     "Barber và Odean (2000) phân tích 66.465 hộ gia đình có tài khoản tại một công ty môi giới phí thấp ở Mỹ giai đoạn 1991–1996. Hộ bình quân đạt lợi nhuận ròng 16,4% mỗi năm, trong khi thị trường đạt 17,9%. Nhóm giao dịch nhiều nhất chỉ đạt 11,4%. Trước chi phí, các nhóm gần như ngang nhau; **khoảng cách đến chủ yếu từ chi phí giao dịch**, gồm phí môi giới và chênh lệch giá mua bán. Các tác giả quy mức giao dịch cao cho sự tự tin thái quá (overconfidence). [1]",
+     "Thị trường Mỹ thập niên 1990 có thể là trường hợp riêng, nên bằng chứng từ châu Á đáng chú ý. Barber, Lee, Liu và Odean (2009) dùng toàn bộ lịch sử giao dịch của mọi nhà đầu tư ở Đài Loan giai đoạn 1995–1999. Danh mục gộp của nhà đầu tư cá nhân chịu mức thiệt 3,8 điểm phần trăm mỗi năm; tổng thiệt hại tương đương 2,2% GDP của Đài Loan. Phía hưởng lợi là các tổ chức. [2]"
+    ]
+   },
+   {
+    "h": "Hiệu ứng ngược vị thế",
+    "p": [
+     "Shefrin và Statman (1985) đặt tên **hiệu ứng ngược vị thế** (disposition effect) cho xu hướng bán sớm khoản đang lãi và giữ lâu khoản đang lỗ. Họ giải thích bằng lý thuyết triển vọng: con người lấy giá mua làm điểm mốc, ghét chốt lỗ vì đó là thừa nhận sai, và thích chốt lãi vì cảm giác đúng. [3]",
+     "Odean (1998) kiểm chứng trên 10.000 tài khoản. Ông đếm, trong những ngày có bán, tỷ lệ khoản lãi được chốt trên tổng số khoản đang lãi, và tương tự cho khoản lỗ. Kết quả: 14,8% khoản lãi được chốt so với 9,8% khoản lỗ. Hành vi này không có lợi: các mã lãi bị bán đi sau đó tiếp tục cho kết quả tốt hơn các mã lỗ được giữ lại, trung bình 3,4 điểm phần trăm trong năm kế tiếp. Riêng tháng 12, khi động cơ thuế ở Mỹ khuyến khích chốt lỗ, hiệu ứng đảo chiều. [4]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Về hiện tượng, giới nghiên cứu khá thống nhất; về nguyên nhân thì chưa. Ben-David và Hirshleifer (2012) thấy xác suất bán tăng lên ở cả hai phía lãi lớn lẫn lỗ lớn, tạo đường hình chữ V, và không có bước nhảy rõ tại điểm hòa vốn. Theo họ, hiệu ứng ngược vị thế không nhất thiết sinh ra từ sở thích chốt lãi; niềm tin và sự suy đoán của người giao dịch có thể là lời giải thích tốt hơn. [5]",
+     "Kết quả là con số bình quân, không phải định mệnh của từng người: trong mỗi mẫu vẫn có một số ít cá nhân có lãi bền vững. Dữ liệu Mỹ lấy từ một công ty môi giới trong giai đoạn thị trường tăng mạnh và phí còn cao; ngày nay phí thấp hơn nhiều, nhưng chênh lệch giá mua bán và tác động giá vẫn còn.",
+     "Với Việt Nam, cần thận trọng khi suy rộng. Nhà đầu tư cá nhân đóng góp phần lớn giá trị giao dịch, tức gần với bối cảnh Đài Loan hơn Mỹ. Chu kỳ thanh toán, biên độ giá hằng ngày và việc không có động cơ thuế chốt lỗ cuối năm như ở Mỹ có thể làm hình dạng hiệu ứng khác đi. Các con số trên không phải số đo cho thị trường Việt Nam."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Thay vì hỏi «mã này mình đang lãi hay lỗ», câu hỏi phù hợp với bằng chứng là: «nếu hôm nay chưa có nó, với thông tin hiện tại mình có mua không?». Giá mua của bạn là dữ kiện về quá khứ của bạn, không phải về tương lai của doanh nghiệp.",
+     "Hãy ghi lại số lần giao dịch và tổng chi phí mỗi năm, rồi so kết quả ròng với chỉ số trong cùng giai đoạn. Thiếu phép so này, cảm giác «mình đánh cũng khá» rất dễ đến từ việc chỉ nhớ các lần chốt lãi."
+    ]
+   }
+  ],
+  "keys": [
+   "Trong mẫu 66.465 hộ ở Mỹ (1991–1996), nhóm giao dịch nhiều nhất đạt 11,4% mỗi năm so với 17,9% của thị trường, chủ yếu do chi phí.",
+   "Ở Đài Loan (1995–1999), nhà đầu tư cá nhân gộp lại thiệt 3,8 điểm phần trăm mỗi năm, còn tổ chức là bên hưởng lợi.",
+   "Hiệu ứng ngược vị thế là xu hướng chốt lãi sớm và giữ lỗ lâu; Odean (1998) cho thấy nó làm giảm lợi nhuận.",
+   "Nguyên nhân của hiệu ứng còn tranh luận: lý thuyết triển vọng hay niềm tin của người giao dịch.",
+   "Giá mua là điểm mốc tâm lý, không chứa thông tin về triển vọng của tài sản."
+  ],
+  "terms": [
+   {
+    "t": "Hiệu ứng ngược vị thế (disposition effect)",
+    "d": "Xu hướng bán tài sản đang lãi quá sớm và giữ tài sản đang lỗ quá lâu."
+   },
+   {
+    "t": "Tự tin thái quá (overconfidence)",
+    "d": "Khuynh hướng đánh giá hiểu biết và độ chính xác phán đoán của mình cao hơn thực tế."
+   },
+   {
+    "t": "Điểm tham chiếu (reference point)",
+    "d": "Mốc mà con người dùng để coi một kết quả là được hay mất; trong đầu tư thường là giá mua."
+   },
+   {
+    "t": "Chênh lệch giá mua bán (bid–ask spread)",
+    "d": "Khoảng cách giữa giá chào mua cao nhất và giá chào bán thấp nhất, một chi phí ẩn của mỗi giao dịch."
+   },
+   {
+    "t": "Vòng quay danh mục (turnover)",
+    "d": "Tỷ lệ giá trị danh mục được mua bán thay thế trong một năm."
+   }
+  ],
+  "src": [
+   {
+    "c": "Barber, B. M., & Odean, T. (2000). Trading is hazardous to your wealth: The common stock investment performance of individual investors. The Journal of Finance, 55(2), 773–806.",
+    "u": "https://doi.org/10.1111/0022-1082.00226"
+   },
+   {
+    "c": "Barber, B. M., Lee, Y.-T., Liu, Y.-J., & Odean, T. (2009). Just how much do individual investors lose by trading? The Review of Financial Studies, 22(2), 609–632.",
+    "u": "https://doi.org/10.1093/rfs/hhn046"
+   },
+   {
+    "c": "Shefrin, H., & Statman, M. (1985). The disposition to sell winners too early and ride losers too long: Theory and evidence. The Journal of Finance, 40(3), 777–790."
+   },
+   {
+    "c": "Odean, T. (1998). Are investors reluctant to realize their losses? The Journal of Finance, 53(5), 1775–1798.",
+    "u": "https://doi.org/10.1111/0022-1082.00072"
+   },
+   {
+    "c": "Ben-David, I., & Hirshleifer, D. (2012). Are investors really reluctant to realize their losses? Trading responses to past returns and the disposition effect. The Review of Financial Studies, 25(8), 2485–2532."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Theo Barber và Odean (2000), nguyên nhân chính khiến nhóm giao dịch nhiều nhất có lợi nhuận ròng thấp nhất là gì?",
+    "o": [
+     "Họ chọn những cổ phiếu có lợi nhuận gộp thấp hơn hẳn nhóm khác",
+     "Họ bị các công ty môi giới cung cấp thông tin sai lệch về giá",
+     "Họ trả nhiều chi phí giao dịch hơn cho cùng mức lãi gộp",
+     "Họ nắm giữ quá nhiều tiền mặt trong giai đoạn giá tăng"
+    ],
+    "a": 2,
+    "why": "Trước chi phí các nhóm gần ngang nhau; khoảng cách xuất hiện sau khi trừ phí môi giới và chênh lệch giá mua bán. Nhiều người nghĩ lý do là chọn mã kém, nhưng dữ liệu không cho thấy vậy."
+   },
+   {
+    "q": "Chị Lan có hai mã: A đang lãi 20%, B đang lỗ 20%. Cần tiền, chị bán A «để chắc phần lãi» và giữ B «chờ về bờ». Đây là ví dụ của hiện tượng nào?",
+    "o": [
+     "Hiệu ứng ngược vị thế, vì quyết định dựa vào giá mua",
+     "Đa dạng hóa danh mục, vì chị giảm tỷ trọng mã đã tăng",
+     "Thiên lệch kẻ sống sót, vì chị chỉ nhìn vào mã còn giữ",
+     "Tái cân bằng danh mục, vì chị đưa tỷ trọng về mục tiêu"
+    ],
+    "a": 0,
+    "why": "Chị chọn mã để bán theo trạng thái lãi lỗ so với giá mua chứ không theo triển vọng. Tái cân bằng thì dựa vào tỷ trọng mục tiêu đặt trước, không dựa vào việc mã nào đang lãi."
+   },
+   {
+    "q": "Odean (1998) tìm thấy gì về các mã lãi bị bán và các mã lỗ được giữ trong năm kế tiếp?",
+    "o": [
+     "Mã lỗ được giữ hồi phục mạnh rồi vượt xa các mã lãi đã bán ra",
+     "Mã lãi đã bán tiếp tục cho kết quả tốt hơn mã lỗ được giữ",
+     "Hai nhóm có kết quả giống hệt nhau sau khi đã trừ hết chi phí",
+     "Kết quả đảo chiều ngẫu nhiên, không theo một quy luật nào"
+    ],
+    "a": 1,
+    "why": "Mã lãi bị bán vượt mã lỗ được giữ khoảng 3,4 điểm phần trăm trong năm sau, nên hành vi này làm giảm lợi nhuận. Niềm tin «mã lỗ rồi sẽ về bờ» không được dữ liệu ủng hộ."
+   },
+   {
+    "q": "Phát hiện «hình chữ V» của Ben-David và Hirshleifer (2012) thách thức điều gì?",
+    "o": [
+     "Việc nhà đầu tư cá nhân giao dịch nhiều hơn các tổ chức",
+     "Sự tồn tại của chi phí giao dịch trên thị trường cổ phiếu",
+     "Kết luận rằng giao dịch nhiều làm giảm lợi nhuận ròng",
+     "Cách giải thích hiệu ứng bằng sở thích chốt lãi, ghét chốt lỗ"
+    ],
+    "a": 3,
+    "why": "Nếu nguyên nhân là ghét chốt lỗ thì xác suất bán phải nhảy vọt tại điểm hòa vốn và thấp ở vùng lỗ sâu; dữ liệu lại cho thấy bán tăng ở cả hai phía. Hiện tượng vẫn có thật, chỉ cách giải thích bị đặt lại."
+   },
+   {
+    "q": "Câu hỏi nào giúp tách quyết định bán khỏi ảnh hưởng của điểm tham chiếu?",
+    "o": [
+     "Mình đã mua mã này ở giá bao nhiêu và cách đây bao lâu?",
+     "Mã này cần tăng thêm bao nhiêu phần trăm để mình hòa vốn?",
+     "Nếu hôm nay chưa có mã này, mình có mua với giá hiện tại không?",
+     "Trong danh mục, mã nào đang có mức lãi tính theo phần trăm cao nhất?"
+    ],
+    "a": 2,
+    "why": "Câu hỏi này bỏ giá mua ra khỏi phép tính và chỉ dùng thông tin về triển vọng. Ba câu còn lại đều lấy giá mua hoặc mức lãi lỗ hiện tại làm trung tâm."
+   },
+   {
+    "q": "Vì sao nghiên cứu ở Đài Loan đặc biệt đáng tham khảo khi nghĩ về thị trường Việt Nam, và vẫn phải thận trọng?",
+    "o": [
+     "Vì hai thị trường có cùng quy mô vốn hóa và cùng số mã niêm yết trên sàn",
+     "Vì cá nhân chiếm phần lớn giao dịch ở hai nơi, nhưng thể chế khác nhau",
+     "Vì Việt Nam áp dụng nguyên bộ quy tắc giao dịch của thị trường Đài Loan",
+     "Vì kết quả ở Đài Loan đã được lặp lại nguyên vẹn bằng dữ liệu Việt Nam"
+    ],
+    "a": 1,
+    "why": "Điểm chung là vai trò áp đảo của nhà đầu tư cá nhân; khác biệt về thời kỳ, quy tắc và chi phí khiến con số không thể chuyển thẳng. Bài không dẫn nghiên cứu nào lặp lại kết quả với dữ liệu Việt Nam."
+   }
+  ],
+  "think": {
+   "q": "Hãy xem lại một quyết định «cắt» hoặc «giữ» gần đây của bạn, trong đầu tư hoặc trong công việc (một dự án, một sản phẩm, một nhân sự). Điểm mốc nào đã chi phối quyết định ấy, và nếu bỏ điểm mốc đó đi thì bạn sẽ quyết định ra sao?",
+   "pts": [
+    "Nhận diện được điểm tham chiếu cụ thể: giá mua, chi phí đã bỏ ra, mục tiêu ban đầu.",
+    "Phân biệt thông tin về quá khứ của mình với thông tin về triển vọng của đối tượng.",
+    "Đặt lại quyết định bằng câu hỏi «nếu bắt đầu từ hôm nay thì có chọn không».",
+    "Nêu được một cách đo khách quan: so kết quả ròng với một mốc so sánh trong cùng giai đoạn."
+   ]
+  }
+ },
+ {
+  "id": "dt-04",
+  "dom": "dt",
+  "title": "Quỹ lãi 10% một năm, người góp vốn vào quỹ lãi bao nhiêu?",
+  "q": "Một quỹ công bố lợi nhuận bình quân dương trong nhiều năm, nhưng tính gộp lại thì những người bỏ tiền vào quỹ lại lỗ. Điều đó có thể xảy ra mà không ai gian dối không?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: hai con số cùng đúng",
+    "p": [
+     "Lợi nhuận mà quỹ hay chỉ số công bố trả lời câu hỏi: một đồng đặt vào từ đầu kỳ và để yên thì thành bao nhiêu? Rất ít người đầu tư theo cách đó. Tiền thật đi vào và đi ra theo từng đợt, thường nhiều nhất sau khi giá đã tăng.",
+     "Vì vậy có hai thước đo. **Lợi nhuận theo thời gian** (time-weighted return) đo kết quả của tài sản, coi mọi giai đoạn quan trọng như nhau. **Lợi nhuận theo dòng tiền** (dollar-weighted return), thực chất là tỷ suất hoàn vốn nội bộ, đo kết quả của người góp vốn, giai đoạn nào có nhiều tiền hơn thì nặng ký hơn."
+    ]
+   },
+   {
+    "h": "Một ví dụ số học",
+    "p": [
+     "Một quỹ có 100 đồng đầu năm thứ nhất và tăng 50%, thành 150. Thấy kết quả đẹp, nhà đầu tư nộp thêm 850, quỹ có 1.000. Năm thứ hai quỹ giảm 20%, còn 800.",
+     "Quỹ báo cáo đúng: 1,5 nhân 0,8 bằng 1,2, tức lãi khoảng 9,5% mỗi năm. Nhưng các nhà đầu tư đã nộp tổng cộng 950 và còn lại 800: họ mất 150. Không có gian dối nào; chỉ là phần lớn tiền chỉ có mặt trong năm xấu."
+    ]
+   },
+   {
+    "h": "Bằng chứng",
+    "p": [
+     "Ilia Dichev (2007) tính lợi nhuận theo dòng tiền cho cả thị trường, coi phát hành cổ phiếu là tiền vào và cổ tức, mua lại là tiền ra. Kết quả thấp hơn lợi nhuận mua và giữ 1,3 điểm phần trăm mỗi năm trên hai sàn NYSE và AMEX (1926–2002), 5,3 điểm trên Nasdaq (1973–2002) và 1,5 điểm bình quân ở 19 thị trường lớn (1973–2004). Ông kết luận phần bù cổ phiếu mà nhà đầu tư thực nhận trong lịch sử thấp hơn con số trong sách. [1]",
+     "Ở cấp quỹ, Friesen và Sapp (2007) nghiên cứu các quỹ cổ phiếu Mỹ giai đoạn 1991–2004 và ước tính quyết định chọn thời điểm của người góp vốn làm giảm lợi nhuận của họ khoảng 1,56 điểm phần trăm mỗi năm. [2]",
+     "Báo cáo «Mind the Gap» của Morningstar cập nhật hằng năm. Bản năm 2026, tính cho 10 năm kết thúc ngày 31/12/2025, ghi nhận đồng vốn bình quân trong các quỹ Mỹ đạt 8,7% mỗi năm so với 9,9% của chính các quỹ đó, thiếu khoảng 1,2 điểm. Theo Morningstar, khoảng cách hẹp hơn ở nhóm quỹ phân bổ tài sản, nơi tiền vào ra đều đặn, và rộng hơn ở nhóm quỹ biến động mạnh hoặc bị mua bán nhiều. [3]"
+    ]
+   },
+   {
+    "h": "Phản biện: khoảng cách không hoàn toàn là lỗi hành vi",
+    "p": [
+     "Cách gọi quen thuộc «khoảng cách hành vi» (behavior gap) hàm ý toàn bộ chênh lệch là do đuổi theo giá. Simon Hayley (2014) chỉ ra điều này phóng đại. Lợi nhuận theo dòng tiền thấp hơn có thể đến từ hai nguồn: dòng tiền dự báo sai tương lai (chọn thời điểm kém thật), hoặc dòng tiền chỉ phản ứng với quá khứ, làm thay đổi tỷ trọng của các giai đoạn đã qua trong phép tính, mà ông gọi là **hiệu ứng nhìn lại** (hindsight effect). Tách hai phần, ông thấy với cổ phiếu Mỹ phần lớn chênh lệch thuộc loại thứ hai, rất ít do chọn thời điểm kém. [4]",
+     "Thêm nữa, mốc so sánh «nộp một lần từ đầu» là giả định mà đa số người làm công ăn lương không thể thực hiện: thu nhập đến hằng tháng nên tiền phải vào dần. Khi thị trường tăng mạnh về cuối kỳ, người góp dần tự nhiên có lợi nhuận theo dòng tiền khác với quỹ dù không mắc lỗi nào.",
+     "Dữ liệu là của Mỹ. Ở Việt Nam, chuỗi số liệu về quỹ mở còn ngắn và chưa có thống kê tương đương được công bố rộng rãi; thị trường biến động mạnh hơn, mà theo Morningstar biến động lớn thường đi cùng khoảng cách lớn. Đây là giả thuyết cần kiểm chứng, chưa phải kết quả."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi đọc thành tích một sản phẩm đầu tư, hãy nhớ con số ấy là của sản phẩm, chưa phải của bạn. Kết quả của bạn tính bằng cách liệt kê mọi lần nộp, rút kèm ngày tháng, rồi dùng hàm tỷ suất hoàn vốn nội bộ theo ngày trong bảng tính.",
+     "Nếu con số của bạn thấp hơn hẳn con số của sản phẩm, hãy xem tiền của mình vào nhiều nhất lúc nào: sau các đợt tăng mạnh, hay đều đặn theo lịch? Câu trả lời cho biết phần chênh lệch nào thuộc về hành vi."
+    ]
+   }
+  ],
+  "keys": [
+   "Lợi nhuận theo thời gian đo tài sản; lợi nhuận theo dòng tiền đo người góp vốn; hai con số có thể rất khác nhau mà đều đúng.",
+   "Dichev (2007) thấy lợi nhuận theo dòng tiền của nhà đầu tư cổ phiếu thấp hơn lợi nhuận mua và giữ ở hầu hết các thị trường lớn.",
+   "Morningstar (2026) ước tính đồng vốn bình quân trong quỹ Mỹ thiếu khoảng 1,2 điểm phần trăm mỗi năm trong 10 năm đến hết 2025.",
+   "Hayley (2014) cho thấy một phần lớn khoảng cách là hiệu ứng nhìn lại của phép tính, không hẳn là chọn thời điểm kém.",
+   "Muốn biết kết quả của chính mình, phải tính tỷ suất hoàn vốn nội bộ trên dòng tiền nộp, rút thực tế."
+  ],
+  "terms": [
+   {
+    "t": "Lợi nhuận theo thời gian (time-weighted return)",
+    "d": "Lợi nhuận gộp của một đồng đặt vào từ đầu kỳ và để yên, không phụ thuộc lượng tiền vào ra."
+   },
+   {
+    "t": "Lợi nhuận theo dòng tiền (dollar-weighted return)",
+    "d": "Tỷ suất hoàn vốn nội bộ của toàn bộ dòng tiền nộp và rút, phản ánh kết quả thực của người góp vốn."
+   },
+   {
+    "t": "Khoảng cách hành vi (behavior gap)",
+    "d": "Cách gọi phổ biến cho phần chênh giữa lợi nhuận của quỹ và lợi nhuận mà người góp vốn thực nhận."
+   },
+   {
+    "t": "Hiệu ứng nhìn lại (hindsight effect)",
+    "d": "Sai lệch trong lợi nhuận theo dòng tiền phát sinh khi dòng tiền phản ứng với lợi nhuận đã qua, theo Hayley (2014)."
+   }
+  ],
+  "src": [
+   {
+    "c": "Dichev, I. D. (2007). What are stock investors' actual historical returns? Evidence from dollar-weighted returns. American Economic Review, 97(1), 386–401.",
+    "u": "https://doi.org/10.1257/aer.97.1.386"
+   },
+   {
+    "c": "Friesen, G. C., & Sapp, T. R. A. (2007). Mutual fund flows and investor returns: An empirical examination of fund investor timing ability. Journal of Banking & Finance, 31(9), 2796–2816."
+   },
+   {
+    "c": "Morningstar (2026). Mind the Gap 2026: A report on investor returns in US funds. Morningstar Research."
+   },
+   {
+    "c": "Hayley, S. (2014). Hindsight effects in dollar-weighted returns. Journal of Financial and Quantitative Analysis, 49(1), 249–269.",
+    "u": "https://doi.org/10.1017/S0022109014000155"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trong ví dụ của bài (quỹ tăng 50% rồi giảm 20%, nhà đầu tư nộp thêm 850 sau năm đầu), vì sao người góp vốn lỗ dù quỹ có lợi nhuận bình quân dương?",
+    "o": [
+     "Vì quỹ đã thu một khoản phí rất lớn trong năm thứ hai",
+     "Vì quỹ công bố lợi nhuận sai so với thực tế hoạt động",
+     "Vì phần lớn số tiền chỉ có mặt trong năm quỹ giảm giá",
+     "Vì lợi nhuận bình quân nhân luôn cao hơn bình quân cộng"
+    ],
+    "a": 2,
+    "why": "100 đồng hưởng năm tốt còn 1.000 đồng chịu năm xấu, nên tính theo tiền thì lỗ. Ví dụ không có phí hay gian dối nào; chỉ có thời điểm của dòng tiền."
+   },
+   {
+    "q": "Anh Minh muốn biết kết quả đầu tư thực của chính mình sau 5 năm nộp tiền không đều. Thước đo nào phù hợp nhất?",
+    "o": [
+     "Lợi nhuận theo thời gian mà quỹ công bố cho 5 năm đó",
+     "Tỷ suất hoàn vốn nội bộ tính trên các lần nộp và rút",
+     "Mức tăng của chỉ số thị trường trong cùng giai đoạn",
+     "Trung bình cộng lợi nhuận từng năm của quỹ anh giữ"
+    ],
+    "a": 1,
+    "why": "Chỉ tỷ suất hoàn vốn nội bộ mới tính đến lượng tiền có mặt ở từng thời điểm. Con số quỹ công bố mô tả sản phẩm, không mô tả trải nghiệm của một người nộp tiền không đều."
+   },
+   {
+    "q": "Theo Hayley (2014), vì sao không nên coi toàn bộ khoảng cách giữa hai loại lợi nhuận là bằng chứng nhà đầu tư chọn thời điểm kém?",
+    "o": [
+     "Vì dữ liệu của Dichev đã bị nhập sai ở nhiều thị trường",
+     "Vì nhà đầu tư thật ra chọn thời điểm tốt hơn thị trường",
+     "Vì quỹ thường che giấu phí nên khoảng cách bị thổi phồng",
+     "Vì dòng tiền chạy theo quá khứ cũng tự tạo ra chênh lệch"
+    ],
+    "a": 3,
+    "why": "Khi tiền vào sau giai đoạn tăng, các giai đoạn lợi nhuận cao bị giảm tỷ trọng trong phép tính dù lợi nhuận sau đó không hề kém đi. Đó là hiệu ứng nhìn lại, khác với dự báo sai tương lai."
+   },
+   {
+    "q": "Một nhân viên trích lương góp đều hằng tháng vào quỹ suốt 10 năm; thị trường tăng mạnh ở ba năm cuối. Lợi nhuận theo dòng tiền của người này khác với lợi nhuận quỹ công bố. Kết luận nào hợp lý?",
+    "o": [
+     "Chênh lệch có thể đến từ lịch góp tiền, không hẳn từ lỗi",
+     "Người này đã mắc lỗi hành vi nghiêm trọng khi chọn thời điểm",
+     "Quỹ đã tính sai lợi nhuận theo thời gian của giai đoạn đó",
+     "Người này lẽ ra phải nộp toàn bộ tiền từ năm đầu tiên"
+    ],
+    "a": 0,
+    "why": "Thu nhập đến dần nên tiền phải vào dần; mốc «nộp một lần từ đầu» là giả định không thực hiện được. Hai thước đo trả lời hai câu hỏi khác nhau, khác nhau chưa chắc là có lỗi."
+   },
+   {
+    "q": "Theo báo cáo của Morningstar, khoảng cách giữa lợi nhuận quỹ và lợi nhuận người góp vốn thường hẹp hơn ở đâu?",
+    "o": [
+     "Ở nhóm quỹ có thành tích cao nhất trong năm liền trước",
+     "Ở nhóm quỹ ngành hẹp có mức biến động giá rất mạnh",
+     "Ở nhóm quỹ phân bổ tài sản có dòng tiền vào ra đều đặn",
+     "Ở nhóm quỹ được nhà đầu tư mua đi bán lại thường xuyên"
+    ],
+    "a": 2,
+    "why": "Dòng tiền đều đặn và biến động thấp khiến tiền ít dồn vào đỉnh. Quỹ vừa có thành tích cao thường hút tiền muộn nên khoảng cách dễ rộng hơn."
+   },
+   {
+    "q": "Dichev (2007) rút ra hệ quả gì cho con số «phần bù cổ phiếu» lịch sử?",
+    "o": [
+     "Phần bù mà nhà đầu tư thực nhận thấp hơn con số mua và giữ",
+     "Phần bù lịch sử thật ra cao hơn nhiều so với sách vở ghi",
+     "Phần bù chỉ tồn tại ở Mỹ, không có ở các thị trường khác",
+     "Phần bù không liên quan gì đến thời điểm của dòng vốn"
+    ],
+    "a": 0,
+    "why": "Vì vốn vào nhiều hơn trước các giai đoạn lợi nhuận thấp, đồng vốn bình quân nhận ít hơn con số mua và giữ. Ông tìm thấy điều này ở hầu hết các thị trường lớn, không riêng Mỹ."
+   }
+  ],
+  "think": {
+   "q": "Hãy lấy một khoản đầu tư hoặc tích lũy mà bạn nộp tiền nhiều lần (quỹ, chứng khoán, vàng, bảo hiểm liên kết). Bạn đang đánh giá nó bằng con số của sản phẩm hay con số của chính bạn? Hãy mô tả cách bạn sẽ tính con số thứ hai.",
+   "pts": [
+    "Phân biệt rõ lợi nhuận của sản phẩm với lợi nhuận tính trên dòng tiền của bản thân.",
+    "Nêu được dữ liệu cần có: ngày và số tiền của từng lần nộp, rút, và giá trị hiện tại.",
+    "Biết dùng tỷ suất hoàn vốn nội bộ theo ngày thay vì chia lãi cho tổng tiền nộp.",
+    "Tự xét dòng tiền của mình vào theo lịch hay theo diễn biến giá, và nêu giới hạn của cách diễn giải «lỗi hành vi»."
+   ]
+  }
+ },
+ {
+  "id": "dt-05",
+  "dom": "dt",
+  "title": "Đa dạng hóa: bữa trưa miễn phí dễ hết đúng lúc cần nhất",
+  "q": "Chia trứng ra nhiều giỏ làm giảm rủi ro mà không giảm lợi nhuận kỳ vọng. Nhưng vì sao trong khủng hoảng, các giỏ lại thường rơi cùng một lúc?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: lời khuyên ai cũng thuộc, ít ai hiểu giới hạn",
+    "p": [
+     "«Đừng bỏ hết trứng vào một giỏ» là lời khuyên đầu tư cổ nhất. Điều ít người để ý là nó có một cơ sở toán học chính xác, và cơ sở ấy cũng chỉ ra khi nào lời khuyên mất tác dụng.",
+     "Nhiều danh mục trông đa dạng (mười mã, ba loại tài sản, vài quốc gia) lại giảm gần như đồng loạt trong các năm khủng hoảng. Để hiểu vì sao, cần xem đa dạng hóa thực sự loại bỏ cái gì."
+    ]
+   },
+   {
+    "h": "Lập luận: rủi ro của danh mục phụ thuộc vào tương quan",
+    "p": [
+     "Harry Markowitz (1952) chỉ ra rằng nhà đầu tư nên xét cả danh mục chứ không từng tài sản riêng lẻ. Lợi nhuận kỳ vọng của danh mục là bình quân có trọng số của các thành phần, nhưng độ biến động của nó **thấp hơn** bình quân có trọng số, miễn là các thành phần không biến động hoàn toàn cùng chiều. Mức giảm phụ thuộc vào **hệ số tương quan** giữa chúng. Vì thế đa dạng hóa hay được gọi là «bữa trưa miễn phí» của đầu tư: giảm rủi ro mà không phải trả bằng lợi nhuận kỳ vọng. [1]",
+     "Công thức cho thấy luôn có một cái sàn. Với N mã tỷ trọng bằng nhau, phần rủi ro riêng của từng công ty giảm dần theo 1/N, nhưng phần rủi ro chung thì ở lại. Ví dụ số học: nếu mỗi mã có độ lệch chuẩn 40% mỗi năm và tương quan bình quân giữa các mã là 0,3, thì dù nắm hàng nghìn mã, độ lệch chuẩn danh mục vẫn không xuống dưới khoảng 22%. Nếu tương quan là 0,7, cái sàn là khoảng 33%.",
+     "Về số mã cần có, Meir Statman (1987) tính rằng một danh mục cổ phiếu Mỹ chọn ngẫu nhiên cần ít nhất khoảng 30 đến 40 mã mới được coi là đa dạng hóa tốt, nhiều hơn con số khoảng 10 mã phổ biến trước đó. [2]"
+    ]
+   },
+   {
+    "h": "Bằng chứng: tương quan tăng khi thị trường giảm",
+    "p": [
+     "Cái sàn nói trên không cố định. Longin và Solnik (2001) dùng dữ liệu hằng tháng 1959–1996 của năm thị trường cổ phiếu lớn nhất và lý thuyết giá trị cực trị để xét riêng các tháng biến động rất lớn. Họ thấy **tương quan giữa các thị trường tăng lên trong các đợt giảm mạnh, nhưng không tăng trong các đợt tăng mạnh**. Điều chi phối là xu hướng giảm, không phải bản thân mức biến động. [3]",
+     "Hệ quả thực tế: hệ số tương quan đo trong giai đoạn bình thường đánh giá quá cao mức bảo vệ mà danh mục có được trong giai đoạn xấu. Lợi ích đa dạng hóa mỏng đi đúng lúc người ta cần nó nhất."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Mô hình của Markowitz đòi hỏi biết lợi nhuận kỳ vọng, độ biến động và tương quan của mọi tài sản; trong thực tế chúng phải được ước lượng từ quá khứ và sai số rất lớn. DeMiguel, Garlappi và Uppal (2009) so 14 mô hình tối ưu hóa với quy tắc chia đều 1/N trên bảy bộ dữ liệu: không mô hình nào thắng nhất quán cách chia đều, vì lợi ích của tối ưu hóa bị sai số ước lượng nuốt mất. Theo ước tính của họ, cần khoảng 3.000 tháng dữ liệu để tối ưu hóa thắng 1/N với danh mục 25 tài sản. [4]",
+     "Việc tương quan tăng trong khủng hoảng không có nghĩa đa dạng hóa vô dụng: tương quan tăng nhưng thường chưa bằng 1, và rủi ro riêng của từng công ty (phá sản, gian lận) vẫn được phân tán. Nó chỉ có nghĩa là không nên kỳ vọng đa dạng hóa giữa các loại cổ phiếu sẽ chống được một cú giảm chung.",
+     "Các nghiên cứu trên dùng dữ liệu thị trường phát triển. Ở Việt Nam, vốn hóa tập trung vào một số ngành như ngân hàng và bất động sản, và nhà đầu tư cá nhân chiếm phần lớn giao dịch; về nguyên tắc, mười mã cùng nhóm ngành chịu chung các yếu tố tín dụng và lãi suất sẽ có tương quan cao hơn con số 30–40 mã ngẫu nhiên của Statman hàm ý. Mức cụ thể cần đo bằng dữ liệu Việt Nam."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Đếm số mã là chưa đủ; câu hỏi đúng là «các khoản này cùng phụ thuộc vào điều gì?». Lương của bạn, giá trị căn nhà, cổ phiếu ngành bạn làm và sổ tiết kiệm ở ngân hàng địa phương có thể cùng xấu đi trong một kịch bản.",
+     "Hãy thử nghiệm danh mục bằng kịch bản xấu, giả định các tài sản rủi ro giảm cùng lúc, thay vì bằng tương quan của những năm yên ả. Và hãy nhớ kết quả của DeMiguel và cộng sự: một cách chia đơn giản, ổn định có thể tốt ngang mô hình phức tạp dựa trên số liệu ước lượng kém."
+    ]
+   }
+  ],
+  "keys": [
+   "Theo Markowitz (1952), độ biến động của danh mục thấp hơn bình quân của các thành phần khi chúng không tương quan hoàn toàn.",
+   "Đa dạng hóa loại được rủi ro riêng của từng tài sản, không loại được rủi ro chung; tương quan bình quân quyết định cái sàn.",
+   "Longin và Solnik (2001) cho thấy tương quan giữa các thị trường cổ phiếu tăng trong các đợt giảm mạnh, không tăng trong các đợt tăng mạnh.",
+   "Tối ưu hóa danh mục nhạy với sai số ước lượng; trong kiểm định của DeMiguel và cộng sự (2009), không mô hình nào thắng nhất quán cách chia đều.",
+   "Đa dạng hóa thật là đa dạng nguồn rủi ro, không phải số lượng tên tài sản."
+  ],
+  "terms": [
+   {
+    "t": "Hệ số tương quan (correlation)",
+    "d": "Số từ −1 đến 1 đo mức độ hai tài sản biến động cùng chiều; càng gần 1 thì lợi ích đa dạng hóa càng nhỏ."
+   },
+   {
+    "t": "Rủi ro riêng (idiosyncratic risk)",
+    "d": "Phần biến động chỉ gắn với một công ty hay tài sản, có thể giảm bằng cách nắm nhiều tài sản."
+   },
+   {
+    "t": "Rủi ro hệ thống (systematic risk)",
+    "d": "Phần biến động chung của cả thị trường, không mất đi dù nắm bao nhiêu tài sản cùng loại."
+   },
+   {
+    "t": "Tối ưu trung bình–phương sai (mean–variance optimization)",
+    "d": "Phương pháp của Markowitz chọn tỷ trọng để có rủi ro thấp nhất ứng với một mức lợi nhuận kỳ vọng."
+   },
+   {
+    "t": "Quy tắc 1/N",
+    "d": "Cách chia vốn đều cho N tài sản, không dùng ước lượng nào về lợi nhuận hay rủi ro."
+   }
+  ],
+  "src": [
+   {
+    "c": "Markowitz, H. (1952). Portfolio selection. The Journal of Finance, 7(1), 77–91.",
+    "u": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x"
+   },
+   {
+    "c": "Statman, M. (1987). How many stocks make a diversified portfolio? Journal of Financial and Quantitative Analysis, 22(3), 353–363."
+   },
+   {
+    "c": "Longin, F., & Solnik, B. (2001). Extreme correlation of international equity markets. The Journal of Finance, 56(2), 649–676.",
+    "u": "https://doi.org/10.1111/0022-1082.00340"
+   },
+   {
+    "c": "DeMiguel, V., Garlappi, L., & Uppal, R. (2009). Optimal versus naive diversification: How inefficient is the 1/N portfolio strategy? The Review of Financial Studies, 22(5), 1915–1953.",
+    "u": "https://doi.org/10.1093/rfs/hhm075"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao đa dạng hóa được gọi là «bữa trưa miễn phí»?",
+    "o": [
+     "Vì nó làm tăng lợi nhuận kỳ vọng mà không tăng rủi ro",
+     "Vì nó giảm rủi ro mà không giảm lợi nhuận kỳ vọng",
+     "Vì nó loại bỏ hoàn toàn khả năng thua lỗ của danh mục",
+     "Vì nó không làm phát sinh chi phí giao dịch nào thêm"
+    ],
+    "a": 1,
+    "why": "Lợi nhuận kỳ vọng là bình quân có trọng số, còn độ biến động thì thấp hơn bình quân khi tương quan nhỏ hơn 1. Đa dạng hóa không tăng lợi nhuận kỳ vọng và không xóa được rủi ro chung."
+   },
+   {
+    "q": "Một người nắm 12 mã, gồm 7 ngân hàng và 5 công ty bất động sản. Nhận định nào sát với bài nhất?",
+    "o": [
+     "Danh mục đủ đa dạng vì đã vượt mốc 10 mã cổ điển",
+     "Danh mục quá đa dạng nên lợi nhuận kỳ vọng sẽ rất thấp",
+     "Danh mục chỉ cần thêm vài mã ngân hàng là đủ an toàn",
+     "Danh mục có nhiều tên nhưng ít nguồn rủi ro độc lập"
+    ],
+    "a": 3,
+    "why": "Hai ngành cùng nhạy với tín dụng và lãi suất nên tương quan cao, cái sàn rủi ro ở mức cao. Số mã không phải thước đo; nguồn rủi ro mới là thước đo."
+   },
+   {
+    "q": "Phát hiện chính của Longin và Solnik (2001) là gì?",
+    "o": [
+     "Tương quan giữa các thị trường tăng khi thị trường giảm mạnh",
+     "Tương quan giữa các thị trường tăng đều theo thời gian",
+     "Tương quan tăng như nhau khi thị trường tăng mạnh và giảm mạnh",
+     "Tương quan giữa các thị trường không đổi qua mọi giai đoạn"
+    ],
+    "a": 0,
+    "why": "Sự bất đối xứng là điểm then chốt: tương quan tăng ở đuôi giảm, không tăng ở đuôi tăng. Vì thế điều chi phối là xu hướng giảm chứ không phải mức biến động nói chung."
+   },
+   {
+    "q": "Mỗi mã có độ lệch chuẩn 40%, tương quan bình quân 0,3. Thêm mã từ 100 lên 1.000 mã thì rủi ro danh mục thay đổi thế nào?",
+    "o": [
+     "Giảm khoảng mười lần vì số mã đã tăng lên mười lần",
+     "Giảm về gần 0 vì rủi ro riêng đã được phân tán hết",
+     "Hầu như không đổi vì đã gần chạm sàn khoảng 22%",
+     "Tăng lên vì nắm quá nhiều mã thì khó theo dõi hơn"
+    ],
+    "a": 2,
+    "why": "Với 100 mã, rủi ro riêng đã gần như triệt tiêu; phần còn lại là rủi ro chung, bằng căn của 0,3 nhân 40%, khoảng 22%. Thêm mã cùng loại không hạ được sàn này."
+   },
+   {
+    "q": "Vì sao trong kiểm định của DeMiguel, Garlappi và Uppal (2009) các mô hình tối ưu không thắng nhất quán cách chia đều?",
+    "o": [
+     "Vì lý thuyết của Markowitz sai ngay từ nền tảng toán học",
+     "Vì sai số khi ước lượng đầu vào lấn át lợi ích tối ưu hóa",
+     "Vì chia đều luôn cho mức lợi nhuận kỳ vọng cao nhất có thể",
+     "Vì các mô hình tối ưu không xét đến tương quan tài sản"
+    ],
+    "a": 1,
+    "why": "Toán của Markowitz đúng nếu biết chính xác đầu vào; vấn đề là đầu vào phải ước lượng từ dữ liệu hữu hạn. Chia đều không cần ước lượng gì nên không chịu loại sai số đó."
+   },
+   {
+    "q": "Một kỹ sư ngành xây dựng có nhà đang trả góp, cổ phiếu công ty mình và cổ phiếu vài công ty bất động sản. Rủi ro nào bài học nhấn mạnh?",
+    "o": [
+     "Anh ấy nắm quá ít mã nên phí giao dịch bình quân cao",
+     "Anh ấy có tương quan âm giữa thu nhập và giá cổ phiếu",
+     "Anh ấy nên chuyển hết sang một mã có tiềm năng nhất",
+     "Thu nhập và tài sản cùng phụ thuộc vào một chu kỳ ngành"
+    ],
+    "a": 3,
+    "why": "Lương, nhà và cổ phiếu đều gắn với thị trường bất động sản và tín dụng, nên có thể xấu đi cùng lúc. Đa dạng hóa phải tính cả thu nhập từ lao động, không riêng danh mục."
+   }
+  ],
+  "think": {
+   "q": "Hãy liệt kê các nguồn thu nhập và tài sản chính của gia đình bạn. Chúng cùng phụ thuộc vào những yếu tố nào (ngành, địa phương, lãi suất, một chủ lao động)? Kịch bản xấu nào sẽ đánh vào nhiều khoản cùng lúc?",
+   "pts": [
+    "Kể được cả thu nhập từ lao động và tài sản, không chỉ danh mục chứng khoán.",
+    "Chỉ ra ít nhất một yếu tố chung khiến nhiều khoản biến động cùng chiều.",
+    "Phân biệt rủi ro riêng (có thể phân tán) với rủi ro chung (không phân tán được trong cùng loại tài sản).",
+    "Nêu rằng tương quan đo lúc bình thường có thể thấp hơn tương quan lúc khủng hoảng."
+   ]
+  }
+ },
+ {
+  "id": "dt-06",
+  "dom": "dt",
+  "title": "CAPE và định giá: biết thị trường đắt có giúp biết khi nào nó giảm?",
+  "q": "Nếu một chỉ số định giá dự báo được lợi nhuận mười năm tới, vì sao gần như không ai dùng nó để mua đáy bán đỉnh thành công?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: dự báo được dài hạn, bất lực trong ngắn hạn",
+    "p": [
+     "Có một nhận định nghe như mâu thuẫn: lợi nhuận cổ phiếu năm tới gần như không đoán được, nhưng lợi nhuận mười năm tới lại đoán được phần nào từ mức định giá hôm nay. Nếu đúng, lẽ ra chỉ cần mua khi rẻ và đứng ngoài khi đắt.",
+     "Thực tế khó hơn nhiều, và lý do nằm ở khoảng cách giữa một quan hệ thống kê nhìn lại với một quyết định phải đưa ra tại thời điểm thực."
+    ]
+   },
+   {
+    "h": "Lập luận: giá biến động nhiều hơn giá trị",
+    "p": [
+     "Robert Shiller (1981) so biến động của chỉ số cổ phiếu Mỹ với biến động của dòng cổ tức thực tế về sau. Ông thấy giá dao động mạnh hơn nhiều so với mức mà thay đổi của cổ tức có thể biện minh, gọi là **biến động quá mức** (excess volatility). Nếu giá lên xuống nhiều hơn giá trị, thì khi giá cao bất thường so với thu nhập, lợi nhuận về sau có xu hướng thấp. [1]",
+     "Để đo «cao so với thu nhập», Campbell và Shiller dùng **tỷ số CAPE** (cyclically adjusted price-to-earnings): giá chia cho lợi nhuận bình quân mười năm đã điều chỉnh lạm phát. Lấy bình quân mười năm để loại ảnh hưởng của chu kỳ kinh doanh: trong suy thoái lợi nhuận một năm sụt mạnh làm hệ số giá trên lợi nhuận thông thường vọt lên dù cổ phiếu không hề đắt. Trong bài năm 1998, với dữ liệu Mỹ từ cuối thế kỷ 19, họ chỉ ra tỷ số định giá hầu như không dự báo được tăng trưởng cổ tức hay lợi nhuận, mà chủ yếu dự báo thay đổi của giá: CAPE cao đi trước các thập niên lợi nhuận thấp. Tại thời điểm đó CAPE cao chưa từng có, và họ dự báo triển vọng dài hạn rất kém. [2]"
+    ]
+   },
+   {
+    "h": "Vì sao không biến được thành cách chọn thời điểm",
+    "p": [
+     "Chính trường hợp này minh họa khó khăn. Campbell và Shiller trình bày cảnh báo với Cục Dự trữ Liên bang Mỹ cuối năm 1996. Thị trường Mỹ tiếp tục tăng mạnh thêm hơn ba năm trước khi đạt đỉnh vào năm 2000. Người đứng ngoài từ 1996 phải chịu nhiều năm thua kém trước khi được chứng minh là đúng. **Đắt có thể đắt thêm rất lâu.**",
+     "Welch và Goyal (2008) kiểm tra có hệ thống các biến từng được cho là dự báo được phần bù cổ phiếu, trong đó có các tỷ số định giá. Kết luận của họ: phần lớn các mô hình dự báo kém cả trong mẫu lẫn ngoài mẫu suốt ba mươi năm gần nhất, và sẽ không giúp được một nhà đầu tư chỉ có thông tin sẵn có tại từng thời điểm. Quan hệ trông rõ khi nhìn lại toàn bộ lịch sử, nhưng người sống trong lịch sử không biết trước mức bình quân dài hạn là bao nhiêu. [3]",
+     "Về thống kê, còn một vấn đề nữa: một trăm ba mươi năm dữ liệu chỉ chứa khoảng mười ba giai đoạn mười năm không chồng lấn. Các đồ thị quen thuộc dùng những giai đoạn chồng lên nhau nên trông chắc chắn hơn lượng thông tin thực có."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Tranh luận chưa ngã ngũ. Campbell và Thompson (2008) đáp lại Welch và Goyal: nếu áp thêm vài ràng buộc hợp lý về kinh tế, chẳng hạn không cho phần bù dự báo âm, thì nhiều biến vẫn thắng bình quân lịch sử ngoài mẫu. Mức cải thiện nhỏ, nhưng theo họ vẫn có ý nghĩa kinh tế với nhà đầu tư dài hạn. [4]",
+     "Jeremy Siegel (2016) nêu vấn đề đo lường: chuẩn mực kế toán Mỹ thay đổi từ thập niên 1990 khiến lợi nhuận báo cáo sụt sâu hơn trong suy thoái so với trước, làm CAPE cao lên một cách giả tạo và dự báo quá bi quan. Khi thay bằng lợi nhuận doanh nghiệp theo tài khoản quốc gia, khả năng dự báo của mô hình cải thiện. Mức «bình thường» của CAPE vì thế có thể không cố định qua các thời kỳ. [5]",
+     "Toàn bộ bằng chứng là của Mỹ, thị trường có chuỗi dữ liệu dài nhất và kết cục tốt nhất. Thị trường Việt Nam mới có dữ liệu từ năm 2000, tức chỉ hai giai đoạn mười năm không chồng lấn; cơ cấu chỉ số, chuẩn mực kế toán và lạm phát đều đã đổi nhiều. Tính CAPE cho Việt Nam thì được, nhưng chưa có cơ sở thống kê để nói mức nào là cao hay thấp."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Bằng chứng ủng hộ việc dùng định giá để **điều chỉnh kỳ vọng**, không ủng hộ việc dùng nó làm tín hiệu vào ra. Khi định giá cao so với lịch sử, giả định lợi nhuận mười năm tới bằng bình quân quá khứ là lạc quan; đó là thông tin cho kế hoạch tích lũy, không phải lịch hẹn cho cú sụt.",
+     "Khi ai đó đưa một đồ thị «chỉ báo X dự báo chính xác thị trường», hãy hỏi: quan hệ ấy có được kiểm tra ngoài mẫu không, có bao nhiêu quan sát độc lập, và người theo nó sẽ phải chịu thua kém bao lâu trước khi đúng?"
+    ]
+   }
+  ],
+  "keys": [
+   "Shiller (1981) cho thấy giá cổ phiếu Mỹ biến động nhiều hơn mức mà thay đổi của cổ tức về sau có thể giải thích.",
+   "CAPE chia giá cho lợi nhuận thực bình quân mười năm để loại nhiễu chu kỳ; CAPE cao đi kèm lợi nhuận dài hạn thấp trong dữ liệu Mỹ.",
+   "Quan hệ này quá yếu ở ngắn hạn để chọn thời điểm: sau cảnh báo cuối năm 1996, thị trường Mỹ còn tăng hơn ba năm.",
+   "Welch và Goyal (2008) thấy phần lớn biến dự báo thất bại ngoài mẫu; Campbell và Thompson (2008) phản biện rằng vẫn có giá trị nhỏ.",
+   "Định giá hợp để điều chỉnh kỳ vọng dài hạn, không hợp làm tín hiệu mua bán."
+  ],
+  "terms": [
+   {
+    "t": "Tỷ số CAPE (cyclically adjusted price-to-earnings)",
+    "d": "Giá chia cho lợi nhuận bình quân mười năm đã điều chỉnh lạm phát, còn gọi là P/E Shiller."
+   },
+   {
+    "t": "Biến động quá mức (excess volatility)",
+    "d": "Hiện tượng giá cổ phiếu dao động mạnh hơn mức mà thay đổi của cổ tức tương lai có thể biện minh."
+   },
+   {
+    "t": "Kiểm định ngoài mẫu (out-of-sample test)",
+    "d": "Cách thử mô hình bằng dữ liệu mà mô hình chưa được thấy khi ước lượng, mô phỏng người ra quyết định thực."
+   },
+   {
+    "t": "Phần bù cổ phiếu (equity premium)",
+    "d": "Phần lợi nhuận của cổ phiếu vượt trên tài sản phi rủi ro."
+   },
+   {
+    "t": "Chọn thời điểm thị trường (market timing)",
+    "d": "Việc tăng giảm tỷ trọng tài sản rủi ro dựa trên dự báo về hướng đi của thị trường."
+   }
+  ],
+  "src": [
+   {
+    "c": "Shiller, R. J. (1981). Do stock prices move too much to be justified by subsequent changes in dividends? The American Economic Review, 71(3), 421–436."
+   },
+   {
+    "c": "Campbell, J. Y., & Shiller, R. J. (1998). Valuation ratios and the long-run stock market outlook. The Journal of Portfolio Management, 24(2), 11–26."
+   },
+   {
+    "c": "Welch, I., & Goyal, A. (2008). A comprehensive look at the empirical performance of equity premium prediction. The Review of Financial Studies, 21(4), 1455–1508.",
+    "u": "https://doi.org/10.1093/rfs/hhm014"
+   },
+   {
+    "c": "Campbell, J. Y., & Thompson, S. B. (2008). Predicting excess stock returns out of sample: Can anything beat the historical average? The Review of Financial Studies, 21(4), 1509–1531.",
+    "u": "https://doi.org/10.1093/rfs/hhm055"
+   },
+   {
+    "c": "Siegel, J. J. (2016). The Shiller CAPE ratio: A new look. Financial Analysts Journal, 72(3), 41–50.",
+    "u": "https://doi.org/10.2469/faj.v72.n3.1"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao CAPE dùng lợi nhuận bình quân mười năm thay cho lợi nhuận của năm gần nhất?",
+    "o": [
+     "Để con số định giá luôn thấp hơn hệ số P/E thông thường",
+     "Để loại bỏ ảnh hưởng của cổ tức ra khỏi phép tính định giá",
+     "Để lợi nhuận một năm bất thường không làm méo tỷ số",
+     "Để dự báo chính xác lợi nhuận doanh nghiệp năm kế tiếp"
+    ],
+    "a": 2,
+    "why": "Lợi nhuận một năm dao động mạnh theo chu kỳ: trong suy thoái nó sụt sâu khiến P/E thường vọt lên dù giá không đắt. Bình quân mười năm làm phẳng nhiễu đó."
+   },
+   {
+    "q": "Một người đọc xong nghiên cứu về CAPE và quyết định: «CAPE đang cao nên tôi bán hết, chờ sụt rồi mua lại». Bằng chứng trong bài nói gì về kế hoạch này?",
+    "o": [
+     "Hợp lý, vì CAPE cao báo trước cú sụt trong vòng một năm",
+     "Rủi ro, vì định giá cao có thể kéo dài nhiều năm trước khi giảm",
+     "Hợp lý, vì Welch và Goyal xác nhận CAPE dự báo tốt ngoài mẫu",
+     "Vô nghĩa, vì định giá không liên quan đến lợi nhuận dài hạn"
+    ],
+    "a": 1,
+    "why": "Sau cảnh báo cuối năm 1996, thị trường Mỹ còn tăng hơn ba năm. Quan hệ giữa định giá và lợi nhuận chỉ hiện ra ở khoảng mười năm, không cho biết thời điểm."
+   },
+   {
+    "q": "Điểm cốt lõi trong phê bình của Welch và Goyal (2008) là gì?",
+    "o": [
+     "Dữ liệu lịch sử của thị trường Mỹ đã bị ghi chép sai nên mọi quan hệ đều giả",
+     "Tỷ số định giá chỉ có tác dụng dự báo ở các thị trường mới nổi",
+     "Thị trường cổ phiếu hoàn toàn hiệu quả ở mọi kỳ hạn nên không gì dự báo được",
+     "Quan hệ thấy khi nhìn lại không giúp người quyết định tại thời điểm thực"
+    ],
+    "a": 3,
+    "why": "Họ thử các biến dự báo chỉ với thông tin sẵn có tại từng thời điểm và thấy phần lớn không thắng bình quân lịch sử. Họ không khẳng định thị trường hoàn toàn hiệu quả."
+   },
+   {
+    "q": "Vì sao đồ thị «CAPE so với lợi nhuận mười năm sau» trông thuyết phục hơn lượng bằng chứng thực có?",
+    "o": [
+     "Vì các giai đoạn mười năm chồng lấn nên số quan sát độc lập rất ít",
+     "Vì đồ thị thường bỏ qua phần cổ tức khi tính lợi nhuận của mười năm sau",
+     "Vì CAPE được tính bằng giá danh nghĩa, chưa trừ đi phần lạm phát",
+     "Vì dữ liệu từ trước năm 1950 không được đưa vào trong phép tính"
+    ],
+    "a": 0,
+    "why": "Mỗi tháng thêm một điểm trên đồ thị, nhưng hai điểm liền nhau chia sẻ gần hết cùng một quãng mười năm. Hơn một thế kỷ chỉ có khoảng mười ba giai đoạn thật sự tách biệt."
+   },
+   {
+    "q": "Lập luận của Siegel (2016) về CAPE là gì?",
+    "o": [
+     "CAPE nên dùng lợi nhuận bình quân ba năm thay vì mười năm",
+     "CAPE không có ý nghĩa vì lợi nhuận kế toán luôn bị làm đẹp",
+     "Thay đổi chuẩn mực kế toán làm CAPE gần đây cao giả tạo",
+     "CAPE dự báo tốt hơn khi bỏ qua các giai đoạn suy thoái"
+    ],
+    "a": 2,
+    "why": "Quy định ghi giảm giá trị tài sản khiến lợi nhuận báo cáo sụt sâu hơn trong suy thoái, hạ mẫu số của CAPE. Ông đề xuất dùng thước đo lợi nhuận nhất quán hơn, không bác bỏ ý tưởng của CAPE."
+   },
+   {
+    "q": "Cách dùng định giá nào phù hợp nhất với tổng thể bằng chứng trong bài?",
+    "o": [
+     "Dùng làm tín hiệu để chuyển toàn bộ sang tiền mặt khi vượt ngưỡng",
+     "Dùng để chọn ra cổ phiếu riêng lẻ có hệ số thấp nhất thị trường",
+     "Dùng để dự báo mức điều chỉnh của chỉ số trong quý kế tiếp",
+     "Dùng để hạ hoặc nâng giả định lợi nhuận trong kế hoạch dài hạn"
+    ],
+    "a": 3,
+    "why": "Bằng chứng ủng hộ quan hệ yếu ở kỳ hạn dài, đủ để điều chỉnh kỳ vọng nhưng không đủ để định thời điểm. CAPE là thước đo cho cả thị trường, không phải công cụ chọn mã."
+   }
+  ],
+  "think": {
+   "q": "Trong công việc của bạn có chỉ báo nào «nhìn lại thì luôn đúng» (về thị trường, khách hàng, nhân sự)? Hãy mô tả cách bạn sẽ kiểm tra xem nó có giúp ra quyết định tại thời điểm thực hay không.",
+   "pts": [
+    "Phân biệt quan hệ thấy được khi có toàn bộ dữ liệu với dự báo chỉ dùng thông tin tại thời điểm quyết định.",
+    "Đề xuất được một phép thử ngoài mẫu: dựng quy tắc bằng dữ liệu cũ, thử trên dữ liệu sau đó.",
+    "Đếm số quan sát thật sự độc lập thay vì số điểm trên đồ thị.",
+    "Tính đến chi phí của việc đúng nhưng sớm: phải chịu sai bao lâu trước khi chỉ báo ứng nghiệm."
+   ]
+  }
+ },
+ {
+  "id": "dt-07",
+  "dom": "dt",
+  "title": "Kỳ vọng dương mà vẫn cháy túi: tiêu chí Kelly và bài toán ergodic",
+  "q": "Một trò chơi có lợi nhuận kỳ vọng dương ở mỗi lượt. Vì sao gần như mọi người chơi đủ lâu đều trắng tay, và nên đặt bao nhiêu để điều đó không xảy ra?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: trung bình của đám đông khác số phận của một người",
+    "p": [
+     "Xét trò tung đồng xu cân bằng: ra ngửa thì tài sản tăng 50%, ra sấp thì giảm 40%, và mỗi lượt bạn đặt toàn bộ tài sản. Kỳ vọng mỗi lượt là dương 5%. Theo cách dạy thông thường, đây là trò nên chơi, càng nhiều lượt càng tốt.",
+     "Nhưng hãy theo dõi một người qua thời gian. Sau một lần ngửa và một lần sấp, tài sản bằng 1,5 nhân 0,6, tức 0,9 lần ban đầu: mất 10% sau hai lượt, khoảng 5% mỗi lượt. Chơi càng lâu, tài sản của gần như mọi người càng tiến về không. Kỳ vọng vẫn dương vì nó là trung bình trên vô số người chơi song song, trong đó một số cực ít giàu khổng lồ kéo con số lên."
+    ]
+   },
+   {
+    "h": "Lập luận: tối đa hóa tốc độ tăng trưởng theo thời gian",
+    "p": [
+     "Ole Peters (2019) dùng chính ví dụ này để nêu **vấn đề ergodic** (ergodicity problem). Một quá trình là ergodic khi trung bình theo thời gian của một cá thể bằng trung bình trên nhiều cá thể. Tài sản nhân dồn qua các lượt không có tính chất đó. Theo Peters, một cá nhân chỉ sống một dòng thời gian nên đại lượng cần quan tâm là tốc độ tăng trưởng theo thời gian, không phải giá trị kỳ vọng. [1]",
+     "Ý tưởng tối đa hóa tốc độ tăng trưởng có từ trước. John Kelly (1956), khi nghiên cứu lý thuyết thông tin tại Bell Labs, tìm ra tỷ lệ vốn nên đặt để tài sản tăng nhanh nhất về dài hạn, nay gọi là **tiêu chí Kelly**. Với cược một ăn một và xác suất thắng p, tỷ lệ đó là 2p trừ 1. [2]",
+     "Một phép tính cho thấy đặt quá tay tai hại thế nào. Với đồng xu thắng 60%, tỷ lệ Kelly là 20% vốn mỗi lượt, cho tốc độ tăng trưởng khoảng 2% mỗi lượt. Đặt 10% vẫn được khoảng 1,5% mỗi lượt với dao động nhỏ hơn nhiều. Đặt 40%, gấp đôi Kelly, tốc độ tăng trưởng về xấp xỉ không; đặt hơn nữa thì âm, **dù mỗi lượt cược vẫn có lợi thế**. Lợi thế chỉ là điều kiện cần; kích cỡ vị thế quyết định có sống sót để hưởng nó hay không."
+    ]
+   },
+   {
+    "h": "Bằng chứng: người có chuyên môn vẫn đặt sai",
+    "p": [
+     "Haghani và Dewey (2016) cho 61 người, phần lớn là sinh viên tài chính và nhân viên trẻ của các công ty đầu tư, chơi đúng trò này: 25 đô la vốn, 30 phút, đồng xu được báo trước là ra ngửa 60%, tiền thắng tối đa 250 đô la. Khoảng 30% số người mất sạch vốn, và chỉ 21% chạm được mức trần, trong khi một quy tắc đặt cố định 10–20% vốn sẽ chạm trần trong tuyệt đại đa số trường hợp. Nhiều người đặt thất thường, tăng gấp đôi sau khi thua hoặc dồn hết vào một lượt. [3]"
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Paul Samuelson (1971) phản đối việc coi tối đa hóa tăng trưởng là quy tắc cho mọi người. Ông chứng minh rằng với nhiều dạng hàm thỏa dụng, chiến lược Kelly không phải là tối ưu dù chơi bao nhiêu lượt: người ghét rủi ro hơn mức hàm logarit hàm ý nên đặt ít hơn, và việc Kelly gần như chắc chắn thắng về dài hạn không làm nó đúng với mọi khẩu vị. [4]",
+     "Tuyên bố rộng hơn của Peters, rằng cách tiếp cận ergodic có thể thay thế lý thuyết thỏa dụng kỳ vọng, bị phản bác trực tiếp. Doctor, Wakker và Wang (2020) viết trên cùng tạp chí rằng Peters mô tả sai kinh tế học: lý thuyết thỏa dụng kỳ vọng không giả định ergodic, và tối đa hóa tốc độ tăng trưởng chỉ là trường hợp riêng ứng với thỏa dụng logarit, điều kinh tế học đã biết từ Bernoulli. Peters có bài đáp lại; tranh luận chưa khép. [5]",
+     "Về thực hành, công thức Kelly đòi hỏi biết chính xác xác suất và tỷ lệ thắng thua. Đồng xu thì biết; khoản đầu tư thì không, và lợi thế ước lượng thường bị thổi phồng. MacLean, Thorp và Ziemba (2010) tổng kết: đặt đủ Kelly cho tăng trưởng dài hạn cao nhất nhưng kèm các đợt sụt giảm rất sâu, còn đặt một phần Kelly đổi một ít tăng trưởng lấy an toàn hơn đáng kể, và đặt vượt Kelly thì vừa rủi ro hơn vừa tăng trưởng chậm hơn. [6]"
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Trước một cơ hội «kỳ vọng dương», hãy hỏi thêm hai câu: kết quả được nhân dồn hay cộng dồn, và có kịch bản nào khiến mình không còn vốn để chơi tiếp? Với kết quả nhân dồn, mất 50% cần lãi 100% mới về lại chỗ cũ.",
+     "Nguyên lý này không riêng gì chứng khoán. Dùng đòn bẩy, dồn vốn kinh doanh vào một khách hàng, hay đặt cả sự nghiệp vào một dự án đều là bài toán kích cỡ vị thế. Bằng chứng không cho một con số chung; nó chỉ ra hướng sai lầm đắt giá hơn là đặt quá nhiều, không phải quá ít."
+    ]
+   }
+  ],
+  "keys": [
+   "Khi kết quả nhân dồn, giá trị kỳ vọng trên nhiều người có thể dương trong khi tài sản của gần như từng người giảm theo thời gian.",
+   "Tiêu chí Kelly (1956) cho tỷ lệ vốn tối đa hóa tốc độ tăng trưởng dài hạn; đặt gấp đôi mức đó đưa tăng trưởng về xấp xỉ không.",
+   "Trong thí nghiệm của Haghani và Dewey (2016), khoảng 30% người có đào tạo tài chính mất sạch vốn ở một trò chơi có lợi thế rõ ràng.",
+   "Samuelson (1971) và Doctor, Wakker, Wang (2020) phản biện: tối đa hóa tăng trưởng chỉ ứng với thỏa dụng logarit, không phải chuẩn mực cho mọi người.",
+   "Vì lợi thế thực tế phải ước lượng và hay bị phóng đại, đặt quá tay là hướng sai lầm đắt giá hơn."
+  ],
+  "terms": [
+   {
+    "t": "Tính ergodic (ergodicity)",
+    "d": "Tính chất của một quá trình mà trung bình theo thời gian của một cá thể bằng trung bình trên nhiều cá thể."
+   },
+   {
+    "t": "Tiêu chí Kelly (Kelly criterion)",
+    "d": "Quy tắc chọn tỷ lệ vốn đặt vào mỗi lượt sao cho tốc độ tăng trưởng dài hạn của tài sản là cao nhất."
+   },
+   {
+    "t": "Tốc độ tăng trưởng theo thời gian (time-average growth rate)",
+    "d": "Tốc độ mà tài sản của một cá thể tăng khi đi qua rất nhiều lượt liên tiếp, tính theo bình quân nhân."
+   },
+   {
+    "t": "Giá trị kỳ vọng (expected value)",
+    "d": "Trung bình có trọng số xác suất của các kết quả, tương đương trung bình trên vô số lần thử song song."
+   },
+   {
+    "t": "Kelly một phần (fractional Kelly)",
+    "d": "Cách đặt chỉ một tỷ lệ cố định của mức Kelly để giảm dao động và giảm hậu quả của ước lượng sai."
+   }
+  ],
+  "src": [
+   {
+    "c": "Peters, O. (2019). The ergodicity problem in economics. Nature Physics, 15(12), 1216–1221.",
+    "u": "https://doi.org/10.1038/s41567-019-0732-0"
+   },
+   {
+    "c": "Kelly, J. L. (1956). A new interpretation of information rate. The Bell System Technical Journal, 35(4), 917–926."
+   },
+   {
+    "c": "Haghani, V., & Dewey, R. (2016). Rational decision-making under uncertainty: Observed betting patterns on a biased coin. Bản thảo arXiv:1701.01427.",
+    "u": "https://arxiv.org/abs/1701.01427"
+   },
+   {
+    "c": "Samuelson, P. A. (1971). The «fallacy» of maximizing the geometric mean in long sequences of investing or gambling. Proceedings of the National Academy of Sciences, 68(10), 2493–2496.",
+    "u": "https://doi.org/10.1073/pnas.68.10.2493"
+   },
+   {
+    "c": "Doctor, J. N., Wakker, P. P., & Wang, T. V. (2020). Economists' views on the ergodicity problem. Nature Physics, 16(12), 1168.",
+    "u": "https://doi.org/10.1038/s41567-020-01106-x"
+   },
+   {
+    "c": "MacLean, L. C., Thorp, E. O., & Ziemba, W. T. (2010). Long-term capital growth: The good and bad properties of the Kelly and fractional Kelly capital growth criteria. Quantitative Finance, 10(7), 681–687."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trong trò chơi tăng 50% hoặc giảm 40% với xác suất bằng nhau, vì sao kỳ vọng mỗi lượt dương mà người chơi lâu dài gần như chắc chắn mất tiền?",
+    "o": [
+     "Vì đồng xu trên thực tế không bao giờ cân bằng tuyệt đối",
+     "Vì kỳ vọng dương đã được tính sai, thật ra nó là số âm",
+     "Vì người chơi thường bỏ cuộc trước khi đến các lượt thắng",
+     "Vì kết quả nhân dồn nên một thắng một thua để lại 0,9 lần"
+    ],
+    "a": 3,
+    "why": "1,5 nhân 0,6 bằng 0,9: tốc độ tăng trưởng theo thời gian là âm dù trung bình cộng mỗi lượt là dương 5%. Kỳ vọng được tính đúng; nó chỉ mô tả trung bình trên nhiều người chứ không phải một người qua thời gian."
+   },
+   {
+    "q": "Với đồng xu thắng 60%, cược một ăn một, người chơi đặt 40% vốn mỗi lượt. Theo phép tính trong bài, điều gì xảy ra về dài hạn?",
+    "o": [
+     "Tài sản tăng nhanh gấp đôi so với khi đặt 20% vốn",
+     "Tài sản gần như không tăng dù mỗi lượt đều có lợi thế",
+     "Tài sản tăng chậm hơn một chút nhưng ổn định hơn nhiều",
+     "Tài sản chắc chắn về không chỉ sau một vài lượt đầu"
+    ],
+    "a": 1,
+    "why": "Mức Kelly là 20%; đặt gấp đôi đưa tốc độ tăng trưởng về xấp xỉ không trong khi dao động rất lớn. Nhiều người nghĩ đặt nhiều hơn vào kèo có lợi thì luôn lãi nhiều hơn."
+   },
+   {
+    "q": "Thí nghiệm của Haghani và Dewey (2016) cho thấy điều gì?",
+    "o": [
+     "Biết mình có lợi thế chưa đủ, còn phải biết đặt bao nhiêu",
+     "Người có đào tạo tài chính luôn áp dụng đúng tiêu chí Kelly",
+     "Trò chơi có lợi thế 60% thật ra bất lợi cho người chơi",
+     "Thời gian 30 phút quá ngắn để ai đó có thể mất hết vốn"
+    ],
+    "a": 0,
+    "why": "Người chơi được báo trước xác suất 60% mà khoảng 30% vẫn mất sạch vì đặt thất thường hoặc quá tay. Vấn đề nằm ở kích cỡ vị thế, không nằm ở thiếu lợi thế."
+   },
+   {
+    "q": "Phản biện của Samuelson (1971) đối với tiêu chí Kelly là gì?",
+    "o": [
+     "Công thức Kelly sai về toán nên không tối đa hóa tăng trưởng",
+     "Kelly chỉ áp dụng được cho cá cược, không cho thị trường",
+     "Tối đa hóa tăng trưởng không tối ưu với mọi mức ngại rủi ro",
+     "Kelly khiến người chơi chắc chắn phá sản về dài hạn"
+    ],
+    "a": 2,
+    "why": "Samuelson công nhận Kelly tối đa hóa tăng trưởng dài hạn, nhưng chỉ ra đó là tối ưu riêng cho thỏa dụng logarit. Người ngại rủi ro hơn có lý do chính đáng để đặt ít hơn."
+   },
+   {
+    "q": "Doctor, Wakker và Wang (2020) phê bình Peters ở điểm nào?",
+    "o": [
+     "Ví dụ đồng xu của Peters có lỗi tính toán số học rất cơ bản",
+     "Tài sản nhân dồn thật ra là một quá trình có tính ergodic theo thời gian",
+     "Tốc độ tăng trưởng không liên quan gì đến các quyết định đầu tư thực tế",
+     "Peters mô tả sai rằng lý thuyết thỏa dụng kỳ vọng giả định ergodic"
+    ],
+    "a": 3,
+    "why": "Họ không bác phép tính; họ cho rằng kinh tế học không dựa trên giả định ergodic và tối đa hóa tăng trưởng đã nằm trong lý thuyết như trường hợp thỏa dụng logarit. Tranh luận giữa hai bên vẫn tiếp diễn."
+   },
+   {
+    "q": "Một chủ doanh nghiệp ước tính một dự án có 70% khả năng thành công và định dồn gần hết vốn vào đó. Bài học gợi ý điều gì cần cân nhắc thêm?",
+    "o": [
+     "Xác suất 70% đủ cao nên kích cỡ vốn đặt vào không quan trọng",
+     "Nên chia vốn đều cho mười dự án bất kỳ để triệt tiêu rủi ro",
+     "Ước lượng 70% có thể quá lạc quan và thua thì hết vốn chơi tiếp",
+     "Nên vay thêm để tận dụng tối đa một dự án có kỳ vọng dương"
+    ],
+    "a": 2,
+    "why": "Lợi thế ngoài đời là con số ước lượng, dễ bị phóng đại; đặt vượt mức hợp lý vừa rủi ro hơn vừa tăng trưởng chậm hơn theo MacLean, Thorp và Ziemba. Kỳ vọng dương không bảo vệ được người đã mất khả năng chơi tiếp."
+   }
+  ],
+  "think": {
+   "q": "Hãy nghĩ về một quyết định lớn mà bạn (hoặc doanh nghiệp bạn) từng cân nhắc theo kiểu «tính trung bình thì có lợi». Kết quả ở đó cộng dồn hay nhân dồn? Nếu rơi vào kịch bản xấu, bạn có còn nguồn lực để làm lại không?",
+   "pts": [
+    "Phân biệt trung bình trên nhiều người hoặc nhiều lần thử song song với kết quả của một người qua thời gian.",
+    "Xác định quyết định thuộc loại nhân dồn (tái đầu tư toàn bộ) hay cộng dồn (mỗi lần chỉ rủi ro một phần nhỏ, độc lập).",
+    "Nêu được kịch bản mất khả năng chơi tiếp và mức thiệt hại tối đa chấp nhận được.",
+    "Thừa nhận xác suất thành công là ước lượng có sai số và nêu cách giảm kích cỡ để bù cho sai số đó.",
+    "Nhắc được giới hạn: mức ngại rủi ro mỗi người khác nhau nên không có một tỷ lệ đúng cho mọi người."
+   ]
+  }
+ }
+]

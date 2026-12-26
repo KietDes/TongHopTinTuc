@@ -1,0 +1,1241 @@
+[
+ {
+  "id": "lt-01",
+  "dom": "lt",
+  "title": "Nguyên tử gần như «rỗng», vậy vì sao bạn không lọt qua mặt ghế?",
+  "q": "Hạt nhân chỉ chiếm một phần cực nhỏ thể tích nguyên tử. Nếu vật chất «rỗng» đến thế thì cái gì đang đỡ bạn trên mặt ghế, và vì sao lực đẩy giữa các điện tích âm chưa phải là câu trả lời đầy đủ?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: một con số đúng dẫn tới hai kết luận sai",
+    "p": [
+     "Sách phổ thông hay viết: nguyên tử hầu như là khoảng trống; nếu hạt nhân to bằng hạt đậu đặt giữa sân vận động thì electron ở tận khán đài. Tỉ lệ kích thước ấy có cơ sở. Từ thí nghiệm bắn hạt alpha vào lá vàng mỏng, Rutherford (1911) kết luận rằng gần như toàn bộ khối lượng và điện tích dương của nguyên tử dồn vào một hạt nhân nhỏ hơn nguyên tử rất nhiều lần [1].",
+     "Nhưng từ đó người ta thường suy ra hai điều sai. Một: electron là viên bi tí hon quay quanh hạt nhân như hành tinh quay quanh Mặt Trời. Hai: vật rắn cứng được chỉ vì các electron cùng mang điện âm nên đẩy nhau. Điều thứ hai nghe rất hợp lý, nhưng khi các nhà vật lý toán thử chứng minh nó, họ phát hiện nó thiếu một thành phần không thể bỏ."
+    ]
+   },
+   {
+    "h": "Vì sao mô hình hành tinh sai",
+    "p": [
+     "Theo điện từ học cổ điển, một điện tích chuyển động tròn phải liên tục phát bức xạ, mất năng lượng và rơi xoáy vào hạt nhân. Nguyên tử kiểu hành tinh vì thế không thể bền. Bohr (1913) vá lại bằng cách quy định một số quỹ đạo «được phép», tính đúng vạch phổ của hydro nhưng không giải thích được vì sao lại có quy định ấy.",
+     "Cơ học lượng tử (1925–1926) bỏ hẳn khái niệm quỹ đạo. Trạng thái của electron được mô tả bằng hàm sóng, cho biết xác suất tìm thấy nó ở từng vùng quanh hạt nhân. Feynman lập luận như sau: muốn ép electron vào vùng nhỏ hơn sát hạt nhân thì theo nguyên lý bất định, động lượng của nó phải trải rộng hơn, tức động năng tăng lên. Kích thước nguyên tử là điểm cân bằng giữa lực hút điện kéo vào và cái giá động năng ấy [2]. Vậy nguyên tử không «rỗng» theo nghĩa một căn phòng trống: đám mây electron trải khắp thể tích của nó."
+    ]
+   },
+   {
+    "h": "Cái thực sự đỡ bạn: lực điện từ cộng với nguyên lý Pauli",
+    "p": [
+     "Nguyên lý loại trừ Pauli (1925) nói rằng hai electron không thể ở cùng một trạng thái lượng tử. Trong một nguyên tử nhiều electron, chúng buộc phải xếp lên các mức năng lượng cao dần; cấu trúc bảng tuần hoàn sinh ra từ đó. Khi hai vật bị ép sát nhau, các đám mây electron không thể dồn chung vào cùng những trạng thái thấp; ép thêm nghĩa là phải đẩy electron lên trạng thái năng lượng cao hơn, tức là tốn công. Feynman viết rằng chính việc các electron không thể chồng lên nhau làm cho bàn ghế và mọi thứ khác rắn chắc [2].",
+     "Nhận định này đã được chứng minh chặt chẽ. Dyson và Lenard (1967) chứng minh rằng năng lượng thấp nhất của một hệ N hạt mang điện chỉ giảm tỉ lệ với N, nghĩa là vật chất không tự co sụp và ghép hai khối vật chất lại không giải phóng năng lượng khổng lồ; chứng minh ấy **bắt buộc phải dùng nguyên lý Pauli** cho electron [3]. Lieb (1976) tổng kết: nếu các hạt mang điện đều thuộc loại không chịu ràng buộc Pauli (boson) thì năng lượng tụt nhanh hơn tỉ lệ với N, vật chất càng nhiều càng co đặc lại [4]. Lực đẩy tĩnh điện một mình không đủ. Lực điện từ cộng với nguyên lý Pauli mới làm vật chất chiếm chỗ."
+    ]
+   },
+   {
+    "h": "Giới hạn của lập luận",
+    "p": [
+     "Ẩn dụ sân vận động đúng cho một đại lượng (kích thước hạt nhân so với nguyên tử) và sai cho một đại lượng khác (hình dung electron là chấm nhỏ ở xa). Dùng nó phải nói rõ ranh giới ấy.",
+     "Các chứng minh nêu trên dùng mô hình đơn giản hóa: hạt chuyển động chậm so với ánh sáng, chỉ tương tác bằng lực điện [4]. Chúng cho biết điều kiện để vật chất bền, không mô tả chi tiết từng vật liệu.",
+     "Sức chống đỡ của nguyên lý Pauli cũng có giới hạn. Trong sao lùn trắng, trọng lực được cân bằng bởi áp suất của electron bị nén chặt. Chandrasekhar (1931) tính ra rằng loại sao này có một khối lượng tối đa; vượt quá thì áp suất ấy thua trọng lực [5]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Thứ nhất, một thói quen đọc: gặp ẩn dụ khoa học, hãy hỏi nó đúng cho đại lượng nào và sai cho đại lượng nào. «Nguyên tử rỗng» là ví dụ điển hình của ẩn dụ đúng một nửa.",
+     "Thứ hai, phân biệt lời giải thích nghe hợp lý với lời giải thích đã được chứng minh. «Electron đẩy nhau nên vật rắn cứng» được chấp nhận rộng rãi cho đến khi có người thử chứng minh và thấy thiếu.",
+     "Thứ ba, đây là nền cho các bài sau. Màu sắc, độ cứng, khả năng dẫn điện của vật liệu đều do cách electron xếp vào các trạng thái dưới ràng buộc Pauli. Hóa học và công nghệ bán dẫn là hệ quả trực tiếp của điều đó."
+    ]
+   }
+  ],
+  "keys": [
+   "Hạt nhân rất nhỏ so với nguyên tử, nhưng nguyên tử không rỗng theo nghĩa thông thường vì đám mây electron trải khắp thể tích của nó.",
+   "Electron không chuyển động theo quỹ đạo như hành tinh; một nguyên tử kiểu hành tinh sẽ bức xạ hết năng lượng và sụp đổ.",
+   "Kích thước nguyên tử là thế cân bằng giữa lực hút điện và động năng tăng lên khi electron bị giam trong vùng hẹp.",
+   "Vật chất chiếm chỗ và không co sụp là nhờ lực điện từ kết hợp với nguyên lý loại trừ Pauli; riêng lực đẩy điện thì không đủ (Dyson và Lenard, 1967)."
+  ],
+  "terms": [
+   {
+    "t": "Hàm sóng (wave function)",
+    "d": "Đối tượng toán học mô tả trạng thái lượng tử, từ đó tính được xác suất của từng kết quả đo."
+   },
+   {
+    "t": "Nguyên lý loại trừ Pauli (Pauli exclusion principle)",
+    "d": "Hai electron (hay hai fermion cùng loại nói chung) không thể ở cùng một trạng thái lượng tử."
+   },
+   {
+    "t": "Fermion và boson",
+    "d": "Hai lớp hạt: fermion (như electron) tuân theo nguyên lý Pauli, boson (như photon) thì không và có thể dồn vào cùng một trạng thái."
+   },
+   {
+    "t": "Độ bền của vật chất (stability of matter)",
+    "d": "Tính chất năng lượng thấp nhất của hệ nhiều hạt mang điện chỉ giảm tỉ lệ với số hạt, nên vật chất không tự co sụp."
+   },
+   {
+    "t": "Áp suất suy biến (degeneracy pressure)",
+    "d": "Áp suất sinh ra do nguyên lý Pauli buộc các electron bị nén phải chiếm những trạng thái năng lượng cao hơn."
+   }
+  ],
+  "src": [
+   {
+    "c": "Rutherford, E. (1911). The scattering of α and β particles by matter and the structure of the atom. Philosophical Magazine, Series 6, 21(125), 669–688."
+   },
+   {
+    "c": "Feynman, R. P., Leighton, R. B., & Sands, M. (1965). The Feynman Lectures on Physics, Vol. III, mục 2-4 «The size of an atom» và mục 4-7 «The exclusion principle». Addison-Wesley.",
+    "u": "https://www.feynmanlectures.caltech.edu/III_02.html"
+   },
+   {
+    "c": "Dyson, F. J., & Lenard, A. (1967). Stability of matter. I. Journal of Mathematical Physics, 8(3), 423–434."
+   },
+   {
+    "c": "Lieb, E. H. (1976). The stability of matter. Reviews of Modern Physics, 48(4), 553–569.",
+    "u": "https://doi.org/10.1103/RevModPhys.48.553"
+   },
+   {
+    "c": "Chandrasekhar, S. (1931). The maximum mass of ideal white dwarfs. The Astrophysical Journal, 74, 81–82."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một bài báo viết: «Nguyên tử 99,9% là khoảng trống, nên vật chất thực ra không có gì cả». Nhận xét nào sát với vật lý nhất?",
+    "o": [
+     "Đúng hoàn toàn, vì electron chỉ là những chấm nhỏ nằm cố định ở rất xa hạt nhân",
+     "Đúng về kích thước hạt nhân, sai ở chỗ đám mây electron trải khắp nguyên tử",
+     "Sai hoàn toàn, vì hạt nhân thực ra chiếm phần lớn thể tích của nguyên tử",
+     "Sai, vì thí nghiệm của Rutherford về sau đã bị các phép đo chính xác hơn bác bỏ"
+    ],
+    "a": 1,
+    "why": "Hạt nhân đúng là rất nhỏ so với nguyên tử, nhưng electron không phải chấm nhỏ ở xa: hàm sóng của nó trải khắp thể tích nguyên tử. Ẩn dụ đúng cho một đại lượng và sai cho đại lượng kia."
+   },
+   {
+    "q": "Vì sao một nguyên tử trong đó electron quay quanh hạt nhân như hành tinh không thể tồn tại lâu theo vật lý cổ điển?",
+    "o": [
+     "Vì electron quá nhẹ nên lực hút điện của hạt nhân không giữ nổi nó",
+     "Vì các electron đẩy nhau mạnh và sẽ hất nhau văng khỏi nguyên tử",
+     "Vì điện tích chuyển động tròn phát bức xạ, mất năng lượng và rơi vào hạt nhân",
+     "Vì hạt nhân tự quay nhanh dần và kéo electron lệch khỏi quỹ đạo"
+    ],
+    "a": 2,
+    "why": "Điện từ học cổ điển buộc điện tích có gia tốc phải bức xạ, nên electron sẽ mất năng lượng và rơi xoáy vào hạt nhân. Lý do hay bị chọn nhầm là electron đẩy nhau, nhưng ngay nguyên tử hydro chỉ có một electron cũng gặp vấn đề này."
+   },
+   {
+    "q": "Theo lập luận của Feynman, điều gì ngăn electron trong nguyên tử hydro «ngồi» hẳn vào hạt nhân dù bị hút về đó?",
+    "o": [
+     "Giam electron vào vùng hẹp hơn làm động năng của nó tăng lên",
+     "Hạt nhân có một lớp vỏ cứng mà electron không thể xuyên qua được",
+     "Lực hút điện tự đổi thành lực đẩy khi khoảng cách rất nhỏ",
+     "Nguyên lý Pauli cấm electron ở cùng trạng thái với proton"
+    ],
+    "a": 0,
+    "why": "Theo nguyên lý bất định, vùng không gian càng hẹp thì động lượng càng trải rộng, động năng càng lớn; kích thước nguyên tử là thế cân bằng với lực hút điện. Nguyên lý Pauli chỉ áp dụng giữa các hạt cùng loại, không phải giữa electron và proton."
+   },
+   {
+    "q": "Kết quả của Dyson và Lenard (1967) bổ sung điều gì cho cách giải thích «vật rắn cứng vì electron đẩy nhau»?",
+    "o": [
+     "Lực đẩy điện thực ra không tồn tại ở khoảng cách cỡ nguyên tử",
+     "Vật chất bền chủ yếu là nhờ lực hạt nhân mạnh giữ giữa các nguyên tử",
+     "Vật chất chỉ bền khi nhiệt độ đủ thấp để electron đứng yên",
+     "Phải có thêm nguyên lý Pauli thì mới chứng minh được vật chất bền"
+    ],
+    "a": 3,
+    "why": "Chứng minh độ bền của vật chất cần giả thiết electron tuân theo nguyên lý Pauli; nếu mọi hạt mang điện là boson thì vật chất co sụp. Lực hạt nhân mạnh chỉ tác dụng trong hạt nhân, không giữ khoảng cách giữa các nguyên tử."
+   },
+   {
+    "q": "Giả sử electron là boson, tức không chịu ràng buộc Pauli. Dự đoán nào phù hợp với các kết quả được Lieb (1976) tổng kết?",
+    "o": [
+     "Vật chất vẫn như cũ vì lực đẩy điện giữa các electron không hề thay đổi",
+     "Các nguyên tử nở to ra vì electron không còn bị giới hạn nào về mức năng lượng",
+     "Vật chất càng nhiều hạt càng co đặc lại thay vì chiếm thể tích tỉ lệ số hạt",
+     "Electron rời khỏi hạt nhân vì không còn trạng thái nào giữ chúng lại"
+    ],
+    "a": 2,
+    "why": "Với boson, năng lượng thấp nhất giảm nhanh hơn tỉ lệ với số hạt nên hệ càng lớn càng co lại. Lực đẩy điện vẫn còn nguyên nhưng không đủ để ngăn điều đó."
+   },
+   {
+    "q": "Ví dụ sao lùn trắng trong bài cho thấy điều gì về nguyên lý Pauli?",
+    "o": [
+     "Nguyên lý Pauli chỉ đúng trong phòng thí nghiệm, không đúng trong các ngôi sao",
+     "Sức chống đỡ do nguyên lý Pauli tạo ra có giới hạn và có thể thua trọng lực",
+     "Trọng lực làm các electron biến thành boson khi ngôi sao đủ nặng",
+     "Áp suất của electron trong sao lùn trắng là do nhiệt độ cao chứ không do Pauli"
+    ],
+    "a": 1,
+    "why": "Chandrasekhar (1931) chỉ ra sao lùn trắng có khối lượng tối đa: vượt quá thì áp suất của electron bị nén không cân bằng nổi trọng lực. Nguyên lý vẫn đúng, nhưng áp suất nó sinh ra không phải vô hạn."
+   }
+  ],
+  "think": {
+   "q": "Hãy chọn một ẩn dụ hoặc lời giải thích «ai cũng biết» trong lĩnh vực bạn đang làm (ví dụ một quy tắc kinh nghiệm về khách hàng, thị trường hay kỹ thuật). Phân tích nó theo cách bài này phân tích ẩn dụ «nguyên tử rỗng».",
+   "pts": [
+    "Nêu rõ ẩn dụ hoặc quy tắc ấy đúng cho đại lượng hay tình huống nào.",
+    "Chỉ ra nó dẫn tới kết luận sai nào khi bị dùng vượt quá phạm vi đó.",
+    "Phân biệt phần đã có bằng chứng hoặc chứng minh với phần chỉ «nghe hợp lý».",
+    "Đề xuất một cách kiểm tra cụ thể (dữ liệu, thử nghiệm, phản ví dụ) để biết quy tắc còn thiếu thành phần gì."
+   ]
+  }
+ },
+ {
+  "id": "lt-02",
+  "dom": "lt",
+  "title": "Thí nghiệm hai khe: «đo» là gì nếu không cần ai đứng nhìn?",
+  "q": "Bắn từng hạt một qua hai khe vẫn thu được vân giao thoa; hễ có cách biết hạt qua khe nào thì vân biến mất. Trong câu chuyện ấy, cái gì thực sự đóng vai «người quan sát»?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: hai câu nói quen thuộc đều đi quá xa",
+    "p": [
+     "Cách kể phổ biến về thí nghiệm hai khe gồm hai vế: «hạt ở hai nơi cùng lúc», và «khi có người quan sát thì thực tại thay đổi». Vế đầu là một ẩn dụ có giới hạn; vế sau thường bị hiểu thành ý thức con người tác động lên vật chất. Cả hai đều nói nhiều hơn những gì thí nghiệm cho thấy.",
+     "Feynman gọi hiện tượng này là nơi chứa «bí ẩn duy nhất» của cơ học lượng tử [1]. Chính vì thế, cần tách bạch: phép đo cho thấy gì, lý thuyết nói gì, và phần nào là cách diễn giải."
+    ]
+   },
+   {
+    "h": "Thí nghiệm cho thấy gì",
+    "p": [
+     "Năm 1989, nhóm của Tonomura ở Hitachi cho electron đi qua thiết bị tương đương hai khe, thưa đến mức mỗi lúc chỉ có một electron trong máy. Mỗi electron để lại đúng một chấm trên màn, ở một vị trí không đoán trước được; chưa bao giờ có «nửa chấm». Nhưng hàng chục nghìn chấm tích lại thì xếp thành các dải sáng tối xen kẽ [2]. Vân giao thoa vì thế không do các hạt chen lấn nhau.",
+     "Điều lạ nhất: mở thêm khe thứ hai làm cho một số vị trí trên màn nhận **ít hạt hơn** so với khi chỉ mở một khe. Lý thuyết mô tả điều này bằng biên độ xác suất. Mỗi đường đi được gán một biên độ, là một con số có thể mang dấu ngược nhau; xác suất hạt tới một điểm bằng bình phương của tổng các biên độ. Hai đường vì thế có thể triệt tiêu nhau, điều mà phép cộng xác suất thông thường không làm được [1].",
+     "Hiện tượng không chỉ có ở hạt nhẹ. Nhóm của Arndt và Zeilinger (1999) quan sát giao thoa của phân tử C60 gồm 60 nguyên tử carbon [3]. Năm 2019, Fein và cộng sự làm được với phân tử gồm khoảng 2.000 nguyên tử, nặng hơn 25.000 đơn vị khối lượng nguyên tử [4]."
+    ]
+   },
+   {
+    "h": "«Đo» là thông tin về đường đi lọt ra môi trường",
+    "p": [
+     "Thí nghiệm của Hackermüller và cộng sự (2004) trả lời thẳng câu hỏi «ai quan sát». Họ nung nóng phân tử C70 bằng laser trước khi cho vào giao thoa kế. Phân tử càng nóng càng phát ra nhiều photon nhiệt trên đường bay, và vân giao thoa mờ dần rồi mất hẳn [5]. Không ai thu hay đọc các photon ấy. Chỉ cần chúng mang đi lượng thông tin đủ để về nguyên tắc xác định phân tử đã đi đường nào.",
+     "Hiện tượng này gọi là mất kết hợp (decoherence). Hai điểm đáng nhớ. Một, vân mờ đi **dần dần** theo lượng thông tin rò ra, không bật tắt như công tắc. Hai, «đo» theo nghĩa vật lý là một tương tác để lại dấu vết về đường đi ở đâu đó trong môi trường, có người đọc hay không cũng vậy. Đây cũng là lý do đồ vật thường ngày không giao thoa: chúng liên tục va chạm với không khí và phát bức xạ nhiệt [6]."
+    ]
+   },
+   {
+    "h": "Giới hạn: thực nghiệm phân xử được gì và chưa phân xử được gì",
+    "p": [
+     "«Hạt ở hai nơi cùng lúc» chỉ là cách nói. Lý thuyết nói rằng trạng thái của hạt là một chồng chập, tức tổng các biên độ ứng với hai đường; còn mọi lần dò tìm đều thấy trọn một hạt ở một chỗ. Giữa nguồn và màn hạt «thực sự» làm gì thì các cách diễn giải trả lời khác nhau: cách diễn giải Copenhagen coi câu hỏi ấy không có nghĩa khi không đo; thuyết sóng dẫn đường của de Broglie và Bohm cho rằng hạt qua một khe còn sóng qua hai khe; thuyết đa thế giới cho rằng mọi nhánh đều tồn tại. Với thí nghiệm này, cả ba cho cùng dự đoán, nên dữ liệu hiện có không chọn được [6].",
+     "Theo tổng quan của Schlosshauer (2005), mất kết hợp giải thích vì sao vân biến mất, nhưng việc nó có tự giải thích được vì sao mỗi lần đo chỉ có một kết quả hay không thì vẫn còn tranh luận [6]. Có một nhóm giả thuyết mà thực nghiệm kiểm tra được: các mô hình «sụp đổ tự phát» dự đoán chồng chập tự hỏng khi vật đủ nặng. Thí nghiệm năm 2019 đã loại bớt một phần phạm vi tham số của các mô hình này [4]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi gặp lập luận dùng «hiệu ứng người quan sát lượng tử» để nói rằng suy nghĩ định hình thực tại, hãy hỏi: «người quan sát» ở đây là gì? Trong phòng thí nghiệm, đó là vài photon nhiệt hoặc vài phân tử khí, không phải ý thức.",
+     "Cùng cơ chế ấy giải thích vì sao máy tính lượng tử khó chế tạo: phải giữ cho thông tin về trạng thái của các qubit không rò ra môi trường trong suốt quá trình tính. Bài lt-06 quay lại điểm này."
+    ]
+   }
+  ],
+  "keys": [
+   "Từng hạt đến màn như một chấm trọn vẹn ở vị trí ngẫu nhiên; vân giao thoa chỉ hiện ra trong thống kê của rất nhiều hạt.",
+   "Giao thoa xuất hiện vì lý thuyết cộng các biên độ xác suất, và biên độ có thể triệt tiêu nhau, khác với cộng xác suất thông thường.",
+   "Vân mất khi thông tin về đường đi lọt ra môi trường (mất kết hợp); không cần con người hay ý thức quan sát.",
+   "Giao thoa đã được quan sát với phân tử khoảng 2.000 nguyên tử (2019); vật thường ngày không giao thoa vì tương tác liên tục với môi trường.",
+   "Các cách diễn giải chính cho cùng dự đoán về thí nghiệm hai khe; thực nghiệm mới chỉ thu hẹp được các mô hình sụp đổ tự phát."
+  ],
+  "terms": [
+   {
+    "t": "Biên độ xác suất (probability amplitude)",
+    "d": "Con số gán cho mỗi khả năng; xác suất bằng bình phương độ lớn của tổng các biên độ, nên các khả năng có thể tăng cường hoặc triệt tiêu nhau."
+   },
+   {
+    "t": "Chồng chập (superposition)",
+    "d": "Trạng thái lượng tử là tổng của nhiều trạng thái khả dĩ, mỗi trạng thái đi kèm một biên độ."
+   },
+   {
+    "t": "Mất kết hợp (decoherence)",
+    "d": "Quá trình tương tác với môi trường làm thông tin về trạng thái rò ra ngoài, khiến hiệu ứng giao thoa không còn quan sát được."
+   },
+   {
+    "t": "Thông tin đường đi (which-path information)",
+    "d": "Bất kỳ dấu vết vật lý nào cho phép, về nguyên tắc, xác định hạt đã đi theo đường nào."
+   },
+   {
+    "t": "Mô hình sụp đổ tự phát (spontaneous collapse models)",
+    "d": "Nhóm giả thuyết sửa đổi cơ học lượng tử, cho rằng chồng chập tự hỏng với tốc độ tăng theo khối lượng của vật."
+   }
+  ],
+  "src": [
+   {
+    "c": "Feynman, R. P., Leighton, R. B., & Sands, M. (1965). The Feynman Lectures on Physics, Vol. III, chương 1 «Quantum Behavior». Addison-Wesley.",
+    "u": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "c": "Tonomura, A., Endo, J., Matsuda, T., Kawasaki, T., & Ezawa, H. (1989). Demonstration of single-electron buildup of an interference pattern. American Journal of Physics, 57(2), 117–120."
+   },
+   {
+    "c": "Arndt, M., Nairz, O., Vos-Andreae, J., Keller, C., van der Zouw, G., & Zeilinger, A. (1999). Wave–particle duality of C60 molecules. Nature, 401, 680–682.",
+    "u": "https://doi.org/10.1038/44348"
+   },
+   {
+    "c": "Fein, Y. Y., Geyer, P., Zwick, P., Kiałka, F., Pedalino, S., Mayor, M., Gerlich, S., & Arndt, M. (2019). Quantum superposition of molecules beyond 25 kDa. Nature Physics, 15, 1242–1245.",
+    "u": "https://doi.org/10.1038/s41567-019-0663-9"
+   },
+   {
+    "c": "Hackermüller, L., Hornberger, K., Brezger, B., Zeilinger, A., & Arndt, M. (2004). Decoherence of matter waves by thermal emission of radiation. Nature, 427, 711–714."
+   },
+   {
+    "c": "Schlosshauer, M. (2005). Decoherence, the measurement problem, and interpretations of quantum mechanics. Reviews of Modern Physics, 76(4), 1267–1305.",
+    "u": "https://doi.org/10.1103/RevModPhys.76.1267"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trong thí nghiệm của Tonomura (1989), mỗi lúc chỉ có một electron trong máy. Kết quả này loại bỏ cách giải thích nào về vân giao thoa?",
+    "o": [
+     "Vân là do các electron va chạm và chen lấn nhau trên đường bay",
+     "Vân là do biên độ của hai đường đi khả dĩ cộng lại với nhau",
+     "Vân chỉ hiện ra rõ sau khi đã tích lũy được thật nhiều electron",
+     "Vân phụ thuộc vào khoảng cách giữa hai khe của thiết bị"
+    ],
+    "a": 0,
+    "why": "Nếu mỗi lúc chỉ có một electron thì không có hạt nào khác để chen lấn, nhưng vân vẫn xuất hiện. Ba lựa chọn còn lại đều phù hợp với kết quả thí nghiệm."
+   },
+   {
+    "q": "Mở thêm khe thứ hai làm một số điểm trên màn nhận ít hạt hơn khi chỉ mở một khe. Điều này cho thấy gì?",
+    "o": [
+     "Khe thứ hai hút bớt hạt nên số hạt tới màn giảm đi ở mọi điểm",
+     "Xác suất của hai đường đi được cộng lại như hai biến cố độc lập",
+     "Biên độ của hai đường có thể ngược dấu và triệt tiêu lẫn nhau",
+     "Hạt bị tách làm đôi và mỗi nửa đi qua một khe khác nhau"
+    ],
+    "a": 2,
+    "why": "Cộng xác suất thông thường chỉ có thể làm tăng số hạt tại mỗi điểm. Chỉ khi cộng biên độ (có thể ngược dấu) mới có điểm bị triệt tiêu. Hạt không tách đôi: mọi lần dò đều thấy trọn một hạt."
+   },
+   {
+    "q": "Trong thí nghiệm nung nóng phân tử C70 (2004), vì sao vân giao thoa mất dù không ai thu nhận các photon nhiệt?",
+    "o": [
+     "Vì nhiệt làm phân tử vỡ ra thành nhiều mảnh nhỏ trước khi kịp tới màn",
+     "Vì photon nhiệt mang thông tin về đường đi của phân tử ra môi trường",
+     "Vì nhiệt độ cao làm phân tử bay nhanh hơn và lệch khỏi hai khe",
+     "Vì thiết bị ghi hình không hoạt động được khi phân tử quá nóng"
+    ],
+    "a": 1,
+    "why": "Photon phát ra trên đường bay để lại dấu vết cho phép về nguyên tắc biết phân tử đi đường nào; thế là đủ để giao thoa mất. Không cần có người hay máy nào đọc thông tin đó."
+   },
+   {
+    "q": "Một diễn giả nói: «Lượng tử chứng minh ý thức tạo ra thực tại, vì hạt chỉ chọn vị trí khi có người nhìn». Phản hồi nào dựa đúng vào bằng chứng thực nghiệm?",
+    "o": [
+     "Đúng, vì khi tắt hết máy đo thì các hạt không còn tới màn nữa",
+     "Sai, vì thí nghiệm hai khe chưa bao giờ làm được với từng hạt một",
+     "Đúng, nhưng chỉ với hạt nhẹ như electron chứ không đúng với phân tử",
+     "Sai, vì tương tác với môi trường không có ai theo dõi cũng làm mất vân"
+    ],
+    "a": 3,
+    "why": "Thí nghiệm mất kết hợp cho thấy chỉ cần thông tin đường đi rò ra môi trường là vân mất, không cần ý thức. Thí nghiệm từng hạt một đã làm từ 1989, và với phân tử lớn từ 1999."
+   },
+   {
+    "q": "Vì sao một quả bóng bàn không cho vân giao thoa, trong khi phân tử 2.000 nguyên tử thì có thể?",
+    "o": [
+     "Vì quả bóng liên tục tương tác với không khí và bức xạ, làm rò thông tin vị trí",
+     "Vì cơ học lượng tử có một ngưỡng khối lượng đã được đo, vượt ngưỡng đó thì nó hết đúng",
+     "Vì quả bóng không có hàm sóng do nó gồm quá nhiều loại nguyên tử khác nhau",
+     "Vì vân giao thoa chỉ tồn tại với những vật mang điện tích như electron"
+    ],
+    "a": 0,
+    "why": "Vật vĩ mô mất kết hợp cực nhanh do va chạm với khí và phát bức xạ nhiệt. Chưa có thí nghiệm nào tìm thấy ngưỡng khối lượng mà trên đó cơ học lượng tử hết đúng; phân tử trung hòa điện vẫn giao thoa."
+   },
+   {
+    "q": "Phát biểu nào mô tả đúng tình trạng hiện nay của các cách diễn giải (Copenhagen, sóng dẫn đường, đa thế giới) đối với thí nghiệm hai khe?",
+    "o": [
+     "Thí nghiệm với phân tử lớn đã chứng minh thuyết đa thế giới là đúng",
+     "Thí nghiệm của Tonomura đã bác bỏ thuyết sóng dẫn đường của Bohm",
+     "Chúng cho cùng dự đoán nên dữ liệu hiện có không chọn được một cách",
+     "Giới vật lý đã thống nhất rằng chỉ cách diễn giải Copenhagen là khoa học"
+    ],
+    "a": 2,
+    "why": "Ba cách diễn giải này cho cùng dự đoán về các thí nghiệm giao thoa đã làm. Thực nghiệm mới chỉ thu hẹp được các mô hình sụp đổ tự phát, vốn cho dự đoán khác."
+   }
+  ],
+  "think": {
+   "q": "Trong công việc của bạn, có trường hợp nào người ta viện dẫn «khoa học lượng tử» (trong quảng cáo, đào tạo kỹ năng, chăm sóc sức khỏe…) để hậu thuẫn một tuyên bố không? Hãy phân tích một trường hợp theo ba lớp: dữ kiện thí nghiệm, lý thuyết, và diễn giải.",
+   "pts": [
+    "Nêu chính xác tuyên bố và phần «lượng tử» mà nó viện dẫn.",
+    "Chỉ ra dữ kiện thí nghiệm thật sự nói gì (ví dụ: «đo» là tương tác vật lý, không phải ý thức).",
+    "Chỉ ra bước nhảy từ dữ kiện ở thang nguyên tử sang kết luận ở thang con người và vì sao mất kết hợp chặn bước nhảy đó.",
+    "Nêu câu hỏi kiểm chứng bạn sẽ đặt cho người đưa ra tuyên bố."
+   ]
+  }
+ },
+ {
+  "id": "lt-03",
+  "dom": "lt",
+  "title": "Nguyên lý bất định không nói rằng «đo thì làm nhiễu»",
+  "q": "Lời giải thích quen thuộc: muốn biết vị trí electron phải chiếu ánh sáng vào nó nên làm lệch chuyển động của nó. Vậy nếu chế được phép đo thật nhẹ tay thì bất định có biến mất không?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: ba ý khác nhau bị gộp làm một",
+    "p": [
+     "Năm 1927, Heisenberg minh họa ý tưởng của mình bằng một kính hiển vi tưởng tượng: photon dùng để soi electron sẽ đẩy electron đi, nên biết vị trí càng rõ thì làm rối động lượng càng nhiều. Hình ảnh ấy dễ nhớ đến mức nó thay luôn cho nội dung của nguyên lý.",
+     "Hệ quả là ba ý khác nhau thường bị nói như một. Thứ nhất, hiệu ứng người quan sát: đo thì tác động lên vật được đo, điều có cả trong vật lý cổ điển (nhiệt kế làm đổi nhiệt độ của giọt nước). Thứ hai, quan hệ giữa sai số của một phép đo và nhiễu mà nó gây ra. Thứ ba, giới hạn về mức độ «sắc nét» mà hai đại lượng có thể cùng có trong một trạng thái. Định lý nổi tiếng mang tên nguyên lý bất định là ý thứ ba."
+    ]
+   },
+   {
+    "h": "Điều định lý thực sự nói",
+    "p": [
+     "Hệ thức do Kennard chứng minh năm 1927 và Robertson tổng quát hóa năm 1929 phát biểu: với mọi trạng thái lượng tử, độ phân tán của vị trí nhân với độ phân tán của động lượng không nhỏ hơn một nửa hằng số Planck rút gọn [1].",
+     "«Độ phân tán» ở đây là độ lệch chuẩn thống kê. Hình dung ta chuẩn bị rất nhiều hạt ở cùng một trạng thái, đo vị trí trên một nửa số hạt và đo động lượng trên nửa còn lại. Không hạt nào bị đo hai lần, nên **không có «nhiễu do đo» nào tham gia vào phát biểu**. Định lý nói về chính trạng thái: không tồn tại trạng thái nào mà cả hai đại lượng cùng có giá trị sắc nét [2].",
+     "Phép so sánh chính xác về mặt toán học là sóng âm. Một nốt nhạc ngân dài có cao độ rõ ràng nhưng không gắn với một thời điểm. Một tiếng «tách» cực ngắn có thời điểm rõ nhưng không có cao độ xác định, vì nó là tổng của rất nhiều tần số. Không phải tai ta kém; một tín hiệu vừa cực ngắn vừa đúng một tần số là thứ không tồn tại. Trong cơ học lượng tử, vị trí và động lượng liên hệ với nhau đúng theo kiểu thời điểm và tần số [2]."
+    ]
+   },
+   {
+    "h": "«Đo làm nhiễu» là mệnh đề khác, và đã được kiểm tra riêng",
+    "p": [
+     "Lập luận kính hiển vi tương ứng với một hệ thức khác: sai số khi đo vị trí nhân với nhiễu gây ra cho động lượng không nhỏ hơn cùng giới hạn ấy. Ozawa (2003) chỉ ra bằng lý thuyết rằng hệ thức này không đúng trong mọi trường hợp và đề xuất một hệ thức thay thế có thêm hai số hạng [3].",
+     "Năm 2012, nhóm của Hasegawa ở Vienna kiểm tra bằng spin của neutron: tích của sai số và nhiễu đo được **nhỏ hơn** giới hạn kiểu Heisenberg, trong khi hệ thức của Ozawa vẫn được thỏa mãn [4]. Còn hệ thức Kennard–Robertson về độ phân tán của trạng thái thì là một định lý toán học của lý thuyết, không liên quan đến kết quả này."
+    ]
+   },
+   {
+    "h": "Phản biện: tranh luận về định nghĩa",
+    "p": [
+     "Busch, Lahti và Werner (2013) phản đối cách đọc «Heisenberg đã bị bác bỏ». Theo họ, kết quả trên phụ thuộc vào cách Ozawa định nghĩa «sai số» và «nhiễu», vốn gắn với một trạng thái cụ thể. Nếu định nghĩa hai đại lượng ấy như phẩm chất của thiết bị đo, xét trên mọi trạng thái đầu vào, thì họ chứng minh được một hệ thức đúng dạng Heisenberg [5].",
+     "Như vậy tranh luận không nằm ở số liệu mà ở câu hỏi định nghĩa nào phản ánh đúng ý «độ chính xác của một phép đo». Điểm các bên không tranh cãi: bất định của trạng thái là tính chất nội tại, không phụ thuộc dụng cụ. Cũng cần nhớ hằng số Planck cực nhỏ, nên với vật thường ngày giới hạn này thấp hơn rất xa mọi sai số thực tế."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Trong vật lý, bất định có hệ quả thật: nó là lý do electron bị giam quanh hạt nhân phải có động năng tối thiểu, nên nguyên tử có kích thước (bài lt-01).",
+     "Trong công nghệ, bất định giống một ngân sách có thể phân bổ lại. Ánh sáng «nén» (squeezed light) giảm thăng giáng ở một đại lượng bằng cách chấp nhận tăng ở đại lượng liên hợp. Đài quan sát sóng hấp dẫn LIGO đã dùng kỹ thuật này để tăng độ nhạy (công bố năm 2013) [6].",
+     "Trong công việc, khi ai đó viện «nguyên lý Heisenberg» để nói rằng đo lường làm thay đổi hành vi nhân viên hay thị trường, thì thứ họ mô tả là hiệu ứng người quan sát. Hiệu ứng ấy có thật, nhưng có thể giảm bằng cách thiết kế phép đo khéo hơn. Bất định lượng tử thì không dụng cụ nào giảm được, và nó không áp dụng cho các đại lượng quản trị."
+    ]
+   }
+  ],
+  "keys": [
+   "Nguyên lý bất định (Kennard 1927, Robertson 1929) là giới hạn về độ sắc nét đồng thời của hai đại lượng trong một trạng thái, không phải về sự vụng về của dụng cụ.",
+   "Giống một âm thanh không thể vừa cực ngắn vừa có đúng một tần số, một trạng thái lượng tử không thể có cả vị trí lẫn động lượng xác định.",
+   "Hệ thức «sai số nhân nhiễu» theo kiểu kính hiển vi của Heisenberg là mệnh đề riêng; Ozawa (2003) và thí nghiệm neutron (2012) cho thấy nó có thể bị vi phạm theo định nghĩa của Ozawa.",
+   "Busch, Lahti và Werner (2013) chứng minh một hệ thức kiểu Heisenberg vẫn đúng với định nghĩa khác; tranh luận là về định nghĩa, không phải về số liệu.",
+   "Hiệu ứng người quan sát có cả trong vật lý cổ điển và giảm được bằng thiết kế phép đo; đừng gọi nó là nguyên lý bất định."
+  ],
+  "terms": [
+   {
+    "t": "Độ phân tán (standard deviation)",
+    "d": "Độ lệch chuẩn của kết quả khi đo cùng một đại lượng trên rất nhiều hệ được chuẩn bị giống hệt nhau."
+   },
+   {
+    "t": "Hằng số Planck rút gọn (reduced Planck constant)",
+    "d": "Hằng số tự nhiên cực nhỏ đặt ra thang của mọi hiệu ứng lượng tử; bằng hằng số Planck chia cho hai lần số pi."
+   },
+   {
+    "t": "Hiệu ứng người quan sát (observer effect)",
+    "d": "Việc thực hiện phép đo tác động lên hệ được đo; có cả trong vật lý cổ điển và phụ thuộc vào dụng cụ."
+   },
+   {
+    "t": "Hệ thức sai số–nhiễu (error–disturbance relation)",
+    "d": "Hệ thức liên hệ độ chính xác của phép đo một đại lượng với mức xáo trộn mà phép đo gây ra cho đại lượng liên hợp."
+   },
+   {
+    "t": "Ánh sáng nén (squeezed light)",
+    "d": "Trạng thái ánh sáng có thăng giáng ở một đại lượng thấp hơn mức thông thường, đổi lại thăng giáng ở đại lượng liên hợp cao hơn."
+   }
+  ],
+  "src": [
+   {
+    "c": "Robertson, H. P. (1929). The uncertainty principle. Physical Review, 34(1), 163–164.",
+    "u": "https://doi.org/10.1103/PhysRev.34.163"
+   },
+   {
+    "c": "Griffiths, D. J., & Schroeter, D. F. (2018). Introduction to Quantum Mechanics (3rd ed.), chương 1 và chương 3. Cambridge University Press."
+   },
+   {
+    "c": "Ozawa, M. (2003). Universally valid reformulation of the Heisenberg uncertainty principle on noise and disturbance in measurement. Physical Review A, 67, 042105.",
+    "u": "https://doi.org/10.1103/PhysRevA.67.042105"
+   },
+   {
+    "c": "Erhart, J., Sponar, S., Sulyok, G., Badurek, G., Ozawa, M., & Hasegawa, Y. (2012). Experimental demonstration of a universally valid error–disturbance uncertainty relation in spin measurements. Nature Physics, 8, 185–189.",
+    "u": "https://doi.org/10.1038/nphys2194"
+   },
+   {
+    "c": "Busch, P., Lahti, P., & Werner, R. F. (2013). Proof of Heisenberg's error-disturbance relation. Physical Review Letters, 111, 160405.",
+    "u": "https://doi.org/10.1103/PhysRevLett.111.160405"
+   },
+   {
+    "c": "The LIGO Scientific Collaboration (2013). Enhanced sensitivity of the LIGO gravitational wave detector by using squeezed states of light. Nature Photonics, 7, 613–619.",
+    "u": "https://doi.org/10.1038/nphoton.2013.177"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Để kiểm tra hệ thức Kennard–Robertson, người ta chuẩn bị nhiều hạt cùng trạng thái, đo vị trí trên một nửa và đo động lượng trên nửa kia. Cách làm này cho thấy điều gì về nội dung của hệ thức?",
+    "o": [
+     "Nó nói về việc phép đo vị trí làm xáo trộn động lượng của chính hạt vừa được đo",
+     "Nó nói về độ trải thống kê vốn có của trạng thái, không liên quan nhiễu do đo",
+     "Nó chỉ đúng khi dụng cụ đo vị trí và đo động lượng có cùng độ chính xác",
+     "Nó nói rằng không thể đo chính xác vị trí của bất kỳ hạt riêng lẻ nào"
+    ],
+    "a": 1,
+    "why": "Không hạt nào bị đo hai lần nên không có chuyện phép đo này làm nhiễu phép đo kia; hệ thức nói về độ phân tán của trạng thái. Vị trí của một hạt riêng lẻ vẫn đo được chính xác tùy ý."
+   },
+   {
+    "q": "Phép so sánh nào phản ánh đúng nhất bản chất toán học của nguyên lý bất định?",
+    "o": [
+     "Một nhiệt kế nóng nhúng vào giọt nước nhỏ làm thay đổi nhiệt độ giọt nước",
+     "Một nhân viên làm việc chăm hơn khi biết mình đang bị giám sát",
+     "Một chiếc cân rẻ tiền cho kết quả dao động mỗi lần cân cùng một vật",
+     "Một tiếng động cực ngắn không thể có một cao độ (tần số) xác định"
+    ],
+    "a": 3,
+    "why": "Quan hệ vị trí–động lượng giống quan hệ thời điểm–tần số của sóng: đây là tính chất của bản thân tín hiệu. Nhiệt kế và nhân viên là hiệu ứng người quan sát; chiếc cân là sai số dụng cụ."
+   },
+   {
+    "q": "Thí nghiệm spin neutron năm 2012 (Erhart và cộng sự) cho thấy điều gì?",
+    "o": [
+     "Hệ thức Kennard–Robertson về độ phân tán của trạng thái đã bị vi phạm",
+     "Có thể chuẩn bị một trạng thái mà hai đại lượng liên hợp cùng sắc nét đến tuyệt đối",
+     "Tích sai số và nhiễu, theo định nghĩa của Ozawa, có thể dưới giới hạn Heisenberg",
+     "Mọi phép đo trên neutron đều không gây ra bất kỳ nhiễu nào cho hệ được đo"
+    ],
+    "a": 2,
+    "why": "Thí nghiệm kiểm tra hệ thức sai số–nhiễu, không phải hệ thức về độ phân tán của trạng thái. Kết quả: hệ thức kiểu Heisenberg bị vi phạm, hệ thức của Ozawa được thỏa mãn."
+   },
+   {
+    "q": "Busch, Lahti và Werner (2013) phản biện kết luận «Heisenberg sai» dựa trên lập luận nào?",
+    "o": [
+     "Định nghĩa sai số và nhiễu khác đi thì hệ thức kiểu Heisenberg vẫn chứng minh được",
+     "Số liệu của các thí nghiệm năm 2012 có sai sót và không ai lặp lại được",
+     "Hệ thức của Ozawa mâu thuẫn với cơ học lượng tử nên không thể nào đúng được",
+     "Neutron và photon là hạt đặc biệt nên kết quả không áp dụng cho electron"
+    ],
+    "a": 0,
+    "why": "Họ không bác số liệu mà chỉ ra kết luận phụ thuộc định nghĩa; với định nghĩa xét trên mọi trạng thái đầu vào, hệ thức kiểu Heisenberg đúng. Tranh luận là về định nghĩa nào hợp lý."
+   },
+   {
+    "q": "Một quản lý nói: «Theo nguyên lý bất định Heisenberg, cứ đo KPI là nhân viên đổi hành vi, nên không thể biết hiệu suất thật». Đánh giá nào chính xác?",
+    "o": [
+     "Đúng, vì nguyên lý bất định áp dụng cho mọi phép đo ở mọi quy mô",
+     "Đây là hiệu ứng người quan sát, có thể giảm bằng cách thiết kế phép đo",
+     "Đúng, vì hiệu suất và hành vi là hai đại lượng liên hợp theo nghĩa lượng tử",
+     "Sai, vì việc đo lường không bao giờ ảnh hưởng đến hành vi của con người"
+    ],
+    "a": 1,
+    "why": "Việc bị đo làm đổi hành vi là hiệu ứng người quan sát, có thật nhưng giảm được nhờ thiết kế. Nguyên lý bất định là giới hạn của trạng thái lượng tử, không áp dụng cho các đại lượng quản trị."
+   },
+   {
+    "q": "Kỹ thuật ánh sáng nén dùng ở LIGO minh họa điều gì về nguyên lý bất định?",
+    "o": [
+     "Nguyên lý bất định bị vô hiệu khi dùng thiết bị đủ lớn và đủ đắt tiền",
+     "Nguyên lý bất định chỉ áp dụng cho hạt có khối lượng, không cho ánh sáng",
+     "Có thể giảm đồng thời thăng giáng của hai đại lượng liên hợp bằng laser đủ mạnh",
+     "Có thể giảm bất định ở một đại lượng nếu chấp nhận tăng ở đại lượng liên hợp"
+    ],
+    "a": 3,
+    "why": "Giới hạn áp cho tích của hai độ phân tán, nên giảm cái này phải tăng cái kia; ánh sáng nén tận dụng đúng điều đó. Không kỹ thuật nào giảm được đồng thời hai đại lượng xuống dưới giới hạn."
+   }
+  ],
+  "think": {
+   "q": "Trong công việc của bạn có phép đo nào (khảo sát, KPI, kiểm thử, kiểm toán…) mà kết quả bị ảnh hưởng bởi chính việc đo không? Hãy phân loại đó là hiệu ứng người quan sát, sai số dụng cụ, hay giới hạn nội tại của đại lượng, rồi đề xuất cách xử lý.",
+   "pts": [
+    "Mô tả cụ thể phép đo và cơ chế khiến việc đo làm đổi kết quả.",
+    "Phân loại đúng: hiệu ứng người quan sát, sai số dụng cụ, hay bản thân đại lượng không được định nghĩa sắc nét.",
+    "Giải thích vì sao gọi đó là «nguyên lý bất định» là dùng sai khái niệm.",
+    "Đề xuất thay đổi thiết kế phép đo để giảm tác động (đo gián tiếp, đo không báo trước, lấy mẫu độc lập…)."
+   ]
+  }
+ },
+ {
+  "id": "lt-04",
+  "dom": "lt",
+  "title": "Hiệu ứng đường hầm: vì sao Mặt Trời cháy được và ổ flash nhớ được",
+  "q": "Lõi Mặt Trời «quá nguội» để các proton thắng nổi lực đẩy điện giữa chúng, vậy mà phản ứng tổng hợp hạt nhân vẫn diễn ra suốt hàng tỉ năm. Cùng hiện tượng ấy đang giữ ảnh trong điện thoại của bạn bằng cách nào?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: theo vật lý cổ điển, Mặt Trời không thể sáng",
+    "p": [
+     "Lõi Mặt Trời nóng khoảng 15 triệu kelvin. Con số nghe rất lớn, nhưng hai proton cùng mang điện dương nên đẩy nhau; muốn chúng lại gần tới tầm tác dụng của lực hạt nhân, chúng phải vượt một «hàng rào» năng lượng cao gấp hàng trăm lần năng lượng chuyển động nhiệt trung bình ở nhiệt độ ấy [3]. Tính theo vật lý cổ điển, gần như không có va chạm nào đủ mạnh.",
+     "Một bí ẩn khác cùng thời: các chất phóng xạ phát hạt alpha với năng lượng chỉ hơn kém nhau vài lần, nhưng chu kỳ bán rã thì khác nhau một trời một vực. Uranium-238 cần khoảng 4,5 tỉ năm, polonium-212 chưa tới một phần triệu giây [6]."
+    ]
+   },
+   {
+    "h": "Cơ chế: hàm sóng không dừng lại ở chân hàng rào",
+    "p": [
+     "Trong cơ học lượng tử, hàm sóng của hạt không tắt đột ngột khi gặp hàng rào năng lượng cao hơn năng lượng của hạt. Nó suy giảm rất nhanh, theo hàm mũ, khi đi sâu vào hàng rào. Nếu hàng rào đủ mỏng, phía bên kia vẫn còn một phần nhỏ biên độ, nghĩa là có một xác suất nhỏ tìm thấy hạt ở đó. Đó là hiệu ứng đường hầm (quantum tunneling).",
+     "Năm 1928, Gamow, và độc lập với ông là Gurney cùng Condon, dùng ý tưởng này giải thích phân rã alpha: hạt alpha bị giam trong hạt nhân sau một hàng rào điện, và có một xác suất rất nhỏ lọt ra ngoài [1][2]. Vì xác suất phụ thuộc theo **hàm mũ** vào độ cao và bề dày hàng rào, thay đổi nhỏ về năng lượng tạo ra chênh lệch khổng lồ về chu kỳ bán rã. Bí ẩn thứ hai được giải.",
+     "Ở Mặt Trời, quá trình diễn ra theo chiều ngược lại: proton chui hầm vào nhau. Chỉ một phần cực nhỏ số va chạm thành công; hơn nữa, bước đầu tiên của chuỗi phản ứng còn đòi hỏi tương tác yếu biến một proton thành neutron, nên càng hiếm [3]. Chính sự hiếm hoi ấy khiến Mặt Trời tiêu nhiên liệu từ tốn thay vì cháy hết trong chớp mắt."
+    ]
+   },
+   {
+    "h": "Đường hầm trong túi bạn",
+    "p": [
+     "Mỗi ô nhớ flash chứa một «cổng nổi» (floating gate): một đảo dẫn điện nhỏ bọc kín trong lớp cách điện, theo ý tưởng của Kahng và Sze (1967) [4]. Khi ghi hoặc xóa, một điện áp cao làm hàng rào mỏng đi về mặt hiệu dụng, electron chui hầm qua lớp cách điện để vào hoặc ra khỏi đảo. Khi ngắt điện, hàng rào trở lại dày, electron bị giữ lại trong nhiều năm. Có hay không có electron trên đảo chính là bit dữ liệu, và nó tồn tại mà không cần nguồn.",
+     "Kính hiển vi quét chui hầm của Binnig và Rohrer (1982) dùng cùng nguyên lý theo hướng khác. Dòng electron chui hầm giữa đầu kim và bề mặt mẫu thay đổi rất mạnh khi khoảng cách chỉ đổi một phần kích thước nguyên tử, nhờ đó vẽ được địa hình bề mặt tới từng nguyên tử [5]."
+    ]
+   },
+   {
+    "h": "Giới hạn của ẩn dụ «đi xuyên tường»",
+    "p": [
+     "Ẩn dụ này đúng ở một điểm: hạt xuất hiện ở phía mà vật lý cổ điển cấm. Nó sai ở ba điểm. Một, hạt không khoan lỗ, cũng không nhảy qua đỉnh; không có quỹ đạo nào bên trong hàng rào để nói tới. Hai, hạt không «vay» năng lượng: nó ra khỏi hàng rào với đúng năng lượng ban đầu. Ba, xác suất giảm theo hàm mũ khi khối lượng hạt và bề dày hàng rào tăng [2], nên với con người và bức tường, xác suất nhỏ đến mức không có ý nghĩa thực tế. Đường hầm là hiện tượng của electron, proton, hạt alpha qua hàng rào cỡ nguyên tử.",
+     "Cũng không nên quy mọi thứ cho đường hầm. Tốc độ phản ứng trong Mặt Trời còn do nhiệt độ, mật độ và tương tác yếu quyết định [3]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Về lưu trữ: cơ chế giữ dữ liệu của flash cũng là điểm yếu của nó. Electron vẫn có xác suất nhỏ rò ra khỏi đảo theo thời gian, và mỗi lần ghi xóa làm lớp cách điện xuống cấp. Vì vậy thẻ nhớ, USB, SSD có số lần ghi hữu hạn và không phải phương tiện lưu trữ vĩnh viễn khi cất không cấp điện. Dữ liệu quan trọng cần sao lưu trên nhiều loại phương tiện và kiểm tra định kỳ.",
+     "Về tư duy: đây là bài học về quan hệ hàm mũ. Khi kết quả phụ thuộc theo hàm mũ vào một tham số, thay đổi nhỏ ở đầu vào cho chênh lệch nhiều bậc độ lớn ở đầu ra, như chu kỳ bán rã từ phần triệu giây tới hàng tỉ năm. Trực giác tuyến tính của chúng ta thường đánh giá sai những hệ như vậy."
+    ]
+   }
+  ],
+  "keys": [
+   "Hàm sóng suy giảm theo hàm mũ bên trong hàng rào nhưng không bằng không, nên hạt có xác suất nhỏ xuất hiện ở phía bên kia.",
+   "Hiệu ứng đường hầm giải thích phân rã alpha (Gamow; Gurney và Condon, 1928) và là điều kiện để phản ứng tổng hợp hạt nhân xảy ra ở nhiệt độ lõi Mặt Trời.",
+   "Vì phụ thuộc hàm mũ, thay đổi nhỏ về năng lượng hay bề dày hàng rào làm xác suất chui hầm thay đổi nhiều bậc độ lớn.",
+   "Bộ nhớ flash ghi và xóa bằng cách cho electron chui hầm qua lớp cách điện; cùng cơ chế ấy khiến nó hao mòn và không lưu dữ liệu vĩnh viễn.",
+   "Hạt chui hầm không vay năng lượng và không có quỹ đạo trong hàng rào; với vật vĩ mô xác suất nhỏ đến mức vô nghĩa."
+  ],
+  "terms": [
+   {
+    "t": "Hiệu ứng đường hầm (quantum tunneling)",
+    "d": "Hiện tượng hạt có xác suất xuất hiện ở phía bên kia một hàng rào năng lượng cao hơn năng lượng của chính nó."
+   },
+   {
+    "t": "Hàng rào thế (potential barrier)",
+    "d": "Vùng không gian mà ở đó hạt cần năng lượng lớn hơn năng lượng nó đang có thì mới đi vào được theo vật lý cổ điển."
+   },
+   {
+    "t": "Phân rã alpha (alpha decay)",
+    "d": "Quá trình hạt nhân nặng phát ra một hạt alpha, gồm hai proton và hai neutron."
+   },
+   {
+    "t": "Chu kỳ bán rã (half-life)",
+    "d": "Khoảng thời gian để một nửa số hạt nhân phóng xạ trong một mẫu phân rã."
+   },
+   {
+    "t": "Cổng nổi (floating gate)",
+    "d": "Đảo dẫn điện cô lập trong ô nhớ flash; lượng electron giữ trên đó biểu diễn dữ liệu."
+   }
+  ],
+  "src": [
+   {
+    "c": "Gamow, G. (1928). Zur Quantentheorie des Atomkernes. Zeitschrift für Physik, 51, 204–212."
+   },
+   {
+    "c": "Gurney, R. W., & Condon, E. U. (1928). Wave mechanics and radioactive disintegration. Nature, 122, 439."
+   },
+   {
+    "c": "Adelberger, E. G., et al. (2011). Solar fusion cross sections. II. The pp chain and CNO cycles. Reviews of Modern Physics, 83(1), 195–245.",
+    "u": "https://doi.org/10.1103/RevModPhys.83.195"
+   },
+   {
+    "c": "Kahng, D., & Sze, S. M. (1967). A floating gate and its application to memory devices. The Bell System Technical Journal, 46(6), 1288–1295."
+   },
+   {
+    "c": "Binnig, G., Rohrer, H., Gerber, Ch., & Weibel, E. (1982). Surface studies by scanning tunneling microscopy. Physical Review Letters, 49(1), 57–61.",
+    "u": "https://doi.org/10.1103/PhysRevLett.49.57"
+   },
+   {
+    "c": "International Atomic Energy Agency, Nuclear Data Section. Live Chart of Nuclides: nuclear structure and decay data (số liệu chu kỳ bán rã của U-238 và Po-212)."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao nói rằng theo vật lý cổ điển, phản ứng tổng hợp hạt nhân gần như không thể xảy ra trong lõi Mặt Trời?",
+    "o": [
+     "Vì lõi Mặt Trời quá loãng, không đủ proton để chúng gặp được nhau",
+     "Vì năng lượng nhiệt của proton thấp hơn nhiều so với hàng rào đẩy điện",
+     "Vì trọng lực của Mặt Trời quá yếu để giữ các proton ở trong lõi",
+     "Vì các proton trong lõi chuyển động quá nhanh nên không kịp phản ứng với nhau"
+    ],
+    "a": 1,
+    "why": "Ở 15 triệu kelvin, năng lượng chuyển động trung bình của proton thấp hơn hàng trăm lần so với hàng rào đẩy điện giữa hai proton. Phản ứng xảy ra được là nhờ chui hầm qua hàng rào ấy."
+   },
+   {
+    "q": "Hai đồng vị phát hạt alpha với năng lượng chỉ chênh nhau khoảng hai lần nhưng chu kỳ bán rã chênh nhau hơn hai mươi bậc độ lớn. Điều gì giải thích được?",
+    "o": [
+     "Hạt nhân nặng hơn thì hạt alpha phải đi quãng đường dài hơn mới ra ngoài",
+     "Hai đồng vị ở nhiệt độ khác nhau nên tốc độ phân rã khác nhau rất xa",
+     "Xác suất chui hầm phụ thuộc theo hàm mũ vào độ cao và bề dày hàng rào",
+     "Chu kỳ bán rã tỉ lệ thuận với số neutron có trong hạt nhân đó"
+    ],
+    "a": 2,
+    "why": "Phụ thuộc hàm mũ biến một thay đổi nhỏ về năng lượng thành chênh lệch khổng lồ về xác suất thoát ra. Đây chính là thành công của lý thuyết Gamow và Gurney–Condon năm 1928."
+   },
+   {
+    "q": "Một video nói: «Nhờ hiệu ứng đường hầm, về nguyên tắc bạn có thể đi xuyên tường nếu thử đủ nhiều lần». Nhận xét nào chính xác nhất?",
+    "o": [
+     "Xác suất giảm theo hàm mũ với khối lượng và bề dày nên vô nghĩa ở thang con người",
+     "Hợp lý, vì chỉ cần thử vài triệu lần liên tiếp là xác suất sẽ trở nên đáng kể",
+     "Sai, vì hiệu ứng đường hầm chỉ là giả thuyết toán học chưa từng được quan sát thực tế",
+     "Đúng, miễn là người đó chạy đủ nhanh để có năng lượng vượt qua hàng rào"
+    ],
+    "a": 0,
+    "why": "Hiệu ứng có thật và được dùng trong công nghệ, nhưng xác suất tụt theo hàm mũ khi khối lượng và bề dày tăng, nên với vật vĩ mô nó nhỏ đến mức không số lần thử thực tế nào bù được."
+   },
+   {
+    "q": "Trong ô nhớ flash, vì sao dữ liệu vẫn còn khi rút điện?",
+    "o": [
+     "Vì ô nhớ có một tụ điện lớn tiếp tục cấp nguồn trong nhiều năm",
+     "Vì dữ liệu được khắc thành các rãnh vật lý trên bề mặt chip nhớ",
+     "Vì electron trên cổng nổi đứng yên tuyệt đối khi không có điện áp",
+     "Vì không có điện áp ghi thì hàng rào cách điện dày, electron khó chui ra"
+    ],
+    "a": 3,
+    "why": "Điện áp cao khi ghi làm hàng rào mỏng đi về hiệu dụng để electron chui hầm; ngắt điện thì hàng rào dày trở lại và xác suất chui ra rất nhỏ. Rất nhỏ chứ không bằng không, nên dữ liệu không được giữ vĩnh viễn."
+   },
+   {
+    "q": "Phát biểu nào về hạt chui hầm là đúng với lý thuyết?",
+    "o": [
+     "Hạt tạm vay năng lượng để vượt qua đỉnh hàng rào rồi hoàn trả lại sau",
+     "Hạt ra khỏi hàng rào với năng lượng đúng bằng năng lượng ban đầu",
+     "Hạt khoan một lỗ nhỏ xuyên hàng rào và để lại dấu vết trong đó",
+     "Hạt chỉ chui hầm được khi năng lượng của nó cao hơn hàng rào"
+    ],
+    "a": 1,
+    "why": "Năng lượng được bảo toàn trong quá trình chui hầm; hạt không vượt qua đỉnh và không có quỹ đạo trong hàng rào. Nếu năng lượng cao hơn hàng rào thì đó không còn là chui hầm."
+   },
+   {
+    "q": "Bạn cần lưu hồ sơ quan trọng trong 15 năm. Dựa trên cơ chế của bộ nhớ flash, cách làm nào hợp lý nhất?",
+    "o": [
+     "Chép vào một USB tốt, niêm phong và cất trong két sắt cho tới khi cần",
+     "Chép vào một ổ SSD mới vì SSD không có bộ phận chuyển động nên bền mãi",
+     "Sao lưu trên nhiều loại phương tiện và kiểm tra, chép lại theo định kỳ",
+     "Ghi đi ghi lại dữ liệu hằng ngày lên cùng một thẻ nhớ để làm mới điện tích"
+    ],
+    "a": 2,
+    "why": "Điện tích trên cổng nổi rò dần theo thời gian nên flash cất không cấp điện không phải lưu trữ vĩnh viễn; ghi quá nhiều lại làm mòn lớp cách điện. Sao lưu đa phương tiện và kiểm tra định kỳ xử lý được cả hai rủi ro."
+   }
+  ],
+  "think": {
+   "q": "Hãy tìm trong công việc hoặc tài chính cá nhân của bạn một đại lượng phụ thuộc theo hàm mũ vào một tham số (lãi kép, tốc độ lan truyền, tỉ lệ lỗi theo số bước, xác suất sự cố theo thời gian…). Trực giác tuyến tính đã hoặc có thể khiến bạn đánh giá sai nó thế nào?",
+   "pts": [
+    "Nêu rõ đại lượng và tham số, và vì sao quan hệ giữa chúng là hàm mũ chứ không tuyến tính.",
+    "Đưa ra một ước tính cụ thể cho thấy thay đổi nhỏ ở tham số tạo khác biệt lớn ở kết quả.",
+    "Chỉ ra quyết định nào sẽ khác đi nếu tính đúng theo hàm mũ.",
+    "Liên hệ với ví dụ trong bài (chu kỳ bán rã hoặc độ bền dữ liệu của flash) để thấy điểm tương đồng về cấu trúc."
+   ]
+  }
+ },
+ {
+  "id": "lt-05",
+  "dom": "lt",
+  "title": "Rối lượng tử: tương quan vượt mọi «kịch bản soạn sẵn» mà không gửi được tin",
+  "q": "Hai hạt rối cho kết quả đo ăn khớp với nhau dù cách xa hàng kilômét. Nếu chúng không mang sẵn đáp án, cũng không báo tin cho nhau, thì sự ăn khớp ấy là gì, và vì sao không dùng nó để liên lạc tức thời được?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: lời giải thích «đôi găng tay»",
+    "p": [
+     "Cách hiểu dễ chịu nhất về rối lượng tử là đôi găng tay. Bỏ mỗi chiếc vào một hộp kín, gửi đi hai thành phố. Mở hộp thấy chiếc bên trái thì biết ngay hộp kia chứa chiếc bên phải. Không có gì bí ẩn: kết quả đã định sẵn từ lúc đóng hộp.",
+     "Năm 1935, Einstein, Podolsky và Rosen lập luận rằng cơ học lượng tử hẳn còn thiếu những thông tin định sẵn kiểu ấy, về sau gọi là «biến ẩn» [1]. Trong gần ba mươi năm, đây bị coi là tranh luận triết học vì dường như không phép đo nào phân xử được."
+    ]
+   },
+   {
+    "h": "Bell biến câu hỏi triết học thành phép đo",
+    "p": [
+     "Năm 1964, John Bell chứng minh rằng phân xử được [2]. Giả sử hai điều: (a) mỗi hạt mang sẵn đáp án cho mọi phép đo có thể thực hiện trên nó, và (b) việc chọn phép đo ở nơi này không ảnh hưởng tức thời tới kết quả ở nơi kia. Khi đó, nếu mỗi bên được tự do chọn giữa vài kiểu đo, một tổ hợp nhất định của các mức tương quan không thể vượt quá một giới hạn. Ở dạng thông dụng, giới hạn ấy là 2; cơ học lượng tử dự đoán các hạt rối đạt tới khoảng 2,83.",
+     "Điểm then chốt là số câu hỏi. Găng tay chỉ có một câu hỏi (trái hay phải). Với hạt rối, mỗi bên có nhiều câu hỏi khác nhau để chọn, ví dụ đo phân cực theo các hướng khác nhau. Bell cho thấy **không có bảng đáp án soạn sẵn nào** khớp được với dự đoán lượng tử cho mọi cặp câu hỏi cùng lúc."
+    ]
+   },
+   {
+    "h": "Thực nghiệm: từ 1972 tới Nobel 2022",
+    "p": [
+     "Thí nghiệm đầu tiên của Freedman và Clauser (1972) cho kết quả vi phạm giới hạn Bell. Aspect, Dalibard và Roger (1982) đổi kiểu đo trong lúc photon đang bay, để thiết bị hai đầu không kịp «thông đồng» bằng tín hiệu thông thường [3]. Năm 2015, nhóm của Hensen ở Delft dùng spin electron đặt cách nhau 1,3 km và đóng đồng thời hai kẽ hở chính còn lại của các thí nghiệm trước [4].",
+     "Giải Nobel Vật lý 2022 được trao cho Aspect, Clauser và Zeilinger vì các thí nghiệm với photon rối xác lập sự vi phạm bất đẳng thức Bell và mở đường cho khoa học thông tin lượng tử [5]."
+    ]
+   },
+   {
+    "h": "Vì sao không gửi được tin nhanh hơn ánh sáng",
+    "p": [
+     "Gọi hai người đo là An và Bình. Nếu chỉ nhìn sổ ghi của An, dãy kết quả luôn là ngẫu nhiên hoàn toàn, mỗi khả năng một nửa, dù Bình chọn kiểu đo nào hay không đo gì. Bình không điều khiển được kết quả của mình, nên không thể «ấn» một thông điệp vào đó. Sự ăn khớp chỉ hiện ra khi hai người đem hai cuốn sổ ra so, mà việc so phải qua kênh liên lạc thông thường, không nhanh hơn ánh sáng.",
+     "Đây là một định lý của cơ học lượng tử, do Ghirardi, Rimini và Weber chứng minh tổng quát năm 1980: không thao tác nào ở một phía làm thay đổi thống kê kết quả ở phía kia [6]. Vì thế rối lượng tử không mâu thuẫn với thuyết tương đối ở cấp độ tín hiệu."
+    ]
+   },
+   {
+    "h": "Giới hạn: Bell loại trừ điều gì và không loại trừ điều gì",
+    "p": [
+     "Kết quả Bell loại trừ việc giữ đồng thời hai giả thiết (a) và (b), tức «biến ẩn định xứ». Nó không cho biết phải bỏ giả thiết nào. Thuyết sóng dẫn đường của Bohm giữ biến ẩn và chấp nhận ảnh hưởng phi định xứ; các cách diễn giải khác bỏ ý niệm đáp án có sẵn trước khi đo. Còn một giả thiết ngầm nữa là người làm thí nghiệm được tự do chọn kiểu đo; quan điểm «siêu tất định» phủ nhận điều này, nhưng ít được ủng hộ vì khó kiểm chứng.",
+     "Câu «đo hạt này tác động tức thời lên hạt kia» vì thế là cách nói của một số diễn giải, không phải dữ kiện đo được. Dữ kiện là mức tương quan. Thông cáo Nobel 2022 cũng chỉ khẳng định sự vi phạm bất đẳng thức Bell, không tuyên bố diễn giải nào đúng [5]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Tương quan Bell là một tài nguyên công nghệ. Trong phân phối khóa lượng tử, hai bên dùng mức vi phạm Bell để kiểm tra đường truyền: kẻ nghe lén can thiệp vào hạt thì mức vi phạm giảm, và bị phát hiện [5].",
+     "Nó cũng là một phép thử để lọc thông tin. Mọi lời quảng cáo về «liên lạc tức thời bằng rối lượng tử», «thần giao cách cảm lượng tử» hay «tác động chữa lành từ xa nhờ rối» đều đòi hỏi truyền thông tin hoặc tác động có điều khiển qua rối, tức trái với định lý không truyền tin [6]."
+    ]
+   }
+  ],
+  "keys": [
+   "Bell (1964) chứng minh mọi lý thuyết trong đó hạt mang sẵn đáp án và không có ảnh hưởng tức thời từ xa đều bị giới hạn về mức tương quan; cơ học lượng tử vượt giới hạn đó.",
+   "Các thí nghiệm từ 1972 đến 2015 xác nhận sự vi phạm bất đẳng thức Bell; đây là nội dung giải Nobel Vật lý 2022.",
+   "Kết quả ở mỗi phía luôn ngẫu nhiên và không điều khiển được, nên rối không truyền được thông tin; tương quan chỉ thấy khi so sánh qua kênh thông thường.",
+   "Bell loại trừ «biến ẩn định xứ» chứ không chỉ ra diễn giải nào đúng; «tác động tức thời» là cách nói của diễn giải, không phải dữ kiện.",
+   "Tương quan Bell được dùng để phát hiện nghe lén trong phân phối khóa lượng tử."
+  ],
+  "terms": [
+   {
+    "t": "Rối lượng tử (quantum entanglement)",
+    "d": "Trạng thái chung của nhiều hạt không thể mô tả bằng cách gán trạng thái riêng cho từng hạt."
+   },
+   {
+    "t": "Biến ẩn định xứ (local hidden variables)",
+    "d": "Giả thuyết rằng mỗi hạt mang sẵn thông tin quyết định mọi kết quả đo và không chịu ảnh hưởng tức thời từ xa."
+   },
+   {
+    "t": "Bất đẳng thức Bell (Bell inequality)",
+    "d": "Giới hạn về mức tương quan mà mọi lý thuyết biến ẩn định xứ phải tuân theo; cơ học lượng tử và thực nghiệm vi phạm nó."
+   },
+   {
+    "t": "Kẽ hở (loophole)",
+    "d": "Khả năng một thí nghiệm Bell bị giải thích theo cách khác do hạn chế kỹ thuật, ví dụ thiết bị hai đầu kịp trao đổi tín hiệu."
+   },
+   {
+    "t": "Định lý không truyền tin (no-communication theorem)",
+    "d": "Kết quả của cơ học lượng tử: thao tác trên một hạt rối không làm đổi thống kê kết quả đo trên hạt còn lại."
+   }
+  ],
+  "src": [
+   {
+    "c": "Einstein, A., Podolsky, B., & Rosen, N. (1935). Can quantum-mechanical description of physical reality be considered complete? Physical Review, 47(10), 777–780.",
+    "u": "https://doi.org/10.1103/PhysRev.47.777"
+   },
+   {
+    "c": "Bell, J. S. (1964). On the Einstein Podolsky Rosen paradox. Physics Physique Fizika, 1(3), 195–200.",
+    "u": "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195"
+   },
+   {
+    "c": "Aspect, A., Dalibard, J., & Roger, G. (1982). Experimental test of Bell's inequalities using time-varying analyzers. Physical Review Letters, 49(25), 1804–1807.",
+    "u": "https://doi.org/10.1103/PhysRevLett.49.1804"
+   },
+   {
+    "c": "Hensen, B., et al. (2015). Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. Nature, 526, 682–686.",
+    "u": "https://doi.org/10.1038/nature15759"
+   },
+   {
+    "c": "The Royal Swedish Academy of Sciences (2022). The Nobel Prize in Physics 2022: thông cáo báo chí và tài liệu nền khoa học «For experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science».",
+    "u": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+   },
+   {
+    "c": "Ghirardi, G. C., Rimini, A., & Weber, T. (1980). A general argument against superluminal transmission through the quantum mechanical measurement process. Lettere al Nuovo Cimento, 27(10), 293–298."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vì sao hình ảnh «đôi găng tay trong hai hộp» không đủ để mô tả hạt rối?",
+    "o": [
+     "Vì găng tay có khối lượng lớn còn hạt rối thì gần như không có khối lượng",
+     "Vì găng tay chỉ có một câu hỏi, còn hạt rối có nhiều kiểu đo để chọn",
+     "Vì găng tay không thể được gửi đi xa hàng kilômét như các hạt rối",
+     "Vì kết quả mở hộp găng tay là ngẫu nhiên còn kết quả đo hạt rối thì không"
+    ],
+    "a": 1,
+    "why": "Với một câu hỏi duy nhất, đáp án soạn sẵn giải thích được mọi thứ. Bell cho thấy khi mỗi bên có nhiều kiểu đo để chọn, không bảng đáp án soạn sẵn nào tái hiện được mức tương quan lượng tử."
+   },
+   {
+    "q": "Bất đẳng thức Bell được suy ra từ những giả thiết nào?",
+    "o": [
+     "Hạt chuyển động nhanh hơn ánh sáng và có khối lượng âm",
+     "Kết quả đo hoàn toàn ngẫu nhiên và không có nguyên nhân nào",
+     "Cơ học lượng tử đúng và thuyết tương đối hẹp không còn đúng",
+     "Hạt mang sẵn đáp án và không có ảnh hưởng tức thời từ xa"
+    ],
+    "a": 3,
+    "why": "Bell giả sử biến ẩn (đáp án có sẵn) cùng với tính định xứ, rồi suy ra giới hạn cho mức tương quan. Thực nghiệm vi phạm giới hạn nên ít nhất một trong hai giả thiết phải bỏ."
+   },
+   {
+    "q": "Thí nghiệm của Aspect (1982) đổi kiểu đo trong lúc photon đang bay. Mục đích của việc này là gì?",
+    "o": [
+     "Loại khả năng thiết bị hai đầu trao đổi tín hiệu thường để khớp kết quả",
+     "Tăng số photon thu được để giảm sai số thống kê của toàn bộ phép đo",
+     "Làm cho hai photon rối với nhau mạnh hơn trước khi tới máy đo",
+     "Chứng minh rằng photon rối bay nhanh hơn tốc độ ánh sáng trong chân không"
+    ],
+    "a": 0,
+    "why": "Nếu kiểu đo được chọn muộn tới mức tín hiệu thông thường không kịp đi từ đầu này sang đầu kia, thì không thể giải thích tương quan bằng việc hai thiết bị «thông đồng»."
+   },
+   {
+    "q": "An và Bình mỗi người giữ một hạt của nhiều cặp rối. Bình muốn báo tin cho An bằng cách chọn đo hoặc không đo. An sẽ thấy gì trong sổ ghi của mình?",
+    "o": [
+     "Kết quả của An lệch hẳn về một phía mỗi khi Bình thực hiện phép đo",
+     "Kết quả của An lặp lại y nguyên dãy số mà Bình vừa thu được",
+     "Kết quả của An vẫn ngẫu nhiên như cũ, không phụ thuộc việc Bình làm gì",
+     "Kết quả của An biến mất vì hạt của An bị phá hủy khi Bình đo"
+    ],
+    "a": 2,
+    "why": "Theo định lý không truyền tin, thống kê ở phía An không đổi dù Bình làm gì. Tương quan chỉ hiện ra khi hai người so sổ qua kênh thông thường."
+   },
+   {
+    "q": "Phát biểu nào phản ánh đúng những gì các thí nghiệm Bell đã xác lập?",
+    "o": [
+     "Đo một hạt gây ra tác động vật lý tức thời lên hạt kia, đã được đo trực tiếp",
+     "Không lý thuyết biến ẩn định xứ nào tái hiện được tương quan quan sát thấy",
+     "Mọi lý thuyết biến ẩn, kể cả thuyết của Bohm, đều đã bị thực nghiệm bác bỏ",
+     "Thuyết tương đối hẹp sai vì thông tin đã được truyền nhanh hơn ánh sáng"
+    ],
+    "a": 1,
+    "why": "Thực nghiệm loại trừ biến ẩn định xứ. Thuyết của Bohm là biến ẩn phi định xứ nên không bị loại; «tác động tức thời» là cách nói của diễn giải; không có thông tin nào được truyền nhanh hơn ánh sáng."
+   },
+   {
+    "q": "Một công ty quảng cáo thiết bị «dùng rối lượng tử để truyền lệnh giao dịch tức thời giữa hai châu lục, nhanh hơn cáp quang». Cơ sở nào để đánh giá?",
+    "o": [
+     "Khả thi, vì thí nghiệm năm 2015 đã truyền dữ liệu tức thời qua 1,3 km",
+     "Khả thi về nguyên tắc, chỉ còn thiếu nguồn photon rối đủ mạnh",
+     "Không khả thi, vì hạt rối mất liên hệ khi cách nhau quá vài kilômét",
+     "Không khả thi, vì rối không cho phép truyền thông tin theo ý muốn"
+    ],
+    "a": 3,
+    "why": "Định lý không truyền tin là hệ quả của chính cơ học lượng tử, không phải hạn chế kỹ thuật. Thí nghiệm 2015 đo tương quan chứ không truyền dữ liệu; khoảng cách không phải là lý do."
+   }
+  ],
+  "think": {
+   "q": "Bài này phân biệt «tương quan» với «truyền tin» và «gây ra». Hãy lấy một ví dụ trong công việc của bạn, nơi hai chỉ số biến động ăn khớp với nhau, và phân tích xem sự ăn khớp ấy đến từ nguyên nhân chung có sẵn, từ ảnh hưởng qua lại, hay từ nguồn khác.",
+   "pts": [
+    "Mô tả hai chỉ số và mức độ ăn khớp quan sát được.",
+    "Nêu giả thuyết «nguyên nhân chung có sẵn» (kiểu đôi găng tay) và cách kiểm tra nó.",
+    "Nêu giả thuyết «ảnh hưởng trực tiếp» và cần can thiệp gì để phân biệt với giả thuyết trên.",
+    "Rút ra điểm tương đồng với bài: tương quan chỉ thấy được khi so hai bộ dữ liệu, và tự nó chưa cho biết cơ chế."
+   ]
+  }
+ },
+ {
+  "id": "lt-06",
+  "dom": "lt",
+  "title": "Máy tính lượng tử không «thử mọi đáp án cùng lúc»: nó làm được gì thật?",
+  "q": "Nếu máy tính lượng tử thực sự thử mọi đáp án song song thì mọi bài toán tìm kiếm đã được giải trong một bước. Vậy sức mạnh thật của nó nằm ở đâu, và vì sao sau hàng chục năm nó vẫn chưa phá được mật mã nào đang dùng?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: một lời giải thích hấp dẫn nhưng sai",
+    "p": [
+     "Lời giới thiệu quen thuộc: một qubit vừa là 0 vừa là 1, nên n qubit biểu diễn 2 mũ n giá trị cùng lúc, và máy «thử hết mọi đáp án song song». Nếu đúng như vậy, máy tính lượng tử sẽ giải tức thì mọi bài toán có thể kiểm tra đáp án, từ xếp lịch tới phá mọi loại mật mã.",
+     "Điều đó không đúng, và chỗ sai quyết định cách đánh giá cả ngành này: bài toán nào được lợi, lợi bao nhiêu, và bao giờ."
+    ]
+   },
+   {
+    "h": "Nguyên lý: giao thoa, không phải song song",
+    "p": [
+     "Trạng thái của n qubit đúng là một chồng chập của 2 mũ n khả năng, mỗi khả năng kèm một biên độ. Nhưng khi đọc kết quả, ta chỉ nhận được **một** khả năng, ngẫu nhiên theo xác suất tính từ biên độ. Tạo chồng chập đều rồi đo ngay thì chẳng khác gì gieo xúc xắc. Thuật toán lượng tử phải dàn xếp sao cho biên độ dẫn tới đáp án sai triệt tiêu nhau, còn biên độ dẫn tới đáp án đúng tăng cường nhau, giống vân tối và vân sáng trong thí nghiệm hai khe. Chỉ những bài toán có cấu trúc phù hợp mới cho phép làm vậy.",
+     "Thuật toán của Shor (công bố 1994, bản tạp chí 1997) khai thác tính tuần hoàn ẩn trong bài toán phân tích một số nguyên thành thừa số nguyên tố, và giải nó nhanh hơn theo hàm mũ so với thuật toán cổ điển tốt nhất đã biết [1]. Thuật toán của Grover (1996) áp dụng cho tìm kiếm không có cấu trúc: trong N khả năng, nó cần cỡ căn bậc hai của N bước, tức chỉ lợi bậc hai. Bennett, Bernstein, Brassard và Vazirani (1997) chứng minh không thuật toán lượng tử nào làm nhanh hơn mức đó cho loại bài toán này [2]. Chính định lý ấy bác bỏ hình ảnh «thử hết cùng lúc»: nếu hình ảnh đó đúng, một bước là đủ."
+    ]
+   },
+   {
+    "h": "Trở ngại lớn nhất: lỗi",
+    "p": [
+     "Qubit mất kết hợp rất nhanh (xem bài lt-02), và mỗi phép toán có một tỉ lệ lỗi nhỏ, trong khi thuật toán hữu ích cần hàng tỉ phép toán [6]. Lối ra là sửa lỗi lượng tử: mã hóa một qubit «logic» vào nhiều qubit vật lý và liên tục dò lỗi. Cách này chỉ có lợi khi tỉ lệ lỗi vật lý thấp hơn một ngưỡng nhất định.",
+     "Năm 2025, nhóm Google Quantum AI công bố trên Nature rằng họ đã ở dưới ngưỡng: cứ tăng kích thước mã một nấc thì lỗi logic giảm khoảng một nửa. Bộ nhớ logic lớn nhất của họ dùng khoảng một trăm qubit vật lý để giữ **một** qubit logic [5]. Để so sánh, ước tính của Gidney (2025, bản thảo chưa qua bình duyệt) cho việc phá khóa RSA 2048 bit là dưới một triệu qubit vật lý chạy trong chưa đầy một tuần, giảm từ khoảng 20 triệu trong ước tính năm 2019 [6]. Khoảng cách giữa hai con số ấy là thước đo thực tế của chặng đường còn lại."
+    ]
+   },
+   {
+    "h": "Phản biện: «ưu thế lượng tử» và những gì chưa được chứng minh",
+    "p": [
+     "Năm 2019, Google công bố bộ xử lý 53 qubit hoàn thành một tác vụ lấy mẫu trong khoảng 200 giây và ước tính siêu máy tính cần 10.000 năm [3]. Năm 2022, Pan, Chen và Zhang thực hiện lại tác vụ ấy bằng mô phỏng cổ điển trong khoảng 15 giờ trên 512 bộ xử lý đồ họa [4]. Bài học: «ưu thế» luôn là so với thuật toán cổ điển tốt nhất **tại thời điểm công bố**, mà thuật toán cổ điển cũng tiến bộ; và tác vụ được chọn vốn không có ứng dụng trực tiếp.",
+     "Hai giới hạn khác cần nhớ. Lợi thế của Shor là so với thuật toán cổ điển đã biết; chưa ai chứng minh rằng không tồn tại thuật toán cổ điển nhanh cho phân tích thừa số [1]. Và với tìm kiếm không cấu trúc, mức lợi bậc hai là trần đã được chứng minh [2], nên các lời hứa tăng tốc theo hàm mũ cho mọi bài toán tối ưu là không có cơ sở."
+    ]
+   },
+   {
+    "h": "Vận dụng: bốn câu hỏi khi đọc tin về máy tính lượng tử",
+    "p": [
+     "Một: bài toán được giải là gì, và nó có cấu trúc nào để giao thoa khai thác? Hai: số qubit được nêu là qubit vật lý hay qubit logic, và tỉ lệ lỗi là bao nhiêu? Ba: phép so sánh là với thuật toán cổ điển nào, đã có ai thử phản bác chưa? Bốn: kết quả đã qua bình duyệt hay mới là thông cáo báo chí hoặc bản thảo?",
+     "Với người làm quản lý, hệ quả thực tế gần nhất không phải là mua hay thuê máy tính lượng tử. Đó là mật mã: thuật toán Shor đe dọa các hệ mật mã khóa công khai đang bảo vệ dữ liệu hôm nay. Bài lt-07 bàn việc cần làm."
+    ]
+   }
+  ],
+  "keys": [
+   "Đọc kết quả từ máy tính lượng tử chỉ cho một đáp án ngẫu nhiên; sức mạnh đến từ việc dàn xếp giao thoa để đáp án sai triệt tiêu, không phải từ việc thử song song.",
+   "Thuật toán Shor nhanh hơn theo hàm mũ cho phân tích thừa số; thuật toán Grover chỉ nhanh hơn bậc hai, và đó là trần đã được chứng minh cho tìm kiếm không cấu trúc.",
+   "Sửa lỗi lượng tử đòi hỏi rất nhiều qubit vật lý cho mỗi qubit logic; năm 2025 cần khoảng một trăm qubit vật lý cho một qubit logic, trong khi phá RSA 2048 bit được ước tính cần gần một triệu.",
+   "Tuyên bố «ưu thế lượng tử» là so với thuật toán cổ điển tốt nhất lúc công bố; tuyên bố năm 2019 đã bị mô phỏng cổ điển năm 2022 thu hẹp đáng kể.",
+   "Khi đọc tin, hỏi: bài toán gì, qubit vật lý hay logic, so với thuật toán cổ điển nào, đã bình duyệt chưa."
+  ],
+  "terms": [
+   {
+    "t": "Qubit",
+    "d": "Đơn vị thông tin lượng tử; trạng thái của nó là chồng chập của 0 và 1 với hai biên độ, nhưng mỗi lần đo chỉ cho 0 hoặc 1."
+   },
+   {
+    "t": "Thuật toán Shor (Shor's algorithm)",
+    "d": "Thuật toán lượng tử phân tích số nguyên thành thừa số nguyên tố và tính logarit rời rạc trong thời gian đa thức."
+   },
+   {
+    "t": "Thuật toán Grover (Grover's algorithm)",
+    "d": "Thuật toán lượng tử tìm kiếm trong N khả năng không có cấu trúc với số bước cỡ căn bậc hai của N."
+   },
+   {
+    "t": "Qubit logic (logical qubit)",
+    "d": "Qubit được bảo vệ bằng mã sửa lỗi, tạo thành từ nhiều qubit vật lý dễ lỗi."
+   },
+   {
+    "t": "Ngưỡng sửa lỗi (error-correction threshold)",
+    "d": "Mức lỗi vật lý mà dưới đó việc tăng kích thước mã sửa lỗi làm lỗi logic giảm đi thay vì tăng lên."
+   },
+   {
+    "t": "Ưu thế lượng tử (quantum advantage / quantum supremacy)",
+    "d": "Việc một thiết bị lượng tử làm một tác vụ mà máy tính cổ điển tốt nhất hiện có không làm nổi trong thời gian hợp lý."
+   }
+  ],
+  "src": [
+   {
+    "c": "Shor, P. W. (1997). Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer. SIAM Journal on Computing, 26(5), 1484–1509.",
+    "u": "https://doi.org/10.1137/S0097539795293172"
+   },
+   {
+    "c": "Bennett, C. H., Bernstein, E., Brassard, G., & Vazirani, U. (1997). Strengths and weaknesses of quantum computing. SIAM Journal on Computing, 26(5), 1510–1523.",
+    "u": "https://doi.org/10.1137/S0097539796300933"
+   },
+   {
+    "c": "Arute, F., et al. (2019). Quantum supremacy using a programmable superconducting processor. Nature, 574, 505–510.",
+    "u": "https://doi.org/10.1038/s41586-019-1666-5"
+   },
+   {
+    "c": "Pan, F., Chen, K., & Zhang, P. (2022). Solving the sampling problem of the Sycamore quantum circuits. Physical Review Letters, 129, 090502.",
+    "u": "https://doi.org/10.1103/PhysRevLett.129.090502"
+   },
+   {
+    "c": "Google Quantum AI and Collaborators (2025). Quantum error correction below the surface code threshold. Nature, 638, 920–926.",
+    "u": "https://doi.org/10.1038/s41586-024-08449-y"
+   },
+   {
+    "c": "Gidney, C. (2025). How to factor 2048 bit RSA integers with less than a million noisy qubits. Bản thảo arXiv:2505.15917 (chưa qua bình duyệt tại thời điểm đăng).",
+    "u": "https://arxiv.org/abs/2505.15917"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một máy tính lượng tử tạo chồng chập đều của mọi đáp án khả dĩ rồi đo ngay. Kết quả thu được là gì?",
+    "o": [
+     "Toàn bộ danh sách đáp án, vì máy đã tính tất thảy song song cùng lúc",
+     "Đáp án đúng, vì phép đo tự động chọn ra khả năng tốt nhất",
+     "Một đáp án ngẫu nhiên, không hơn gì việc chọn bừa một khả năng",
+     "Không có kết quả nào, vì chồng chập đều thì không thể đo được"
+    ],
+    "a": 2,
+    "why": "Phép đo chỉ trả về một khả năng theo xác suất; nếu chưa dùng giao thoa để tăng biên độ của đáp án đúng thì đó là chọn ngẫu nhiên. Đây là lý do hình ảnh «thử hết cùng lúc» gây hiểu lầm."
+   },
+   {
+    "q": "Định lý của Bennett, Bernstein, Brassard và Vazirani (1997) có ý nghĩa gì với kỳ vọng về máy tính lượng tử?",
+    "o": [
+     "Tìm kiếm không cấu trúc chỉ được tăng tốc bậc hai, không thể hơn",
+     "Máy tính lượng tử không thể nhanh hơn máy cổ điển ở bất kỳ bài toán nào",
+     "Thuật toán Shor không thể chạy được trên phần cứng có lỗi",
+     "Mọi bài toán tối ưu đều được tăng tốc theo hàm mũ nhờ chồng chập"
+    ],
+    "a": 0,
+    "why": "Định lý đặt trần cho tìm kiếm không cấu trúc: cỡ căn bậc hai của N bước là tốt nhất có thể. Nó không phủ nhận lợi thế hàm mũ ở các bài toán có cấu trúc như phân tích thừa số."
+   },
+   {
+    "q": "Vì sao thuật toán Shor đạt lợi thế lớn còn thuật toán Grover chỉ đạt lợi thế bậc hai?",
+    "o": [
+     "Vì Shor dùng nhiều qubit hơn Grover nên thử được nhiều đáp án hơn",
+     "Vì Grover ra đời sau nên chưa được tối ưu hóa kỹ như Shor",
+     "Vì Shor chạy trên qubit logic còn Grover chỉ chạy trên qubit vật lý",
+     "Vì phân tích thừa số có cấu trúc tuần hoàn để giao thoa khai thác"
+    ],
+    "a": 3,
+    "why": "Lợi thế lượng tử đến từ cấu trúc của bài toán: Shor khai thác tính tuần hoàn, còn tìm kiếm không cấu trúc thì không có gì để khai thác ngoài mức lợi bậc hai. Số qubit không phải là nguyên nhân."
+   },
+   {
+    "q": "Một thông cáo viết: «Chip mới của chúng tôi có 1.000 qubit, đủ sức phá mã RSA». Theo bài học, cần hỏi lại điều gì trước tiên?",
+    "o": [
+     "Chip được làm lạnh tới nhiệt độ bao nhiêu và tiêu thụ bao nhiêu điện",
+     "Đó là qubit vật lý hay qubit logic, và tỉ lệ lỗi là bao nhiêu",
+     "Chip được sản xuất ở quốc gia nào và giá bán dự kiến ra sao",
+     "Chip có chạy được các phần mềm văn phòng thông dụng hay không"
+    ],
+    "a": 1,
+    "why": "Phá RSA 2048 bit được ước tính cần gần một triệu qubit vật lý vì phải sửa lỗi; 1.000 qubit vật lý cách rất xa mức đó. Phân biệt vật lý với logic và biết tỉ lệ lỗi là điều quyết định."
+   },
+   {
+    "q": "Chuyện tuyên bố «ưu thế lượng tử» năm 2019 và mô phỏng cổ điển năm 2022 dạy điều gì?",
+    "o": [
+     "Thí nghiệm năm 2019 là gian lận và kết quả đo của nó hoàn toàn không có thật",
+     "Máy tính cổ điển luôn bắt kịp nên máy tính lượng tử không có tương lai",
+     "Mốc so sánh là thuật toán cổ điển tốt nhất lúc đó, và mốc này dịch chuyển",
+     "Tác vụ lấy mẫu ngẫu nhiên là ứng dụng thương mại quan trọng nhất của ngành hiện nay"
+    ],
+    "a": 2,
+    "why": "Phép đo năm 2019 là thật; cái thay đổi là ước tính về chi phí cổ điển, từ 10.000 năm xuống khoảng 15 giờ nhờ thuật toán mô phỏng tốt hơn. Điều đó không nói gì về tương lai dài hạn của phần cứng lượng tử."
+   },
+   {
+    "q": "Kết quả sửa lỗi lượng tử «dưới ngưỡng» (Nature, 2025) có ý nghĩa gì?",
+    "o": [
+     "Qubit vật lý đã hết lỗi nên không còn cần mã sửa lỗi nữa",
+     "Một qubit logic giờ chỉ cần đúng một qubit vật lý để tạo ra",
+     "Máy đã đủ lớn để chạy thuật toán Shor cho khóa RSA 2048 bit",
+     "Tăng kích thước mã làm lỗi logic giảm, nên mở rộng quy mô là có ích"
+    ],
+    "a": 3,
+    "why": "Dưới ngưỡng nghĩa là thêm qubit vật lý vào mã thì lỗi logic giảm theo cấp số nhân, điều kiện cần để mở rộng. Thí nghiệm mới giữ được một qubit logic, còn rất xa quy mô cần cho thuật toán Shor."
+   }
+  ],
+  "think": {
+   "q": "Giả sử lãnh đạo đơn vị bạn nhận được lời chào mời «giải pháp tối ưu hóa bằng máy tính lượng tử, nhanh hơn hàng triệu lần». Bạn sẽ soạn những câu hỏi thẩm định nào, và tiêu chí nào để quyết định có thử nghiệm hay không?",
+   "pts": [
+    "Hỏi rõ bài toán cụ thể và lý do nó có cấu trúc cho lợi thế lượng tử (không phải tìm kiếm không cấu trúc với trần bậc hai).",
+    "Hỏi về phần cứng: qubit vật lý hay logic, tỉ lệ lỗi, đã có sửa lỗi chưa.",
+    "Yêu cầu so sánh với thuật toán cổ điển tốt nhất hiện có trên chính dữ liệu của đơn vị, và bằng chứng đã bình duyệt.",
+    "Tách rủi ro thật cần hành động sớm (mật mã) khỏi cơ hội còn xa, và nêu tiêu chí dừng thử nghiệm."
+   ]
+  }
+ },
+ {
+  "id": "lt-07",
+  "dom": "lt",
+  "title": "Mật mã hậu lượng tử: vì sao phải thay khóa khi kẻ trộm còn chưa có chìa",
+  "q": "Chưa máy tính lượng tử nào phá được RSA. Vậy vì sao cơ quan tiêu chuẩn của Mỹ đã ấn định lịch loại bỏ RSA và mật mã đường cong elliptic, bắt đầu ngay sau năm 2030?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: «đợi có máy rồi hãy đổi» nghe hợp lý",
+    "p": [
+     "Kết nối web an toàn, chữ ký số, cập nhật phần mềm, ví điện tử đều dựa vào mật mã khóa công khai như RSA, Diffie–Hellman và đường cong elliptic. Độ an toàn của chúng dựa trên giả định rằng phân tích thừa số và tính logarit rời rạc là quá khó. Thuật toán Shor giải được cả hai bài toán này trên một máy tính lượng tử đủ lớn và có sửa lỗi [1].",
+     "Máy như thế chưa tồn tại (xem bài lt-06). Trực giác thông thường là cứ đợi. Lập luận của giới mật mã cho thấy đợi là sai, vì hai lý do độc lập với nhau."
+    ]
+   },
+   {
+    "h": "Lý do thứ nhất: «thu trước, giải sau»",
+    "p": [
+     "Dữ liệu mã hóa truyền đi hôm nay có thể bị sao chép và cất giữ, chờ ngày có máy để giải. Tài liệu NIST IR 8547 (bản chính thức, tháng 10 năm 2026) gọi thẳng tên mối đe dọa này là «harvest now, decrypt later» và coi đó là lý do phải hành động ngay với dữ liệu nhạy cảm lâu dài, như bí mật nhà nước hay hồ sơ y tế [4].",
+     "Mosca (2015) diễn đạt thành một bất đẳng thức đơn giản. Gọi x là số năm dữ liệu cần được giữ kín, y là số năm cần để chuyển hệ thống sang mật mã mới, z là số năm tới khi có máy phá mã. **Nếu x cộng y lớn hơn z thì đã muộn** [2]. Không ai biết z. Nhưng x của nhiều loại dữ liệu là hàng chục năm, và theo NIST, các đợt chuyển đổi mật mã trước đây đều mất hơn một thập kỷ [4]. Trong khi đó, ước lượng về tài nguyên cần để phá RSA 2048 bit giảm dần: từ khoảng 20 triệu qubit vật lý (2019) xuống dưới một triệu (Gidney, 2025, bản thảo chưa bình duyệt) [6]."
+    ]
+   },
+   {
+    "h": "Lý do thứ hai: chuyển đổi rất chậm, và lời giải là toán học",
+    "p": [
+     "Mật mã hậu lượng tử (post-quantum cryptography) không cần phần cứng lượng tử. Đó là những thuật toán chạy trên máy tính thông thường, dựa trên các bài toán mà hiện chưa ai biết cách giải nhanh, kể cả bằng máy lượng tử. Ngày 13 tháng 8 năm 2024, NIST ban hành ba tiêu chuẩn đầu tiên: FIPS 203 (ML-KEM, dùng để thiết lập khóa), FIPS 204 (ML-DSA, chữ ký số), cùng dựa trên bài toán lưới, và FIPS 205 (SLH-DSA, chữ ký số dựa trên hàm băm) [3].",
+     "Về lộ trình, IR 8547 nêu rằng NIST sẽ xếp các thuật toán khóa công khai dễ bị tấn công lượng tử vào diện không khuyến nghị (deprecated) sau năm 2030 và không cho phép (disallowed) sau năm 2035 trong các tiêu chuẩn của mình [4]. Mật mã đối xứng như AES và các hàm băm thì theo cùng tài liệu ít bị ảnh hưởng hơn nhiều và không thuộc diện phải thay [4]; điều này khớp với việc thuật toán Grover chỉ cho lợi thế bậc hai."
+    ]
+   },
+   {
+    "h": "Phản biện và rủi ro của chính giải pháp",
+    "p": [
+     "Thuật toán mới chưa được thử thách lâu bằng RSA. SIKE, một ứng viên đã vào tới vòng 4 của NIST, bị Castryck và Decru (2022) phá bằng máy tính thông thường, chạy một lõi xử lý trong khoảng một giờ ở mức tham số thấp nhất [5]. Vì vậy nhiều nơi triển khai kiểu lai (hybrid): ghép thuật toán cũ với thuật toán mới sao cho khóa vẫn an toàn nếu ít nhất một trong hai còn vững. NIST chấp nhận cách làm này, đồng thời lưu ý nó làm hệ thống phức tạp hơn và nên coi là giải pháp tạm thời [4].",
+     "Có chi phí: khóa công khai của ML-KEM-768 dài 1.184 byte [3], gấp hàng chục lần khóa đường cong elliptic thông dụng, ảnh hưởng tới băng thông và các thiết bị nhỏ. Và có bất định: thời điểm z có thể còn xa. Lập luận của Mosca không khẳng định z gần; nó chỉ nói rằng với dữ liệu sống lâu, cái giá của việc đoán sai là không sửa được [2]. Cuối cùng, lịch của NIST chỉ ràng buộc các hệ thống liên bang Mỹ; nơi khác tự quyết định, dù chuỗi cung ứng phần mềm toàn cầu thường đi theo."
+    ]
+   },
+   {
+    "h": "Vận dụng: việc làm được từ bây giờ",
+    "p": [
+     "Kiểm kê: dữ liệu nào của tổ chức phải kín hơn mười năm, và nó đi qua những kênh nào. Đó là nhóm ưu tiên, vì chịu rủi ro «thu trước, giải sau».",
+     "Hỏi nhà cung cấp (dịch vụ đám mây, VPN, chữ ký số, thiết bị bảo mật) về lộ trình hỗ trợ ML-KEM và ML-DSA. Khi mua hệ thống mới có vòng đời dài, yêu cầu khả năng thay thuật toán mà không phải thiết kế lại; NIST gọi đó là tính linh hoạt mật mã (cryptographic agility) [4].",
+     "Cập nhật trình duyệt, hệ điều hành và thư viện mật mã đều đặn: phần lớn việc chuyển đổi đến với người dùng qua bản cập nhật.",
+     "Phân biệt mật mã hậu lượng tử (toán học, chạy trên máy thường) với phân phối khóa lượng tử (cần phần cứng quang học riêng, xem bài lt-05). Một sản phẩm gắn nhãn «lượng tử» chưa chắc thuộc loại nào trong hai loại ấy; hãy hỏi nó tuân theo tiêu chuẩn nào."
+    ]
+   }
+  ],
+  "keys": [
+   "Thuật toán Shor phá được RSA, Diffie–Hellman và đường cong elliptic nếu có máy tính lượng tử đủ lớn; mật mã đối xứng như AES ít bị ảnh hưởng hơn nhiều.",
+   "Vì dữ liệu có thể bị thu hôm nay và giải sau, điều cần so sánh là thời gian dữ liệu phải kín cộng thời gian chuyển đổi với thời gian tới khi có máy phá mã (bất đẳng thức Mosca).",
+   "NIST đã ban hành FIPS 203, 204, 205 (tháng 8 năm 2024) và nêu lộ trình không khuyến nghị sau 2030, không cho phép sau 2035 đối với mật mã khóa công khai cũ (IR 8547, 2026).",
+   "Mật mã hậu lượng tử là thuật toán toán học chạy trên máy thường, khác với phân phối khóa lượng tử.",
+   "Thuật toán mới cũng có thể bị phá bằng máy thường (SIKE, 2022), nên cần triển khai lai và thiết kế hệ thống đổi được thuật toán."
+  ],
+  "terms": [
+   {
+    "t": "Mật mã hậu lượng tử (post-quantum cryptography, PQC)",
+    "d": "Các thuật toán mật mã khóa công khai chạy trên máy tính thông thường, được thiết kế để chống lại cả tấn công bằng máy tính lượng tử."
+   },
+   {
+    "t": "Thu trước, giải sau (harvest now, decrypt later)",
+    "d": "Chiến thuật thu thập dữ liệu đã mã hóa ngay bây giờ để giải mã khi công nghệ phá mã sẵn sàng."
+   },
+   {
+    "t": "Bất đẳng thức Mosca (Mosca's inequality)",
+    "d": "Nếu thời gian dữ liệu cần kín cộng thời gian chuyển đổi lớn hơn thời gian tới khi có máy phá mã, thì dữ liệu đã gặp rủi ro."
+   },
+   {
+    "t": "ML-KEM (FIPS 203)",
+    "d": "Tiêu chuẩn của NIST cho cơ chế thiết lập khóa chung, dựa trên bài toán lưới, thay cho trao đổi khóa kiểu RSA và đường cong elliptic."
+   },
+   {
+    "t": "Triển khai lai (hybrid)",
+    "d": "Ghép một thuật toán cổ điển với một thuật toán hậu lượng tử sao cho hệ thống vẫn an toàn nếu ít nhất một trong hai chưa bị phá."
+   },
+   {
+    "t": "Linh hoạt mật mã (cryptographic agility)",
+    "d": "Khả năng thay thuật toán mật mã của một hệ thống mà không phải thiết kế lại hệ thống đó."
+   }
+  ],
+  "src": [
+   {
+    "c": "Shor, P. W. (1997). Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer. SIAM Journal on Computing, 26(5), 1484–1509.",
+    "u": "https://doi.org/10.1137/S0097539795293172"
+   },
+   {
+    "c": "Mosca, M. (2015). Cybersecurity in an era with quantum computers: will we be ready? IACR Cryptology ePrint Archive, Report 2015/1075.",
+    "u": "https://eprint.iacr.org/2015/1075"
+   },
+   {
+    "c": "National Institute of Standards and Technology (2024). FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard (ban hành ngày 13/8/2024 cùng FIPS 204 và FIPS 205).",
+    "u": "https://doi.org/10.6028/NIST.FIPS.203"
+   },
+   {
+    "c": "Moody, D., Perlner, R., Regenscheid, A., Robinson, A., & Cooper, D. (2026). NIST IR 8547: Transition to Post-Quantum Cryptography Standards. National Institute of Standards and Technology, tháng 10/2026.",
+    "u": "https://csrc.nist.gov/pubs/ir/8547/final"
+   },
+   {
+    "c": "Castryck, W., & Decru, T. (2023). An efficient key recovery attack on SIDH. Advances in Cryptology – EUROCRYPT 2023, Springer (bản thảo IACR ePrint 2022/975, công bố tháng 7/2022).",
+    "u": "https://eprint.iacr.org/2022/975"
+   },
+   {
+    "c": "Gidney, C. (2025). How to factor 2048 bit RSA integers with less than a million noisy qubits. Bản thảo arXiv:2505.15917 (chưa qua bình duyệt tại thời điểm đăng).",
+    "u": "https://arxiv.org/abs/2505.15917"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một bệnh viện mã hóa hồ sơ bệnh án bằng RSA khi truyền qua mạng, và hồ sơ phải kín 40 năm. Vì sao rủi ro lượng tử tồn tại từ hôm nay dù chưa có máy phá mã?",
+    "o": [
+     "Vì máy tính lượng tử hiện tại đã âm thầm phá được RSA 2048 bit",
+     "Vì RSA tự yếu đi theo thời gian ngay cả khi không ai tấn công",
+     "Vì dữ liệu bị chặn thu hôm nay có thể được cất lại và giải mã sau này",
+     "Vì hồ sơ y tế không được phép mã hóa bằng các thuật toán khóa công khai"
+    ],
+    "a": 2,
+    "why": "Đây là kịch bản «thu trước, giải sau»: bản mã thu được hôm nay vẫn có giá trị nếu trong 40 năm tới xuất hiện máy phá mã. Chưa có bằng chứng nào cho thấy RSA 2048 bit đã bị phá."
+   },
+   {
+    "q": "Theo bất đẳng thức Mosca, tổ chức nào dưới đây cần hành động sớm nhất?",
+    "o": [
+     "Dữ liệu cần kín 25 năm, chuyển đổi mất 8 năm, máy phá mã ước 20 năm nữa",
+     "Dữ liệu cần kín 2 năm, chuyển đổi mất 3 năm, máy phá mã ước 20 năm nữa",
+     "Dữ liệu cần kín 5 năm, chuyển đổi mất 5 năm, máy phá mã ước 20 năm nữa",
+     "Dữ liệu chỉ cần kín 1 năm, chuyển đổi mất 10 năm, máy phá mã ước 20 năm nữa"
+    ],
+    "a": 0,
+    "why": "Chỉ ở trường hợp đầu, tổng thời gian cần kín và thời gian chuyển đổi (33 năm) vượt thời gian ước tính tới khi có máy phá mã (20 năm). Ba trường hợp còn lại có tổng từ 5 đến 11 năm, vẫn nhỏ hơn 20."
+   },
+   {
+    "q": "Một nhà cung cấp nói: «Muốn dùng mật mã hậu lượng tử, quý vị phải đầu tư máy tính lượng tử». Nhận định nào đúng?",
+    "o": [
+     "Đúng, vì chỉ máy lượng tử mới tạo được khóa chống tấn công lượng tử",
+     "Đúng, nhưng chỉ cần một máy lượng tử nhỏ đặt tại trung tâm dữ liệu",
+     "Sai, vì mật mã hậu lượng tử chỉ tồn tại trên lý thuyết và chưa có tiêu chuẩn",
+     "Sai, vì đó là thuật toán toán học chạy trên máy tính và điện thoại thông thường"
+    ],
+    "a": 3,
+    "why": "Mật mã hậu lượng tử là toán học chạy trên phần cứng thông thường, và đã có tiêu chuẩn FIPS 203, 204, 205 từ tháng 8 năm 2024. Thứ cần phần cứng lượng tử riêng là phân phối khóa lượng tử, một công nghệ khác."
+   },
+   {
+    "q": "Vụ SIKE bị phá năm 2022 bằng một lõi máy tính thông thường dẫn tới khuyến nghị thực tế nào?",
+    "o": [
+     "Quay lại chỉ dùng RSA vì các thuật toán mới đều không đáng tin",
+     "Ghép thuật toán cũ với thuật toán mới để vẫn an toàn nếu một bên bị phá",
+     "Ngừng mã hóa dữ liệu cho tới khi có thuật toán được chứng minh tuyệt đối",
+     "Chỉ dùng thuật toán do từng tổ chức tự thiết kế và giữ bí mật"
+    ],
+    "a": 1,
+    "why": "Thuật toán mới có thể có điểm yếu chưa lộ, nên triển khai lai là cách phòng ngừa: kẻ tấn công phải phá được cả hai thành phần. Quay lại riêng RSA thì bỏ ngỏ rủi ro lượng tử; thuật toán tự chế bí mật còn ít được kiểm chứng hơn."
+   },
+   {
+    "q": "Vì sao AES với khóa đủ dài không nằm trong diện phải thay thế như RSA?",
+    "o": [
+     "Vì AES là thuật toán mới hơn RSA nên chưa ai nghiên cứu cách phá",
+     "Vì AES chỉ dùng trong nội bộ nên kẻ tấn công không tiếp cận được",
+     "Vì với mã đối xứng, lợi thế lượng tử đã biết chỉ ở mức bậc hai",
+     "Vì máy tính lượng tử không xử lý được dữ liệu ở dạng nhị phân"
+    ],
+    "a": 2,
+    "why": "Thuật toán Shor không áp dụng cho mã đối xứng; tấn công lượng tử đã biết là kiểu Grover với lợi thế bậc hai. NIST đánh giá các thuật toán đối xứng hiện hành ít bị ảnh hưởng hơn nhiều so với mật mã khóa công khai."
+   },
+   {
+    "q": "Công ty bạn sắp mua một hệ thống quản lý hợp đồng dự kiến dùng 15 năm. Yêu cầu nào trong hồ sơ mời thầu phản ánh đúng bài học?",
+    "o": [
+     "Hệ thống phải dùng RSA với khóa thật dài để chống máy tính lượng tử",
+     "Hệ thống phải gắn nhãn «lượng tử» trong tài liệu giới thiệu sản phẩm",
+     "Hệ thống phải tự phát triển thuật toán mã hóa riêng không ai biết",
+     "Hệ thống phải thay được thuật toán mật mã mà không cần thiết kế lại"
+    ],
+    "a": 3,
+    "why": "Vòng đời 15 năm vượt qua các mốc 2030 và 2035 trong lộ trình của NIST, nên khả năng thay thuật toán (linh hoạt mật mã) là yêu cầu cốt lõi. Tăng độ dài khóa RSA không chống được thuật toán Shor."
+   }
+  ],
+  "think": {
+   "q": "Hãy áp dụng bất đẳng thức Mosca cho đơn vị của bạn (hoặc cho dữ liệu cá nhân của bạn): ước lượng x và y cho hai hoặc ba loại dữ liệu quan trọng nhất, rồi xác định loại nào cần ưu tiên và bước đầu tiên là gì.",
+   "pts": [
+    "Liệt kê các loại dữ liệu và ước lượng x (số năm cần giữ kín) cho từng loại, có nêu căn cứ.",
+    "Ước lượng y (thời gian chuyển đổi) dựa trên số hệ thống, nhà cung cấp và thiết bị liên quan.",
+    "Thừa nhận z không biết chắc và lập luận theo kịch bản thay vì một con số duy nhất.",
+    "Xác định dữ liệu chịu rủi ro «thu trước, giải sau» và nêu bước đầu tiên cụ thể (kiểm kê, hỏi nhà cung cấp, yêu cầu linh hoạt mật mã)."
+   ]
+  }
+ }
+]

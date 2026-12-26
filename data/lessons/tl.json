@@ -1,0 +1,1235 @@
+[
+ {
+  "id": "tl-01",
+  "dom": "tl",
+  "title": "Mũi tên thứ hai: đau và khổ vì đau có phải là một?",
+  "q": "Cùng một kích thích đau, vì sao người này khổ sở hơn hẳn người kia? Kinh Phật tách «đau» khỏi «khổ vì đau» từ hơn hai nghìn năm trước; khoa học thần kinh xác nhận được đến đâu?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: đau có phải là một tín hiệu duy nhất?",
+    "p": [
+     "Trong cách nói thường ngày, «đau» là một thứ: mô bị tổn thương bao nhiêu thì đau bấy nhiêu. Nếu đúng vậy, hai người chịu cùng một kích thích phải khổ sở như nhau, và cách duy nhất để bớt khổ là bớt kích thích.",
+     "Kinh Sallatha (Kinh Mũi tên, Tương Ưng Bộ, SN 36.6) đưa ra một mô hình khác. Theo kinh, người chưa được rèn luyện khi gặp cảm thọ đau thì sầu muộn, than khóc, rối trí, nên cảm nhận **hai** thọ: một ở thân, một ở tâm; giống người bị bắn một mũi tên rồi bị bắn tiếp mũi thứ hai. Người đã rèn luyện vẫn cảm thọ đau ở thân nhưng không thêm phần thứ hai [1]. Điểm đáng chú ý: kinh không hứa hết đau. Kinh chỉ khẳng định phần phản ứng với cơn đau là một lớp riêng, có thể tách ra."
+    ]
+   },
+   {
+    "h": "Bằng chứng: não xử lý «đau bao nhiêu» và «khó chịu bao nhiêu» khác nhau",
+    "p": [
+     "Khoa học về đau phân biệt hai chiều: cường độ cảm giác (đau mạnh đến đâu) và độ khó chịu (cơn đau làm ta khổ đến đâu). Năm 1997, Rainville và cộng sự dùng ám thị thôi miên để tăng hoặc giảm riêng độ khó chịu của cùng một kích thích nóng. Điểm khó chịu thay đổi, điểm cường độ gần như giữ nguyên; hoạt động ở vỏ não đai trước (anterior cingulate cortex) đổi theo độ khó chịu, còn vỏ não cảm giác thân thể thì không [2]. Tức là hai chiều này có cơ sở thần kinh tách được, đúng hướng mà hình ảnh hai mũi tên gợi ra.",
+     "Nhóm của Zeidan thử trực tiếp với thiền chánh niệm. Trong nghiên cứu năm 2011, 15 người khỏe mạnh học thiền bốn buổi, mỗi buổi 20 phút, rồi nhận kích thích nhiệt 49°C khi nằm trong máy chụp cộng hưởng từ. Khi thiền, điểm khó chịu giảm khoảng 57%, điểm cường độ giảm khoảng 40% so với lúc nghỉ [3]. Nghiên cứu năm 2015 với 75 người chia bốn nhóm cho thấy thiền chánh niệm giảm đau nhiều hơn kem giả dược và «thiền giả», đồng thời kích hoạt các vùng não khác với giả dược [4]. Như vậy hiệu ứng không chỉ là kỳ vọng."
+    ]
+   },
+   {
+    "h": "Một nhánh trị liệu đi cùng hướng",
+    "p": [
+     "Liệu pháp chấp nhận và cam kết (Acceptance and Commitment Therapy, ACT) của Steven Hayes không lấy Phật giáo làm nền, nhưng có một luận điểm gần với kinh Sallatha. Theo mô hình này, phần lớn khổ sở tâm lý đến từ **né tránh trải nghiệm** (experiential avoidance): nỗ lực xua đuổi, kiểm soát cảm giác và ý nghĩ khó chịu lại làm chúng chiếm nhiều chỗ hơn trong đời sống. ACT vì thế không nhắm xóa cảm giác khó chịu mà nhắm đổi quan hệ của người bệnh với nó [5]."
+    ]
+   },
+   {
+    "h": "Giới hạn của bằng chứng và chỗ khác nhau về khái niệm",
+    "p": [
+     "Thứ nhất, các thí nghiệm của Zeidan dùng người khỏe mạnh, mẫu nhỏ, cơn đau ngắn do máy tạo ra và có thể dừng bất cứ lúc nào. Đau mạn tính ngoài đời là chuyện khác. Phân tích tổng hợp của Goyal và cộng sự (2014) trên 47 thử nghiệm lâm sàng, 3.515 người, chỉ ghi nhận hiệu quả giảm đau ở mức nhỏ đến vừa (cỡ hiệu ứng 0,33) và không thấy bằng chứng rằng các chương trình thiền tốt hơn những biện pháp điều trị tích cực khác như thuốc, vận động hay trị liệu hành vi [6].",
+     "Thứ hai, trong nghiên cứu 2011 cả cường độ lẫn độ khó chịu đều giảm [3], nên đây không phải bằng chứng «sạch» cho việc mũi tên thứ nhất giữ nguyên còn mũi thứ hai biến mất.",
+     "Thứ ba, khái niệm không trùng khít. Kinh nói về một người đã tu tập sâu, và mục đích là dứt các khuynh hướng tham, sân, si ngầm bên dưới cảm thọ [1]; đó là mục tiêu giải thoát, không phải kỹ thuật giảm đau. Vài buổi tập 20 phút không tương đương với điều kinh mô tả, và khoa học chưa đo được trạng thái ấy."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Giá trị thực tế của mô hình hai mũi tên là một câu hỏi phân loại: trong điều đang làm ta khổ, phần nào là sự kiện, phần nào là phản ứng với sự kiện? Một lời phê bình gay gắt trong cuộc họp là mũi tên thứ nhất; ba ngày nhai lại nó là mũi tên thứ hai. Hai phần cần hai cách xử lý khác nhau, và chỉ phần sau nằm trong vùng tâm lý học cho thấy có thể tác động bằng cách đổi quan hệ với cảm giác [5].",
+     "Cần đặt đúng chỗ: đau kéo dài là vấn đề y khoa, cần được thăm khám. Theo bằng chứng hiện có [6], thiền là biện pháp hỗ trợ với hiệu quả khiêm tốn, không thay thế chẩn đoán và điều trị chuyên môn."
+    ]
+   }
+  ],
+  "keys": [
+   "Kinh Sallatha (SN 36.6) tách cảm thọ đau ở thân khỏi phản ứng sầu khổ của tâm, gọi phần sau là «mũi tên thứ hai»; kinh không nói người tu tập hết đau.",
+   "Khoa học về đau cũng tách cường độ cảm giác khỏi độ khó chịu, và hai chiều này gắn với các vùng não khác nhau (Rainville 1997).",
+   "Thiền chánh niệm ngắn hạn giảm được điểm đau trong phòng thí nghiệm, bằng cơ chế khác giả dược (Zeidan 2011, 2015), nhưng mẫu nhỏ và là đau cấp ở người khỏe.",
+   "Với đau lâm sàng, hiệu quả của thiền ở mức nhỏ đến vừa và chưa thấy hơn các điều trị tích cực khác (Goyal 2014); thiền không thay thế điều trị.",
+   "Mục tiêu của kinh là giải thoát khỏi tham, sân, si; mục tiêu của nghiên cứu là giảm điểm đau. Hai thứ gần nhau về cấu trúc nhưng không đồng nhất."
+  ],
+  "terms": [
+   {
+    "t": "Cảm thọ (vedanā)",
+    "d": "Sắc thái dễ chịu, khó chịu hoặc trung tính đi kèm mỗi trải nghiệm, theo cách phân tích của kinh điển Pali."
+   },
+   {
+    "t": "Độ khó chịu của đau (pain unpleasantness)",
+    "d": "Chiều cảm xúc của cơn đau, đo riêng với cường độ cảm giác và có thể thay đổi độc lập với cường độ."
+   },
+   {
+    "t": "Vỏ não đai trước (anterior cingulate cortex)",
+    "d": "Vùng não có hoạt động thay đổi theo mức khó chịu của cơn đau trong thí nghiệm của Rainville và cộng sự."
+   },
+   {
+    "t": "Né tránh trải nghiệm (experiential avoidance)",
+    "d": "Khuynh hướng cố xua đuổi hoặc kiểm soát cảm giác, ý nghĩ khó chịu, mà mô hình ACT coi là nguồn gây thêm khổ sở."
+   },
+   {
+    "t": "Cỡ hiệu ứng (effect size)",
+    "d": "Thước đo độ lớn của một tác động đã chuẩn hóa; quanh 0,2 thường được coi là nhỏ, 0,5 là vừa."
+   }
+  ],
+  "src": [
+   {
+    "c": "Tương Ưng Bộ Kinh (Saṃyutta Nikāya), SN 36.6, Kinh Sallatha (Kinh Mũi tên). Nội dung lược thuật theo bản Việt dịch của Hòa thượng Thích Minh Châu và bản Anh dịch của Bhikkhu Bodhi (2000), The Connected Discourses of the Buddha, Wisdom Publications.",
+    "u": "https://suttacentral.net/sn36.6"
+   },
+   {
+    "c": "Rainville, P., Duncan, G. H., Price, D. D., Carrier, B., & Bushnell, M. C. (1997). Pain affect encoded in human anterior cingulate but not somatosensory cortex. Science, 277(5328), 968–971.",
+    "u": "https://doi.org/10.1126/science.277.5328.968"
+   },
+   {
+    "c": "Zeidan, F., Martucci, K. T., Kraft, R. A., Gordon, N. S., McHaffie, J. G., & Coghill, R. C. (2011). Brain mechanisms supporting the modulation of pain by mindfulness meditation. Journal of Neuroscience, 31(14), 5540–5548.",
+    "u": "https://doi.org/10.1523/JNEUROSCI.5791-10.2011"
+   },
+   {
+    "c": "Zeidan, F., et al. (2015). Mindfulness meditation-based pain relief employs different neural mechanisms than placebo and sham mindfulness meditation-induced analgesia. Journal of Neuroscience, 35(46), 15307–15325.",
+    "u": "https://doi.org/10.1523/JNEUROSCI.2542-15.2015"
+   },
+   {
+    "c": "Hayes, S. C., Luoma, J. B., Bond, F. W., Masuda, A., & Lillis, J. (2006). Acceptance and Commitment Therapy: Model, processes and outcomes. Behaviour Research and Therapy, 44(1), 1–25.",
+    "u": "https://doi.org/10.1016/j.brat.2005.06.006"
+   },
+   {
+    "c": "Goyal, M., et al. (2014). Meditation programs for psychological stress and well-being: A systematic review and meta-analysis. JAMA Internal Medicine, 174(3), 357–368.",
+    "u": "https://doi.org/10.1001/jamainternmed.2013.13018"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Theo kinh Sallatha, điểm khác nhau giữa người đã rèn luyện và người chưa rèn luyện khi gặp cảm thọ đau là gì?",
+    "o": [
+     "Người đã rèn luyện không còn cảm thấy bất kỳ cơn đau nào ở thân nữa",
+     "Người đã rèn luyện vẫn đau ở thân nhưng không thêm sầu khổ ở tâm",
+     "Người đã rèn luyện biến cảm giác đau thành cảm giác dễ chịu",
+     "Người đã rèn luyện chỉ còn đau ở tâm mà không còn đau ở thân"
+    ],
+    "a": 1,
+    "why": "Kinh nói người đã rèn luyện vẫn cảm thọ đau ở thân, chỉ không bị «mũi tên thứ hai» là phản ứng sầu muộn của tâm. Hiểu rằng tu tập làm hết đau là ngộ nhận phổ biến nhất về bài kinh này."
+   },
+   {
+    "q": "Thí nghiệm của Rainville và cộng sự (1997) ủng hộ việc tách hai chiều của đau vì kết quả nào?",
+    "o": [
+     "Ám thị đổi độ khó chịu mà cường độ gần như giữ nguyên, và vùng não đổi theo cũng khác",
+     "Ám thị làm cường độ và độ khó chịu luôn tăng giảm cùng nhau theo một tỷ lệ cố định",
+     "Người bị thôi miên hoàn toàn không ghi nhận kích thích nóng nào trong suốt thí nghiệm",
+     "Vỏ não cảm giác thân thể ngừng hoạt động khi người tham gia được ám thị giảm đau"
+    ],
+    "a": 0,
+    "why": "Độ khó chịu đổi theo ám thị trong khi cường độ gần như không đổi, và hoạt động ở vỏ não đai trước đi theo độ khó chịu. Nếu hai chiều luôn đi cùng nhau thì không có căn cứ để tách."
+   },
+   {
+    "q": "Vì sao nghiên cứu của Zeidan năm 2015 có thêm nhóm dùng kem giả dược và nhóm «thiền giả»?",
+    "o": [
+     "Để chứng minh kem giả dược hoàn toàn không có tác dụng giảm đau nào",
+     "Để tăng số người tham gia cho đủ điều kiện công bố trên tạp chí",
+     "Để kiểm tra xem tác dụng của thiền có chỉ là hiệu ứng kỳ vọng hay không",
+     "Để so sánh người thiền lâu năm với người mới tập thiền lần đầu"
+    ],
+    "a": 2,
+    "why": "Nếu thiền giảm đau chỉ vì người tập tin là nó có tác dụng thì kết quả sẽ giống giả dược. Nhóm đối chứng cho thấy thiền giảm đau nhiều hơn và dùng cơ chế thần kinh khác; kem giả dược vẫn có tác dụng nhất định."
+   },
+   {
+    "q": "Một bài báo viết: «Khoa học chứng minh thiền chữa được đau mạn tính tốt hơn thuốc». Dựa trên phân tích tổng hợp của Goyal (2014), nhận xét nào chính xác nhất?",
+    "o": [
+     "Đúng, vì cỡ hiệu ứng 0,33 được coi là mức rất lớn trong y học lâm sàng",
+     "Đúng, vì thí nghiệm của Zeidan đã thực hiện trên bệnh nhân đau mạn tính lâu năm",
+     "Sai, vì phân tích tổng hợp cho thấy thiền không có tác dụng nào với đau",
+     "Sai, vì hiệu quả chỉ nhỏ đến vừa và chưa thấy hơn các điều trị tích cực khác"
+    ],
+    "a": 3,
+    "why": "Goyal ghi nhận hiệu quả giảm đau cỡ 0,33 và không thấy bằng chứng thiền tốt hơn điều trị tích cực khác. Nói thiền vô dụng cũng sai, vì hiệu ứng có thật dù khiêm tốn; còn Zeidan nghiên cứu người khỏe mạnh với đau cấp."
+   },
+   {
+    "q": "Chỗ nào là khác biệt về khái niệm giữa kinh Sallatha và các nghiên cứu thiền giảm đau?",
+    "o": [
+     "Kinh nhắm dứt tham, sân, si ở người tu tập sâu; nghiên cứu đo điểm đau sau vài buổi tập",
+     "Kinh cho rằng đau là ảo giác; nghiên cứu cho rằng đau là hiện tượng có thật ở não",
+     "Kinh chỉ bàn về cơn đau thể xác; nghiên cứu chỉ bàn về các nỗi đau tinh thần kéo dài",
+     "Kinh khuyên tránh mọi cảm giác ở thân; nghiên cứu lại khuyên chủ động tìm đến cảm giác mạnh"
+    ],
+    "a": 0,
+    "why": "Mục tiêu của kinh là giải thoát, đối tượng là người đã tu tập sâu; nghiên cứu đo thay đổi điểm đau sau huấn luyện ngắn. Kinh không coi đau là ảo giác: kinh nói rõ người tu tập vẫn có cảm thọ đau ở thân."
+   },
+   {
+    "q": "Chị Lan bị góp ý nặng lời trong buổi họp sáng thứ Hai và đến thứ Tư vẫn mất ngủ vì nghĩ lại. Theo mô hình hai mũi tên, cách phân tích nào đúng?",
+    "o": [
+     "Lời góp ý và việc mất ngủ là một sự kiện duy nhất, không thể tách ra để xem xét",
+     "Việc mất ngủ là mũi tên thứ nhất, còn lời góp ý chỉ là hoàn cảnh bên ngoài",
+     "Lời góp ý là mũi tên thứ nhất; chuỗi nghĩ lại kéo dài là mũi tên thứ hai",
+     "Chỉ cần quên được lời góp ý thì mũi tên thứ nhất sẽ không còn tồn tại nữa"
+    ],
+    "a": 2,
+    "why": "Sự kiện gây khó chịu ban đầu là mũi tên thứ nhất, phản ứng kéo dài của tâm là mũi tên thứ hai. Mô hình không bảo xóa sự kiện mà bảo tách hai lớp để xử lý riêng."
+   }
+  ],
+  "think": {
+   "q": "Hãy chọn một việc gần đây làm bạn khó chịu kéo dài (ở công việc hoặc sức khỏe). Tách nó thành «mũi tên thứ nhất» và «mũi tên thứ hai», rồi cho biết bằng chứng khoa học trong bài cho phép bạn kỳ vọng điều gì và không cho phép kỳ vọng điều gì.",
+   "pts": [
+    "Mô tả được sự kiện gốc tách khỏi phản ứng kéo dài của bản thân (nhai lại, lo trước, tự trách).",
+    "Nêu đúng rằng bằng chứng ủng hộ việc phản ứng cảm xúc với đau có thể thay đổi tương đối độc lập với kích thích.",
+    "Nêu giới hạn: thí nghiệm trên người khỏe, đau cấp, mẫu nhỏ; hiệu quả lâm sàng chỉ nhỏ đến vừa.",
+    "Không suy ra rằng thiền thay thế được khám chữa bệnh hoặc rằng tu tập sẽ làm hết đau."
+   ]
+  }
+ },
+ {
+  "id": "tl-02",
+  "dom": "tl",
+  "title": "Tri túc: «biết đủ» của Lão Tử trước dữ liệu thu nhập và hạnh phúc",
+  "q": "Câu «trên 75.000 đô la mỗi năm, tiền không mua thêm được hạnh phúc» từng được coi là khoa học xác nhận lời Lão Tử. Con số ấy còn đứng vững không, và Đạo Đức Kinh thật ra nói gì về «đủ»?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: «đủ» là một con số hay một năng lực?",
+    "p": [
+     "Đạo Đức Kinh nhắc đến tri túc (biết đủ) ở ba chương. Chương 33: «Tri túc giả phú» (người biết đủ là người giàu). Chương 44: «Tri túc bất nhục, tri chỉ bất đãi, khả dĩ trường cửu» (biết đủ thì không nhục, biết dừng thì không nguy, nhờ đó mà bền lâu). Chương 46: «Họa mạc đại ư bất tri túc» (không họa nào lớn bằng không biết đủ) [1].",
+     "Đọc kỹ, Lão Tử không nêu một mức tài sản nào là đủ, cũng không ca ngợi cái nghèo. «Giàu» ở chương 33 được định nghĩa bằng một trạng thái nhận biết, và chương 44 bàn về **rủi ro**: tránh nhục, tránh nguy, giữ được lâu. Khi báo chí lấy một ngưỡng thu nhập để «chứng minh» tri túc, họ đã đổi một luận điểm về nhận thức thành một luận điểm về con số. Vậy dữ liệu thật sự nói gì?"
+    ]
+   },
+   {
+    "h": "Dữ liệu: từ ngưỡng 75.000 đô la đến «mâu thuẫn được hóa giải»",
+    "p": [
+     "Năm 2010, Kahneman và Deaton phân tích hơn 450.000 câu trả lời khảo sát Gallup tại Mỹ (2008–2009) và tách hai thước đo. **Đánh giá cuộc đời** (life evaluation: chấm điểm đời mình trên thang 0–10) tăng đều theo logarit của thu nhập, không thấy điểm dừng. **Hạnh phúc cảm xúc** (emotional well-being: hôm qua có vui, có căng thẳng, có buồn không) thì ngừng cải thiện quanh mức 75.000 đô la mỗi năm [2].",
+     "Năm 2021, Killingsworth dùng cách đo khác: ứng dụng điện thoại hỏi ngẫu nhiên trong ngày «ngay lúc này bạn thấy thế nào». Với hơn 1,7 triệu lần trả lời của 33.391 người đang đi làm ở Mỹ, cả cảm xúc thường ngày lẫn đánh giá cuộc đời đều tăng theo logarit thu nhập, không có ngưỡng 75.000 [3].",
+     "Hai bên không cãi nhau qua báo mà làm một **hợp tác đối kháng** (adversarial collaboration), mời Barbara Mellers làm trọng tài. Kết quả công bố năm 2023: thước đo năm 2010 thực chất nhạy với sự bất hạnh hơn là với hạnh phúc. Khi phân tích lại, điểm chững quanh 100.000 đô la có thật nhưng chỉ ở nhóm thiểu số kém hạnh phúc nhất; với đa số, hạnh phúc tiếp tục tăng cùng thu nhập, và ở nhóm hạnh phúc nhất còn tăng nhanh hơn [4]."
+    ]
+   },
+   {
+    "h": "Hai chi tiết thường bị bỏ sót",
+    "p": [
+     "Một là chữ **logarit**. Quan hệ theo logarit nghĩa là mỗi lần thu nhập tăng gấp đôi mới đem lại một mức tăng hạnh phúc như nhau: từ 20 lên 40 triệu tương đương từ 100 lên 200 triệu. Tính theo từng đồng tăng thêm, lợi ích giảm dần rất nhanh, dù không về không. Chính các tác giả năm 2023 cũng lưu ý mối liên hệ giữa thu nhập và hạnh phúc là yếu, dù vững về thống kê [4].",
+     "Hai là **so sánh**. Luttmer (2005) dùng dữ liệu khảo sát hộ gia đình Mỹ và thấy: khi thu nhập của hàng xóm cao hơn, người ta tự báo cáo kém hạnh phúc hơn, dù thu nhập của chính mình không đổi [5]. Điều này gần với nửa sau của chương 46, nơi Lão Tử đặt «bất tri túc» cạnh «dục đắc» (ham được thêm) [1]: cái thiếu được tạo ra bởi mốc so sánh, không chỉ bởi số tuyệt đối."
+    ]
+   },
+   {
+    "h": "Giới hạn và chỗ khác nhau về khái niệm",
+    "p": [
+     "Các nghiên cứu trên là tương quan trên dữ liệu Mỹ. Chúng không chứng minh thu nhập gây ra hạnh phúc: người vui vẻ, khỏe mạnh có thể kiếm được nhiều hơn, và các yếu tố thứ ba như sức khỏe hay học vấn tác động lên cả hai. Kết quả cũng chưa chắc đúng ở những xã hội có mức sống và an sinh khác.",
+     "Về khái niệm, không nghiên cứu nào ở trên đo «tri túc». Chúng đo thu nhập và cảm nhận, không đo năng lực biết dừng. Lão Tử đưa ra một lời khuyên chuẩn tắc (nên sống thế nào để bền lâu); dữ liệu chỉ mô tả (người có thu nhập khác nhau cảm thấy ra sao). Dữ liệu năm 2023 bác bỏ cách diễn giải «quá một ngưỡng thì tiền vô ích» [4], nhưng không bác bỏ, cũng không xác nhận, luận điểm của chương 44 rằng ham muốn không giới hạn kéo theo nguy cơ."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi cân nhắc một cơ hội tăng thu nhập, dữ liệu gợi ý ba câu hỏi. Mức tăng tính theo **tỷ lệ phần trăm** là bao nhiêu, vì đó mới là đơn vị có ý nghĩa với cảm nhận [2][3]? Mình đang so với nhóm nào, và nhóm so sánh ấy có đổi theo công việc mới không [5]? Cái giá phải trả về thời gian, sức khỏe, rủi ro là gì, tức đúng câu hỏi «nhục» và «nguy» của chương 44 [1]? Cả kinh điển lẫn dữ liệu đều không trả lời thay được; chúng chỉ cho biết nên đặt câu hỏi nào."
+    ]
+   }
+  ],
+  "keys": [
+   "Đạo Đức Kinh (ch. 33, 44, 46) định nghĩa «đủ» là một trạng thái nhận biết gắn với việc tránh rủi ro, không phải một mức tài sản và không ca ngợi cái nghèo.",
+   "Ngưỡng 75.000 đô la của Kahneman và Deaton (2010) đã được chính tác giả xét lại: điểm chững chỉ có ở thiểu số kém hạnh phúc nhất (bài hợp tác đối kháng 2023).",
+   "Hạnh phúc tăng theo logarit thu nhập: phải gấp đôi thu nhập mới có một mức tăng như nhau, nên lợi ích của mỗi đồng thêm giảm rất nhanh.",
+   "Thu nhập tương đối so với người xung quanh ảnh hưởng đến hạnh phúc tự báo cáo (Luttmer 2005), gần với ý «ham được thêm» ở chương 46.",
+   "Các nghiên cứu là tương quan, dữ liệu Mỹ, và không đo «tri túc»; chúng không chứng minh cũng không bác bỏ lời khuyên của Lão Tử."
+  ],
+  "terms": [
+   {
+    "t": "Tri túc (知足)",
+    "d": "Biết đủ: nhận ra mức mình có là đủ, khái niệm xuất hiện ở các chương 33, 44, 46 của Đạo Đức Kinh."
+   },
+   {
+    "t": "Đánh giá cuộc đời (life evaluation)",
+    "d": "Điểm số một người tự chấm cho toàn bộ cuộc sống của mình khi được hỏi và suy nghĩ về nó."
+   },
+   {
+    "t": "Hạnh phúc trải nghiệm (experienced well-being)",
+    "d": "Cảm xúc thực tế của một người trong đời sống thường ngày, đo bằng cách hỏi về hôm qua hoặc hỏi ngay tại thời điểm đó."
+   },
+   {
+    "t": "Hợp tác đối kháng (adversarial collaboration)",
+    "d": "Cách làm khoa học trong đó hai bên có kết luận trái nhau cùng thiết kế phân tích để kiểm tra, thường có một trọng tài trung lập."
+   },
+   {
+    "t": "Thu nhập tương đối (relative income)",
+    "d": "Thu nhập của một người xét trong tương quan với thu nhập của nhóm mà người ấy lấy làm mốc so sánh."
+   }
+  ],
+  "src": [
+   {
+    "c": "Lão Tử. Đạo Đức Kinh, chương 33, 44, 46 (bản Vương Bật). Các câu trích do người soạn lược dịch từ nguyên văn chữ Hán.",
+    "u": "https://ctext.org/dao-de-jing"
+   },
+   {
+    "c": "Kahneman, D., & Deaton, A. (2010). High income improves evaluation of life but not emotional well-being. Proceedings of the National Academy of Sciences, 107(38), 16489–16493.",
+    "u": "https://doi.org/10.1073/pnas.1011492107"
+   },
+   {
+    "c": "Killingsworth, M. A. (2021). Experienced well-being rises with income, even above $75,000 per year. Proceedings of the National Academy of Sciences, 118(4), e2016976118.",
+    "u": "https://doi.org/10.1073/pnas.2016976118"
+   },
+   {
+    "c": "Killingsworth, M. A., Kahneman, D., & Mellers, B. (2023). Income and emotional well-being: A conflict resolved. Proceedings of the National Academy of Sciences, 120(10), e2208661120.",
+    "u": "https://doi.org/10.1073/pnas.2208661120"
+   },
+   {
+    "c": "Luttmer, E. F. P. (2005). Neighbors as negatives: Relative earnings and well-being. The Quarterly Journal of Economics, 120(3), 963–1002.",
+    "u": "https://doi.org/10.1093/qje/120.3.963"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Dựa trên ba chương được trích, cách hiểu nào sát nhất với «tri túc» trong Đạo Đức Kinh?",
+    "o": [
+     "Một mức tài sản cụ thể mà vượt qua thì không nên kiếm thêm nữa",
+     "Lời ca ngợi cảnh sống nghèo khó như lý tưởng đạo đức cao nhất của con người",
+     "Năng lực nhận biết điểm dừng, gắn với việc tránh nhục và tránh nguy",
+     "Lời khuyên từ bỏ mọi hoạt động kinh tế để sống ẩn dật trong núi"
+    ],
+    "a": 2,
+    "why": "Chương 33 định nghĩa giàu bằng sự biết đủ, chương 44 nối biết đủ với không nhục, không nguy, bền lâu. Văn bản không nêu con số nào và cũng không coi nghèo là mục tiêu."
+   },
+   {
+    "q": "Phát hiện năm 2010 của Kahneman và Deaton thực chất là gì?",
+    "o": [
+     "Trên 75.000 đô la, điểm đánh giá cuộc đời và cảm xúc thường ngày đều ngừng tăng",
+     "Trên 75.000 đô la, cảm xúc thường ngày ngừng cải thiện nhưng đánh giá cuộc đời vẫn tăng",
+     "Trên 75.000 đô la, người ta bắt đầu kém hạnh phúc hơn hẳn vì áp lực công việc tăng theo thu nhập",
+     "Dưới 75.000 đô la, thu nhập hoàn toàn không liên quan đến bất kỳ thước đo hạnh phúc nào"
+    ],
+    "a": 1,
+    "why": "Bài báo tách hai thước đo: đánh giá cuộc đời tăng đều theo logarit thu nhập, chỉ hạnh phúc cảm xúc mới chững lại. Câu «tiền không mua thêm hạnh phúc» đã gộp hai thước đo làm một."
+   },
+   {
+    "q": "Bài hợp tác đối kháng năm 2023 hóa giải mâu thuẫn giữa hai nghiên cứu trước bằng kết luận nào?",
+    "o": [
+     "Nghiên cứu năm 2010 sai hoàn toàn do lỗi tính toán trong xử lý dữ liệu",
+     "Nghiên cứu năm 2021 sai vì dữ liệu từ ứng dụng điện thoại không đáng tin cậy",
+     "Hai nghiên cứu dùng dữ liệu của hai quốc gia khác nhau nên không thể so với nhau",
+     "Điểm chững có thật nhưng chỉ ở thiểu số kém hạnh phúc nhất, không ở đa số"
+    ],
+    "a": 3,
+    "why": "Các tác giả thấy thước đo năm 2010 chủ yếu bắt được sự bất hạnh, nên điểm chững chỉ phản ánh nhóm kém hạnh phúc nhất. Không bên nào bị coi là sai hoàn toàn; đó là điểm đặc biệt của hợp tác đối kháng."
+   },
+   {
+    "q": "Nếu hạnh phúc tăng theo logarit của thu nhập, so sánh nào đúng?",
+    "o": [
+     "Tăng từ 15 lên 30 triệu đem lại mức tăng tương đương tăng từ 60 lên 120 triệu",
+     "Tăng từ 15 lên 30 triệu đem lại mức tăng tương đương tăng từ 60 lên 75 triệu",
+     "Mỗi triệu tăng thêm đem lại một mức tăng hạnh phúc bằng nhau ở mọi mức lương",
+     "Thu nhập càng cao thì mỗi triệu tăng thêm đem lại càng nhiều hạnh phúc hơn"
+    ],
+    "a": 0,
+    "why": "Quan hệ logarit nghĩa là cùng một tỷ lệ tăng (ở đây là gấp đôi) cho cùng một mức tăng hạnh phúc. Lựa chọn so 15 triệu tăng thêm ở hai mức lương là cách nghĩ tuyến tính, không khớp với dữ liệu."
+   },
+   {
+    "q": "Anh Minh được tăng lương 10% nhưng thấy bất mãn hơn sau khi biết đồng nghiệp cùng nhóm được tăng 20%. Nghiên cứu nào trong bài giải thích trực tiếp nhất hiện tượng này?",
+    "o": [
+     "Kahneman và Deaton (2010) về ngưỡng thu nhập của hạnh phúc cảm xúc",
+     "Killingsworth (2021) về việc hạnh phúc tăng theo logarit thu nhập",
+     "Luttmer (2005) về thu nhập của người xung quanh và hạnh phúc của mình",
+     "Killingsworth, Kahneman và Mellers (2023) về nhóm thiểu số kém hạnh phúc"
+    ],
+    "a": 2,
+    "why": "Luttmer cho thấy thu nhập của người xung quanh cao hơn đi kèm với hạnh phúc tự báo cáo thấp hơn dù thu nhập của mình không đổi. Các nghiên cứu còn lại bàn về thu nhập tuyệt đối."
+   },
+   {
+    "q": "Vì sao không thể nói các nghiên cứu trong bài đã «chứng minh» hoặc «bác bỏ» lời Lão Tử?",
+    "o": [
+     "Vì các nghiên cứu này có cỡ mẫu quá nhỏ để rút ra bất kỳ kết luận nào",
+     "Vì chúng đo thu nhập và cảm nhận chứ không đo năng lực biết đủ, và chỉ là tương quan",
+     "Vì Đạo Đức Kinh là văn bản tôn giáo nên không được phép đem ra đối chiếu với dữ liệu",
+     "Vì các nghiên cứu đã cho thấy thu nhập không liên quan gì đến hạnh phúc"
+    ],
+    "a": 1,
+    "why": "Không nghiên cứu nào đo «tri túc», và dữ liệu tương quan không cho biết chiều nhân quả; lời Lão Tử lại là khuyến nghị chuẩn tắc. Cỡ mẫu ở đây rất lớn, nên giới hạn nằm ở thứ được đo chứ không ở số lượng."
+   }
+  ],
+  "think": {
+   "q": "Hãy nhớ lại lần gần nhất bạn cân nhắc một cơ hội tăng thu nhập (đổi việc, nhận thêm dự án, làm thêm giờ). Phân tích lại quyết định đó bằng ba câu hỏi của bài: mức tăng theo tỷ lệ, nhóm so sánh, và cái giá về rủi ro.",
+   "pts": [
+    "Quy mức tăng về tỷ lệ phần trăm thay vì số tuyệt đối, và giải thích vì sao dựa trên quan hệ logarit.",
+    "Chỉ ra nhóm mình đang lấy làm mốc so sánh và việc mốc ấy có thay đổi sau quyết định hay không.",
+    "Nêu cái giá cụ thể (thời gian, sức khỏe, rủi ro nghề nghiệp) tương ứng với «nhục» và «nguy» của chương 44.",
+    "Thừa nhận giới hạn: dữ liệu là tương quan ở Mỹ, không quyết định thay cho trường hợp cá nhân."
+   ]
+  }
+ },
+ {
+  "id": "tl-03",
+  "dom": "tl",
+  "title": "Tham ái và vòng quay khoái lạc: vì sao đạt được rồi vẫn thấy thiếu?",
+  "q": "Vì sao niềm vui sau khi tăng lương hay mua được món đồ mơ ước lại phai nhanh như vậy? Khái niệm «khát ái» trong kinh Phật và phân biệt «muốn» với «thích» của khoa học thần kinh gặp nhau ở đâu, lệch nhau ở đâu?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: ham muốn được thỏa mãn rồi sao vẫn chưa xong?",
+    "p": [
+     "Cách hiểu thông thường coi ham muốn như cơn đói: ăn thì hết. Nếu vậy, người có nhiều hơn phải thỏa mãn hơn một cách bền vững. Kinh nghiệm của nhiều người lại khác: món đồ từng ao ước sau vài tháng thành bình thường, và một ao ước mới thế chỗ.",
+     "Kinh Chuyển Pháp Luân (Tương Ưng Bộ, SN 56.11) đặt hiện tượng này ở trung tâm. Kinh gọi nguồn gốc của khổ là taṇhā (khát ái), mô tả nó là thứ «tìm cầu hỷ lạc chỗ này chỗ kia», gồm ba dạng: khát ái đối với dục lạc, khát ái được hiện hữu và khát ái không hiện hữu [1]. Kinh Pháp Cú, kệ 186, nói gọn hơn: dù có mưa tiền vàng, các dục cũng không được thỏa mãn (lược dịch) [1]. Luận điểm ở đây là: bản thân cơ chế «khát» không có điểm dừng nằm sẵn bên trong."
+    ]
+   },
+   {
+    "h": "Bằng chứng thứ nhất: thích nghi khoái lạc",
+    "p": [
+     "Năm 1971, Brickman và Campbell đề xuất hình ảnh **vòng quay khoái lạc** (hedonic treadmill): con người thích nghi với hoàn cảnh mới, tốt hay xấu, rồi quay về một mức hạnh phúc nền [4]. Nghiên cứu nổi tiếng nhất minh họa ý này là của Brickman, Coates và Janoff-Bulman (1978): 22 người trúng xổ số lớn không tự đánh giá hạnh phúc hơn đáng kể so với 22 người đối chứng, và họ thấy ít thích thú hơn với những việc thường ngày như trò chuyện với bạn hay ăn sáng [2]."
+    ]
+   },
+   {
+    "h": "Bằng chứng thứ hai: «muốn» và «thích» là hai hệ khác nhau",
+    "p": [
+     "Kent Berridge và Terry Robinson tách phần thưởng thành hai thành phần. **Thích** (liking) là khoái cảm khi đang hưởng, phụ thuộc vào những «điểm nóng» nhỏ trong não dùng hệ opioid. **Muốn** (wanting) là lực thôi thúc tìm kiếm, do hệ dopamine ở trung não và thể vân điều khiển, và bị kích hoạt mạnh bởi các tín hiệu báo trước phần thưởng. Hai hệ thường chạy cùng nhau nhưng có thể tách rời: trong nghiện, hệ «muốn» trở nên nhạy quá mức với tín hiệu, khiến người nghiện thèm ngày càng dữ dội trong khi khoái cảm thật sự không tăng, thậm chí giảm [3].",
+     "Đây là chỗ gần với kinh điển nhất. Chữ taṇhā nghĩa đen là «khát», tức kinh mô tả lực thôi thúc chứ không mô tả khoái cảm. Việc «muốn» có thể lớn lên độc lập với «thích» cho một cơ chế sinh học khả dĩ cho nhận xét rằng thỏa mãn ham muốn không dập tắt được ham muốn."
+    ]
+   },
+   {
+    "h": "Phản biện: vòng quay không tuyệt đối",
+    "p": [
+     "Mô hình vòng quay nguyên thủy đã bị sửa nhiều. Diener, Lucas và Scollon (2006) tổng hợp dữ liệu theo dõi dài hạn và nêu năm điều chỉnh, trong đó: mức nền của đa số người là dương chứ không trung tính, mức nền khác nhau giữa các cá nhân, và nó **có thể thay đổi lâu dài** sau một số biến cố [4]. Lucas (2007) dùng hai bộ dữ liệu theo dõi quy mô quốc gia và thấy người bị khuyết tật kéo dài giảm hạnh phúc rõ rệt và hầu như không trở lại mức cũ [5].",
+     "Chính nghiên cứu năm 1978 cũng yếu: mẫu chỉ vài chục người, đo một lần, và «không khác biệt có ý nghĩa thống kê» ở mẫu nhỏ không có nghĩa là bằng nhau. Lindqvist, Östling và Cesarini (2020) khảo sát người trúng xổ số Thụy Điển trên mẫu lớn và thấy mức hài lòng với cuộc sống của họ cao hơn kéo dài hơn mười năm, dù tác động lên cảm xúc thường ngày và sức khỏe tâm thần thì nhỏ hơn và không rõ rệt [6]. Tức là thích nghi có thật nhưng **không hoàn toàn**."
+    ]
+   },
+   {
+    "h": "Chỗ khác nhau về khái niệm",
+    "p": [
+     "Taṇhā rộng hơn «wanting» của Berridge. Nó gồm cả khát ái được hiện hữu và không hiện hữu, và trong kinh nó gắn với tái sinh [1]; những phần này nằm ngoài tầm kiểm chứng thực nghiệm. Kinh điển cũng không lên án mọi mong muốn: tiếng Pali có từ chanda (ý muốn, nhiệt tâm) được dùng theo nghĩa tích cực, chẳng hạn là một trong bốn nền tảng của thành tựu (iddhipāda) ở Tương Ưng Bộ, chương 51. Cuối cùng, Phật giáo đưa ra một kết luận chuẩn tắc là đoạn trừ khát ái, còn khoa học thần kinh chỉ mô tả cơ chế và không phát biểu nên sống thế nào."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Phân biệt «muốn» với «thích» cho một phép thử trước các quyết định lớn về tiêu dùng và sự nghiệp: mức thôi thúc trước khi có không dự báo tốt mức hài lòng sau khi có [3], và phần hài lòng ấy sẽ còn bị thích nghi bào mòn một phần [4]. Phân biệt này cũng giúp đọc đúng các sản phẩm số: thông báo, chấm đỏ, dòng tin cuộn không dứt là những tín hiệu báo trước phần thưởng, tức đúng loại kích thích mà theo Berridge và Robinson tác động vào hệ «muốn» [3]. Thấy mình mở ứng dụng liên tục chưa chứng tỏ mình thích nó."
+    ]
+   }
+  ],
+  "keys": [
+   "Kinh SN 56.11 gọi nguồn gốc của khổ là taṇhā (khát ái): một lực thôi thúc tìm cầu không có điểm dừng nội tại, không phải bản thân khoái cảm.",
+   "Con người thích nghi với cả điều tốt lẫn điều xấu (vòng quay khoái lạc), nhưng sự thích nghi không hoàn toàn và mức hạnh phúc nền có thể đổi lâu dài.",
+   "«Muốn» (dopamine, bị tín hiệu kích hoạt) và «thích» (khoái cảm khi hưởng) là hai hệ tách được; «muốn» có thể tăng trong khi «thích» không tăng.",
+   "Nghiên cứu người trúng số năm 1978 mẫu rất nhỏ; nghiên cứu lớn hơn ở Thụy Điển (2020) thấy mức hài lòng cuộc sống tăng kéo dài.",
+   "Taṇhā rộng hơn «wanting» và gắn với mục tiêu giải thoát; kinh điển không lên án mọi mong muốn (chanda)."
+  ],
+  "terms": [
+   {
+    "t": "Khát ái (taṇhā)",
+    "d": "Sự thèm khát tìm cầu, được kinh Chuyển Pháp Luân nêu là nguồn gốc của khổ, gồm dục ái, hữu ái và phi hữu ái."
+   },
+   {
+    "t": "Thích nghi khoái lạc (hedonic adaptation)",
+    "d": "Hiện tượng phản ứng cảm xúc với một hoàn cảnh mới yếu dần theo thời gian dù hoàn cảnh không đổi."
+   },
+   {
+    "t": "Muốn (wanting, incentive salience)",
+    "d": "Lực thôi thúc hướng tới phần thưởng do hệ dopamine điều khiển, bị kích hoạt bởi tín hiệu báo trước phần thưởng."
+   },
+   {
+    "t": "Thích (liking)",
+    "d": "Khoái cảm thực sự khi đang hưởng phần thưởng, có cơ sở thần kinh riêng và hẹp hơn hệ «muốn»."
+   },
+   {
+    "t": "Mức nền hạnh phúc (set point)",
+    "d": "Mức hạnh phúc tương đối ổn định mà một người có xu hướng quay về sau các biến cố; nghiên cứu sau này cho thấy nó có thể thay đổi."
+   }
+  ],
+  "src": [
+   {
+    "c": "Tương Ưng Bộ Kinh (Saṃyutta Nikāya), SN 56.11, Kinh Chuyển Pháp Luân (Dhammacakkappavattana Sutta); Kinh Pháp Cú (Dhammapada), kệ 186–187, phẩm Phật-đà. Lược thuật và lược dịch theo bản Việt dịch của Hòa thượng Thích Minh Châu.",
+    "u": "https://suttacentral.net/sn56.11"
+   },
+   {
+    "c": "Brickman, P., Coates, D., & Janoff-Bulman, R. (1978). Lottery winners and accident victims: Is happiness relative? Journal of Personality and Social Psychology, 36(8), 917–927.",
+    "u": "https://doi.org/10.1037/0022-3514.36.8.917"
+   },
+   {
+    "c": "Berridge, K. C., & Robinson, T. E. (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist, 71(8), 670–679.",
+    "u": "https://doi.org/10.1037/amp0000059"
+   },
+   {
+    "c": "Diener, E., Lucas, R. E., & Scollon, C. N. (2006). Beyond the hedonic treadmill: Revising the adaptation theory of well-being. American Psychologist, 61(4), 305–314.",
+    "u": "https://doi.org/10.1037/0003-066X.61.4.305"
+   },
+   {
+    "c": "Lucas, R. E. (2007). Long-term disability is associated with lasting changes in subjective well-being: Evidence from two nationally representative longitudinal studies. Journal of Personality and Social Psychology, 92(4), 717–730.",
+    "u": "https://doi.org/10.1037/0022-3514.92.4.717"
+   },
+   {
+    "c": "Lindqvist, E., Östling, R., & Cesarini, D. (2020). Long-run effects of lottery wealth on psychological well-being. The Review of Economic Studies, 87(6), 2703–2726."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Theo cách mô tả của kinh Chuyển Pháp Luân, taṇhā gần nhất với khái niệm nào của Berridge và Robinson?",
+    "o": [
+     "«Thích»: khoái cảm thực sự xuất hiện khi đang hưởng một phần thưởng",
+     "«Muốn»: lực thôi thúc tìm kiếm phần thưởng, tách được khỏi khoái cảm",
+     "Thích nghi: việc cảm xúc phai dần khi hoàn cảnh không còn mới",
+     "Mức nền: mức hạnh phúc ổn định mà mỗi người thường quay trở về"
+    ],
+    "a": 1,
+    "why": "Taṇhā nghĩa là «khát», mô tả sự tìm cầu chứ không phải khoái cảm, nên gần với «wanting». Nhầm sang «thích» là bỏ mất điểm chính: lực thôi thúc có thể lớn lên mà khoái cảm không tăng."
+   },
+   {
+    "q": "Một người ngày càng thèm chơi một trò chơi điện tử nhưng thừa nhận chơi không còn vui như trước. Lý thuyết của Berridge và Robinson giải thích thế nào?",
+    "o": [
+     "Hệ «thích» đã nhạy hơn nên cần ngày càng nhiều khoái cảm hơn mới đủ",
+     "Người đó đã thích nghi hoàn toàn với trò chơi nên không còn muốn chơi nữa",
+     "Hệ «muốn» nhạy hơn với tín hiệu trong khi hệ «thích» không tăng theo",
+     "Mức nền hạnh phúc đã hạ xuống vĩnh viễn do chơi quá nhiều trong thời gian dài"
+    ],
+    "a": 2,
+    "why": "Thuyết nhạy cảm hóa động lực cho rằng hệ «muốn» có thể tăng độ nhạy với tín hiệu liên quan đến phần thưởng trong khi khoái cảm không tăng. Thèm nhiều hơn mà vui ít đi chính là dấu hiệu hai hệ tách rời."
+   },
+   {
+    "q": "Vì sao nghiên cứu người trúng xổ số năm 1978 không đủ để kết luận «trúng số không làm ai hạnh phúc hơn»?",
+    "o": [
+     "Vì mẫu chỉ vài chục người, đo một lần, và không khác biệt có ý nghĩa chưa phải là bằng nhau",
+     "Vì những người tham gia đã khai gian số tiền trúng thưởng của mình nên dữ liệu không dùng được",
+     "Vì nghiên cứu chỉ đo thu nhập sau khi trúng số mà hoàn toàn không đo mức hạnh phúc",
+     "Vì người trúng số trong nghiên cứu đều đã tiêu hết tiền trước khi được hỏi về hạnh phúc"
+    ],
+    "a": 0,
+    "why": "Với 22 người mỗi nhóm, một khác biệt thật có thể không đạt ngưỡng thống kê. Nghiên cứu mẫu lớn ở Thụy Điển năm 2020 cho thấy mức hài lòng cuộc sống của người trúng số có tăng và kéo dài."
+   },
+   {
+    "q": "Phát hiện của Lucas (2007) về người bị khuyết tật kéo dài sửa mô hình vòng quay khoái lạc ở điểm nào?",
+    "o": [
+     "Con người thích nghi với biến cố xấu nhanh hơn với biến cố tốt",
+     "Mức hạnh phúc nền của mọi người đều bằng nhau và trung tính",
+     "Thích nghi luôn hoàn toàn nếu chờ đủ lâu sau mỗi biến cố lớn",
+     "Mức hạnh phúc nền có thể thay đổi lâu dài sau một số biến cố"
+    ],
+    "a": 3,
+    "why": "Dữ liệu theo dõi dài hạn cho thấy người bị khuyết tật kéo dài giảm hạnh phúc và hầu như không quay lại mức cũ, trái với giả định thích nghi hoàn toàn của mô hình ban đầu."
+   },
+   {
+    "q": "Nhận định nào phản ánh đúng chỗ khác nhau về khái niệm giữa taṇhā và các phát hiện khoa học trong bài?",
+    "o": [
+     "Taṇhā chỉ nói về nghiện chất gây say, còn khoa học nói về mọi loại ham muốn của con người",
+     "Taṇhā gồm cả các dạng gắn với hiện hữu và tái sinh, nằm ngoài kiểm chứng thực nghiệm",
+     "Kinh điển coi mọi mong muốn đều là xấu, còn khoa học coi mọi mong muốn đều là tốt",
+     "Khoa học khuyên đoạn trừ ham muốn, còn kinh điển chỉ mô tả cơ chế mà không khuyên gì"
+    ],
+    "a": 1,
+    "why": "Hữu ái, phi hữu ái và mối liên hệ với tái sinh không thuộc phạm vi thí nghiệm. Kinh điển không coi mọi mong muốn là xấu (có khái niệm chanda), và chính khoa học mới là bên chỉ mô tả."
+   },
+   {
+    "q": "Chị Hà rất nôn nóng muốn đổi sang một chiếc xe đắt tiền. Bài học gợi ý phép thử nào hợp lý nhất trước khi quyết định?",
+    "o": [
+     "Mức nôn nóng càng cao thì càng chắc chắn chị sẽ hài lòng lâu dài sau khi mua chiếc xe mới",
+     "Nên mua ngay vì sự thích nghi khoái lạc đã được chứng minh là không tồn tại ở người trưởng thành",
+     "Không nên mua bất cứ thứ gì vì mọi niềm vui từ đồ vật đều biến mất hoàn toàn sau vài tuần",
+     "Mức thôi thúc hiện tại không dự báo tốt mức hài lòng sau này, vốn còn bị thích nghi bào mòn"
+    ],
+    "a": 3,
+    "why": "«Muốn» và «thích» tách được, nên độ thôi thúc không phải thước đo sự hài lòng về sau; thích nghi lại làm giảm một phần niềm vui. Nhưng thích nghi không hoàn toàn, nên kết luận «đừng mua gì» cũng không có căn cứ."
+   }
+  ],
+  "think": {
+   "q": "Hãy chọn một thứ bạn từng rất muốn và đã đạt được (một món đồ, một chức danh, một mức lương). So sánh mức «muốn» trước đó với mức «thích» thực tế sau sáu tháng, và rút ra cách bạn sẽ đánh giá một mong muốn lớn hiện tại.",
+   "pts": [
+    "Tách được mức thôi thúc trước khi có với mức hài lòng thực tế sau khi có.",
+    "Nhận diện tín hiệu nào đã kích hoạt cái «muốn» (quảng cáo, so sánh với người khác, thông báo).",
+    "Nêu được phần hài lòng nào đã phai do thích nghi và phần nào còn lại lâu dài.",
+    "Không kết luận cực đoan: thích nghi không hoàn toàn, và không phải mọi mong muốn đều là khát ái."
+   ]
+  }
+ },
+ {
+  "id": "tl-04",
+  "dom": "tl",
+  "title": "Tu thân của Nho gia: ý chí thép hay thói quen và khuôn phép?",
+  "q": "Ta thường nghĩ người tự chủ là người có ý chí mạnh để chống cám dỗ. Vì sao Khổng Tử trả lời câu hỏi về đức nhân bằng bốn quy tắc hành vi, và tâm lý học về tự chủ sau nhiều lần lặp lại thí nghiệm nói gì?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: tu thân có phải là nghiến răng kiềm chế?",
+    "p": [
+     "Sách Đại Học viết: từ thiên tử đến thường dân, ai cũng lấy tu thân làm gốc [1]. Trong cách hiểu phổ biến, tu thân là dùng ý chí đè nén ham muốn, và người tu thân giỏi là người có «sức mạnh nội tâm» lớn.",
+     "Luận Ngữ cho thấy một hình dung khác. Ở thiên Nhan Uyên (12.1), khi được hỏi về nhân, Khổng Tử đáp: «Khắc kỷ phục lễ vi nhân» (thắng mình, trở về với lễ là nhân). Hỏi cụ thể hơn, ông không bàn về nội tâm mà nêu bốn điều về hành vi: điều trái lễ thì đừng nhìn, đừng nghe, đừng nói, đừng làm. Thiên Dương Hóa (17.2) thêm: «Tính tương cận dã, tập tương viễn dã» (bản tính thì gần nhau, do tập nhiễm mà thành xa nhau). Còn ở thiên Vi Chính (2.4), đích đến ông tự thuật ở tuổi bảy mươi là «theo lòng muốn mà không vượt khuôn phép», tức không còn phải gắng [1]. Luận điểm: nhân cách được tạo bằng **lễ**, một hệ khuôn mẫu hành vi lặp đi lặp lại trong bối cảnh xã hội, cho đến khi thành tự nhiên."
+    ]
+   },
+   {
+    "h": "Thí nghiệm kẹo dẻo và điều bị kể thiếu",
+    "p": [
+     "Walter Mischel cho trẻ mẫu giáo chọn: ăn một phần thưởng ngay, hoặc chờ để được hai. Theo dõi về sau, trẻ chờ lâu hơn có kết quả học tập và khả năng ứng phó tốt hơn khi lớn [2]. Câu chuyện được kể thành bằng chứng rằng ý chí bẩm sinh quyết định thành công.",
+     "Có hai điều bị bỏ sót. Thứ nhất, chính Mischel nhấn mạnh trẻ chờ được nhờ **chiến lược**: che phần thưởng đi, nhìn chỗ khác, nghĩ về nó như một bức tranh; thay đổi cách bày phần thưởng làm thời gian chờ đổi rất nhiều [2]. Thứ hai, Watts, Duncan và Quan (2018) lặp lại với hơn 900 trẻ, mẫu đa dạng về gia cảnh hơn hẳn mẫu gốc. Mối liên hệ giữa thời gian chờ lúc 4 tuổi rưỡi và thành tích lúc 15 tuổi chỉ còn khoảng một nửa so với báo cáo ban đầu, và giảm thêm hai phần ba khi tính đến gia cảnh, năng lực nhận thức sớm và môi trường gia đình [3]."
+    ]
+   },
+   {
+    "h": "Ý chí có phải là «cơ bắp»? Một lý thuyết lung lay",
+    "p": [
+     "Thuyết **cạn kiệt bản ngã** (ego depletion) của Baumeister cho rằng tự chủ dùng một nguồn lực có hạn, dùng xong việc này thì yếu đi ở việc sau. Lý thuyết từng có hàng trăm nghiên cứu ủng hộ. Một đợt lặp lại ở 23 phòng thí nghiệm năm 2016 cho hiệu ứng gần bằng không. Năm 2021, Vohs (một tác giả gắn bó với lý thuyết này) cùng cộng sự tổ chức phép thử đăng ký trước tại 36 phòng thí nghiệm với 3.531 người: hiệu ứng rất nhỏ (d = 0,06), không có ý nghĩa thống kê, và phân tích Bayes nghiêng về giả thuyết không có hiệu ứng theo tỷ lệ khoảng 4 chọi 1 [4]. Tranh luận chưa khép, nhưng hình ảnh ý chí như cơ bắp mau mỏi hiện không còn chỗ dựa vững."
+    ]
+   },
+   {
+    "h": "Thói quen: điểm gặp nhau với «lễ»",
+    "p": [
+     "Wood và Neal (2007) định nghĩa thói quen là liên kết giữa một **bối cảnh** và một phản ứng, hình thành do lặp lại. Khi liên kết đủ mạnh, bối cảnh tự kích hoạt hành vi mà không cần mục tiêu hay quyết tâm tại lúc đó [5]. Galla và Duckworth (2015) qua sáu nghiên cứu thấy người có điểm tự chủ cao không phải là người chống cám dỗ giỏi hơn; họ có thói quen tốt mạnh hơn, và chính thói quen giải thích phần lớn quan hệ giữa tự chủ với kết quả học tập, sức khỏe [6].",
+     "Cấu trúc này giống lời đáp cho Nhan Uyên: không dựa vào quyết tâm từng lúc mà dựa vào khuôn mẫu gắn với bối cảnh, lặp đến khi tự động. Chữ «tập» ở 17.2 có thể đọc gần như chữ «thói quen» của Wood và Neal."
+    ]
+   },
+   {
+    "h": "Giới hạn và chỗ khác nhau về khái niệm",
+    "p": [
+     "Lễ của Khổng Tử không chỉ là thói quen. Đó là quy phạm đạo đức, xã hội và nghi thức của một trật tự cụ thể, gắn với lòng kính và đức nhân [1]; còn «thói quen» trong tâm lý học trung tính về giá trị, thói xấu cũng hình thành theo cùng cơ chế [5]. Về bằng chứng: nghiên cứu của Galla và Duckworth là tương quan, không chứng minh rèn thói quen sẽ tạo ra tự chủ [6]. Kết quả của Watts không nói tự chủ vô dụng, chỉ nói một phép đo lúc nhỏ dự báo yếu hơn tưởng và lẫn với hoàn cảnh gia đình [3]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Điểm chung giữa Luận Ngữ và nghiên cứu về thói quen là chuyển câu hỏi từ «làm sao mạnh mẽ hơn» sang «bối cảnh nào đang kích hoạt hành vi của mình». Trong công việc, điều đó có nghĩa là cố định thời điểm, địa điểm, trình tự cho việc quan trọng, và dời tín hiệu của việc muốn bỏ ra khỏi tầm mắt, đúng cách bọn trẻ của Mischel đã làm [2][5]. Cần nhớ giới hạn: đây là suy luận từ cơ chế, chưa phải phương pháp đã được chứng minh cho mọi người."
+    ]
+   }
+  ],
+  "keys": [
+   "Khổng Tử trả lời câu hỏi về nhân bằng bốn quy tắc hành vi theo lễ (Luận Ngữ 12.1) và coi «tập» là thứ làm người ta khác nhau (17.2); đích đến là làm đúng mà không phải gắng (2.4).",
+   "Trẻ trong thí nghiệm kẹo dẻo chờ được nhờ chiến lược đổi bối cảnh; lặp lại năm 2018 cho thấy sức dự báo chỉ còn một nửa và giảm mạnh khi tính gia cảnh.",
+   "Thuyết ý chí là nguồn lực mau cạn (ego depletion) không được các phép lặp lại đa trung tâm ủng hộ (2016; Vohs 2021, d = 0,06).",
+   "Người tự chủ cao chủ yếu có thói quen tốt mạnh hơn, ít phải chống cám dỗ (Galla và Duckworth 2015); thói quen là liên kết bối cảnh với hành vi (Wood và Neal 2007).",
+   "Lễ mang nội dung đạo đức và xã hội, còn thói quen trung tính về giá trị; hai khái niệm giống nhau về cơ chế chứ không đồng nhất."
+  ],
+  "terms": [
+   {
+    "t": "Khắc kỷ phục lễ (克己復禮)",
+    "d": "Thắng mình, trở về với lễ: lời Khổng Tử định nghĩa đức nhân khi trả lời Nhan Uyên ở Luận Ngữ 12.1."
+   },
+   {
+    "t": "Trì hoãn sự thỏa mãn (delay of gratification)",
+    "d": "Khả năng bỏ qua phần thưởng nhỏ trước mắt để chờ phần thưởng lớn hơn về sau."
+   },
+   {
+    "t": "Cạn kiệt bản ngã (ego depletion)",
+    "d": "Giả thuyết rằng tự chủ tiêu hao một nguồn lực có hạn nên giảm sút sau khi đã dùng; hiện không lặp lại được ổn định."
+   },
+   {
+    "t": "Thói quen (habit)",
+    "d": "Liên kết giữa một bối cảnh và một phản ứng hình thành do lặp lại, được bối cảnh kích hoạt mà không cần mục tiêu tức thời."
+   },
+   {
+    "t": "Đăng ký trước (preregistration)",
+    "d": "Việc công bố giả thuyết và kế hoạch phân tích trước khi thu dữ liệu để tránh chọn lọc kết quả."
+   }
+  ],
+  "src": [
+   {
+    "c": "Luận Ngữ, thiên Vi Chính (2.4), thiên Nhan Uyên (12.1), thiên Dương Hóa (17.2); Đại Học, chương kinh. Các câu trích do người soạn lược dịch từ nguyên văn chữ Hán.",
+    "u": "https://ctext.org/analects/yan-yuan"
+   },
+   {
+    "c": "Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. Science, 244(4907), 933–938.",
+    "u": "https://doi.org/10.1126/science.2658056"
+   },
+   {
+    "c": "Watts, T. W., Duncan, G. J., & Quan, H. (2018). Revisiting the marshmallow test: A conceptual replication investigating links between early delay of gratification and later outcomes. Psychological Science, 29(7), 1159–1177.",
+    "u": "https://doi.org/10.1177/0956797618761661"
+   },
+   {
+    "c": "Vohs, K. D., et al. (2021). A multisite preregistered paradigmatic test of the ego-depletion effect. Psychological Science, 32(10), 1566–1581.",
+    "u": "https://doi.org/10.1177/0956797621989733"
+   },
+   {
+    "c": "Wood, W., & Neal, D. T. (2007). A new look at habits and the habit–goal interface. Psychological Review, 114(4), 843–863.",
+    "u": "https://doi.org/10.1037/0033-295X.114.4.843"
+   },
+   {
+    "c": "Galla, B. M., & Duckworth, A. L. (2015). More than resisting temptation: Beneficial habits mediate the relationship between self-control and positive life outcomes. Journal of Personality and Social Psychology, 109(3), 508–525.",
+    "u": "https://doi.org/10.1037/pspp0000026"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Khi Nhan Uyên hỏi cụ thể về cách thực hành nhân, câu trả lời của Khổng Tử có đặc điểm gì đáng chú ý?",
+    "o": [
+     "Ông mô tả một trạng thái nội tâm thanh tịnh cần đạt qua tĩnh tọa",
+     "Ông nêu bốn quy tắc về nhìn, nghe, nói, làm gắn với khuôn phép của lễ",
+     "Ông khuyên tránh xa xã hội để khỏi bị các ham muốn thường ngày lôi kéo",
+     "Ông cho rằng nhân là bẩm sinh nên không cần thực hành gì thêm"
+    ],
+    "a": 1,
+    "why": "Luận Ngữ 12.1 ghi bốn điều «trái lễ thì đừng nhìn, đừng nghe, đừng nói, đừng làm», tức quy tắc hành vi chứ không phải mô tả nội tâm. Đây là căn cứ để đối chiếu lễ với thói quen."
+   },
+   {
+    "q": "Nghiên cứu lặp lại của Watts, Duncan và Quan (2018) cho phép kết luận nào?",
+    "o": [
+     "Thời gian chờ lúc nhỏ dự báo yếu hơn báo cáo ban đầu và lẫn nhiều với hoàn cảnh gia đình",
+     "Khả năng trì hoãn sự thỏa mãn lúc nhỏ hoàn toàn không liên quan gì đến kết quả học tập sau này",
+     "Thí nghiệm gốc của Mischel đã bị phát hiện là ngụy tạo dữ liệu và bị rút khỏi tạp chí",
+     "Trẻ con nhà khá giả luôn chờ được lâu hơn trẻ con nhà nghèo, bất kể năng lực nhận thức"
+    ],
+    "a": 0,
+    "why": "Mối liên hệ còn khoảng một nửa và giảm thêm hai phần ba khi kiểm soát gia cảnh, năng lực nhận thức sớm, môi trường gia đình. Nghiên cứu không nói tự chủ vô dụng và không cáo buộc gian lận."
+   },
+   {
+    "q": "Theo chính Mischel, điều gì giúp trẻ chờ được lâu hơn trong thí nghiệm?",
+    "o": [
+     "Nhìn chằm chằm vào phần thưởng để tự nhắc mình về mục tiêu phía trước",
+     "Được người lớn đứng cạnh nhắc nhở liên tục rằng phải cố gắng chờ",
+     "Có ý chí bẩm sinh mạnh hơn hẳn, không phụ thuộc vào cách bày phần thưởng",
+     "Dùng chiến lược như che phần thưởng hoặc hướng sự chú ý đi chỗ khác"
+    ],
+    "a": 3,
+    "why": "Mischel cho thấy thay đổi bối cảnh và cách nghĩ về phần thưởng làm thời gian chờ đổi rất nhiều. Nhìn chằm chằm vào phần thưởng trên thực tế làm trẻ khó chờ hơn."
+   },
+   {
+    "q": "Một quản lý nói: «Buổi chiều nhân viên ra quyết định kém vì ý chí đã cạn sau buổi sáng, khoa học chứng minh rồi». Dựa trên bài, nhận xét nào chính xác?",
+    "o": [
+     "Đúng, vì hàng trăm nghiên cứu ban đầu đã khẳng định điều này dứt khoát",
+     "Đúng, vì phép thử năm 2021 tìm thấy hiệu ứng lớn và có ý nghĩa thống kê",
+     "Chưa có cơ sở vững, vì các phép lặp lại đa trung tâm cho hiệu ứng gần bằng không",
+     "Sai, vì đã chứng minh được rằng ý chí càng dùng thì càng mạnh lên"
+    ],
+    "a": 2,
+    "why": "Phép lặp lại năm 2016 và phép thử đăng ký trước năm 2021 (d = 0,06) không ủng hộ hiệu ứng cạn kiệt. Nhưng bài cũng không nêu bằng chứng nào cho chiều ngược lại, nên lựa chọn cuối cũng không đúng."
+   },
+   {
+    "q": "Phát hiện của Galla và Duckworth (2015) về người có điểm tự chủ cao là gì?",
+    "o": [
+     "Họ có nhiều thói quen tốt hơn và ít phải gắng sức chống cám dỗ hơn",
+     "Họ gặp nhiều cám dỗ hơn nhưng luôn thắng nhờ ý chí mạnh",
+     "Họ không cần thói quen vì có thể tự quyết định đúng trong từng lúc",
+     "Họ có trí thông minh cao hơn nên không bị cám dỗ ảnh hưởng"
+    ],
+    "a": 0,
+    "why": "Thói quen có lợi là trung gian giải thích phần lớn quan hệ giữa tự chủ và kết quả tốt. Hình dung người tự chủ như người thắng cám dỗ bằng sức mạnh là điều nghiên cứu này bác lại."
+   },
+   {
+    "q": "Vì sao không nên đồng nhất «lễ» của Khổng Tử với «thói quen» trong tâm lý học?",
+    "o": [
+     "Vì lễ chỉ áp dụng cho vua quan, còn thói quen áp dụng cho dân thường",
+     "Vì lễ mang nội dung đạo đức và xã hội, còn thói quen trung tính về giá trị",
+     "Vì lễ không cần lặp lại, còn thói quen thì phải lặp lại nhiều lần",
+     "Vì lễ hình thành do bẩm sinh, còn thói quen hình thành do môi trường và lặp lại"
+    ],
+    "a": 1,
+    "why": "Lễ là quy phạm gắn với lòng kính và đức nhân; thói quen xấu cũng hình thành theo đúng cơ chế bối cảnh và lặp lại. Hai bên giống nhau ở cơ chế, khác nhau ở nội dung giá trị."
+   }
+  ],
+  "think": {
+   "q": "Chọn một việc bạn «biết là nên làm» nhưng thường bỏ dở (viết báo cáo sớm, tập thể dục, đọc tài liệu chuyên môn). Phân tích theo hướng của bài: bối cảnh nào đang kích hoạt hành vi hiện tại, và bạn sẽ đổi bối cảnh ra sao thay vì trông vào quyết tâm?",
+   "pts": [
+    "Xác định được tín hiệu bối cảnh (thời điểm, địa điểm, vật trước mắt) gắn với hành vi hiện tại.",
+    "Đề xuất thay đổi bối cảnh và trình tự cố định, lặp lại được, thay vì chỉ nêu quyết tâm.",
+    "Liên hệ đúng với chiến lược của trẻ trong thí nghiệm Mischel hoặc định nghĩa thói quen của Wood và Neal.",
+    "Nêu giới hạn: bằng chứng về thói quen và tự chủ chủ yếu là tương quan, chưa bảo đảm hiệu quả cho từng người."
+   ]
+  }
+ },
+ {
+  "id": "tl-05",
+  "dom": "tl",
+  "title": "Vô vi và nghịch lý cố gắng: vì sao càng gồng càng hỏng?",
+  "q": "Vì sao người thạo việc lại lóng ngóng đúng lúc cần thể hiện nhất, và lời dặn «đừng run» thường làm run hơn? «Vô vi» của Lão Tử và Trang Tử có phải là không làm gì, hay là một mô tả về cách kỹ năng vận hành?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: vô vi có phải là buông xuôi?",
+    "p": [
+     "Đạo Đức Kinh, chương 37: «Đạo thường vô vi nhi vô bất vi» (Đạo thường không làm mà không gì không làm). Chương 48: «Vi học nhật ích, vi đạo nhật tổn» (theo học thì ngày một thêm, theo Đạo thì ngày một bớt), bớt mãi cho đến vô vi [1]. Đọc lướt, đây giống lời khuyên thụ động.",
+     "Trang Tử cho một minh họa cụ thể ở thiên Dưỡng sinh chủ. Bào Đinh mổ bò cho Văn Huệ quân, dao đi nhịp nhàng như múa. Ông kể: lúc mới vào nghề, ông chỉ thấy cả con bò; ba năm sau không còn thấy nguyên con; nay ông «lấy thần mà tiếp xúc chứ không nhìn bằng mắt», lưỡi dao lách theo kẽ hở tự nhiên nên dùng mười chín năm vẫn sắc như mới mài. Nhưng gặp chỗ gân xương rối, ông vẫn dè dặt, nhìn chăm chú, tay chậm lại (lược thuật) [1]. Vô vi ở đây không phải là không hành động. Đó là hành động **không cần cưỡng ép**, có được sau nhiều năm rèn luyện."
+    ]
+   },
+   {
+    "h": "Bằng chứng: khi sự giám sát có ý thức phá hỏng kỹ năng",
+    "p": [
+     "Daniel Wegner (1994) đề xuất thuyết **quá trình trớ trêu** (ironic process). Khi ta cố kiểm soát tâm trí, có hai quá trình cùng chạy: một quá trình có chủ ý tạo ra trạng thái mong muốn, và một quá trình giám sát tự động dò tìm dấu hiệu thất bại. Khi bị căng thẳng hay phân tâm, quá trình thứ nhất yếu đi, còn quá trình giám sát vẫn chạy và đưa đúng điều cần tránh vào ý thức. Vì thế «đừng nghĩ đến X» hay «đừng run» dễ phản tác dụng đúng lúc áp lực cao [4].",
+     "Beilock và Carr (2001) nghiên cứu hiện tượng «khớp» dưới áp lực qua bài tập gạt bóng golf. Kết quả ủng hộ giả thuyết **giám sát tường minh**: áp lực khiến người đã thạo quay lại chú ý từng bước của một kỹ năng vốn chạy tự động, và chính sự chú ý ấy làm hỏng động tác. Người được tập trong điều kiện bị quay phim, tức đã quen với việc bị soi, ít bị ảnh hưởng hơn [5].",
+     "Edward Slingerland (2014) nối các phát hiện này với tư tưởng Trung Hoa cổ: vô vi mô tả trạng thái hành động trôi chảy, không tự ý thức, và các nhà tư tưởng thời Chiến Quốc đều vướng cùng một **nghịch lý**: làm sao cố gắng để đạt một trạng thái không cố gắng [2]."
+    ]
+   },
+   {
+    "h": "Trạng thái dòng chảy: gần mà không trùng",
+    "p": [
+     "Mihaly Csikszentmihalyi (1990) mô tả **dòng chảy** (flow): trạng thái tập trung trọn vẹn, mất ý thức về bản thân, cảm giác thời gian biến đổi, xuất hiện khi thử thách cân bằng với kỹ năng, mục tiêu rõ và phản hồi tức thì [3]. Mô tả của Bào Đinh khớp nhiều đặc điểm này.",
+     "Tuy vậy có ba chỗ lệch. Dòng chảy cần thử thách ngang tầm, còn vô vi của Lão Tử trước hết là một quan niệm về cách thuận theo Đạo, kể cả trong việc trị nước (chương 37) [1]. Dòng chảy trung tính về đạo đức, còn theo Slingerland, vô vi trong tư tưởng cổ luôn gắn với một hệ giá trị [2]. Và dòng chảy được nghiên cứu chủ yếu qua phỏng vấn và tự báo cáo [3], nên khó tách điều người ta trải qua khỏi điều họ kể lại."
+    ]
+   },
+   {
+    "h": "Phản biện: sự dễ dàng là kết quả, không phải phương pháp",
+    "p": [
+     "Ericsson, Krampe và Tesch-Römer (1993) nghiên cứu nhạc công và kết luận trình độ chuyên gia gắn với lượng **luyện tập có chủ đích** (deliberate practice): tập đúng vào điểm yếu, có phản hồi, đòi hỏi nỗ lực cao và không mấy dễ chịu [6]. Tức là con đường tới sự thành thạo không phải trạng thái trôi chảy. Chuyện Bào Đinh thật ra nói cùng điều: ba năm đầu ông vẫn «thấy cả con bò», và ở chỗ khó ông vẫn chậm lại, chú tâm [1].",
+     "Bằng chứng cũng có giới hạn riêng. Thuyết của Wegner và nghiên cứu của Beilock, Carr được kiểm tra chủ yếu với nhiệm vụ đơn giản trong phòng thí nghiệm [4][5]; mức độ đúng với công việc trí óc phức tạp chưa được xác lập chắc chắn. Và khoa học chưa có phép đo nào cho «thuận theo Đạo»."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Từ các nghiên cứu trên có thể rút ra ba phân biệt hữu ích. Kỹ năng đang học cần chú ý có ý thức vào từng bước [6]; kỹ năng đã tự động hóa thì bị chính sự chú ý ấy làm hỏng [5]. Lời tự nhắc dạng phủ định («đừng nói vấp») là loại mệnh lệnh mà theo Wegner dễ phản tác dụng khi căng thẳng [4]. Và nếu sẽ phải thể hiện trước người khác, việc tập trong điều kiện bị quan sát giúp kỹ năng bền hơn dưới áp lực [5]. Vô vi theo nghĩa của Bào Đinh là thứ đến sau, không thay cho, sự khổ luyện."
+    ]
+   }
+  ],
+  "keys": [
+   "Vô vi không phải là không làm gì; chuyện Bào Đinh (Trang Tử, thiên Dưỡng sinh chủ) mô tả hành động không cưỡng ép có được sau nhiều năm rèn luyện.",
+   "Cố kiểm soát tâm trí dưới áp lực dễ gây kết quả ngược (thuyết quá trình trớ trêu của Wegner 1994).",
+   "Người thạo việc «khớp» vì áp lực kéo sự chú ý về từng bước của kỹ năng đã tự động (Beilock và Carr 2001).",
+   "Dòng chảy (flow) gần với vô vi về trải nghiệm nhưng trung tính về đạo đức, cần thử thách ngang tầm và dựa nhiều vào tự báo cáo.",
+   "Con đường đến sự thành thạo là luyện tập có chủ đích, đầy nỗ lực (Ericsson 1993); sự dễ dàng là kết quả chứ không phải phương pháp."
+  ],
+  "terms": [
+   {
+    "t": "Vô vi (無為)",
+    "d": "Hành động thuận theo tự nhiên, không cưỡng ép; khái niệm trung tâm của Đạo Đức Kinh và Trang Tử, không có nghĩa là bất động."
+   },
+   {
+    "t": "Quá trình trớ trêu (ironic process)",
+    "d": "Hiện tượng nỗ lực kiểm soát tâm trí tạo ra đúng điều muốn tránh, nhất là khi căng thẳng hoặc phân tâm."
+   },
+   {
+    "t": "Giám sát tường minh (explicit monitoring)",
+    "d": "Việc chú ý có ý thức vào từng bước thực hiện một kỹ năng đã tự động hóa, làm giảm chất lượng thực hiện."
+   },
+   {
+    "t": "Dòng chảy (flow)",
+    "d": "Trạng thái tập trung trọn vẹn vào một hoạt động khi thử thách cân bằng với kỹ năng, theo mô tả của Csikszentmihalyi."
+   },
+   {
+    "t": "Luyện tập có chủ đích (deliberate practice)",
+    "d": "Luyện tập được thiết kế để cải thiện điểm yếu cụ thể, có phản hồi và đòi hỏi nỗ lực tập trung cao."
+   }
+  ],
+  "src": [
+   {
+    "c": "Lão Tử. Đạo Đức Kinh, chương 37, 48 (bản Vương Bật); Trang Tử. Nam Hoa Kinh, Nội thiên, thiên Dưỡng sinh chủ. Các câu trích và đoạn thuật do người soạn lược dịch từ nguyên văn chữ Hán.",
+    "u": "https://ctext.org/zhuangzi/nourishing-the-lord-of-life"
+   },
+   {
+    "c": "Slingerland, E. (2014). Trying Not to Try: The Art and Science of Spontaneity. New York: Crown."
+   },
+   {
+    "c": "Csikszentmihalyi, M. (1990). Flow: The Psychology of Optimal Experience. New York: Harper & Row."
+   },
+   {
+    "c": "Wegner, D. M. (1994). Ironic processes of mental control. Psychological Review, 101(1), 34–52.",
+    "u": "https://doi.org/10.1037/0033-295X.101.1.34"
+   },
+   {
+    "c": "Beilock, S. L., & Carr, T. H. (2001). On the fragility of skilled performance: What governs choking under pressure? Journal of Experimental Psychology: General, 130(4), 701–725.",
+    "u": "https://doi.org/10.1037/0096-3445.130.4.701"
+   },
+   {
+    "c": "Ericsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. Psychological Review, 100(3), 363–406.",
+    "u": "https://doi.org/10.1037/0033-295X.100.3.363"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Chi tiết nào trong chuyện Bào Đinh cho thấy vô vi không có nghĩa là hành động thiếu chú tâm?",
+    "o": [
+     "Ông dùng một con dao suốt mười chín năm mà không cần phải mài lại",
+     "Ông mổ bò nhịp nhàng như đang múa theo một điệu nhạc cổ",
+     "Ông nói mình không còn nhìn con bò bằng mắt như trước nữa",
+     "Gặp chỗ gân xương rối, ông dè dặt, nhìn chăm chú và chậm tay lại"
+    ],
+    "a": 3,
+    "why": "Ở chỗ khó, Bào Đinh chủ động chậm lại và chú tâm, cho thấy vô vi không loại trừ sự tỉnh táo. Các chi tiết còn lại mô tả sự trôi chảy nhưng không nói gì về chỗ khó."
+   },
+   {
+    "q": "Theo thuyết của Wegner, vì sao tự nhủ «đừng run» trước giờ thuyết trình dễ phản tác dụng?",
+    "o": [
+     "Vì quá trình giám sát vẫn dò tìm dấu hiệu run và đưa nó vào ý thức khi ta căng thẳng",
+     "Vì câu phủ định quá khó hiểu nên não bộ không xử lý được nội dung và chỉ giữ lại chữ «run»",
+     "Vì run là phản xạ cơ học của cơ thể, hoàn toàn không liên quan gì đến suy nghĩ của ta",
+     "Vì lời tự nhủ chiếm hết sự chú ý nên ta quên mất nội dung chính của bài thuyết trình"
+    ],
+    "a": 0,
+    "why": "Quá trình giám sát tự động phải liên tục tìm đúng điều cần tránh; khi căng thẳng làm yếu quá trình kiểm soát có chủ ý, thứ được giám sát lại nổi lên. Não hiểu câu phủ định bình thường, vấn đề nằm ở cơ chế giám sát."
+   },
+   {
+    "q": "Một nghệ sĩ dương cầm lâu năm đánh hỏng đoạn nhạc quen thuộc trong buổi thi quan trọng. Giải thích nào khớp với giả thuyết giám sát tường minh?",
+    "o": [
+     "Cô ấy chưa tập đủ nên kỹ năng chưa đạt đến mức tự động hóa",
+     "Áp lực khiến cô ấy chú ý từng ngón tay, phá vỡ chuỗi động tác đã tự động",
+     "Áp lực khiến cô ấy lơ đãng, hoàn toàn không chú ý gì đến việc chơi đàn",
+     "Cô ấy rơi vào trạng thái dòng chảy quá sâu nên mất kiểm soát bàn tay"
+    ],
+    "a": 1,
+    "why": "Giả thuyết giám sát tường minh nói áp lực kéo sự chú ý trở lại từng bước của kỹ năng đã tự động, làm nó gãy. Giải thích «lơ đãng» là giả thuyết đối lập (phân tâm) mà kết quả của Beilock và Carr không ủng hộ cho kỹ năng vận động thành thạo."
+   },
+   {
+    "q": "Điểm nào là khác biệt khái niệm giữa vô vi và trạng thái dòng chảy?",
+    "o": [
+     "Vô vi cần thử thách ngang tầm kỹ năng của người làm, còn dòng chảy thì không cần điều kiện đó",
+     "Dòng chảy chỉ xuất hiện ở vận động viên đỉnh cao, còn vô vi chỉ có ở người tu hành lâu năm",
+     "Vô vi là trạng thái ngủ sâu không còn ý thức, còn dòng chảy là trạng thái thức tỉnh hoàn toàn",
+     "Vô vi gắn với việc thuận theo Đạo và một hệ giá trị, còn dòng chảy trung tính về đạo đức"
+    ],
+    "a": 3,
+    "why": "Theo Slingerland, vô vi trong tư tưởng cổ luôn nằm trong một hệ giá trị và vũ trụ quan; dòng chảy là mô tả tâm lý, có thể xảy ra với bất kỳ hoạt động nào. Chính dòng chảy mới là bên đòi hỏi thử thách cân bằng với kỹ năng."
+   },
+   {
+    "q": "Nghiên cứu của Ericsson và cộng sự (1993) đặt ra giới hạn nào cho cách hiểu «cứ thả lỏng là giỏi»?",
+    "o": [
+     "Chuyên gia đạt trình độ nhờ năng khiếu bẩm sinh, không cần luyện tập nhiều năm",
+     "Luyện tập chỉ có ích khi người tập luôn thấy thoải mái và dễ chịu",
+     "Trình độ chuyên gia gắn với luyện tập có chủ đích, nhiều nỗ lực và ít dễ chịu",
+     "Người luyện tập càng ít chú ý đến điểm yếu thì tiến bộ càng nhanh"
+    ],
+    "a": 2,
+    "why": "Luyện tập có chủ đích nhắm vào điểm yếu, cần nỗ lực cao và không mấy dễ chịu. Sự trôi chảy là kết quả của quá trình ấy, không phải cách để đạt được nó."
+   },
+   {
+    "q": "Anh Tuấn mới học lái xe một tuần và được khuyên «cứ vô vi, đừng nghĩ, để tay chân tự làm». Dựa trên bài, lời khuyên này có vấn đề gì?",
+    "o": [
+     "Không có vấn đề gì, vì vô vi áp dụng được cho mọi giai đoạn học kỹ năng",
+     "Kỹ năng chưa tự động hóa thì vẫn cần chú ý có ý thức vào từng bước",
+     "Vô vi chỉ áp dụng cho việc trị nước chứ không dùng cho kỹ năng cá nhân",
+     "Người mới học thì nên tránh hoàn toàn việc luyện tập trước mặt người khác"
+    ],
+    "a": 1,
+    "why": "Sự chú ý có ý thức chỉ gây hại với kỹ năng đã tự động; người mới cần nó để học. Chuyện Bào Đinh cũng nói ba năm đầu ông vẫn «thấy cả con bò»."
+   }
+  ],
+  "think": {
+   "q": "Hãy nghĩ đến một tình huống công việc mà bạn từng «khớp» dù đã chuẩn bị kỹ (trình bày trước lãnh đạo, phỏng vấn, đàm phán). Dùng các khái niệm trong bài để giải thích điều đã xảy ra và nêu cách chuẩn bị khác đi cho lần sau.",
+   "pts": [
+    "Phân biệt được phần kỹ năng đã tự động với phần còn đang học trong tình huống đó.",
+    "Chỉ ra dấu hiệu của giám sát tường minh hoặc lời tự nhắc phủ định gây tác dụng ngược.",
+    "Đề xuất cách tập dưới điều kiện bị quan sát, và hướng chú ý vào mục tiêu thay vì từng động tác.",
+    "Thừa nhận rằng sự trôi chảy đòi hỏi luyện tập có chủ đích trước đó, không phải chỉ cần thả lỏng."
+   ]
+  }
+ },
+ {
+  "id": "tl-06",
+  "dom": "tl",
+  "title": "Tính thiện hay tính ác: trẻ nhỏ có phân xử được Mạnh Tử và Tuân Tử?",
+  "q": "Hơn hai nghìn năm trước, Mạnh Tử nói bản tính người vốn thiện, Tuân Tử nói vốn ác. Thí nghiệm trên trẻ chưa biết nói từng được coi là lời phân xử; sau các đợt lặp lại quy mô lớn, còn lại gì?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: hai câu trả lời trái ngược cho cùng một câu hỏi",
+    "p": [
+     "Mạnh Tử lập luận bằng một thí nghiệm tưởng tượng (thiên Công Tôn Sửu thượng, chương 6): bất kỳ ai chợt thấy một đứa trẻ sắp rơi xuống giếng cũng giật mình thương xót, không phải để lấy lòng cha mẹ đứa bé, không phải để được khen, cũng không phải vì ghét tiếng kêu. Từ đó ông nêu bốn «đoan» (mầm): lòng trắc ẩn là mầm của nhân, lòng hổ thẹn là mầm của nghĩa, lòng nhường nhịn là mầm của lễ, lòng phân biệt phải trái là mầm của trí [1].",
+     "Tuân Tử mở thiên Tính ác bằng câu ngược hẳn: «Nhân chi tính ác, kỳ thiện giả ngụy dã» (tính người là ác, điều thiện là do con người làm ra). Theo ông, người sinh ra đã ham lợi, ghen ghét, ưa thích thanh sắc; thuận theo thì tranh đoạt và loạn; phải có thầy, có phép tắc, có lễ nghĩa uốn nắn, như gỗ cong phải hơ và nắn mới thẳng [2]. Câu hỏi: nếu quan sát được con người trước khi xã hội kịp dạy dỗ, ta sẽ thấy gì?"
+    ]
+   },
+   {
+    "h": "Bằng chứng từng được coi là ủng hộ Mạnh Tử",
+    "p": [
+     "Năm 2007, Hamlin, Wynn và Bloom cho trẻ 6 và 10 tháng tuổi xem một hình khối có mắt cố leo lên dốc; một hình khác đẩy giúp nó lên, một hình khác xô nó xuống. Khi được chọn, đa số áp đảo trẻ với tay lấy hình «giúp đỡ». Các tác giả kết luận trẻ chưa biết nói đã đánh giá người khác theo cách họ đối xử với bên thứ ba [3].",
+     "Năm 2006, Warneken và Tomasello cho thấy trẻ 18 tháng tuổi tự động giúp một người lớn lạ, chẳng hạn nhặt giúp vật người ấy đánh rơi và với không tới, dù không được yêu cầu, không được khen hay thưởng. Tinh tinh do người nuôi cũng giúp trong vài tình huống đơn giản hơn [4]. Hai kết quả này thường được trình bày như bằng chứng về một «mầm thiện» có trước giáo dục."
+    ]
+   },
+   {
+    "h": "Các đợt lặp lại nói gì",
+    "p": [
+     "Kết quả về trẻ sơ sinh không đứng vững như hình ảnh ban đầu. Salvadori và cộng sự (2015) hai lần lặp lại một biến thể dùng rối của nhóm Hamlin với trẻ 9 tháng tuổi; tỷ lệ chọn nhân vật giúp đỡ không khác ngẫu nhiên về mặt thống kê [5].",
+     "Phép thử lớn nhất là dự án ManyBabies 4 (Lucca và cộng sự, công bố trên Developmental Science): 37 phòng thí nghiệm ở năm châu lục cùng chạy một quy trình đăng ký trước dựa trên thí nghiệm leo dốc, với 567 trẻ từ 5,5 đến 10,5 tháng tuổi được đưa vào phân tích. Trẻ **không** chọn nhân vật giúp đỡ nhiều hơn mức ngẫu nhiên. Các tác giả kết luận hiệu ứng yếu hơn ước tính trước đây, không tồn tại, hoặc xuất hiện muộn hơn [6]. Nhóm của Hamlin vẫn báo cáo kết quả dương tính trong các nghiên cứu riêng, nên tranh luận chưa khép; nhưng không thể nói «khoa học đã chứng minh trẻ 6 tháng phân biệt thiện ác».",
+     "Phần hành vi giúp đỡ ở trẻ 18 tháng thuộc một dòng nghiên cứu khác và không bị kết quả trên phủ định. Song ở tuổi ấy, trẻ đã có một năm rưỡi sống giữa người lớn, nên không còn là «bản tính trước giáo dục»."
+    ]
+   },
+   {
+    "h": "Hai ông có thật sự cãi nhau về cùng một thứ?",
+    "p": [
+     "Đọc kỹ văn bản, chữ «tính» của hai người khác nghĩa. Với Tuân Tử, tính là cái có sẵn, không cần học, không cần làm; mọi thứ do nỗ lực có ý thức tạo ra thì thuộc về «ngụy», chữ này ở đây nghĩa là «do người làm», không phải «giả dối» [2]. Với Mạnh Tử, tính thiện không có nghĩa là người ta sinh ra đã tốt. «Đoan» là mầm, phải nuôi mới lớn. Ở thiên Cáo Tử thượng ông lấy ví dụ núi Ngưu: núi trọc vì bị đốn chặt và chăn thả ngày này qua ngày khác, không phải vì bản tính núi là trọc [1].",
+     "Như vậy cả hai đồng ý ở điểm thực tiễn: không có giáo dưỡng thì không thành người tốt. Họ khác nhau ở chỗ giáo dưỡng là **nuôi** một khuynh hướng có sẵn hay **uốn** một khuynh hướng ngược. Dữ liệu hiện có không phân xử được điểm này: một xu hướng giúp đỡ sớm, nếu có, hợp với Mạnh Tử, nhưng không loại trừ những khuynh hướng vị kỷ cùng tồn tại mà Tuân Tử mô tả."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Bài học về phương pháp có giá trị hơn kết luận. Một thí nghiệm đẹp trên vài chục trẻ, đăng trên tạp chí hàng đầu [3], vẫn có thể không trụ được trước phép lặp lại đa trung tâm [6]; khi đọc tin «khoa học chứng minh bản chất con người là…», câu cần hỏi là kết quả đã được lặp lại độc lập chưa. Về quản trị và giáo dục, điểm chung của Mạnh Tử và Tuân Tử gợi ý rằng tranh cãi con người «vốn» tốt hay xấu ít hệ quả thực tế hơn câu hỏi môi trường đang nuôi hay bào mòn hành vi tốt, tức đúng câu hỏi của chuyện núi Ngưu [1]."
+    ]
+   }
+  ],
+  "keys": [
+   "Mạnh Tử nói tính thiện theo nghĩa con người có bốn «mầm» đạo đức cần nuôi dưỡng; Tuân Tử nói tính ác theo nghĩa điều thiện là sản phẩm của nỗ lực và lễ nghĩa.",
+   "Hai ông dùng chữ «tính» theo hai nghĩa khác nhau và cùng đồng ý rằng không có giáo dưỡng thì không thành người tốt.",
+   "Thí nghiệm trẻ sơ sinh chọn nhân vật «giúp đỡ» (Hamlin 2007) không lặp lại được trong dự án đa trung tâm ManyBabies 4 với 567 trẻ ở 37 phòng thí nghiệm.",
+   "Trẻ 18 tháng tự động giúp người lạ (Warneken và Tomasello 2006), nhưng ở tuổi đó không còn là «trước giáo dục».",
+   "Dữ liệu hiện có không phân xử được tranh luận tính thiện và tính ác; bài học chắc chắn nhất là về yêu cầu lặp lại trong khoa học."
+  ],
+  "terms": [
+   {
+    "t": "Tứ đoan (四端)",
+    "d": "Bốn mầm đạo đức theo Mạnh Tử: lòng trắc ẩn, hổ thẹn, nhường nhịn và phân biệt phải trái, lần lượt là khởi điểm của nhân, nghĩa, lễ, trí."
+   },
+   {
+    "t": "Ngụy (偽) theo Tuân Tử",
+    "d": "Cái do nỗ lực có ý thức của con người tạo ra, đối lập với «tính» là cái có sẵn; không mang nghĩa giả dối."
+   },
+   {
+    "t": "Đánh giá xã hội (social evaluation)",
+    "d": "Việc ưa hay không ưa một cá thể dựa trên cách cá thể đó đối xử với kẻ khác."
+   },
+   {
+    "t": "Lặp lại đa trung tâm (multi-lab replication)",
+    "d": "Việc nhiều phòng thí nghiệm độc lập cùng chạy một quy trình đã thống nhất và đăng ký trước để kiểm tra một kết quả."
+   },
+   {
+    "t": "Hành vi giúp đỡ công cụ (instrumental helping)",
+    "d": "Hành động giúp người khác đạt mục tiêu cụ thể của họ, như nhặt hộ vật họ đánh rơi và với không tới."
+   }
+  ],
+  "src": [
+   {
+    "c": "Mạnh Tử, thiên Công Tôn Sửu thượng, chương 6; thiên Cáo Tử thượng, chương 8 (núi Ngưu). Lược thuật và lược dịch từ nguyên văn chữ Hán.",
+    "u": "https://ctext.org/mengzi/gong-sun-chou-i"
+   },
+   {
+    "c": "Tuân Tử, thiên Tính ác (thiên thứ 23). Câu trích do người soạn lược dịch từ nguyên văn chữ Hán.",
+    "u": "https://ctext.org/xunzi/xing-e"
+   },
+   {
+    "c": "Hamlin, J. K., Wynn, K., & Bloom, P. (2007). Social evaluation by preverbal infants. Nature, 450(7169), 557–559.",
+    "u": "https://doi.org/10.1038/nature06288"
+   },
+   {
+    "c": "Warneken, F., & Tomasello, M. (2006). Altruistic helping in human infants and young chimpanzees. Science, 311(5765), 1301–1303.",
+    "u": "https://doi.org/10.1126/science.1121448"
+   },
+   {
+    "c": "Salvadori, E., Blazsekova, T., Volein, A., Karap, Z., Tatone, D., Mascaro, O., & Csibra, G. (2015). Probing the strength of infants' preference for helpers over hinderers: Two replication attempts of Hamlin and Wynn (2011). PLoS ONE, 10(11), e0140570.",
+    "u": "https://doi.org/10.1371/journal.pone.0140570"
+   },
+   {
+    "c": "Lucca, K., Yuen, F., Wang, Y., et al. (2025). Infants' social evaluation of helpers and hinderers: A large-scale, multi-lab, coordinated replication study. Developmental Science, 28(1), e13581."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trong lập luận về đứa trẻ sắp rơi xuống giếng, vì sao Mạnh Tử nhấn mạnh người chứng kiến không nhằm lấy lòng cha mẹ đứa bé hay cầu tiếng khen?",
+    "o": [
+     "Để cho thấy lòng thương xót ấy là phản ứng tự phát, không do tính toán lợi ích",
+     "Để chứng minh rằng mọi người đều sẽ nhảy xuống giếng cứu đứa trẻ bất chấp nguy hiểm",
+     "Để phê phán những người làm việc thiện chỉ vì muốn có danh tiếng với làng xóm",
+     "Để khẳng định rằng trẻ con sinh ra đã có đầy đủ nhân, nghĩa, lễ, trí trong mình"
+    ],
+    "a": 0,
+    "why": "Mạnh Tử loại trừ các động cơ vụ lợi để chỉ ra phản ứng trắc ẩn có trước tính toán. Ông không nói ai cũng hành động cứu, cũng không nói trẻ sinh ra đã đủ đức: đó mới là «mầm»."
+   },
+   {
+    "q": "Chữ «ngụy» trong câu «kỳ thiện giả ngụy dã» của Tuân Tử nên hiểu thế nào?",
+    "o": [
+     "Điều thiện là giả dối, con người chỉ đóng kịch để che giấu bản chất",
+     "Điều thiện là ảo tưởng, trên thực tế không ai làm được việc thiện",
+     "Điều thiện là do nỗ lực có ý thức của con người tạo ra, không có sẵn",
+     "Điều thiện là do trời ban cho một số ít người được chọn từ lúc mới sinh"
+    ],
+    "a": 2,
+    "why": "Trong hệ thuật ngữ của Tuân Tử, «ngụy» đối lập với «tính»: tính là cái có sẵn, ngụy là cái do con người làm nên qua học tập và lễ nghĩa. Hiểu là «giả dối» là lỗi đọc theo nghĩa hiện đại của chữ."
+   },
+   {
+    "q": "Kết quả của dự án ManyBabies 4 cho phép phát biểu nào?",
+    "o": [
+     "Trẻ sơ sinh ưa nhân vật cản trở hơn nhân vật giúp đỡ trong thí nghiệm leo dốc",
+     "Đã chứng minh dứt khoát rằng trẻ sơ sinh không có bất kỳ khuynh hướng xã hội nào",
+     "Thí nghiệm gốc năm 2007 là gian lận và đã bị tạp chí rút bài sau đó ít lâu",
+     "Ở quy mô lớn, trẻ không chọn nhân vật giúp đỡ nhiều hơn mức ngẫu nhiên"
+    ],
+    "a": 3,
+    "why": "Dự án không tìm thấy sự ưa chuộng nhân vật giúp đỡ và kết luận hiệu ứng yếu hơn, không có, hoặc xuất hiện muộn hơn. Không lặp lại được không đồng nghĩa với gian lận, cũng không chứng minh điều ngược lại."
+   },
+   {
+    "q": "Vì sao hành vi giúp đỡ ở trẻ 18 tháng không đủ để kết luận về «bản tính trước giáo dục»?",
+    "o": [
+     "Vì trẻ 18 tháng chỉ giúp khi được người lớn thưởng bánh kẹo",
+     "Vì đến tuổi đó trẻ đã sống và học hỏi giữa người lớn suốt một năm rưỡi",
+     "Vì thí nghiệm này cũng đã thất bại trong dự án ManyBabies 4",
+     "Vì trẻ 18 tháng chưa có khả năng vận động để giúp được ai"
+    ],
+    "a": 1,
+    "why": "Trẻ 18 tháng đã có nhiều trải nghiệm xã hội, nên không tách được phần bẩm sinh khỏi phần học được. Trong thí nghiệm của Warneken và Tomasello, trẻ giúp mà không cần thưởng; còn ManyBabies 4 kiểm tra một thí nghiệm khác."
+   },
+   {
+    "q": "Điểm nào Mạnh Tử và Tuân Tử thực sự đồng ý với nhau?",
+    "o": [
+     "Con người sinh ra đã hoàn thiện về đạo đức, không cần học thêm",
+     "Con người không thể thay đổi, tốt xấu đã định sẵn từ lúc sinh",
+     "Không có giáo dưỡng thì con người không trở thành người tốt",
+     "Lễ nghĩa là thứ gò bó trái với tự nhiên nên cần được bãi bỏ"
+    ],
+    "a": 2,
+    "why": "Mạnh Tử nói mầm phải nuôi (ví dụ núi Ngưu), Tuân Tử nói phải có thầy và lễ nghĩa uốn nắn. Hai ông khác nhau về điểm xuất phát chứ không khác về sự cần thiết của giáo dưỡng."
+   },
+   {
+    "q": "Một bài viết kết luận: «Thí nghiệm trên trẻ 6 tháng tuổi đã chứng minh Mạnh Tử đúng, Tuân Tử sai». Phản biện nào chặt chẽ nhất?",
+    "o": [
+     "Thí nghiệm trên trẻ nhỏ là phi đạo đức nên kết quả không được công nhận",
+     "Mạnh Tử và Tuân Tử là người xưa nên tư tưởng của họ không thể kiểm tra bằng thí nghiệm",
+     "Thí nghiệm ấy thật ra chứng minh Tuân Tử đúng vì trẻ chọn nhân vật cản trở",
+     "Kết quả ấy không lặp lại được ở quy mô lớn, và hai ông dùng chữ «tính» khác nghĩa"
+    ],
+    "a": 3,
+    "why": "Có hai lỗi: dựa vào một kết quả chưa trụ được qua phép lặp lại đa trung tâm, và coi hai ông trả lời cùng một câu hỏi trong khi định nghĩa «tính» của họ khác nhau. Dữ liệu cũng không cho thấy trẻ ưa nhân vật cản trở."
+   }
+  ],
+  "think": {
+   "q": "Trong tổ chức hoặc gia đình bạn, các quy định và cách khen thưởng đang ngầm giả định con người «vốn tốt, cần nuôi dưỡng» (Mạnh Tử) hay «vốn vị kỷ, cần uốn nắn» (Tuân Tử)? Hãy nêu một ví dụ cụ thể và đánh giá giả định ấy dựa trên những gì bài học cho thấy.",
+   "pts": [
+    "Nêu được một quy định hoặc thói quen quản lý cụ thể và giả định về con người nằm sau nó.",
+    "Trình bày đúng nghĩa «đoan» của Mạnh Tử và «ngụy» của Tuân Tử, không hiểu thành tốt sẵn hay giả dối.",
+    "Thừa nhận bằng chứng thực nghiệm hiện không phân xử được, và nêu lý do (kết quả không lặp lại, khái niệm khác nhau).",
+    "Chuyển trọng tâm sang câu hỏi môi trường đang nuôi dưỡng hay bào mòn hành vi tốt."
+   ]
+  }
+ },
+ {
+  "id": "tl-07",
+  "dom": "tl",
+  "title": "Vô ngã và «mạng mặc định» của não: khoa học đã chứng minh lời Phật chưa?",
+  "q": "Nhiều bài viết khẳng định khoa học thần kinh đã «tìm ra cái tôi trong não» và thiền «tắt» được nó, đúng như giáo lý vô ngã. Dữ liệu thật sự cho thấy điều gì, và hai bên có đang nói về cùng một thứ?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: kinh nói gì về «cái tôi»?",
+    "p": [
+     "Kinh Vô ngã tướng (Anattalakkhaṇa Sutta, Tương Ưng Bộ, SN 22.59) lập luận như sau: nếu thân thể là «ta» thì nó đã không đưa đến bệnh khổ, và ta có thể ra lệnh «thân tôi hãy thế này, đừng thế kia». Vì không làm được vậy nên thân không phải là ta. Lập luận lặp lại cho cảm thọ, tri giác, các hoạt động tâm ý và thức. Kinh tiếp: cái gì vô thường, đưa đến khổ, thì không hợp lý khi coi nó là «của tôi, là tôi, là tự ngã của tôi» [1].",
+     "Cần đọc đúng phạm vi. Kinh không nói con người không tồn tại, cũng không nói không có trải nghiệm chủ quan. Kinh phủ nhận một **chủ thể thường hằng, làm chủ** nằm trong hay đằng sau năm nhóm hiện tượng ấy, và mục đích của lập luận là giúp người nghe hết bám chấp [1]. Đây là một luận điểm triết học và giải thoát, không phải một giả thuyết về giải phẫu não."
+    ]
+   },
+   {
+    "h": "Bằng chứng: mạng mặc định và tâm trí lang thang",
+    "p": [
+     "Năm 2001, Raichle và cộng sự mô tả một nhóm vùng não hoạt động mạnh khi người ta nghỉ, không làm nhiệm vụ gì, và giảm hoạt động khi tập trung vào việc bên ngoài. Họ gọi đó là **chế độ mặc định** của não [2]. Các nghiên cứu về sau gắn mạng này, gồm vỏ não trước trán giữa và vỏ não đai sau, với suy nghĩ quy chiếu về bản thân và việc tâm trí lang thang [4].",
+     "Killingsworth và Gilbert (2010) dùng ứng dụng điện thoại hỏi ngẫu nhiên 2.250 người lớn: đang làm gì, có đang nghĩ sang chuyện khác không, thấy thế nào. Tâm trí lang thang trong 46,9% số lần được hỏi, và người ta kém vui hơn khi tâm trí lang thang so với khi chú tâm vào việc đang làm, kể cả khi nghĩ về chuyện dễ chịu thì cũng không vui hơn. Phân tích theo trình tự thời gian gợi ý lang thang đi trước cảm giác kém vui chứ không ngược lại [3].",
+     "Brewer và cộng sự (2011) so sánh người thiền lâu năm với người chưa từng thiền. Trong cả ba kiểu thiền được thử, các nút chính của mạng mặc định ở người thiền lâu năm hoạt động thấp hơn, và kết nối giữa vỏ não đai sau với các vùng kiểm soát nhận thức mạnh hơn [4]."
+    ]
+   },
+   {
+    "h": "Vì sao chưa thể nói «khoa học chứng minh vô ngã»",
+    "p": [
+     "Thứ nhất, **mạng mặc định không phải là «cái tôi»**. Nó còn tham gia nhớ lại quá khứ, hình dung tương lai, hiểu người khác. Việc một vùng não bớt hoạt động trong lúc thiền không cho biết điều gì về việc có hay không một tự ngã theo nghĩa triết học; suy từ hoạt động não ra một kết luận siêu hình là vượt quá dữ liệu.",
+     "Thứ hai, thiết kế nghiên cứu. Nghiên cứu của Brewer so sánh hai nhóm nhỏ tại một thời điểm [4], nên không loại trừ được khả năng người có sẵn kiểu não ấy thì dễ theo thiền lâu dài hơn. Nghiên cứu của Killingsworth và Gilbert là quan sát; phân tích trình tự thời gian chỉ gợi ý chứ không chứng minh quan hệ nhân quả [3].",
+     "Thứ ba, tình trạng chung của lĩnh vực. Van Dam và cộng sự (2018) trong bài «Mind the Hype» chỉ ra: «chánh niệm» được định nghĩa và đo lường không thống nhất giữa các nghiên cứu, nhiều nghiên cứu thiếu nhóm đối chứng tốt, kết quả chụp não thường mẫu nhỏ và ít được lặp lại, và tác dụng không mong muốn hiếm khi được theo dõi [5]. Về hiệu quả lâm sàng, phân tích tổng hợp của Goyal và cộng sự (2014) trên 47 thử nghiệm ghi nhận cải thiện lo âu và trầm cảm ở mức nhỏ đến vừa (cỡ hiệu ứng khoảng 0,3–0,4 sau tám tuần) và không thấy bằng chứng thiền tốt hơn các biện pháp điều trị tích cực khác [6]."
+    ]
+   },
+   {
+    "h": "Chỗ gặp nhau có thể bảo vệ được",
+    "p": [
+     "Phát biểu thận trọng mà dữ liệu cho phép là: phần lớn thời gian thức, tâm trí tự vận hành theo hướng nghĩ về mình và về chuyện không có mặt; trạng thái này đi kèm cảm giác kém vui hơn [3]; và ở người luyện tập lâu năm, hoạt động não liên quan đến nó có khác [4]. Điều đó tương thích với nhận xét của kinh rằng ta không «ra lệnh» được cho các tiến trình tâm ý của mình [1], nhưng tương thích không phải là chứng minh. Khoa học thần kinh mô tả cơ chế; kinh đưa ra một kết luận về cách nên nhìn nhận các hiện tượng ấy để dứt khổ. Kết luận thứ hai không rút ra được từ máy chụp não."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Có hai cách dùng kiến thức này. Một là làm bộ lọc khi đọc: câu «thiền thay đổi cấu trúc não» hay «khoa học xác nhận Phật giáo» cần được hỏi lại về cỡ mẫu, nhóm đối chứng, và khái niệm có bị đánh tráo không [5]. Hai là một quan sát có thể tự kiểm chứng: con số gần một nửa thời gian tâm trí ở chỗ khác [3] cho thấy sự chú tâm bị rò rỉ thường xuyên trong công việc; đó mới là điều dữ liệu hiện có nói được, chứ không phải câu hỏi siêu hình.",
+     "Lưu ý: trầm cảm và rối loạn lo âu là tình trạng y khoa. Theo bằng chứng hiện có [6], thiền có thể hỗ trợ ở mức khiêm tốn nhưng không thay thế chẩn đoán và điều trị chuyên môn, và tác dụng không mong muốn của nó chưa được nghiên cứu đầy đủ [5]."
+    ]
+   }
+  ],
+  "keys": [
+   "Kinh Vô ngã tướng (SN 22.59) phủ nhận một chủ thể thường hằng, làm chủ trong năm uẩn; kinh không nói con người hay trải nghiệm không tồn tại.",
+   "Mạng mặc định hoạt động khi não nghỉ và gắn với suy nghĩ về bản thân, nhưng nó còn nhiều chức năng khác và không phải là «cái tôi».",
+   "Tâm trí lang thang gần một nửa thời gian thức và đi kèm cảm giác kém vui hơn (Killingsworth và Gilbert 2010); đây là dữ liệu quan sát.",
+   "Người thiền lâu năm có mạng mặc định hoạt động thấp hơn khi thiền (Brewer 2011), nhưng nghiên cứu mẫu nhỏ, so sánh cắt ngang, chưa chứng minh nhân quả.",
+   "Nghiên cứu chánh niệm còn nhiều yếu điểm phương pháp (Van Dam 2018), hiệu quả lâm sàng nhỏ đến vừa (Goyal 2014); thiền không thay thế điều trị."
+  ],
+  "terms": [
+   {
+    "t": "Vô ngã (anattā)",
+    "d": "Luận điểm rằng không có một tự ngã thường hằng, làm chủ nằm trong hay đằng sau các hiện tượng thân và tâm."
+   },
+   {
+    "t": "Năm uẩn (pañcakkhandha)",
+    "d": "Năm nhóm hiện tượng mà kinh dùng để phân tích con người: sắc, thọ, tưởng, hành, thức."
+   },
+   {
+    "t": "Mạng mặc định (default mode network)",
+    "d": "Nhóm vùng não hoạt động mạnh khi nghỉ và giảm khi tập trung vào nhiệm vụ bên ngoài, gồm vỏ não trước trán giữa và vỏ não đai sau."
+   },
+   {
+    "t": "Tâm trí lang thang (mind wandering)",
+    "d": "Trạng thái suy nghĩ rời khỏi việc đang làm để chuyển sang chuyện không liên quan đến hiện tại."
+   },
+   {
+    "t": "Lấy mẫu trải nghiệm (experience sampling)",
+    "d": "Phương pháp hỏi người tham gia vào những thời điểm ngẫu nhiên trong ngày về việc họ đang làm, nghĩ và cảm thấy."
+   }
+  ],
+  "src": [
+   {
+    "c": "Tương Ưng Bộ Kinh (Saṃyutta Nikāya), SN 22.59, Kinh Vô ngã tướng (Anattalakkhaṇa Sutta). Lược thuật theo bản Việt dịch của Hòa thượng Thích Minh Châu và bản Anh dịch của Bhikkhu Bodhi (2000), The Connected Discourses of the Buddha, Wisdom Publications.",
+    "u": "https://suttacentral.net/sn22.59"
+   },
+   {
+    "c": "Raichle, M. E., MacLeod, A. M., Snyder, A. Z., Powers, W. J., Gusnard, D. A., & Shulman, G. L. (2001). A default mode of brain function. Proceedings of the National Academy of Sciences, 98(2), 676–682.",
+    "u": "https://doi.org/10.1073/pnas.98.2.676"
+   },
+   {
+    "c": "Killingsworth, M. A., & Gilbert, D. T. (2010). A wandering mind is an unhappy mind. Science, 330(6006), 932.",
+    "u": "https://doi.org/10.1126/science.1192439"
+   },
+   {
+    "c": "Brewer, J. A., Worhunsky, P. D., Gray, J. R., Tang, Y.-Y., Weber, J., & Kober, H. (2011). Meditation experience is associated with differences in default mode network activity and connectivity. Proceedings of the National Academy of Sciences, 108(50), 20254–20259.",
+    "u": "https://doi.org/10.1073/pnas.1112029108"
+   },
+   {
+    "c": "Van Dam, N. T., et al. (2018). Mind the hype: A critical evaluation and prescriptive agenda for research on mindfulness and meditation. Perspectives on Psychological Science, 13(1), 36–61.",
+    "u": "https://doi.org/10.1177/1745691617709589"
+   },
+   {
+    "c": "Goyal, M., et al. (2014). Meditation programs for psychological stress and well-being: A systematic review and meta-analysis. JAMA Internal Medicine, 174(3), 357–368.",
+    "u": "https://doi.org/10.1001/jamainternmed.2013.13018"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Lập luận chính của kinh Vô ngã tướng để nói thân không phải là «ta» là gì?",
+    "o": [
+     "Thân chỉ là ảo ảnh do tâm tạo ra nên trên thực tế không hề tồn tại",
+     "Thân thuộc về cha mẹ đã sinh ra nó nên không thuộc về bản thân mình",
+     "Thân đưa đến bệnh khổ và ta không thể ra lệnh cho nó theo ý muốn",
+     "Thân do nguyên tử tạo thành nên không có ý thức riêng của nó"
+    ],
+    "a": 2,
+    "why": "Kinh lập luận từ sự thiếu quyền làm chủ: nếu thân là ta thì ta đã điều khiển được nó. Kinh không nói thân là ảo ảnh hay không tồn tại; đó là cách hiểu vượt quá văn bản."
+   },
+   {
+    "q": "Vì sao không thể đồng nhất mạng mặc định với «cái tôi» mà kinh bàn tới?",
+    "o": [
+     "Vì mạng này còn tham gia trí nhớ, hiểu người khác, và kinh bàn một luận điểm triết học",
+     "Vì mạng mặc định chỉ hoạt động khi ta ngủ sâu nên không liên quan gì đến ý thức về bản thân",
+     "Vì mạng mặc định chỉ có ở người thiền lâu năm, hoàn toàn không có ở não của người thường",
+     "Vì kinh điển đã mô tả chính xác vị trí của cái tôi ở một vùng não khác với mạng mặc định"
+    ],
+    "a": 0,
+    "why": "Mạng mặc định có nhiều chức năng ngoài suy nghĩ về bản thân, còn vô ngã là luận điểm về việc không có chủ thể thường hằng. Hoạt động của một mạng não không trả lời được câu hỏi triết học ấy."
+   },
+   {
+    "q": "Phát hiện nào của Killingsworth và Gilbert (2010) đáng ngạc nhiên nhất so với trực giác thông thường?",
+    "o": [
+     "Người ta hầu như không bao giờ để tâm trí rời khỏi việc mình đang làm trong ngày",
+     "Nghĩ lan man về chuyện dễ chịu cũng không vui hơn chú tâm vào việc đang làm",
+     "Tâm trí lang thang làm người ta sáng tạo hơn và hạnh phúc hơn một cách rõ rệt",
+     "Loại hoạt động đang làm quyết định gần như toàn bộ mức độ vui của mỗi người"
+    ],
+    "a": 1,
+    "why": "Trực giác cho rằng mơ mộng về chuyện vui thì dễ chịu, nhưng dữ liệu cho thấy ngay cả khi đó người ta cũng không vui hơn lúc chú tâm. Nghiên cứu cũng thấy tâm trí đang ở đâu dự báo mức vui tốt hơn việc đang làm."
+   },
+   {
+    "q": "Nghiên cứu của Brewer (2011) so sánh người thiền lâu năm với người chưa thiền tại một thời điểm. Hạn chế quan trọng nhất của thiết kế này là gì?",
+    "o": [
+     "Máy cộng hưởng từ không đo được hoạt động của mạng mặc định",
+     "Người thiền lâu năm không thể thiền khi nằm trong máy chụp não",
+     "Nghiên cứu không có nhóm người chưa từng thiền nào để so sánh",
+     "Không loại trừ được khả năng khác biệt về não có sẵn từ trước khi thiền"
+    ],
+    "a": 3,
+    "why": "So sánh cắt ngang không phân biệt được «thiền làm thay đổi não» với «người có kiểu não ấy dễ theo thiền lâu dài». Muốn kết luận nhân quả cần theo dõi theo thời gian với phân nhóm ngẫu nhiên."
+   },
+   {
+    "q": "Bài «Mind the Hype» của Van Dam và cộng sự (2018) cảnh báo điều gì?",
+    "o": [
+     "Thiền đã được chứng minh là có hại cho sức khỏe tâm thần và nên bị cấm trong trường học, bệnh viện",
+     "Mọi nghiên cứu về thiền đều do các tổ chức tôn giáo tài trợ nên kết quả hoàn toàn không có giá trị",
+     "Khái niệm chánh niệm thiếu thống nhất, nhiều nghiên cứu yếu về phương pháp và ít theo dõi tác dụng xấu",
+     "Thiền chỉ có tác dụng với người theo đạo Phật lâu năm, hoàn toàn không có tác dụng với những người khác"
+    ],
+    "a": 2,
+    "why": "Bài báo phê bình chất lượng bằng chứng và sự cường điệu, không phủ nhận thiền. Các lựa chọn còn lại là những kết luận cực đoan mà bài báo không đưa ra."
+   },
+   {
+    "q": "Một đồng nghiệp đang điều trị trầm cảm nói sẽ ngừng thuốc vì «khoa học chứng minh thiền tắt được cái tôi gây khổ». Dựa trên bài, thông tin nào chính xác nhất?",
+    "o": [
+     "Đúng, vì hoạt động của mạng mặc định giảm đồng nghĩa với việc trầm cảm đã được chữa khỏi",
+     "Chưa đúng, vì hiệu quả của thiền chỉ nhỏ đến vừa và không thay thế điều trị chuyên môn",
+     "Đúng, vì phân tích tổng hợp cho thấy thiền hiệu quả hơn hẳn mọi loại thuốc chống trầm cảm",
+     "Chưa đúng, vì các nghiên cứu đã chứng minh thiền làm trầm cảm nặng thêm ở đa số người tập"
+    ],
+    "a": 1,
+    "why": "Goyal (2014) ghi nhận hiệu quả nhỏ đến vừa và không thấy thiền hơn các điều trị tích cực khác; thay đổi phác đồ là việc của bác sĩ. Bài cũng không nói thiền làm bệnh nặng thêm, chỉ nói tác dụng xấu chưa được nghiên cứu đủ."
+   }
+  ],
+  "think": {
+   "q": "Hãy tìm (hoặc nhớ lại) một bài báo, video hay bài đăng mạng xã hội khẳng định «khoa học đã chứng minh» một giáo lý tôn giáo hay triết học phương Đông. Dùng ba tiêu chí trong bài để đánh giá: khái niệm có bị đánh tráo không, thiết kế nghiên cứu có cho phép kết luận ấy không, và hiệu quả thực tế lớn đến đâu.",
+   "pts": [
+    "Chỉ ra được khái niệm của kinh điển và khái niệm của nghiên cứu khác nhau ở đâu (ví dụ vô ngã so với hoạt động mạng mặc định).",
+    "Xét thiết kế: cỡ mẫu, có nhóm đối chứng không, cắt ngang hay theo dõi, quan sát hay thử nghiệm.",
+    "Phân biệt «tương thích với» và «chứng minh», cũng như mô tả cơ chế và kết luận về cách nên sống.",
+    "Nêu độ lớn hiệu quả thực tế và nhắc rằng thiền không thay thế điều trị chuyên môn."
+   ]
+  }
+ }
+]

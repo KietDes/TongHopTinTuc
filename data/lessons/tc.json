@@ -1,0 +1,1218 @@
+[
+ {
+  "id": "tc-01",
+  "dom": "tc",
+  "title": "Lãi 6% một năm có thật là lãi? Lãi suất thực và ảo giác tiền tệ",
+  "q": "Một người được tăng lương 2% khi giá cả đứng yên, người kia được tăng 5% khi giá tăng 4%. Ai khá hơn, và vì sao phần đông chúng ta vẫn thấy người thứ hai vui hơn?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: con số trên giấy và sức mua trong ví",
+    "p": [
+     "Năm 1997, ba nhà nghiên cứu Eldar Shafir, Peter Diamond và Amos Tversky đưa cho người tham gia một tình huống. Ann và Barbara cùng tốt nghiệp một trường, cùng mức lương khởi điểm. Sau một năm, Ann được tăng lương 2% trong bối cảnh không có lạm phát. Barbara được tăng 5% nhưng lạm phát là 4%. Khi hỏi «về mặt kinh tế, ai khá hơn», 71% chọn Ann, tức là đa số tính đúng. Nhưng khi hỏi «ai hạnh phúc hơn», 64% chọn Barbara. Và khi hỏi ai dễ bỏ việc hơn nếu có lời mời khác, 65% chọn Ann [1].",
+     "Cùng một nhóm người, cùng một dữ kiện, nhưng câu trả lời đảo chiều tùy cách hỏi. Hiện tượng này được gọi là **ảo giác tiền tệ** (money illusion): xu hướng suy nghĩ bằng con số danh nghĩa thay vì bằng sức mua thực. Điều đáng chú ý là người ta không hề thiếu khả năng tính toán. Họ biết trừ lạm phát khi được nhắc, nhưng trong cảm nhận và quyết định hằng ngày, con số danh nghĩa vẫn chiếm ưu thế."
+    ]
+   },
+   {
+    "h": "Lập luận: phương trình Fisher",
+    "p": [
+     "Irving Fisher phân biệt lãi suất danh nghĩa (con số ghi trên hợp đồng) với lãi suất thực (mức tăng sức mua). Quan hệ gần đúng là: lãi suất thực bằng lãi suất danh nghĩa trừ tỷ lệ lạm phát. Công thức chính xác là (1 + danh nghĩa) chia cho (1 + lạm phát), rồi trừ 1 [2].",
+     "Số liệu Việt Nam cho thấy khoảng cách này lớn đến mức nào. Năm 2011, Ngân hàng Nhà nước áp trần lãi suất huy động tiền đồng 14% một năm (Thông tư 02/2011/TT-NHNN) [6], trong khi chỉ số giá tiêu dùng bình quân năm đó tăng 18,58% theo Tổng cục Thống kê [5]. Người gửi tiền nhận «lãi 14%» thực chất mất khoảng 3,9% sức mua: 1,14 chia 1,1858 bằng 0,961. Ngược lại, năm 2025 chỉ số giá tiêu dùng bình quân tăng 3,31% [5]; một khoản tiền gửi lãi 5% trong năm đó cho lãi suất thực khoảng 1,6%. Con số 5% nhỏ hơn 14% rất nhiều, nhưng người gửi lại khá hơn.",
+     "Lập luận này áp dụng hai chiều. Với người đi vay lãi suất cố định, lạm phát cao hơn dự kiến làm nhẹ gánh nợ thực, tức là chuyển của cải từ người cho vay sang người vay. Lạm phát thấp hơn dự kiến thì ngược lại."
+    ]
+   },
+   {
+    "h": "Bằng chứng: ảo giác có ảnh hưởng đến cả nền kinh tế không?",
+    "p": [
+     "Một phản bác quen thuộc là: vài người nhầm lẫn thì thị trường sẽ tự sửa. Ernst Fehr và Jean-Robert Tyran (2001) kiểm tra điều này bằng thí nghiệm định giá. Các nhóm người chơi đóng vai doanh nghiệp, phải điều chỉnh giá sau một cú sốc giảm cung tiền. Khi khoản thưởng được trình bày bằng số danh nghĩa, giá điều chỉnh chậm hơn hẳn so với khi trình bày bằng số thực. Nguyên nhân chính không nằm ở việc từng người tính sai, mà ở chỗ mỗi người **dự đoán người khác sẽ bị ảo giác** nên không dám hạ giá trước [3]. Một lượng nhỏ ảo giác vì vậy có thể tạo ra độ ì lớn ở cấp tổng thể.",
+     "Kết quả gốc của Shafir và cộng sự cũng đã được kiểm tra lại. Ziano và cộng sự (2021) lặp lại bốn tình huống của nghiên cứu năm 1997 trên mẫu 604 người và thu được kết quả cùng chiều [4]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, phần lớn bằng chứng đến từ tình huống giả định và thí nghiệm với số tiền nhỏ. Mức độ ảo giác trong các quyết định lớn, có tư vấn chuyên môn, có thể thấp hơn; các nghiên cứu trên không đo trực tiếp điều đó.",
+     "Thứ hai, lãi suất thực tính được chắc chắn chỉ sau khi đã biết lạm phát. Lúc ký hợp đồng, người ta chỉ có lạm phát kỳ vọng, và kỳ vọng có thể sai. Thứ ba, chỉ số giá tiêu dùng đo một giỏ hàng bình quân. Một gia đình chi nhiều cho học phí, y tế hay thuê nhà có thể đối mặt với mức tăng giá khác hẳn con số công bố, nên «lãi suất thực» của từng người cũng khác nhau."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi so sánh hai mức lương, hai khoản vay hay hai năm kinh doanh, hãy quy về sức mua trước khi kết luận. Mức tăng lương 5% trong năm giá tăng 4% gần như là giữ nguyên. Doanh thu tăng 8% trong năm giá bán tăng 8% nghĩa là sản lượng không tăng.",
+     "Khi đọc một con số lãi suất, hãy hỏi ba điều: lạm phát kỳ vọng trong cùng kỳ hạn là bao nhiêu, ai chịu rủi ro nếu lạm phát lệch khỏi kỳ vọng, và giỏ chi tiêu của mình có giống giỏ bình quân không. Trong đàm phán, cũng nên nhớ kết quả của Fehr và Tyran: đối phương có thể hiểu rõ giá trị thực nhưng vẫn phản ứng theo con số danh nghĩa, vì họ đoán những người khác sẽ làm thế."
+    ]
+   }
+  ],
+  "keys": [
+   "Lãi suất thực xấp xỉ lãi suất danh nghĩa trừ lạm phát; chỉ lãi suất thực mới cho biết sức mua tăng hay giảm.",
+   "Ảo giác tiền tệ là xu hướng cảm nhận và quyết định theo con số danh nghĩa dù vẫn biết cách tính giá trị thực.",
+   "Năm 2011 ở Việt Nam, lãi suất huy động 14% đi kèm lạm phát 18,58% nên lãi suất thực âm gần 4%.",
+   "Thí nghiệm của Fehr và Tyran (2001) cho thấy ảo giác của số ít, cộng với việc mọi người dự đoán người khác bị ảo giác, đủ làm giá cả điều chỉnh chậm.",
+   "Lãi suất thực lúc ký hợp đồng dựa trên lạm phát kỳ vọng, và giỏ chi tiêu của mỗi người khác giỏ bình quân."
+  ],
+  "terms": [
+   {
+    "t": "Ảo giác tiền tệ (money illusion)",
+    "d": "Xu hướng đánh giá tiền theo giá trị danh nghĩa thay vì theo sức mua thực."
+   },
+   {
+    "t": "Lãi suất danh nghĩa (nominal interest rate)",
+    "d": "Lãi suất ghi trên hợp đồng, chưa điều chỉnh theo thay đổi của giá cả."
+   },
+   {
+    "t": "Lãi suất thực (real interest rate)",
+    "d": "Lãi suất sau khi loại trừ lạm phát, phản ánh mức tăng sức mua."
+   },
+   {
+    "t": "Phương trình Fisher (Fisher equation)",
+    "d": "Quan hệ giữa lãi suất danh nghĩa, lãi suất thực và lạm phát do Irving Fisher trình bày."
+   },
+   {
+    "t": "Lạm phát kỳ vọng (expected inflation)",
+    "d": "Mức lạm phát mà người ta dự đoán cho một giai đoạn sắp tới, dùng để ước tính lãi suất thực trước khi sự việc xảy ra."
+   }
+  ],
+  "src": [
+   {
+    "c": "Shafir, E., Diamond, P., & Tversky, A. (1997). Money Illusion. The Quarterly Journal of Economics, 112(2), 341–374.",
+    "u": "https://doi.org/10.1162/003355397555208"
+   },
+   {
+    "c": "Fisher, I. (1930). The Theory of Interest. New York: Macmillan."
+   },
+   {
+    "c": "Fehr, E., & Tyran, J.-R. (2001). Does Money Illusion Matter? American Economic Review, 91(5), 1239–1262.",
+    "u": "https://doi.org/10.1257/aer.91.5.1239"
+   },
+   {
+    "c": "Ziano, I., Li, J., Tsun, S. M., Lei, H. C., Kamath, A. A., Cheng, B. L., & Feldman, G. (2021). Revisiting «Money Illusion»: Replication and extension of Shafir, Diamond, and Tversky (1997). Journal of Economic Psychology, 83, 102349."
+   },
+   {
+    "c": "Tổng cục Thống kê (2011). Tình hình kinh tế – xã hội năm 2011 (CPI bình quân tăng 18,58%); Cục Thống kê (2026). Thông cáo báo chí về tình hình giá tháng 12, quý IV và năm 2025 (CPI bình quân tăng 3,31%).",
+    "u": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/01/thong-cao-bao-chi-ve-tinh-hinh-gia-thang-muoi-hai-quy-iv-va-nam-2025/"
+   },
+   {
+    "c": "Ngân hàng Nhà nước Việt Nam (2011). Thông tư số 02/2011/TT-NHNN ngày 03/3/2011 quy định mức lãi suất huy động vốn tối đa bằng đồng Việt Nam (14%/năm)."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một khoản tiền gửi lãi 7%/năm trong năm lạm phát 9%, so với khoản lãi 4%/năm trong năm lạm phát 1%. Xét về sức mua, nhận định nào đúng?",
+    "o": [
+     "Khoản 7% tốt hơn vì số tiền lãi nhận về lớn hơn",
+     "Khoản 4% tốt hơn vì lãi suất thực dương khoảng 3%",
+     "Hai khoản ngang nhau vì chênh lệch đều là 3 điểm",
+     "Không thể so sánh vì hai năm có mức giá khác nhau"
+    ],
+    "a": 1,
+    "why": "Lãi suất thực của khoản 7% là khoảng âm 2%, của khoản 4% là khoảng dương 3%. Số tiền lãi danh nghĩa lớn hơn không có nghĩa là sức mua tăng nhiều hơn."
+   },
+   {
+    "q": "Trong nghiên cứu năm 1997, đa số trả lời đúng rằng Ann khá hơn về kinh tế nhưng lại cho rằng Barbara hạnh phúc hơn. Điều này cho thấy gì về ảo giác tiền tệ?",
+    "o": [
+     "Người ta không biết cách trừ lạm phát khỏi mức tăng lương danh nghĩa của mình",
+     "Lạm phát thấp luôn làm người lao động kém hài lòng hơn với thu nhập",
+     "Người ta tính được giá trị thực nhưng cảm nhận vẫn theo số danh nghĩa",
+     "Mức tăng lương danh nghĩa mới là thước đo đúng của phúc lợi kinh tế"
+    ],
+    "a": 2,
+    "why": "71% tính đúng khi được hỏi về kinh tế, nên vấn đề không phải thiếu năng lực tính toán. Ảo giác nằm ở chỗ con số danh nghĩa chi phối cảm nhận và quyết định khi không được nhắc."
+   },
+   {
+    "q": "Theo thí nghiệm của Fehr và Tyran (2001), vì sao giá điều chỉnh chậm sau cú sốc tiền tệ khi thông tin được trình bày bằng số danh nghĩa?",
+    "o": [
+     "Vì mỗi người đoán người khác bị ảo giác nên không dám đổi giá trước",
+     "Vì người chơi không được thông báo về cú sốc tiền tệ đã xảy ra",
+     "Vì chi phí in lại bảng giá trong thí nghiệm được đặt ở mức rất cao",
+     "Vì người chơi bị cấm thay đổi giá trong các vòng đầu thí nghiệm"
+    ],
+    "a": 0,
+    "why": "Nghiên cứu cho thấy tác động chủ yếu đến từ kỳ vọng về hành vi của người khác, không phải từ sai sót tính toán cá nhân. Thí nghiệm không có chi phí đổi giá hay lệnh cấm đổi giá."
+   },
+   {
+    "q": "Anh Minh vay mua nhà với lãi suất cố định 10%/năm trong 5 năm. Nếu lạm phát thực tế cao hơn nhiều so với mức hai bên dự kiến lúc ký, ai được lợi về giá trị thực?",
+    "o": [
+     "Ngân hàng, vì thu được lãi suất danh nghĩa cao hơn hẳn mặt bằng cũ",
+     "Không ai, vì hợp đồng lãi suất cố định miễn nhiễm với lạm phát",
+     "Ngân hàng, vì giá trị căn nhà thế chấp tăng theo lạm phát",
+     "Anh Minh, vì gánh nợ thực giảm khi tiền mất giá nhanh hơn dự kiến"
+    ],
+    "a": 3,
+    "why": "Với lãi suất cố định, lạm phát cao hơn kỳ vọng làm giảm giá trị thực của các khoản trả nợ, chuyển của cải từ người cho vay sang người vay. Lãi suất danh nghĩa không đổi nên ngân hàng không thu thêm."
+   },
+   {
+    "q": "Vì sao lãi suất thực của một khoản tiền gửi kỳ hạn 12 tháng không thể biết chắc vào ngày gửi?",
+    "o": [
+     "Vì ngân hàng có quyền đổi lãi suất danh nghĩa bất cứ lúc nào",
+     "Vì lạm phát của 12 tháng tới lúc đó mới chỉ là kỳ vọng",
+     "Vì cơ quan thống kê không công bố chỉ số giá tiêu dùng",
+     "Vì lãi suất thực chỉ áp dụng cho khoản vay, không cho tiền gửi"
+    ],
+    "a": 1,
+    "why": "Lãi suất danh nghĩa đã biết, nhưng lạm phát của kỳ hạn sắp tới thì chưa. Lãi suất thực lúc gửi chỉ là ước tính dựa trên lạm phát kỳ vọng."
+   },
+   {
+    "q": "Một gia đình chi phần lớn thu nhập cho học phí và tiền thuê nhà, hai khoản tăng giá nhanh hơn mức bình quân. Dùng chỉ số giá tiêu dùng chung để tính lãi suất thực cho họ sẽ dẫn đến điều gì?",
+    "o": [
+     "Đánh giá thấp lãi suất thực mà gia đình này nhận được",
+     "Cho kết quả đúng vì chỉ số chung áp dụng cho mọi hộ",
+     "Đánh giá cao lãi suất thực mà gia đình này nhận được",
+     "Không ảnh hưởng vì lãi suất thực không phụ thuộc giá cả"
+    ],
+    "a": 2,
+    "why": "Giỏ chi tiêu của họ tăng giá nhanh hơn giỏ bình quân, nên lạm phát họ gặp cao hơn con số công bố và lãi suất thực của họ thấp hơn mức tính theo chỉ số chung."
+   }
+  ],
+  "think": {
+   "q": "Hãy lấy mức thu nhập của bạn ba năm trước và hiện nay. Sau khi điều chỉnh theo lạm phát, thu nhập thực của bạn thay đổi bao nhiêu, và con số đó có khác với cảm nhận của bạn không?",
+   "pts": [
+    "Nêu được mức tăng danh nghĩa và ước tính lạm phát cộng dồn của ba năm, có ghi nguồn số liệu lạm phát.",
+    "Tính mức thay đổi thực bằng cách chia chỉ số thu nhập cho chỉ số giá, không chỉ trừ thô từng năm.",
+    "Xét xem giỏ chi tiêu của bản thân có tăng giá khác với giỏ bình quân không.",
+    "So sánh kết quả với cảm nhận ban đầu và nhận diện chỗ mình đã nghĩ theo số danh nghĩa."
+   ]
+  }
+ },
+ {
+  "id": "tc-02",
+  "dom": "tc",
+  "title": "Có lãi vẫn phá sản: vì sao lợi nhuận không phải là tiền",
+  "q": "Một doanh nghiệp báo lãi nhiều năm liền, vẫn trả cổ tức đều, rồi nộp đơn phá sản. Báo cáo kết quả kinh doanh đã bỏ sót điều gì?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Vấn đề: vụ W. T. Grant",
+    "p": [
+     "W. T. Grant từng là một trong những chuỗi bán lẻ lớn nhất nước Mỹ và nộp đơn phá sản năm 1975. Điều khiến giới phân tích chú ý là công ty báo lãi và trả cổ tức gần như đến sát ngày sụp đổ. James Largay và Clyde Stickney (1980) dựng lại dòng tiền của công ty từ báo cáo tài chính công khai và nhận thấy: trong phần lớn thập niên trước khi phá sản, hoạt động kinh doanh của Grant **tiêu tiền ròng** chứ không tạo ra tiền. Các tỷ số tài chính truyền thống chỉ bắt đầu xấu đi rõ từ khoảng năm 1970–1971, còn dòng tiền từ hoạt động kinh doanh đã phát tín hiệu sớm hơn nhiều năm [1].",
+     "Trường hợp này đặt ra câu hỏi mà nhiều người làm kinh doanh ít khi tự hỏi: lợi nhuận trên sổ sách và tiền trong tài khoản khác nhau ở đâu, và khoảng cách đó có thể lớn đến mức nào."
+    ]
+   },
+   {
+    "h": "Lập luận: kế toán dồn tích tách lợi nhuận khỏi tiền",
+    "p": [
+     "Báo cáo kết quả kinh doanh được lập theo nguyên tắc dồn tích (accrual): doanh thu ghi nhận khi hàng đã giao, không phải khi tiền về; chi phí ghi nhận khi phát sinh, không phải khi chi tiền. Vì vậy có bốn khoảng chênh quen thuộc. Bán chịu tạo ra doanh thu và lợi nhuận nhưng tiền nằm ở khoản phải thu. Mua hàng tồn kho tốn tiền ngay nhưng chỉ thành chi phí khi hàng được bán. Trả nợ gốc làm tiền ra khỏi tài khoản nhưng không phải là chi phí. Ngược lại, khấu hao là chi phí nhưng không làm tiền đi ra.",
+     "Richards và Laughlin (1980) gộp các khoảng chênh này thành một thước đo: **chu kỳ chuyển đổi tiền mặt** (cash conversion cycle), bằng số ngày tồn kho cộng số ngày thu tiền, trừ số ngày được nợ nhà cung cấp [4]. Lấy một ví dụ giả định: doanh nghiệp giữ hàng 45 ngày, cho khách nợ 60 ngày, được nhà cung cấp cho nợ 30 ngày. Chu kỳ là 75 ngày, nghĩa là mỗi đồng giá vốn phải được tài trợ trong 75 ngày trước khi quay về. Nếu doanh thu tăng gấp đôi, lượng tiền bị giam trong chu kỳ này cũng tăng gấp đôi. Đây là lý do một doanh nghiệp tăng trưởng nhanh và có lãi có thể cạn tiền nhanh hơn một doanh nghiệp đứng yên.",
+     "Chuẩn mực kế toán vì thế yêu cầu một báo cáo riêng cho tiền. Chuẩn mực quốc tế IAS 7 và chuẩn mực Việt Nam số 24 (ban hành theo Quyết định 165/2002/QĐ-BTC) chia dòng tiền thành ba nhóm: từ hoạt động kinh doanh, hoạt động đầu tư và hoạt động tài chính [5][6]. Grant bù phần tiền thiếu hụt từ kinh doanh bằng dòng tiền tài chính, tức là vay thêm, cho đến khi không vay được nữa [1]."
+    ]
+   },
+   {
+    "h": "Bằng chứng thống kê",
+    "p": [
+     "William Beaver (1966) so sánh 79 doanh nghiệp thất bại với 79 doanh nghiệp không thất bại cùng ngành và cùng quy mô. Trong các tỷ số được thử, tỷ số dòng tiền trên tổng nợ phân biệt hai nhóm tốt nhất: tỷ lệ phân loại sai khoảng 13% ở một năm trước khi thất bại và khoảng 22% ở năm năm trước đó [2]. Cần lưu ý «dòng tiền» của Beaver là một ước lượng thô, bằng lợi nhuận ròng cộng khấu hao, chưa phải dòng tiền kinh doanh theo cách tính hiện nay."
+    ]
+   },
+   {
+    "h": "Phản biện: dòng tiền cũng không phải thước đo hoàn hảo",
+    "p": [
+     "Từ vụ Grant, dễ đi đến kết luận «chỉ tiền mới là thật». Bằng chứng không ủng hộ kết luận đó. Patricia Dechow (1994) cho thấy trong các khoảng thời gian ngắn như một quý hay một năm, lợi nhuận kế toán gắn với kết quả hoạt động của doanh nghiệp (đo bằng tỷ suất sinh lợi cổ phiếu) chặt hơn dòng tiền. Lý do là dòng tiền ngắn hạn bị nhiễu bởi vấn đề thời điểm và ghép nối: một kỳ mua nhiều hàng hay đầu tư máy móc làm tiền giảm mạnh dù hoạt động vẫn tốt. Các khoản dồn tích tồn tại chính là để sửa độ nhiễu này [3].",
+     "Dòng tiền cũng có thể bị làm đẹp: trì hoãn trả nhà cung cấp hoặc bán khoản phải thu vào cuối kỳ đều làm dòng tiền kinh doanh tăng tạm thời. Ngoài ra, dòng tiền kinh doanh âm là bình thường ở một doanh nghiệp trẻ đang mở rộng, miễn là nguồn tài trợ còn. Hai thước đo vì vậy bổ sung cho nhau: lợi nhuận trả lời câu hỏi mô hình kinh doanh có tạo giá trị không, dòng tiền trả lời câu hỏi doanh nghiệp có sống được đến lúc thu giá trị đó không."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Khi đọc báo cáo của một doanh nghiệp, kể cả của chính mình, hãy đặt lợi nhuận sau thuế cạnh lưu chuyển tiền thuần từ hoạt động kinh doanh trong nhiều năm liền. Lợi nhuận dương kéo dài đi cùng dòng tiền kinh doanh âm kéo dài là dấu hiệu cần giải thích. Tiếp theo, xem khoản phải thu và hàng tồn kho có tăng nhanh hơn doanh thu không, và phần thiếu hụt đang được bù bằng nguồn nào.",
+     "Trước một kế hoạch tăng trưởng, hãy tính chu kỳ chuyển đổi tiền mặt và ước lượng lượng tiền cần thêm cho mỗi đồng doanh thu tăng. Với doanh nghiệp nhỏ, một bảng dự báo thu chi theo tuần thường cho biết thời điểm thiếu tiền sớm hơn nhiều so với báo cáo lãi lỗ hằng tháng."
+    ]
+   }
+  ],
+  "keys": [
+   "Lợi nhuận được ghi nhận theo nguyên tắc dồn tích nên có thể khác xa lượng tiền thực thu, thực chi trong kỳ.",
+   "W. T. Grant báo lãi gần đến ngày phá sản năm 1975 trong khi hoạt động kinh doanh tiêu tiền ròng suốt nhiều năm trước đó.",
+   "Chu kỳ chuyển đổi tiền mặt càng dài thì tăng trưởng càng ngốn tiền, nên doanh nghiệp có lãi vẫn có thể cạn tiền khi lớn nhanh.",
+   "Trong ngắn hạn, lợi nhuận phản ánh kết quả hoạt động tốt hơn dòng tiền (Dechow, 1994); hai thước đo phải được đọc cùng nhau."
+  ],
+  "terms": [
+   {
+    "t": "Kế toán dồn tích (accrual accounting)",
+    "d": "Cách ghi nhận doanh thu và chi phí vào kỳ chúng phát sinh, không phụ thuộc thời điểm thu hay chi tiền."
+   },
+   {
+    "t": "Dòng tiền từ hoạt động kinh doanh (operating cash flow)",
+    "d": "Lượng tiền thuần mà hoạt động kinh doanh chính tạo ra hoặc tiêu tốn trong một kỳ."
+   },
+   {
+    "t": "Chu kỳ chuyển đổi tiền mặt (cash conversion cycle)",
+    "d": "Số ngày tồn kho cộng số ngày thu tiền trừ số ngày trả tiền nhà cung cấp."
+   },
+   {
+    "t": "Vốn lưu động (working capital)",
+    "d": "Phần vốn nằm trong hàng tồn kho và khoản phải thu sau khi trừ các khoản phải trả ngắn hạn."
+   },
+   {
+    "t": "Khấu hao (depreciation)",
+    "d": "Chi phí phân bổ giá trị tài sản cố định qua các kỳ, làm giảm lợi nhuận nhưng không làm tiền đi ra trong kỳ đó."
+   }
+  ],
+  "src": [
+   {
+    "c": "Largay, J. A., & Stickney, C. P. (1980). Cash Flows, Ratio Analysis and the W. T. Grant Company Bankruptcy. Financial Analysts Journal, 36(4), 51–54.",
+    "u": "https://doi.org/10.2469/faj.v36.n4.51"
+   },
+   {
+    "c": "Beaver, W. H. (1966). Financial Ratios as Predictors of Failure. Journal of Accounting Research, 4 (Supplement: Empirical Research in Accounting), 71–111.",
+    "u": "https://doi.org/10.2307/2490171"
+   },
+   {
+    "c": "Dechow, P. M. (1994). Accounting earnings and cash flows as measures of firm performance: The role of accounting accruals. Journal of Accounting and Economics, 18(1), 3–42.",
+    "u": "https://doi.org/10.1016/0165-4101(94)90016-7"
+   },
+   {
+    "c": "Richards, V. D., & Laughlin, E. J. (1980). A Cash Conversion Cycle Approach to Liquidity Analysis. Financial Management, 9(1), 32–38."
+   },
+   {
+    "c": "International Accounting Standards Board. IAS 7 Statement of Cash Flows. IFRS Foundation."
+   },
+   {
+    "c": "Bộ Tài chính (2002). Chuẩn mực kế toán Việt Nam số 24 «Báo cáo lưu chuyển tiền tệ», ban hành theo Quyết định số 165/2002/QĐ-BTC ngày 31/12/2002."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một công ty phân phối có lãi, doanh thu tăng 80% trong năm, khách hàng được trả chậm 90 ngày còn nhà cung cấp đòi trả trong 15 ngày. Rủi ro tài chính lớn nhất trong năm đó là gì?",
+    "o": [
+     "Lợi nhuận kế toán chuyển sang âm vì doanh thu tăng quá nhanh",
+     "Thiếu tiền trả nợ đến hạn vì vốn bị giam trong khoản phải thu",
+     "Khấu hao tài sản tăng mạnh làm tiền mặt của công ty sụt giảm nhanh",
+     "Hàng tồn kho bị ghi nhận thành chi phí sớm hơn so với dự kiến"
+    ],
+    "a": 1,
+    "why": "Chu kỳ chuyển đổi tiền mặt dài cộng với tăng trưởng nhanh làm nhu cầu vốn lưu động phình ra dù công ty vẫn có lãi. Khấu hao không làm tiền đi ra, và tăng doanh thu không tự làm lợi nhuận âm."
+   },
+   {
+    "q": "Khoản nào sau đây làm tiền của doanh nghiệp giảm trong kỳ nhưng không xuất hiện như một chi phí trên báo cáo kết quả kinh doanh?",
+    "o": [
+     "Trích khấu hao cho dây chuyền máy móc đang dùng",
+     "Trả lương tháng cho nhân viên bộ phận bán hàng",
+     "Trả nợ gốc của một khoản vay ngân hàng đến hạn",
+     "Ghi nhận giá vốn của lô hàng vừa giao cho khách"
+    ],
+    "a": 2,
+    "why": "Trả nợ gốc là dòng tiền ra thuộc hoạt động tài chính, không phải chi phí. Khấu hao thì ngược lại: là chi phí nhưng không chi tiền; lương và giá vốn đều là chi phí."
+   },
+   {
+    "q": "Theo Dechow (1994), vì sao trong khoảng thời gian ngắn lợi nhuận kế toán phản ánh kết quả hoạt động tốt hơn dòng tiền?",
+    "o": [
+     "Vì các khoản dồn tích giảm nhiễu do lệch thời điểm thu chi",
+     "Vì dòng tiền không được kiểm toán còn lợi nhuận thì có",
+     "Vì lợi nhuận không thể bị ban lãnh đạo điều chỉnh theo ý muốn",
+     "Vì dòng tiền chỉ có ý nghĩa với doanh nghiệp sắp phá sản"
+    ],
+    "a": 0,
+    "why": "Dòng tiền ngắn hạn biến động mạnh theo thời điểm mua hàng, đầu tư, thu tiền; dồn tích ghép doanh thu với chi phí tương ứng nên bớt nhiễu. Nghiên cứu không nói lợi nhuận miễn nhiễm với điều chỉnh."
+   },
+   {
+    "q": "Một doanh nghiệp có lợi nhuận dương 5 năm liền nhưng dòng tiền kinh doanh âm cả 5 năm, phần thiếu được bù bằng vay nợ tăng dần. Mô tả này giống nhất với trường hợp nào trong bài?",
+    "o": [
+     "Doanh nghiệp trẻ có dòng tiền âm tạm thời trong năm đầu mở rộng",
+     "Doanh nghiệp làm đẹp dòng tiền bằng cách chậm trả nhà cung cấp",
+     "Doanh nghiệp có chu kỳ chuyển đổi tiền mặt âm nhờ thu tiền trước",
+     "Công ty W. T. Grant trước khi nộp đơn phá sản vào năm 1975"
+    ],
+    "a": 3,
+    "why": "Largay và Stickney mô tả đúng mô thức này ở Grant: lãi trên sổ, kinh doanh tiêu tiền ròng nhiều năm, sống nhờ vay. Dòng tiền âm kéo dài 5 năm khác với thiếu hụt tạm thời của doanh nghiệp mới mở rộng."
+   },
+   {
+    "q": "Doanh nghiệp A giữ hàng 30 ngày, thu tiền sau 40 ngày, trả nhà cung cấp sau 50 ngày. Chu kỳ chuyển đổi tiền mặt của A là bao nhiêu và có ý nghĩa gì?",
+    "o": [
+     "120 ngày, nên A cần vốn lưu động rất lớn cho mỗi vòng hàng",
+     "20 ngày, nên A phải tự tài trợ 20 ngày cho mỗi vòng hàng",
+     "Âm 20 ngày, nên nhà cung cấp tài trợ toàn bộ vòng hàng của A",
+     "70 ngày, vì chỉ cần cộng ngày tồn kho và ngày thu tiền"
+    ],
+    "a": 1,
+    "why": "30 + 40 − 50 = 20 ngày. Phải trừ số ngày được nợ nhà cung cấp, vì đó là phần vòng hàng do người khác tài trợ."
+   },
+   {
+    "q": "Cuối quý, một công ty hoãn toàn bộ khoản trả nhà cung cấp sang đầu quý sau. Báo cáo quý đó sẽ thay đổi thế nào?",
+    "o": [
+     "Lợi nhuận tăng vì chi phí mua hàng được dời sang quý sau",
+     "Dòng tiền đầu tư tăng vì công ty giữ lại được nhiều tiền hơn",
+     "Dòng tiền kinh doanh tăng tạm thời, lợi nhuận không đổi",
+     "Dòng tiền kinh doanh và lợi nhuận đều giảm trong quý đó"
+    ],
+    "a": 2,
+    "why": "Chậm trả làm khoản phải trả tăng, tiền ở lại nên dòng tiền kinh doanh đẹp hơn trong kỳ, nhưng chi phí đã ghi nhận theo dồn tích nên lợi nhuận không đổi. Đây là ví dụ dòng tiền cũng có thể bị làm đẹp."
+   }
+  ],
+  "think": {
+   "q": "Chọn một doanh nghiệp bạn hiểu rõ (nơi bạn làm việc, hoặc việc kinh doanh của chính bạn). Nếu doanh thu tăng gấp đôi trong 12 tháng tới, tiền sẽ bị giam thêm ở đâu và lấy nguồn nào để bù?",
+   "pts": [
+    "Ước lượng được ba thành phần của chu kỳ chuyển đổi tiền mặt: ngày tồn kho, ngày thu tiền, ngày trả nhà cung cấp.",
+    "Tính sơ bộ lượng vốn lưu động tăng thêm khi doanh thu gấp đôi.",
+    "Chỉ ra nguồn bù cụ thể (lợi nhuận giữ lại, vay, đàm phán lại điều khoản thanh toán) và giới hạn của từng nguồn.",
+    "Phân biệt được câu hỏi «có lãi không» với câu hỏi «có đủ tiền đến lúc thu được lãi không»."
+   ]
+  }
+ },
+ {
+  "id": "tc-03",
+  "dom": "tc",
+  "title": "Ngân hàng không «cho vay lại tiền gửi»: tiền được tạo ra như thế nào",
+  "q": "Khi ngân hàng giải ngân cho bạn một tỷ đồng, một tỷ đó được lấy từ tài khoản của ai? Câu trả lời của chính các ngân hàng trung ương khác với điều phần lớn chúng ta từng học.",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: hai câu chuyện về ngân hàng",
+    "p": [
+     "Câu chuyện quen thuộc: ngân hàng là trung gian. Người gửi mang tiền đến, ngân hàng giữ lại một phần dự trữ rồi cho người khác vay phần còn lại. Tiền vay được gửi tiếp vào hệ thống, lại được cho vay tiếp, và lượng tiền nở ra theo «số nhân tiền».",
+     "Năm 2014, ba chuyên gia của Ngân hàng Trung ương Anh là Michael McLeay, Amar Radia và Ryland Thomas viết trong tập san chính thức của ngân hàng rằng mô tả này đảo ngược trình tự thực tế. Theo họ, khi ngân hàng cho vay, nó đồng thời tạo ra một khoản tiền gửi tương ứng trong tài khoản của người vay, và bằng cách đó tạo ra tiền mới. Tiền gửi ngân hàng chiếm khoảng 97% lượng tiền rộng đang lưu hành ở Anh vào thời điểm đó [1]. Ngân hàng Trung ương Đức đưa ra mô tả tương tự trong báo cáo tháng 4 năm 2017 [2]."
+    ]
+   },
+   {
+    "h": "Lập luận: khoản vay tạo ra tiền gửi",
+    "p": [
+     "Xét bút toán. Khi duyệt khoản vay một tỷ đồng, ngân hàng ghi thêm một tài sản (khoản cho vay một tỷ) và đồng thời ghi thêm một khoản nợ (số dư tiền gửi một tỷ của người vay). Bảng cân đối dài ra ở cả hai phía. Không có tài khoản của người gửi nào bị trừ đi. Tiền gửi của bạn ở ngân hàng, xét về pháp lý và kế toán, là **khoản nợ của ngân hàng đối với bạn**, không phải một xấp tiền được cất riêng chờ đem cho vay.",
+     "Richard Werner (2014) thử kiểm tra trực tiếp điều này. Ông vay 200.000 euro từ một ngân hàng hợp tác nhỏ ở Đức và, với sự đồng ý của ngân hàng, theo dõi sổ sách nội bộ trong lúc giải ngân. Ông ghi nhận rằng ngân hàng không chuyển tiền từ tài khoản nào khác và không kiểm tra số dư dự trữ trước khi ghi có cho người vay [3].",
+     "Chiều ngược lại cũng đúng: khi người vay trả nợ, tiền gửi bị xóa cùng với khoản vay, và lượng tiền giảm đi [1]. Do đó tốc độ tăng tín dụng và tốc độ tăng cung tiền gắn chặt với nhau."
+    ]
+   },
+   {
+    "h": "Giới hạn: ngân hàng không in tiền vô hạn",
+    "p": [
+     "Chính bài của Ngân hàng Trung ương Anh nêu ba nhóm ràng buộc [1]. Một là lợi nhuận và cạnh tranh: tiền gửi vừa tạo ra sẽ được người vay chi tiêu và chảy sang ngân hàng khác, buộc ngân hàng phải có dự trữ hoặc huy động vốn để thanh toán, với chi phí do lãi suất điều hành của ngân hàng trung ương chi phối. Hai là quy định an toàn, đặc biệt là yêu cầu vốn: mỗi khoản vay mới đòi một lượng vốn chủ sở hữu tương ứng. Ở Việt Nam, Thông tư 41/2016/TT-NHNN (áp dụng từ năm 2020) đặt tỷ lệ an toàn vốn tối thiểu 8% [5]. Ba là nhu cầu: phải có người đủ điều kiện muốn vay, và hộ gia đình hay doanh nghiệp có thể dùng tiền mới để trả nợ cũ, làm tiền biến mất.",
+     "James Tobin đã nêu ý tương tự từ năm 1963: ngân hàng không có một «cây bút thần» tạo tiền không giới hạn; quy mô của chúng bị chặn bởi chi phí và lợi suất như mọi định chế tài chính khác [4]."
+    ]
+   },
+   {
+    "h": "Phản biện và phần còn tranh luận",
+    "p": [
+     "Giới học thuật ít tranh cãi về bút toán, nhưng tranh cãi về ý nghĩa. Một phía cho rằng với từng ngân hàng riêng lẻ, mô tả «trung gian» vẫn dùng được, vì ngân hàng nào cho vay mà không giữ được nguồn vốn thì sẽ mất thanh khoản. Phía kia, tiêu biểu là Jakab và Kumhof (2015), cho rằng khác biệt là thực chất: trong mô hình mà ngân hàng tạo tiền, tín dụng có thể tăng và giảm đột ngột hơn nhiều so với mô hình ngân hàng chỉ luân chuyển tiền tiết kiệm sẵn có [6].",
+     "Thử nghiệm của Werner cũng có giới hạn: một khoản vay, tại một ngân hàng nhỏ. Nó minh họa được cơ chế ghi sổ nhưng không đo được các ràng buộc ở quy mô hệ thống."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Thứ nhất, khi đọc tin về tăng trưởng tín dụng, có thể hiểu đó cũng là tin về lượng tiền trong nền kinh tế. Ngân hàng Nhà nước Việt Nam nhiều năm điều hành bằng chỉ tiêu tăng trưởng tín dụng giao cho từng ngân hàng; dưới góc nhìn của bài này, đó là một cách kiểm soát trực tiếp tốc độ tạo tiền.",
+     "Thứ hai, số dư tài khoản của bạn là một lời hứa trả tiền của ngân hàng. Độ an toàn của nó phụ thuộc vào chất lượng tài sản của ngân hàng, vốn chủ sở hữu, và các lớp bảo vệ của nhà nước như giám sát và bảo hiểm tiền gửi. Thứ ba, giai đoạn tín dụng tăng nhanh thường đi kèm sức mua mới đổ vào những thứ được mua bằng tiền vay; đây là mối liên hệ sẽ gặp lại khi bàn về đòn bẩy và khủng hoảng."
+    ]
+   }
+  ],
+  "keys": [
+   "Khi ngân hàng thương mại cho vay, nó ghi đồng thời một khoản cho vay và một khoản tiền gửi mới; tiền mới được tạo ra từ bút toán đó.",
+   "Phần lớn tiền trong nền kinh tế hiện đại là tiền gửi ngân hàng, và tiền này biến mất khi khoản vay được trả.",
+   "Việc tạo tiền bị giới hạn bởi lợi nhuận, yêu cầu vốn, nhu cầu vay và lãi suất điều hành, không phải bởi lượng tiền gửi có sẵn.",
+   "Tiền gửi là khoản nợ của ngân hàng đối với người gửi, nên độ an toàn của nó phụ thuộc vào sức khỏe của ngân hàng và các cơ chế bảo vệ."
+  ],
+  "terms": [
+   {
+    "t": "Tiền rộng (broad money)",
+    "d": "Tổng tiền mặt ngoài ngân hàng và tiền gửi của hộ gia đình, doanh nghiệp tại hệ thống ngân hàng."
+   },
+   {
+    "t": "Số nhân tiền (money multiplier)",
+    "d": "Mô hình giáo khoa cho rằng lượng tiền gửi bằng một bội số cố định của lượng dự trữ do ngân hàng trung ương cung cấp."
+   },
+   {
+    "t": "Dự trữ (reserves)",
+    "d": "Tiền của ngân hàng thương mại gửi tại ngân hàng trung ương, dùng để thanh toán giữa các ngân hàng."
+   },
+   {
+    "t": "Tỷ lệ an toàn vốn (capital adequacy ratio)",
+    "d": "Tỷ lệ giữa vốn tự có và tài sản đã điều chỉnh theo rủi ro mà ngân hàng phải duy trì trên mức tối thiểu."
+   },
+   {
+    "t": "Trung gian quỹ cho vay (intermediation of loanable funds)",
+    "d": "Quan niệm coi ngân hàng chỉ nhận tiền tiết kiệm có sẵn rồi chuyển cho người vay."
+   }
+  ],
+  "src": [
+   {
+    "c": "McLeay, M., Radia, A., & Thomas, R. (2014). Money creation in the modern economy. Bank of England Quarterly Bulletin, 2014 Q1, 14–27.",
+    "u": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+   },
+   {
+    "c": "Deutsche Bundesbank (2017). The role of banks, non-banks and the central bank in the money creation process. Monthly Report, April 2017, 13–33."
+   },
+   {
+    "c": "Werner, R. A. (2014). Can banks individually create money out of nothing? The theories and the empirical evidence. International Review of Financial Analysis, 36, 1–19.",
+    "u": "https://doi.org/10.1016/j.irfa.2014.07.015"
+   },
+   {
+    "c": "Tobin, J. (1963). Commercial Banks as Creators of «Money». Cowles Foundation Discussion Paper No. 159, Yale University."
+   },
+   {
+    "c": "Ngân hàng Nhà nước Việt Nam (2016). Thông tư số 41/2016/TT-NHNN ngày 30/12/2016 quy định tỷ lệ an toàn vốn đối với ngân hàng, chi nhánh ngân hàng nước ngoài (hiệu lực từ 01/01/2020)."
+   },
+   {
+    "c": "Jakab, Z., & Kumhof, M. (2015). Banks are not intermediaries of loanable funds — and why this matters. Bank of England Working Paper No. 529."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Ngân hàng X duyệt và giải ngân khoản vay 2 tỷ đồng vào tài khoản của khách tại chính ngân hàng X. Ngay sau bút toán, bảng cân đối của X thay đổi thế nào?",
+    "o": [
+     "Tài sản không đổi, chỉ chuyển từ dự trữ sang cho vay",
+     "Tài sản tăng 2 tỷ và nợ phải trả tăng 2 tỷ",
+     "Tiền gửi của khách hàng khác giảm tổng cộng 2 tỷ",
+     "Vốn chủ sở hữu của ngân hàng tăng thêm 2 tỷ"
+    ],
+    "a": 1,
+    "why": "Khoản cho vay là tài sản mới, số dư tiền gửi của người vay là khoản nợ mới; hai phía cùng tăng. Không tài khoản nào của người gửi khác bị trừ, và vốn chủ sở hữu không đổi."
+   },
+   {
+    "q": "Theo bài của Ngân hàng Trung ương Anh (2014), điều gì xảy ra với lượng tiền khi một doanh nghiệp dùng số dư tiền gửi để trả hết khoản vay ngân hàng?",
+    "o": [
+     "Lượng tiền không đổi vì tiền chỉ chuyển về ngân hàng",
+     "Lượng tiền tăng vì ngân hàng có thêm nguồn để cho vay",
+     "Lượng tiền giảm vì tiền gửi và khoản vay cùng bị xóa",
+     "Lượng tiền giảm vì ngân hàng trung ương thu hồi dự trữ"
+    ],
+    "a": 2,
+    "why": "Trả nợ là quá trình ngược của tạo tiền: khoản vay và khoản tiền gửi tương ứng cùng biến mất khỏi bảng cân đối. Ngân hàng không «nhận lại» tiền để cho vay tiếp theo nghĩa trung gian."
+   },
+   {
+    "q": "Ràng buộc nào sau đây KHÔNG nằm trong các giới hạn chính đối với việc tạo tiền mà bài học nêu?",
+    "o": [
+     "Số tiền gửi tiết kiệm mà ngân hàng đã nhận trước đó",
+     "Yêu cầu vốn chủ sở hữu tương ứng với mỗi khoản vay",
+     "Chi phí huy động chịu chi phối của lãi suất điều hành",
+     "Số người đủ điều kiện và đang có nhu cầu vay thêm"
+    ],
+    "a": 0,
+    "why": "Theo cơ chế «khoản vay tạo ra tiền gửi», ngân hàng không cần có sẵn tiền gửi mới cho vay được. Các giới hạn thực là lợi nhuận, vốn, nhu cầu vay và chính sách lãi suất."
+   },
+   {
+    "q": "Vì sao một ngân hàng riêng lẻ vẫn phải quan tâm đến huy động vốn dù nó tạo ra tiền gửi khi cho vay?",
+    "o": [
+     "Vì pháp luật cấm ghi có vào tài khoản người vay khi chưa có tiền gửi tương ứng",
+     "Vì tiền gửi do cho vay tạo ra không được tính là tiền trong nền kinh tế",
+     "Vì người vay bị buộc giữ nguyên số dư tại chính ngân hàng đã cho vay",
+     "Vì người vay chi tiêu, tiền chảy sang ngân hàng khác và phải thanh toán"
+    ],
+    "a": 3,
+    "why": "Khi tiền gửi mới được chuyển sang ngân hàng khác, ngân hàng cho vay phải thanh toán bằng dự trữ, nên cần nguồn vốn với chi phí hợp lý. Đây là lý do mô tả «trung gian» vẫn có giá trị ở cấp từng ngân hàng."
+   },
+   {
+    "q": "Jakab và Kumhof (2015) cho rằng coi ngân hàng là nơi tạo tiền thay vì trung gian dẫn đến dự báo khác nào về tín dụng?",
+    "o": [
+     "Tín dụng luôn tăng đều theo tốc độ tiết kiệm của dân cư",
+     "Tín dụng có thể tăng giảm đột ngột hơn mô hình trung gian",
+     "Tín dụng không chịu ảnh hưởng của lãi suất điều hành",
+     "Tín dụng chỉ thay đổi khi ngân hàng trung ương bơm dự trữ"
+    ],
+    "a": 1,
+    "why": "Trong mô hình tạo tiền, ngân hàng không phải chờ tiết kiệm tích lũy dần nên tín dụng có thể nhảy vọt hoặc co lại nhanh. Hai mô hình vì thế cho dự báo khác nhau về chu kỳ tín dụng."
+   },
+   {
+    "q": "Thử nghiệm của Werner (2014) với một khoản vay tại một ngân hàng nhỏ chứng minh được điều gì và chưa chứng minh được điều gì?",
+    "o": [
+     "Chứng minh số nhân tiền đúng, chưa đo được tỷ lệ dự trữ",
+     "Chứng minh ngân hàng tạo tiền vô hạn, chưa xét đến lãi suất",
+     "Minh họa cơ chế ghi sổ, chưa đo ràng buộc ở cấp hệ thống",
+     "Minh họa vai trò trung gian, chưa xét đến yêu cầu vốn"
+    ],
+    "a": 2,
+    "why": "Werner quan sát được ngân hàng không chuyển tiền từ tài khoản khác khi giải ngân. Nhưng một khoản vay ở một ngân hàng không cho biết các giới hạn về vốn, thanh khoản và chính sách vận hành ra sao trên toàn hệ thống."
+   }
+  ],
+  "think": {
+   "q": "Giả sử tín dụng toàn hệ thống tăng nhanh trong hai năm liền. Dựa trên cơ chế tạo tiền, bạn dự đoán điều gì sẽ xảy ra với lĩnh vực bạn đang làm việc hoặc với loại tài sản mà người quanh bạn hay vay để mua?",
+   "pts": [
+    "Nối được tăng trưởng tín dụng với việc sức mua mới được tạo ra, không chỉ là tiết kiệm cũ đổi chủ.",
+    "Chỉ ra kênh cụ thể mà tiền vay đi vào lĩnh vực hoặc tài sản được nêu.",
+    "Xét đến chiều ngược lại: điều gì xảy ra khi tín dụng chậm lại và người vay trả nợ.",
+    "Nêu được ít nhất một ràng buộc (vốn, lãi suất, chỉ tiêu tín dụng) có thể làm dự đoán sai."
+   ]
+  }
+ },
+ {
+  "id": "tc-04",
+  "dom": "tc",
+  "title": "Vì sao các ngân hàng trung ương nhắm lạm phát 2% chứ không phải 0%",
+  "q": "Nếu lạm phát làm tiền mất giá, sao các ngân hàng trung ương lớn lại cố tình giữ giá cả tăng khoảng 2% mỗi năm thay vì đứng yên? Và con số 2 từ đâu ra?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: «ổn định giá» mà giá vẫn tăng",
+    "p": [
+     "Cục Dự trữ Liên bang Mỹ, Ngân hàng Trung ương châu Âu, Ngân hàng Trung ương Anh và Ngân hàng Trung ương Nhật Bản đều có nhiệm vụ ổn định giá cả, và đều định nghĩa mục tiêu đó là lạm phát khoảng 2% một năm. Với mức 2%, giá cả tăng gấp đôi sau khoảng 35 năm. Vì sao «ổn định» lại không có nghĩa là 0%?",
+     "Câu trả lời gồm hai phần. Phần thứ nhất là ba lập luận kinh tế giải thích vì sao một mức lạm phát dương, thấp có thể tốt hơn mức 0. Phần thứ hai ít người biết hơn: con số 2 không sinh ra từ một công thức tối ưu."
+    ]
+   },
+   {
+    "h": "Ba lập luận cho một mức lạm phát dương",
+    "p": [
+     "**Sai số đo lường.** Chỉ số giá tiêu dùng khó theo kịp việc hàng hóa cải thiện chất lượng và người mua đổi sang hàng thay thế. Ủy ban Boskin, do Thượng viện Mỹ lập, ước tính năm 1996 rằng chỉ số giá tiêu dùng của Mỹ khi đó thổi phồng lạm phát khoảng 1,1 điểm phần trăm mỗi năm [1]. Nếu thước đo lệch lên, lạm phát đo được bằng 0 có thể là giảm phát trên thực tế.",
+     "**Tiền lương danh nghĩa khó giảm.** Doanh nghiệp rất ngại cắt lương danh nghĩa, và người lao động phản ứng mạnh với việc đó. Khi lạm phát bằng 0, cách duy nhất để giảm lương thực ở những ngành đang suy yếu là cắt lương danh nghĩa; nếu không cắt được, doanh nghiệp sa thải. George Akerlof, William Dickens và George Perry (1996) lập luận rằng một chút lạm phát cho phép lương thực điều chỉnh mà không phải cắt lương danh nghĩa, và mô hình của họ cho thấy giữ lạm phát ở mức 0 làm tỷ lệ thất nghiệp cao hơn một cách lâu dài [2].",
+     "**Giới hạn dưới của lãi suất.** Lãi suất danh nghĩa khó xuống sâu dưới 0. Lãi suất danh nghĩa bình thường xấp xỉ lãi suất thực cộng lạm phát, nên lạm phát mục tiêu càng thấp thì ngân hàng trung ương càng có ít chỗ để cắt lãi suất khi suy thoái. Sau khủng hoảng 2008, khi lãi suất ở nhiều nước chạm mức sàn, Olivier Blanchard và các đồng tác giả tại Quỹ Tiền tệ Quốc tế (2010) nêu câu hỏi liệu có nên nâng mục tiêu lên 4% để có thêm dư địa [3]."
+    ]
+   },
+   {
+    "h": "Con số 2 đến từ đâu",
+    "p": [
+     "New Zealand là nước đầu tiên áp dụng lạm phát mục tiêu chính thức. Thỏa thuận mục tiêu chính sách đầu tiên, ký tháng 3 năm 1990, đặt khoảng 0–2% [5]. Các nước khác lần lượt chọn những con số gần đó, và 2% dần trở thành thông lệ; Cục Dự trữ Liên bang Mỹ chỉ công bố chính thức mục tiêu 2% vào tháng 1 năm 2012. Nói cách khác, 2% là một **quy ước đã ổn định qua thực hành**: đủ thấp để người dân không phải bận tâm về giá cả trong quyết định hằng ngày, đủ cao để tránh ba rủi ro trên."
+    ]
+   },
+   {
+    "h": "Phản biện và phần còn tranh luận",
+    "p": [
+     "Mức tối ưu vẫn là câu hỏi mở. Đề xuất 4% của Blanchard và cộng sự bị phản bác bởi Olivier Coibion, Yuriy Gorodnichenko và Johannes Wieland (2012). Trong mô hình của họ, ngay cả khi tính đến giới hạn dưới của lãi suất, mức lạm phát tối ưu vẫn thấp hơn 2%. Lý do: chi phí của lạm phát (giá cả giữa các doanh nghiệp bị méo vì mỗi nơi đổi giá vào một lúc khác nhau) phải trả hằng năm, còn các đợt lãi suất chạm sàn thì hiếm [4].",
+     "Ba lập luận ở trên cũng có giới hạn riêng. Ước tính của Ủy ban Boskin là cho nước Mỹ giữa thập niên 1990, và phương pháp tính chỉ số giá đã được sửa nhiều kể từ đó. Mức độ cứng nhắc của tiền lương khác nhau giữa các nước và các thời kỳ. Còn dư địa lãi suất phụ thuộc vào lãi suất thực cân bằng, một đại lượng không quan sát trực tiếp được."
+    ]
+   },
+   {
+    "h": "Vận dụng: đọc con số của Việt Nam",
+    "p": [
+     "Việt Nam không theo khuôn khổ lạm phát mục tiêu chính thức. Quốc hội đặt chỉ tiêu chỉ số giá tiêu dùng cho từng năm; chẳng hạn Nghị quyết 103/2023/QH15 đặt mức 4–4,5% cho năm 2024. Thực tế, chỉ số giá tiêu dùng bình quân tăng 3,63% năm 2024 và 3,31% năm 2025 [6]. Chỉ tiêu này vận hành như một mức trần cần kiểm soát hơn là một điểm đích đối xứng như 2% ở các nước phát triển.",
+     "Với người đi làm, ba hệ quả đáng nhớ. Một: mức tăng lương bằng đúng lạm phát là giữ nguyên, và ở môi trường lạm phát dương, không tăng lương chính là cách giảm lương thực mà ít gây phản ứng. Hai: mọi kế hoạch dài hạn tính bằng tiền, như học phí cho con sau 15 năm hay chi tiêu khi nghỉ hưu, cần được tính với giả định giá cả tăng đều chứ không đứng yên. Ba: khi nghe tin một nước rơi vào giảm phát, đó không phải tin tốt cho người đang có nợ, vì gánh nợ thực tăng lên."
+    ]
+   }
+  ],
+  "keys": [
+   "Mục tiêu lạm phát dương, thấp dựa trên ba lập luận: chỉ số giá đo lệch lên, lương danh nghĩa khó giảm, và lãi suất danh nghĩa khó xuống dưới 0.",
+   "Con số 2% là quy ước hình thành từ thực hành, bắt đầu với khoảng 0–2% của New Zealand năm 1990, không phải kết quả của một công thức tối ưu.",
+   "Mức tối ưu còn tranh luận: có đề xuất nâng lên 4% (Blanchard và cộng sự, 2010) và có nghiên cứu cho rằng mức tối ưu dưới 2% (Coibion và cộng sự, 2012).",
+   "Việt Nam đặt chỉ tiêu chỉ số giá tiêu dùng theo từng năm qua nghị quyết của Quốc hội; lạm phát bình quân thực tế là 3,63% năm 2024 và 3,31% năm 2025."
+  ],
+  "terms": [
+   {
+    "t": "Lạm phát mục tiêu (inflation targeting)",
+    "d": "Khuôn khổ chính sách trong đó ngân hàng trung ương công bố một mức lạm phát cụ thể và điều hành lãi suất để đạt mức đó."
+   },
+   {
+    "t": "Độ cứng chiều xuống của lương danh nghĩa (downward nominal wage rigidity)",
+    "d": "Hiện tượng tiền lương tính bằng tiền rất khó bị cắt giảm dù điều kiện kinh tế đòi hỏi."
+   },
+   {
+    "t": "Giới hạn dưới của lãi suất (zero lower bound)",
+    "d": "Tình trạng lãi suất danh nghĩa không thể hạ sâu dưới 0 nên chính sách tiền tệ thông thường mất dư địa."
+   },
+   {
+    "t": "Giảm phát (deflation)",
+    "d": "Mức giá chung giảm kéo dài, làm tăng giá trị thực của các khoản nợ."
+   },
+   {
+    "t": "Chỉ số giá tiêu dùng (CPI)",
+    "d": "Thước đo mức thay đổi giá của một giỏ hàng hóa và dịch vụ tiêu dùng đại diện."
+   }
+  ],
+  "src": [
+   {
+    "c": "Boskin, M. J., Dulberger, E. R., Gordon, R. J., Griliches, Z., & Jorgenson, D. W. (1996). Toward a More Accurate Measure of the Cost of Living. Final Report to the Senate Finance Committee from the Advisory Commission to Study the Consumer Price Index."
+   },
+   {
+    "c": "Akerlof, G. A., Dickens, W. T., & Perry, G. L. (1996). The Macroeconomics of Low Inflation. Brookings Papers on Economic Activity, 1996(1), 1–76."
+   },
+   {
+    "c": "Blanchard, O., Dell'Ariccia, G., & Mauro, P. (2010). Rethinking Macroeconomic Policy. IMF Staff Position Note SPN/10/03. International Monetary Fund."
+   },
+   {
+    "c": "Coibion, O., Gorodnichenko, Y., & Wieland, J. (2012). The Optimal Inflation Rate in New Keynesian Models: Should Central Banks Raise Their Inflation Targets in Light of the Zero Lower Bound? Review of Economic Studies, 79(4), 1371–1406.",
+    "u": "https://doi.org/10.1093/restud/rds013"
+   },
+   {
+    "c": "Reserve Bank of New Zealand (1990). Policy Targets Agreement, tháng 3 năm 1990 (ký theo Reserve Bank of New Zealand Act 1989)."
+   },
+   {
+    "c": "Cục Thống kê (2026). Thông cáo báo chí về tình hình giá tháng 12, quý IV và năm 2025; Quốc hội (2023). Nghị quyết số 103/2023/QH15 về Kế hoạch phát triển kinh tế – xã hội năm 2024.",
+    "u": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/01/thong-cao-bao-chi-ve-tinh-hinh-gia-thang-muoi-hai-quy-iv-va-nam-2025/"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một ngành đang suy yếu cần giảm 3% chi phí lương thực để giữ việc làm. Theo lập luận của Akerlof, Dickens và Perry, môi trường nào giúp điều chỉnh này diễn ra ít tổn thất việc làm nhất?",
+    "o": [
+     "Lạm phát 0%, vì người lao động dễ thấy rõ mức lương thực",
+     "Giảm phát 3%, vì giá giảm bù lại cho mức lương bị cắt",
+     "Lạm phát 3%, vì giữ nguyên lương danh nghĩa là đủ",
+     "Mọi môi trường như nhau, vì chỉ lương thực mới quan trọng"
+    ],
+    "a": 2,
+    "why": "Với lạm phát 3%, không tăng lương danh nghĩa đã làm lương thực giảm 3% mà không phải cắt lương danh nghĩa, việc mà doanh nghiệp và người lao động đều rất khó chấp nhận. Ở lạm phát 0 hoặc giảm phát, phải cắt lương danh nghĩa hoặc sa thải."
+   },
+   {
+    "q": "Nếu chỉ số giá tiêu dùng thổi phồng lạm phát thật khoảng 1 điểm phần trăm, thì việc đạt đúng «lạm phát đo được bằng 0» có nghĩa là gì?",
+    "o": [
+     "Giá cả thực tế đang giảm khoảng 1% mỗi năm",
+     "Giá cả thực tế đang tăng khoảng 1% mỗi năm",
+     "Giá cả thực tế đứng yên đúng như mục tiêu",
+     "Sai số đo lường tự triệt tiêu sau vài năm"
+    ],
+    "a": 0,
+    "why": "Thước đo lệch lên 1 điểm nghĩa là lạm phát thật bằng số đo trừ 1. Số đo bằng 0 tương ứng với giảm phát khoảng 1%, đây là lập luận sai số đo lường."
+   },
+   {
+    "q": "Vì sao mục tiêu lạm phát cao hơn lại cho ngân hàng trung ương nhiều dư địa hơn khi suy thoái?",
+    "o": [
+     "Vì lạm phát cao làm ngân sách nhà nước thu được nhiều thuế hơn",
+     "Vì lạm phát cao làm lãi suất thực cân bằng của nền kinh tế tăng lên",
+     "Vì lạm phát cao khiến người dân tiết kiệm nhiều hơn trước suy thoái",
+     "Vì lãi suất danh nghĩa bình thường cao hơn nên còn chỗ để cắt"
+    ],
+    "a": 3,
+    "why": "Lãi suất danh nghĩa xấp xỉ lãi suất thực cộng lạm phát, nên mục tiêu lạm phát cao hơn kéo mặt bằng lãi suất danh nghĩa lên xa mức sàn 0. Lạm phát mục tiêu không làm thay đổi lãi suất thực cân bằng."
+   },
+   {
+    "q": "Coibion, Gorodnichenko và Wieland (2012) phản bác đề xuất nâng mục tiêu lên 4% bằng lập luận nào?",
+    "o": [
+     "Giới hạn dưới của lãi suất danh nghĩa không hề tồn tại trên thực tế",
+     "Chi phí lạm phát phải trả hằng năm còn lãi suất chạm sàn thì hiếm",
+     "Tiền lương danh nghĩa trên thực tế rất dễ điều chỉnh giảm khi cần",
+     "Chỉ số giá tiêu dùng đã không còn sai số đo lường từ nhiều năm nay"
+    ],
+    "a": 1,
+    "why": "Họ so sánh một chi phí thường xuyên (méo mó giá do lạm phát) với một lợi ích chỉ phát huy trong những đợt hiếm khi lãi suất chạm sàn, và kết luận mức tối ưu trong mô hình dưới 2%. Họ không phủ nhận sự tồn tại của giới hạn dưới."
+   },
+   {
+    "q": "Nhận định nào mô tả đúng nhất nguồn gốc của con số 2% theo bài học?",
+    "o": [
+     "Đó là nghiệm duy nhất của một mô hình tối ưu được các nước thống nhất",
+     "Đó là mức do Quỹ Tiền tệ Quốc tế quy định cho mọi nước thành viên",
+     "Đó là quy ước hình thành dần từ thực hành, bắt đầu ở New Zealand",
+     "Đó là mức lạm phát trung bình của thế giới trong thế kỷ 20"
+    ],
+    "a": 2,
+    "why": "New Zealand chọn khoảng 0–2% năm 1990, các nước khác chọn con số gần đó và 2% thành thông lệ. Không có mô hình nào được đồng thuận cho ra đúng con số 2, và không có tổ chức quốc tế nào áp đặt."
+   },
+   {
+    "q": "Chị Lan có khoản vay mua nhà lãi suất cố định, thu nhập của chị thay đổi theo mặt bằng lương chung. Nếu nền kinh tế rơi vào giảm phát kéo dài, tình hình của chị thay đổi thế nào?",
+    "o": [
+     "Tốt lên, vì giá hàng hóa giảm nên chị dễ trả nợ hơn trước nhiều",
+     "Xấu đi, vì gánh nợ thực tăng trong khi thu nhập danh nghĩa giảm",
+     "Không đổi, vì lãi suất cố định đã khóa mọi rủi ro về giá cho chị",
+     "Tốt lên, vì ngân hàng buộc phải hạ lãi suất hợp đồng theo mức giá"
+    ],
+    "a": 1,
+    "why": "Số tiền nợ danh nghĩa cố định trong khi giá cả và thu nhập danh nghĩa giảm, nên phần thu nhập phải dành để trả nợ tăng lên. Lãi suất cố định khóa con số danh nghĩa chứ không khóa gánh nặng thực."
+   }
+  ],
+  "think": {
+   "q": "Chọn một mục tiêu tài chính dài hạn của bạn (ví dụ chi phí học đại học của con sau 15 năm). Mục tiêu đó thay đổi thế nào nếu bạn giả định giá tăng 2%, 4% hoặc 6% mỗi năm, và điều đó nói gì về kế hoạch hiện tại?",
+   "pts": [
+    "Tính được giá trị tương lai của mục tiêu theo ít nhất hai kịch bản lạm phát bằng lãi kép.",
+    "Giải thích vì sao chọn kịch bản đó, có dẫn số liệu lạm phát thực tế kèm năm.",
+    "Nhận ra khoản mục cụ thể (học phí, y tế, nhà ở) có thể tăng giá khác chỉ số chung.",
+    "Rút ra ít nhất một điều chỉnh cho kế hoạch tiết kiệm hoặc thu nhập hiện tại."
+   ]
+  }
+ },
+ {
+  "id": "tc-05",
+  "dom": "tc",
+  "title": "Rút tiền hàng loạt: vì sao nỗi sợ có thể tự biến thành sự thật",
+  "q": "Vì sao một tin đồn có thể làm một ngân hàng đổ trong hai ngày, và vì sao công cụ ngăn chặn hiệu quả nhất, bảo hiểm tiền gửi, lại có thể làm hệ thống rủi ro hơn?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Vấn đề: 42 tỷ đô la trong một ngày",
+    "p": [
+     "Ngày 9 tháng 3 năm 2023, khách hàng rút khoảng 42 tỷ đô la khỏi Silicon Valley Bank chỉ trong một ngày, và ngân hàng dự kiến hơn 100 tỷ đô la nữa sẽ bị rút vào hôm sau. Sáng 10 tháng 3, ngân hàng bị đóng cửa. Báo cáo rà soát của Cục Dự trữ Liên bang Mỹ (2023) ghi nhận đây là vụ rút tiền nhanh chưa từng có, và cuối năm 2022 khoảng 94% tiền gửi tại ngân hàng này nằm ngoài hạn mức bảo hiểm [4].",
+     "Điều đáng suy nghĩ là hành vi của từng người gửi. Mỗi người rút tiền đều hành động hợp lý. Nhưng tổng của những hành động hợp lý đó phá hủy chính thứ mà họ muốn bảo vệ."
+    ]
+   },
+   {
+    "h": "Lập luận: mô hình Diamond–Dybvig",
+    "p": [
+     "Douglas Diamond và Philip Dybvig (1983) giải thích hiện tượng này bằng một mô hình mà sau này góp phần đem lại cho họ giải Nobel Kinh tế năm 2022. Ngân hàng làm một việc hữu ích: nhận tiền gửi có thể rút bất cứ lúc nào và đem tài trợ cho những tài sản dài hạn, khó bán nhanh. Việc này gọi là **chuyển đổi kỳ hạn**. Nó hoạt động tốt chừng nào chỉ một phần nhỏ người gửi cần tiền cùng lúc.",
+     "Nhưng cấu trúc đó có hai trạng thái cân bằng. Ở trạng thái tốt, ai cần tiền thì rút, số còn lại yên tâm để lại. Ở trạng thái xấu, mọi người tin rằng người khác sẽ rút. Vì ngân hàng trả theo thứ tự ai đến trước được trước, và bán gấp tài sản dài hạn thì lỗ, nên người đến sau có thể không còn gì. Khi đó rút ngay là lựa chọn hợp lý của từng cá nhân, kể cả khi ngân hàng vốn lành mạnh. **Niềm tin tự biến thành sự thật** [1].",
+     "Trong mô hình, bảo hiểm tiền gửi do nhà nước bảo đảm loại bỏ trạng thái xấu: nếu chắc chắn được trả, không ai có lý do chạy đua. Một lời hứa đáng tin thậm chí không tốn chi phí, vì nó ngăn chính sự kiện phải chi trả [1]."
+    ]
+   },
+   {
+    "h": "Mặt trái: rủi ro đạo đức",
+    "p": [
+     "Người gửi được bảo hiểm không còn lý do theo dõi ngân hàng. Ngân hàng chấp nhận rủi ro cao vẫn huy động được vốn với giá rẻ. Aslı Demirgüç-Kunt và Enrica Detragiache (2002) kiểm tra điều này trên dữ liệu 61 nước giai đoạn 1980–1997. Kết quả: các nước có bảo hiểm tiền gửi công khai có xu hướng dễ gặp khủng hoảng ngân hàng hơn, rõ nhất ở nơi thể chế giám sát yếu, lãi suất đã được tự do hóa và phạm vi bảo hiểm rộng [2]. Bảo hiểm tiền gửi vì thế thường đi kèm hạn mức chi trả và giám sát an toàn: hạn mức giữ lại động lực giám sát cho người gửi lớn, giám sát thay cho phần kỷ luật thị trường đã mất."
+    ]
+   },
+   {
+    "h": "Phản biện: ai thực sự chạy?",
+    "p": [
+     "Mô hình gốc coi đợt rút tiền như một cơn hoảng loạn có thể nổ ra ở bất kỳ ngân hàng nào. Dữ liệu thực tế cho thấy bức tranh phức tạp hơn. Rajkamal Iyer và Manju Puri (2012) phân tích dữ liệu từng tài khoản tại một ngân hàng ở Ấn Độ gặp đợt rút tiền sau khi một ngân hàng khác trong vùng đổ vỡ. Người có số dư vượt hạn mức bảo hiểm dễ rút hơn; người có quan hệ lâu năm hoặc đang vay tại ngân hàng ít rút hơn; và hành vi rút lan theo mạng lưới quen biết. Bảo hiểm tiền gửi chỉ có tác dụng một phần [3].",
+     "Trường hợp Silicon Valley Bank cũng không phải hoảng loạn thuần túy. Theo báo cáo của Cục Dự trữ Liên bang, ngân hàng có khoản lỗ chưa ghi nhận lớn trên danh mục trái phiếu khi lãi suất tăng, và phụ thuộc nặng vào tiền gửi không được bảo hiểm của một nhóm khách hàng liên kết chặt với nhau [4]. Tin đồn hiếm khi là toàn bộ câu chuyện; nó thường khuếch đại một điểm yếu có thật."
+    ]
+   },
+   {
+    "h": "Vận dụng: đọc quy định của Việt Nam",
+    "p": [
+     "Ở Việt Nam, Luật Bảo hiểm tiền gửi số 111/2025/QH15 có hiệu lực từ ngày 1 tháng 5 năm 2026, thay thế Luật số 06/2012/QH13, và giao Thống đốc Ngân hàng Nhà nước quy định hạn mức trong từng thời kỳ [5]. Theo Thông tư 05/2026/TT-NHNN, từ ngày 13 tháng 7 năm 2026 hạn mức trả tiền bảo hiểm là 350 triệu đồng, tăng từ mức 125 triệu đồng áp dụng từ tháng 12 năm 2021. Hạn mức tính trên tổng các khoản tiền gửi được bảo hiểm của một người tại một tổ chức, gồm cả gốc và lãi [6].",
+     "Ba điều rút ra từ lý thuyết. Một: hạn mức là số tiền được bảo đảm theo luật; phần vượt hạn mức phụ thuộc vào kết quả xử lý tài sản của tổ chức đó, nên là phần chịu rủi ro. Hai: với người quản lý tiền của doanh nghiệp, số dư thường vượt xa mọi hạn mức, vì vậy câu hỏi thực tế là mức độ tập trung tiền ở một nơi và sức khỏe tài chính của nơi đó. Ba: khi nghe tin đồn, hãy tách hai câu hỏi mà mô hình Diamond–Dybvig chỉ ra: ngân hàng có vấn đề thật về tài sản không, và người khác có đang rút không. Hai câu hỏi này có câu trả lời độc lập, và cả hai đều quan trọng."
+    ]
+   }
+  ],
+  "keys": [
+   "Ngân hàng dùng tiền gửi rút được ngay để tài trợ tài sản dài hạn, nên luôn có một trạng thái cân bằng xấu, nơi ai cũng rút vì tin người khác sẽ rút.",
+   "Bảo hiểm tiền gửi đáng tin loại bỏ lý do chạy đua rút tiền, nhưng làm giảm động lực giám sát ngân hàng của người gửi (rủi ro đạo đức).",
+   "Nghiên cứu trên 61 nước cho thấy bảo hiểm tiền gửi làm tăng khả năng khủng hoảng ở nơi giám sát yếu, nên nó phải đi kèm hạn mức và giám sát an toàn.",
+   "Các đợt rút tiền thực tế thường khuếch đại một điểm yếu có thật, và người có tiền gửi vượt hạn mức là người rút trước.",
+   "Tại Việt Nam, hạn mức trả tiền bảo hiểm là 350 triệu đồng từ ngày 13/7/2026, tính trên tổng tiền gửi được bảo hiểm của một người tại một tổ chức."
+  ],
+  "terms": [
+   {
+    "t": "Rút tiền hàng loạt (bank run)",
+    "d": "Tình trạng nhiều người gửi cùng lúc rút tiền vì lo ngân hàng không còn khả năng chi trả."
+   },
+   {
+    "t": "Chuyển đổi kỳ hạn (maturity transformation)",
+    "d": "Việc ngân hàng dùng nguồn vốn ngắn hạn, rút được ngay để tài trợ tài sản dài hạn, kém thanh khoản."
+   },
+   {
+    "t": "Bảo hiểm tiền gửi (deposit insurance)",
+    "d": "Cơ chế bảo đảm hoàn trả tiền gửi đến một hạn mức khi tổ chức nhận tiền gửi mất khả năng chi trả."
+   },
+   {
+    "t": "Rủi ro đạo đức (moral hazard)",
+    "d": "Xu hướng chấp nhận rủi ro nhiều hơn khi hậu quả đã có bên khác gánh chịu."
+   },
+   {
+    "t": "Đa cân bằng (multiple equilibria)",
+    "d": "Tình huống trong đó cùng một hệ thống có thể dừng ở nhiều trạng thái ổn định khác nhau tùy vào kỳ vọng của các bên."
+   }
+  ],
+  "src": [
+   {
+    "c": "Diamond, D. W., & Dybvig, P. H. (1983). Bank Runs, Deposit Insurance, and Liquidity. Journal of Political Economy, 91(3), 401–419.",
+    "u": "https://doi.org/10.1086/261155"
+   },
+   {
+    "c": "Demirgüç-Kunt, A., & Detragiache, E. (2002). Does deposit insurance increase banking system stability? An empirical investigation. Journal of Monetary Economics, 49(7), 1373–1406."
+   },
+   {
+    "c": "Iyer, R., & Puri, M. (2012). Understanding Bank Runs: The Importance of Depositor-Bank Relationships and Networks. American Economic Review, 102(4), 1414–1445.",
+    "u": "https://doi.org/10.1257/aer.102.4.1414"
+   },
+   {
+    "c": "Board of Governors of the Federal Reserve System (2023). Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank. Washington, DC, tháng 4 năm 2023."
+   },
+   {
+    "c": "Quốc hội (2025). Luật Bảo hiểm tiền gửi số 111/2025/QH15, thông qua ngày 10/12/2025, hiệu lực từ 01/5/2026."
+   },
+   {
+    "c": "Ngân hàng Nhà nước Việt Nam (2026). Thông tư số 05/2026/TT-NHNN quy định hạn mức trả tiền bảo hiểm (350 triệu đồng, hiệu lực từ 13/7/2026); mức trước đó 125 triệu đồng theo Quyết định số 32/2021/QĐ-TTg."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Trong mô hình Diamond–Dybvig, vì sao một người gửi biết chắc ngân hàng lành mạnh vẫn có lý do hợp lý để rút tiền?",
+    "o": [
+     "Vì ngân hàng lành mạnh thường trả lãi suất thấp hơn nơi khác",
+     "Vì bảo hiểm tiền gửi chỉ chi trả cho những người đến rút tiền sớm nhất",
+     "Vì nếu người khác rút, tài sản bị bán lỗ và người đến sau mất tiền",
+     "Vì luật buộc người gửi phải rút khi ngân hàng bị đồn thổi"
+    ],
+    "a": 2,
+    "why": "Thứ tự chi trả «đến trước được trước» cộng với việc bán gấp tài sản dài hạn gây lỗ khiến quyết định tối ưu của mỗi người phụ thuộc vào dự đoán về người khác. Sức khỏe ban đầu của ngân hàng không đủ để loại bỏ trạng thái này."
+   },
+   {
+    "q": "Vì sao trong mô hình, một cam kết bảo hiểm tiền gửi hoàn toàn đáng tin có thể gần như không tốn chi phí?",
+    "o": [
+     "Vì nó loại bỏ lý do chạy đua nên sự kiện phải chi trả không xảy ra",
+     "Vì phí bảo hiểm do người gửi tiền trực tiếp đóng hằng tháng",
+     "Vì ngân hàng trung ương có thể in tiền để chi trả không giới hạn",
+     "Vì chỉ những ngân hàng đã phá sản mới được tham gia bảo hiểm tiền gửi"
+    ],
+    "a": 0,
+    "why": "Bảo hiểm đáng tin xóa trạng thái cân bằng xấu: không ai cần rút trước nên đợt rút do hoảng loạn không xảy ra và không phát sinh chi trả. Đây là kết quả trong mô hình; ngoài đời còn chi phí từ rủi ro đạo đức."
+   },
+   {
+    "q": "Kết quả của Demirgüç-Kunt và Detragiache (2002) hàm ý điều gì cho thiết kế bảo hiểm tiền gửi?",
+    "o": [
+     "Nên bỏ bảo hiểm tiền gửi vì nó luôn gây ra khủng hoảng",
+     "Nên bảo hiểm toàn bộ tiền gửi không giới hạn để tránh hoảng loạn",
+     "Chỉ nước có thu nhập cao mới nên áp dụng bảo hiểm tiền gửi",
+     "Cần hạn mức và giám sát mạnh để bù phần kỷ luật thị trường bị mất"
+    ],
+    "a": 3,
+    "why": "Nghiên cứu thấy tác động bất lợi mạnh nhất khi thể chế yếu và phạm vi bảo hiểm rộng, chứ không kết luận bảo hiểm luôn có hại. Hàm ý là giới hạn phạm vi và tăng giám sát, không phải bỏ hẳn hay bảo hiểm vô hạn."
+   },
+   {
+    "q": "Theo nghiên cứu của Iyer và Puri (2012), nhóm người gửi nào ít có khả năng rút tiền nhất trong một đợt rút tiền hàng loạt?",
+    "o": [
+     "Người có số dư lớn vượt xa hạn mức bảo hiểm tiền gửi",
+     "Người gắn bó lâu năm và đang có khoản vay tại ngân hàng",
+     "Người có nhiều người quen cũng gửi tiền tại ngân hàng đó",
+     "Người mới mở tài khoản tại ngân hàng trong thời gian gần"
+    ],
+    "a": 1,
+    "why": "Quan hệ lâu dài và quan hệ vay mượn với ngân hàng làm giảm khả năng rút. Ngược lại, số dư vượt hạn mức và có người quen đã rút đều làm tăng khả năng rút."
+   },
+   {
+    "q": "Từ ngày 13/7/2026, một người có hai sổ tiết kiệm 300 triệu và 200 triệu đồng tại cùng một ngân hàng thuộc diện được bảo hiểm. Nếu ngân hàng đó mất khả năng chi trả, số tiền được bảo đảm theo hạn mức là bao nhiêu?",
+    "o": [
+     "500 triệu đồng, vì mỗi sổ đều nằm dưới hạn mức 350 triệu",
+     "125 triệu đồng, vì hạn mức này áp dụng cho từng người gửi tiền",
+     "350 triệu đồng, vì hạn mức tính trên tổng tiền gửi tại một tổ chức",
+     "700 triệu đồng, vì mỗi sổ tiết kiệm được hưởng trọn một hạn mức riêng"
+    ],
+    "a": 2,
+    "why": "Hạn mức 350 triệu đồng tính trên tổng tiền gửi được bảo hiểm (gồm gốc và lãi) của một người tại một tổ chức, không tính theo từng sổ. Mức 125 triệu là hạn mức cũ."
+   },
+   {
+    "q": "Báo cáo về Silicon Valley Bank cho thấy đợt rút tiền năm 2023 khác với «hoảng loạn thuần túy» trong mô hình gốc ở điểm nào?",
+    "o": [
+     "Người rút chủ yếu là người gửi nhỏ có toàn bộ tiền gửi được bảo hiểm",
+     "Đợt rút diễn ra chậm trong nhiều tháng nên cơ quan giám sát dễ kiểm soát hơn",
+     "Ngân hàng không nắm giữ tài sản dài hạn nào đáng kể trên bảng cân đối",
+     "Ngân hàng có lỗ thật trên trái phiếu và phụ thuộc tiền gửi ngoài hạn mức"
+    ],
+    "a": 3,
+    "why": "Báo cáo nêu khoản lỗ chưa ghi nhận lớn và tỷ lệ tiền gửi không được bảo hiểm khoảng 94%, tức là có điểm yếu thật để tin đồn khuếch đại. Đợt rút diễn ra trong hai ngày và do người gửi lớn dẫn đầu."
+   }
+  ],
+  "think": {
+   "q": "Hãy nhìn vào nơi bạn hoặc doanh nghiệp của bạn đang giữ tiền. Phần nào nằm trong hạn mức được bảo đảm, phần nào vượt, và bạn dựa vào đâu để đánh giá rủi ro của phần vượt?",
+   "pts": [
+    "Xác định được tổng tiền gửi tại từng tổ chức và so với hạn mức hiện hành, có ghi rõ văn bản và thời điểm hiệu lực.",
+    "Phân biệt phần được bảo đảm theo luật với phần phụ thuộc vào kết quả xử lý tài sản.",
+    "Nêu được ít nhất hai nguồn thông tin công khai để đánh giá sức khỏe của tổ chức nhận tiền gửi.",
+    "Nhận ra mâu thuẫn giữa lợi ích cá nhân (rút sớm) và ổn định chung, và vai trò của bảo hiểm trong việc gỡ mâu thuẫn đó."
+   ]
+  }
+ },
+ {
+  "id": "tc-06",
+  "dom": "tc",
+  "title": "Bộ ba bất khả thi: vì sao không thể vừa giữ tỷ giá vừa tự quyết lãi suất",
+  "q": "Năm 2022 lạm phát ở Việt Nam thấp, vậy mà lãi suất điều hành vẫn phải tăng hai lần liên tiếp sau khi Mỹ tăng lãi suất. Điều gì trói tay chính sách tiền tệ của một nền kinh tế mở?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: lãi suất trong nước, quyết định ở nơi khác?",
+    "p": [
+     "Năm 2022, Cục Dự trữ Liên bang Mỹ nâng lãi suất từ gần 0 lên trên 4% để chống lạm phát của Mỹ. Tại Việt Nam, chỉ số giá tiêu dùng bình quân năm đó chỉ tăng 3,15%, thấp hơn chỉ tiêu Quốc hội đặt ra. Dù vậy, tháng 10 năm 2022 Ngân hàng Nhà nước nới biên độ tỷ giá giao ngay từ ±3% lên ±5%, và trong hai tháng 9 và 10 nâng các lãi suất điều hành hai lần, mỗi lần 1 điểm phần trăm.",
+     "Nếu chỉ nhìn lạm phát trong nước, các quyết định này khó hiểu. Chúng trở nên dễ hiểu khi đặt vào một ràng buộc mà mọi nền kinh tế mở đều gặp: **bộ ba bất khả thi** (impossible trinity, hay trilemma)."
+    ]
+   },
+   {
+    "h": "Lập luận: ba mục tiêu, chỉ chọn được hai",
+    "p": [
+     "Từ các mô hình của Robert Mundell (1963) và Marcus Fleming (1962), kinh tế học quốc tế rút ra rằng một nước không thể đồng thời có cả ba điều sau: tỷ giá cố định, dòng vốn tự do qua biên giới, và chính sách tiền tệ độc lập (tự đặt lãi suất theo nhu cầu trong nước) [1][2].",
+     "Cơ chế như sau. Giả sử vốn di chuyển tự do và tỷ giá được cam kết giữ cố định. Nếu lãi suất trong nước thấp hơn lãi suất đô la, nhà đầu tư bán nội tệ để mua đô la hưởng lãi cao hơn mà không sợ rủi ro tỷ giá. Để giữ tỷ giá, ngân hàng trung ương phải bán dự trữ ngoại hối, và dự trữ thì có hạn. Rốt cuộc phải nhượng một trong ba: nâng lãi suất theo nước ngoài (bỏ độc lập tiền tệ), để tỷ giá trượt (bỏ tỷ giá cố định), hoặc hạn chế dòng vốn (bỏ tự do vốn).",
+     "Mỗi cặp lựa chọn đều có ví dụ. Hồng Kông neo tỷ giá với đô la Mỹ và mở cửa vốn, nên lãi suất đi theo Mỹ. Mỹ, Nhật Bản và khu vực đồng euro chọn tự do vốn và độc lập tiền tệ, chấp nhận tỷ giá thả nổi. Trung Quốc trong nhiều thập niên giữ tỷ giá được quản lý chặt và chính sách tiền tệ riêng bằng cách kiểm soát dòng vốn."
+    ]
+   },
+   {
+    "h": "Bằng chứng lịch sử",
+    "p": [
+     "Maurice Obstfeld, Jay Shambaugh và Alan Taylor (2005) kiểm tra bộ ba này trên dữ liệu hơn 130 năm, từ thời bản vị vàng đến sau hệ thống Bretton Woods. Kết quả phù hợp với lý thuyết: ở những nước neo tỷ giá và mở cửa vốn, lãi suất trong nước bám theo lãi suất của nước mà họ neo vào chặt hơn rõ rệt so với các nước thả nổi; còn trong thời Bretton Woods, khi kiểm soát vốn phổ biến, các nước neo tỷ giá vẫn giữ được mức độ tự chủ lãi suất đáng kể [3]."
+    ]
+   },
+   {
+    "h": "Phản biện: bộ ba hay chỉ còn bộ đôi?",
+    "p": [
+     "Hélène Rey (2015) nêu một phản biện có ảnh hưởng lớn. Bà chỉ ra rằng dòng vốn, tín dụng và giá tài sản trên toàn cầu dao động cùng nhau theo một **chu kỳ tài chính toàn cầu**, gắn với chính sách tiền tệ của Mỹ. Chu kỳ này tác động đến điều kiện tín dụng ở các nước bất kể chế độ tỷ giá. Theo bà, lựa chọn thực tế là một «bộ đôi»: muốn có chính sách tiền tệ độc lập thì phải quản lý tài khoản vốn, dù tỷ giá thả nổi hay không [4].",
+     "Obstfeld, Jonathan Ostry và Mahvash Qureshi (2019) trả lời bằng dữ liệu các nền kinh tế mới nổi: tỷ giá linh hoạt không cách ly hoàn toàn, nhưng các nước có tỷ giá linh hoạt chịu tác động từ điều kiện tài chính toàn cầu lên tín dụng và giá nhà trong nước nhẹ hơn các nước neo tỷ giá [5]. Tranh luận vì thế là về mức độ: tỷ giá thả nổi là tấm đệm tốt đến đâu, chứ không phải có đệm hay không."
+    ]
+   },
+   {
+    "h": "Vận dụng: đọc lại trường hợp Việt Nam",
+    "p": [
+     "Việt Nam không đứng ở góc nào của tam giác mà ở khoảng giữa. Từ ngày 4 tháng 1 năm 2016, theo Quyết định 2730/QĐ-NHNN, Ngân hàng Nhà nước công bố tỷ giá trung tâm hằng ngày, tham chiếu diễn biến thị trường ngoại tệ liên ngân hàng, tỷ giá của một số đồng tiền đối tác lớn và các cân đối vĩ mô; tỷ giá giao dịch được dao động trong một biên độ quanh mức này [6]. Dòng vốn được mở một phần, và dự trữ ngoại hối đóng vai trò đệm.",
+     "Nhìn lại năm 2022 qua lăng kính này: khi chênh lệch lãi suất với đô la mở rộng và áp lực dồn lên tỷ giá, cơ quan điều hành dùng cùng lúc nhiều van. Nới biên độ là nhượng một phần ổn định tỷ giá. Nâng lãi suất là nhượng một phần độc lập tiền tệ. Bán ngoại tệ là dùng đệm dự trữ. Không van nào miễn phí.",
+     "Với người đi làm và doanh nghiệp, bộ ba này là công cụ đọc tin. Khi lãi suất đô la tăng mạnh, có thể dự liệu trước rằng áp lực sẽ xuất hiện ở ít nhất một trong ba nơi: tỷ giá, lãi suất trong nước, hoặc quy định về ngoại hối. Doanh nghiệp có doanh thu bằng tiền đồng và nợ bằng đô la chịu rủi ro ở van thứ nhất; doanh nghiệp vay tiền đồng lãi suất thả nổi chịu rủi ro ở van thứ hai. Biết mình đang đứng cạnh van nào là bước đầu của quản trị rủi ro."
+    ]
+   }
+  ],
+  "keys": [
+   "Một nước không thể đồng thời có tỷ giá cố định, dòng vốn tự do và chính sách tiền tệ độc lập; phải nhượng ít nhất một phần của một trong ba.",
+   "Dữ liệu hơn 130 năm cho thấy nước neo tỷ giá và mở cửa vốn có lãi suất bám theo nước mà họ neo vào chặt hơn nước thả nổi.",
+   "Hélène Rey cho rằng chu kỳ tài chính toàn cầu khiến tỷ giá thả nổi không đủ bảo vệ; nghiên cứu sau đó cho thấy tỷ giá linh hoạt vẫn giảm được một phần tác động.",
+   "Việt Nam ở vị trí trung gian: tỷ giá trung tâm có biên độ, vốn mở một phần, dự trữ ngoại hối làm đệm; năm 2022 cả ba van đều được dùng.",
+   "Khi lãi suất đô la tăng mạnh, áp lực sẽ lộ ra ở tỷ giá, lãi suất trong nước hoặc quy định ngoại hối."
+  ],
+  "terms": [
+   {
+    "t": "Bộ ba bất khả thi (impossible trinity, trilemma)",
+    "d": "Nguyên lý cho rằng không thể cùng lúc duy trì tỷ giá cố định, tự do di chuyển vốn và chính sách tiền tệ độc lập."
+   },
+   {
+    "t": "Chính sách tiền tệ độc lập (monetary autonomy)",
+    "d": "Khả năng của ngân hàng trung ương đặt lãi suất theo điều kiện trong nước mà không phải bám theo nước khác."
+   },
+   {
+    "t": "Tỷ giá trung tâm",
+    "d": "Mức tỷ giá do Ngân hàng Nhà nước Việt Nam công bố hằng ngày làm cơ sở cho biên độ giao dịch của các tổ chức tín dụng."
+   },
+   {
+    "t": "Chu kỳ tài chính toàn cầu (global financial cycle)",
+    "d": "Sự dao động cùng chiều của dòng vốn, tín dụng và giá tài sản giữa các nước, gắn với điều kiện tiền tệ của nước trung tâm."
+   },
+   {
+    "t": "Dự trữ ngoại hối (foreign exchange reserves)",
+    "d": "Tài sản bằng ngoại tệ do ngân hàng trung ương nắm giữ, có thể bán ra để hỗ trợ tỷ giá."
+   },
+   {
+    "t": "Kiểm soát vốn (capital controls)",
+    "d": "Các quy định hạn chế việc chuyển vốn vào hoặc ra khỏi một nước."
+   }
+  ],
+  "src": [
+   {
+    "c": "Mundell, R. A. (1963). Capital Mobility and Stabilization Policy under Fixed and Flexible Exchange Rates. Canadian Journal of Economics and Political Science, 29(4), 475–485."
+   },
+   {
+    "c": "Fleming, J. M. (1962). Domestic Financial Policies under Fixed and under Floating Exchange Rates. IMF Staff Papers, 9(3), 369–380."
+   },
+   {
+    "c": "Obstfeld, M., Shambaugh, J. C., & Taylor, A. M. (2005). The Trilemma in History: Tradeoffs among Exchange Rates, Monetary Policies, and Capital Mobility. Review of Economics and Statistics, 87(3), 423–438."
+   },
+   {
+    "c": "Rey, H. (2015). Dilemma not Trilemma: The Global Financial Cycle and Monetary Policy Independence. NBER Working Paper No. 21162.",
+    "u": "https://www.nber.org/papers/w21162"
+   },
+   {
+    "c": "Obstfeld, M., Ostry, J. D., & Qureshi, M. S. (2019). A Tie That Binds: Revisiting the Trilemma in Emerging Market Economies. Review of Economics and Statistics, 101(2), 279–293."
+   },
+   {
+    "c": "Ngân hàng Nhà nước Việt Nam (2015). Quyết định số 2730/QĐ-NHNN ngày 31/12/2015 về việc công bố tỷ giá trung tâm của Đồng Việt Nam với Đô la Mỹ, tỷ giá tính chéo của Đồng Việt Nam với một số ngoại tệ khác."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một nước cam kết neo cứng đồng nội tệ vào đô la Mỹ và cho phép vốn ra vào tự do. Khi Mỹ nâng lãi suất mạnh, theo bộ ba bất khả thi, điều gì gần như chắc chắn xảy ra nếu nước này giữ cả hai cam kết?",
+    "o": [
+     "Lãi suất trong nước giữ nguyên vì lạm phát trong nước thấp",
+     "Lãi suất trong nước phải tăng theo lãi suất của Mỹ",
+     "Đồng nội tệ tăng giá mạnh so với đồng đô la Mỹ ngay sau đó",
+     "Dự trữ ngoại hối tăng lên do vốn nước ngoài chảy vào"
+    ],
+    "a": 1,
+    "why": "Giữ tỷ giá cố định và vốn tự do nghĩa là từ bỏ độc lập tiền tệ: nếu không nâng lãi suất, vốn chảy ra và dự trữ cạn dần. Lạm phát trong nước thấp không gỡ được ràng buộc này."
+   },
+   {
+    "q": "Trung Quốc trong nhiều thập niên vừa quản lý chặt tỷ giá vừa có chính sách tiền tệ riêng. Theo bộ ba bất khả thi, điều đó đòi hỏi nhượng bộ ở đâu?",
+    "o": [
+     "Tự do di chuyển vốn qua biên giới",
+     "Quy mô dự trữ ngoại hối quốc gia",
+     "Mục tiêu tăng trưởng kinh tế dài hạn",
+     "Quyền in tiền của ngân hàng trung ương"
+    ],
+    "a": 0,
+    "why": "Giữ hai góc (tỷ giá ổn định và tiền tệ độc lập) thì phải bỏ góc thứ ba là tự do vốn, tức là kiểm soát dòng vốn. Dự trữ ngoại hối là công cụ hỗ trợ chứ không phải một góc của tam giác."
+   },
+   {
+    "q": "Lập luận «bộ đôi» của Hélène Rey khác với bộ ba truyền thống ở điểm nào?",
+    "o": [
+     "Bà cho rằng tỷ giá cố định luôn ưu việt hơn tỷ giá thả nổi",
+     "Bà cho rằng dòng vốn không ảnh hưởng đến lãi suất trong nước",
+     "Bà cho rằng tỷ giá thả nổi không đủ để giữ độc lập tiền tệ",
+     "Bà cho rằng chính sách của Mỹ không tác động ra ngoài nước Mỹ"
+    ],
+    "a": 2,
+    "why": "Rey lập luận rằng chu kỳ tài chính toàn cầu tác động đến điều kiện tín dụng ở mọi chế độ tỷ giá, nên muốn độc lập tiền tệ phải quản lý tài khoản vốn. Bà không nói tỷ giá cố định tốt hơn."
+   },
+   {
+    "q": "Tháng 10 năm 2022, Ngân hàng Nhà nước Việt Nam nới biên độ tỷ giá giao ngay từ ±3% lên ±5%. Xét theo bộ ba bất khả thi, đây là sự nhượng bộ ở mục tiêu nào?",
+    "o": [
+     "Độc lập của chính sách tiền tệ trong nước",
+     "Tự do di chuyển của các dòng vốn qua biên giới",
+     "An toàn của hệ thống các tổ chức tín dụng",
+     "Ổn định của tỷ giá so với đồng đô la Mỹ"
+    ],
+    "a": 3,
+    "why": "Nới biên độ cho phép tỷ giá dao động rộng hơn, tức là nhượng một phần mục tiêu ổn định tỷ giá. Việc nâng lãi suất điều hành cùng thời gian mới là nhượng bộ về độc lập tiền tệ."
+   },
+   {
+    "q": "Một doanh nghiệp Việt Nam có toàn bộ doanh thu bằng tiền đồng và một khoản nợ lớn bằng đô la Mỹ. Khi lãi suất đô la tăng mạnh, doanh nghiệp này chịu rủi ro trực tiếp nhất nếu cơ quan điều hành chọn cách nào?",
+    "o": [
+     "Nâng lãi suất điều hành của tiền đồng",
+     "Để tỷ giá tiền đồng so với đô la tăng lên",
+     "Bán dự trữ ngoại hối để giữ nguyên tỷ giá",
+     "Hạn chế dòng vốn ngắn hạn từ nước ngoài"
+    ],
+    "a": 1,
+    "why": "Nợ bằng đô la trong khi thu bằng tiền đồng nghĩa là khi tiền đồng mất giá, gánh nợ tính bằng tiền đồng tăng lên. Nâng lãi suất tiền đồng tác động trực tiếp hơn tới doanh nghiệp vay tiền đồng lãi suất thả nổi."
+   },
+   {
+    "q": "Kết quả của Obstfeld, Ostry và Qureshi (2019) ủng hộ nhận định nào?",
+    "o": [
+     "Tỷ giá linh hoạt cách ly hoàn toàn nền kinh tế khỏi biến động bên ngoài",
+     "Chế độ tỷ giá không liên quan gì đến điều kiện tín dụng trong nước",
+     "Tỷ giá linh hoạt giảm một phần tác động của điều kiện tài chính toàn cầu",
+     "Nước neo tỷ giá ít chịu ảnh hưởng của chu kỳ tài chính toàn cầu hơn nước thả nổi"
+    ],
+    "a": 2,
+    "why": "Nghiên cứu thấy nước có tỷ giá linh hoạt chịu tác động nhẹ hơn nước neo tỷ giá, nhưng không miễn nhiễm. Kết quả này nằm giữa bộ ba truyền thống và lập luận «bộ đôi»."
+   }
+  ],
+  "think": {
+   "q": "Thu nhập, khoản vay hoặc chi phí đầu vào của bạn (hay doanh nghiệp của bạn) nhạy cảm hơn với tỷ giá hay với lãi suất tiền đồng? Nếu lãi suất đô la tăng thêm 2 điểm phần trăm trong năm tới, kịch bản nào bất lợi nhất cho bạn?",
+   "pts": [
+    "Xác định được các khoản thu, chi, nợ gắn với ngoại tệ và các khoản gắn với lãi suất tiền đồng.",
+    "Mô tả được ba hướng phản ứng chính sách có thể xảy ra (tỷ giá, lãi suất, dự trữ hoặc quy định ngoại hối).",
+    "Chỉ ra kịch bản bất lợi nhất cho trường hợp của mình và giải thích cơ chế.",
+    "Nêu được ít nhất một cách giảm mức độ phụ thuộc vào kịch bản đó."
+   ]
+  }
+ },
+ {
+  "id": "tc-07",
+  "dom": "tc",
+  "title": "Ổn định sinh ra bất ổn: đòn bẩy và vì sao khủng hoảng tài chính lặp lại",
+  "q": "Sau mỗi cuộc khủng hoảng, ai cũng nói đã rút ra bài học. Vậy vì sao lịch sử tám thế kỷ vẫn ghi lại cùng một kịch bản, và tại sao chính những năm yên ổn lại là lúc rủi ro được tích tụ?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Vấn đề: «lần này khác»",
+    "p": [
+     "Carmen Reinhart và Kenneth Rogoff (2009) tập hợp dữ liệu về khủng hoảng tài chính ở 66 nước trong khoảng tám thế kỷ. Họ nhận thấy một mô thức lặp lại: nợ tăng nhanh, giá tài sản tăng, và ở đỉnh của mỗi đợt bùng nổ luôn có lập luận rằng các quy tắc cũ không còn áp dụng vì công nghệ mới, chính sách khôn ngoan hơn hay cấu trúc kinh tế đã đổi. Họ gọi đó là hội chứng «lần này khác» [2].",
+     "Câu hỏi là vì sao con người, với đầy đủ ký ức và số liệu, vẫn lặp lại. Lời giải thích có ảnh hưởng nhất không quy cho sự ngu ngốc hay lòng tham nhất thời, mà cho một cơ chế nằm sẵn trong chính sự ổn định."
+    ]
+   },
+   {
+    "h": "Lập luận: giả thuyết bất ổn tài chính của Minsky",
+    "p": [
+     "Hyman Minsky (1992) chia người đi vay thành ba loại theo quan hệ giữa dòng tiền và nghĩa vụ nợ. **Tài trợ phòng vệ** (hedge): dòng tiền đủ trả cả gốc lẫn lãi. **Tài trợ đầu cơ** (speculative): dòng tiền chỉ đủ trả lãi, gốc phải vay mới để đảo. **Tài trợ Ponzi**: dòng tiền không đủ trả cả lãi, người vay trông vào việc tài sản tăng giá để bán hoặc vay thêm [1].",
+     "Luận điểm trung tâm của ông: sau một thời gian dài yên ổn, những người thận trọng thấy mình kiếm ít hơn người mạo hiểm; người cho vay thấy nợ xấu thấp nên nới điều kiện; cơ cấu nợ của nền kinh tế dịch dần từ phòng vệ sang đầu cơ rồi Ponzi. Khi đó chỉ cần lãi suất tăng hoặc giá tài sản ngừng tăng, nhóm Ponzi phải bán tài sản, giá giảm, kéo theo nhóm đầu cơ. Theo cách diễn đạt thường được dùng để tóm tắt Minsky, **ổn định tự nó gây bất ổn** [1]."
+    ]
+   },
+   {
+    "h": "Số học của đòn bẩy",
+    "p": [
+     "Đòn bẩy là tỷ lệ giữa tổng tài sản và vốn tự có. Với đòn bẩy 10 lần, tài sản tăng 10% làm vốn tự có tăng gấp đôi, và tài sản giảm 10% xóa sạch vốn. Ủy ban Điều tra Khủng hoảng Tài chính của Mỹ (2011) ghi nhận rằng năm 2007, năm ngân hàng đầu tư lớn nhất nước Mỹ hoạt động với đòn bẩy, theo một cách đo, lên tới 40 trên 1; ở mức đó, tài sản mất giá chưa đến 3% là hết vốn [6].",
+     "Tobias Adrian và Hyun Song Shin (2010) chỉ ra một cơ chế khuếch đại. Ở các ngân hàng đầu tư Mỹ, đòn bẩy tăng khi bảng cân đối phình ra và giảm khi nó co lại. Khi giá tài sản tăng, vốn tự có tăng, định chế vay thêm để mua thêm tài sản, đẩy giá lên nữa. Khi giá giảm, quá trình chạy ngược: bán tài sản để giảm đòn bẩy, làm giá giảm sâu hơn [4]."
+    ]
+   },
+   {
+    "h": "Bằng chứng: khủng hoảng dự báo được đến đâu?",
+    "p": [
+     "Moritz Schularick và Alan Taylor (2012) dùng dữ liệu 14 nước phát triển từ 1870 đến 2008 và kết luận rằng tốc độ tăng tín dụng trong những năm trước đó là chỉ báo mạnh cho khủng hoảng tài chính [3]. Robin Greenwood, Samuel Hanson, Andrei Shleifer và Jakob Sørensen (2022), với dữ liệu sau Thế chiến II, cho con số cụ thể hơn: khi tín dụng và giá tài sản cùng tăng nhanh trong ba năm, xác suất bước vào khủng hoảng trong ba năm tiếp theo là khoảng 40%, so với khoảng 7% ở thời kỳ bình thường [5]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Con số 40% cần đọc cả hai chiều: nó cao gấp nhiều lần mức nền, nhưng cũng có nghĩa khoảng 60% số đợt bùng nổ như vậy không kết thúc bằng khủng hoảng trong ba năm. Chỉ báo cho biết rủi ro tăng, không cho biết thời điểm. Hành động quá sớm theo một cảnh báo sai cũng có chi phí, với cả cơ quan quản lý lẫn cá nhân.",
+     "Giả thuyết của Minsky chủ yếu là mô tả định tính; ông không đưa ra ngưỡng đo lường để biết nền kinh tế đang ở giai đoạn nào, nên khó kiểm định chặt chẽ. Một quan điểm đối lập coi khủng hoảng chủ yếu là hệ quả của những cú sốc bất ngờ, khó thấy trước; Greenwood và cộng sự viết bài của họ chính là để tranh luận với quan điểm này [5]. Ngoài ra, tín dụng tăng không phải lúc nào cũng xấu: ở nước đang phát triển, một phần mức tăng phản ánh hệ thống tài chính vươn tới những người trước đây không tiếp cận được vốn."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Phân loại của Minsky áp dụng được cho một hộ gia đình hay một doanh nghiệp. Với từng khoản nợ, hãy hỏi: thu nhập thường xuyên có đủ trả cả gốc lẫn lãi không, hay chỉ đủ trả lãi, hay việc trả nợ đang dựa vào kỳ vọng tài sản tăng giá? Câu trả lời cho biết bạn đang ở loại nào, và loại đó có thể đổi khi lãi suất thả nổi tăng.",
+     "Số học đòn bẩy cũng vậy. Mua một tài sản bằng 30% vốn tự có và 70% vốn vay là đòn bẩy khoảng 3,3 lần: giá giảm 20% làm mất hai phần ba vốn tự có, trong khi nghĩa vụ trả nợ không đổi. Cuối cùng, khi nghe lập luận rằng một đợt tăng giá «lần này khác», bằng chứng của Reinhart và Rogoff gợi ý nên xem đó là tín hiệu để kiểm tra lại hai con số: tín dụng đang tăng nhanh đến đâu, và người mua đang trả nợ bằng dòng tiền hay bằng hy vọng."
+    ]
+   }
+  ],
+  "keys": [
+   "Minsky chia tài trợ thành phòng vệ, đầu cơ và Ponzi; thời kỳ yên ổn kéo dài đẩy cơ cấu nợ dịch dần về phía rủi ro.",
+   "Đòn bẩy khuếch đại cả lãi lẫn lỗ: ở mức 40 trên 1, tài sản giảm chưa đến 3% là hết vốn tự có.",
+   "Đòn bẩy của các định chế tài chính tăng khi giá tài sản lên và giảm khi giá xuống, tạo vòng xoáy khuếch đại theo cả hai chiều.",
+   "Tín dụng và giá tài sản cùng tăng nhanh nâng xác suất khủng hoảng trong ba năm lên khoảng 40% so với 7% lúc bình thường, nhưng không cho biết thời điểm.",
+   "Lập luận «lần này khác» xuất hiện ở đỉnh của hầu hết các đợt bùng nổ trong dữ liệu tám thế kỷ."
+  ],
+  "terms": [
+   {
+    "t": "Đòn bẩy (leverage)",
+    "d": "Tỷ lệ giữa tổng tài sản và vốn tự có, cho biết mức độ dùng vốn vay để nắm giữ tài sản."
+   },
+   {
+    "t": "Giả thuyết bất ổn tài chính (financial instability hypothesis)",
+    "d": "Luận điểm của Minsky rằng thời kỳ ổn định khuyến khích vay nợ rủi ro hơn và tự tạo ra mầm mống khủng hoảng."
+   },
+   {
+    "t": "Tài trợ Ponzi (Ponzi finance)",
+    "d": "Tình trạng dòng tiền của người vay không đủ trả cả lãi, phải dựa vào vay thêm hoặc bán tài sản tăng giá."
+   },
+   {
+    "t": "Tính thuận chu kỳ (procyclicality)",
+    "d": "Đặc tính của một yếu tố tài chính làm mạnh thêm cả pha đi lên lẫn pha đi xuống của chu kỳ."
+   },
+   {
+    "t": "Giảm đòn bẩy (deleveraging)",
+    "d": "Quá trình bán tài sản hoặc trả nợ để hạ tỷ lệ nợ so với vốn tự có."
+   }
+  ],
+  "src": [
+   {
+    "c": "Minsky, H. P. (1992). The Financial Instability Hypothesis. Working Paper No. 74, The Jerome Levy Economics Institute of Bard College.",
+    "u": "https://www.levyinstitute.org/pubs/wp74.pdf"
+   },
+   {
+    "c": "Reinhart, C. M., & Rogoff, K. S. (2009). This Time Is Different: Eight Centuries of Financial Folly. Princeton University Press."
+   },
+   {
+    "c": "Schularick, M., & Taylor, A. M. (2012). Credit Booms Gone Bust: Monetary Policy, Leverage Cycles, and Financial Crises, 1870–2008. American Economic Review, 102(2), 1029–1061.",
+    "u": "https://doi.org/10.1257/aer.102.2.1029"
+   },
+   {
+    "c": "Adrian, T., & Shin, H. S. (2010). Liquidity and leverage. Journal of Financial Intermediation, 19(3), 418–437."
+   },
+   {
+    "c": "Greenwood, R., Hanson, S. G., Shleifer, A., & Sørensen, J. A. (2022). Predictable Financial Crises. The Journal of Finance, 77(2), 863–921.",
+    "u": "https://www.nber.org/papers/w27396"
+   },
+   {
+    "c": "Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report: Final Report of the National Commission on the Causes of the Financial and Economic Crisis in the United States. Washington, DC: U.S. Government Printing Office."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một người mua căn hộ cho thuê bằng vốn vay. Tiền thuê thu được chỉ đủ trả lãi hằng tháng; đến hạn trả gốc, người này dự định vay khoản mới để trả khoản cũ. Theo phân loại của Minsky, đây là loại tài trợ nào?",
+    "o": [
+     "Tài trợ phòng vệ, vì có dòng tiền thuê đều đặn để trả lãi hằng tháng",
+     "Tài trợ Ponzi, vì người này dùng vốn vay để mua tài sản",
+     "Tài trợ đầu cơ, vì dòng tiền đủ trả lãi nhưng phải đảo nợ gốc",
+     "Không thuộc loại nào, vì đây là cá nhân chứ không phải doanh nghiệp"
+    ],
+    "a": 2,
+    "why": "Đủ trả lãi nhưng phải vay mới để trả gốc là tài trợ đầu cơ. Phòng vệ đòi dòng tiền trả được cả gốc; Ponzi là khi không đủ trả cả lãi. Phân loại áp dụng cho mọi người đi vay."
+   },
+   {
+    "q": "Một quỹ có vốn tự có 10 tỷ đồng và vay thêm 190 tỷ để nắm 200 tỷ tài sản. Tài sản phải giảm giá bao nhiêu thì vốn tự có bị xóa sạch?",
+    "o": [
+     "Khoảng 5%",
+     "Khoảng 10%",
+     "Khoảng 20%",
+     "Khoảng 50%"
+    ],
+    "a": 0,
+    "why": "Đòn bẩy là 200 chia 10 bằng 20 lần, nên mức giảm 1/20, tức 5% của 200 tỷ, bằng đúng 10 tỷ vốn tự có. Khoản nợ 190 tỷ không giảm theo giá tài sản."
+   },
+   {
+    "q": "Theo Adrian và Shin (2010), vì sao hành vi quản lý đòn bẩy của các định chế tài chính làm biến động giá tài sản mạnh hơn?",
+    "o": [
+     "Vì họ luôn bán tài sản khi giá tăng để chốt lời",
+     "Vì họ giữ nguyên quy mô bảng cân đối qua mọi giai đoạn",
+     "Vì họ chỉ dùng vốn tự có nên không bị ép trả nợ",
+     "Vì họ mua thêm khi giá tăng và bán ra khi giá giảm"
+    ],
+    "a": 3,
+    "why": "Khi giá tăng làm vốn tăng, định chế vay thêm để mua thêm; khi giá giảm, họ bán để giảm đòn bẩy. Hành vi này cùng chiều với giá nên khuếch đại biến động, trái với việc bán khi giá cao."
+   },
+   {
+    "q": "Một bài báo viết: «Nghiên cứu cho thấy xác suất khủng hoảng là 40% khi tín dụng và giá tài sản cùng tăng nhanh, vậy khủng hoảng sắp xảy ra.» Cách đọc nào đúng với kết quả của Greenwood và cộng sự (2022)?",
+    "o": [
+     "Đúng, vì xác suất 40% nghĩa là khủng hoảng gần như chắc chắn xảy ra trong năm tới",
+     "Rủi ro cao hơn hẳn mức nền, nhưng đa số trường hợp vẫn không khủng hoảng trong ba năm",
+     "Sai hoàn toàn, vì khủng hoảng là sự kiện ngẫu nhiên mà không dữ liệu nào giúp dự báo được",
+     "Đúng, vì trong dữ liệu mọi đợt tăng tín dụng nhanh đều kết thúc bằng khủng hoảng tài chính"
+    ],
+    "a": 1,
+    "why": "40% trong ba năm cao gấp nhiều lần mức 7% bình thường, nhưng cũng nghĩa là khoảng 60% không xảy ra khủng hoảng trong khoảng đó. Kết quả nói về xác suất, không nói về thời điểm."
+   },
+   {
+    "q": "Theo giả thuyết của Minsky, điều gì khiến cơ cấu nợ của nền kinh tế dịch dần sang phía rủi ro trong một thời kỳ yên ổn kéo dài?",
+    "o": [
+     "Nợ xấu thấp khiến người cho vay nới điều kiện và người vay mạnh tay hơn",
+     "Chính phủ buộc các ngân hàng phải cho vay nhiều hơn và nới điều kiện qua từng năm",
+     "Người đi vay quên hẳn những cuộc khủng hoảng đã xảy ra trước đó nên vay liều hơn",
+     "Lãi suất luôn tăng đều trong các thời kỳ yên ổn nên người vay phải vay thêm"
+    ],
+    "a": 0,
+    "why": "Cơ chế của Minsky là nội sinh: kinh nghiệm tốt đẹp gần đây làm rủi ro trông thấp, người thận trọng bị thua thiệt, tiêu chuẩn cho vay lỏng dần. Nó không cần sự ép buộc từ bên ngoài hay sự quên lãng hoàn toàn."
+   },
+   {
+    "q": "Giới hạn nào của giả thuyết Minsky được bài học nêu ra?",
+    "o": [
+     "Nó chỉ áp dụng được cho các nền kinh tế trước thế kỷ 20",
+     "Nó đã bị dữ liệu về tín dụng và khủng hoảng bác bỏ hoàn toàn",
+     "Nó thiếu ngưỡng đo lường cụ thể nên khó kiểm định chặt chẽ",
+     "Nó cho rằng khủng hoảng luôn do cú sốc từ bên ngoài gây ra"
+    ],
+    "a": 2,
+    "why": "Minsky mô tả định tính và không đưa ra ngưỡng để xác định nền kinh tế đang ở giai đoạn nào. Dữ liệu về tín dụng nhìn chung phù hợp với hướng lập luận của ông, và ông coi khủng hoảng là nội sinh chứ không phải do cú sốc bên ngoài."
+   }
+  ],
+  "think": {
+   "q": "Liệt kê các khoản nợ của bạn hoặc của doanh nghiệp bạn và xếp từng khoản vào ba loại của Minsky. Nếu lãi suất tăng thêm 3 điểm phần trăm hoặc thu nhập giảm 20%, khoản nào sẽ đổi loại?",
+   "pts": [
+    "Xếp loại từng khoản nợ dựa trên dòng tiền thường xuyên so với nghĩa vụ gốc và lãi, không dựa trên giá trị tài sản.",
+    "Tính được đòn bẩy của ít nhất một tài sản mua bằng vốn vay và mức giảm giá làm mất hết vốn tự có.",
+    "Thử kịch bản lãi suất tăng hoặc thu nhập giảm và chỉ ra khoản nợ nào chuyển sang loại rủi ro hơn.",
+    "Nêu được biện pháp giữ khoảng đệm (giảm đòn bẩy, kéo dài kỳ hạn, dự phòng dòng tiền) và chi phí của biện pháp đó."
+   ]
+  }
+ }
+]

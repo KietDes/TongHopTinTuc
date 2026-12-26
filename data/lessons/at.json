@@ -1,0 +1,1187 @@
+[
+ {
+  "id": "at-01",
+  "dom": "at",
+  "title": "Vì sao chính NIST bỏ quy tắc «mật khẩu phức tạp, đổi 90 ngày»",
+  "q": "Quy tắc mật khẩu phải có chữ hoa, chữ số, ký tự đặc biệt và đổi định kỳ nghe rất hợp lý. Vì sao chính cơ quan đặt ra nó lại cấm áp dụng?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Một quy tắc bị chính tác giả rút lại",
+    "p": [
+     "Gần hai thập kỷ, người đi làm ở khắp nơi được dạy rằng mật khẩu phải có chữ hoa, chữ số, ký tự đặc biệt và phải đổi 90 ngày một lần. Quy tắc này lan ra từ một phụ lục trong tài liệu SP 800-63 năm 2003 của Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ (NIST). Năm 2017, người chấp bút phụ lục ấy là Bill Burr nói với tờ Wall Street Journal rằng ông hối tiếc phần lớn những gì mình đã viết [1].",
+     "Cũng từ năm 2017, NIST đảo ngược khuyến nghị. Bản sửa đổi 4 (SP 800-63B-4, công bố tháng 7/2025) viết thành quy định cứng: hệ thống **không được** áp quy tắc về thành phần ký tự và **không được** bắt người dùng đổi mật khẩu định kỳ [2]. Điều gì khiến một quy tắc hợp lý trên giấy lại thất bại ngoài đời?"
+    ]
+   },
+   {
+    "h": "Con người đối phó với quy tắc theo cách đoán trước được",
+    "p": [
+     "Khi bị ép thêm ký tự, phần đông làm theo cùng một khuôn: viết hoa chữ đầu, thêm «1» hoặc «!» vào cuối, thay «a» bằng «@». Kẻ tấn công biết khuôn ấy và đưa nó vào danh sách đoán. Phụ lục của SP 800-63B nhận xét rằng lợi ích của quy tắc thành phần nhỏ hơn nhiều so với suy nghĩ ban đầu, trong khi cái giá về khả năng ghi nhớ và sử dụng lại lớn [2].",
+     "Việc đổi định kỳ cũng vậy. Zhang, Monrose và Reiter (2010) phân tích hơn 7.700 tài khoản ở một trường đại học có chính sách buộc đổi mật khẩu. Khi đã biết mật khẩu cũ, họ đoán ra mật khẩu mới của 41% số tài khoản chỉ trong vài giây nếu tấn công ngoại tuyến, và của 17% số tài khoản trong vòng năm lần thử trực tuyến [3]. Lý do: người dùng chỉ biến đổi chút ít mật khẩu cũ, ví dụ tăng con số ở cuối. Năm 2019, Microsoft bỏ yêu cầu hết hạn mật khẩu khỏi bộ cấu hình bảo mật chuẩn của Windows, gọi đây là biện pháp cổ xưa, giá trị rất thấp [4].",
+     "Trong lúc đó, mối nguy thật nằm ở chỗ khác. Florêncio và Herley (2007) đo thói quen của khoảng nửa triệu người dùng và thấy trung bình mỗi người có chừng 25 tài khoản nhưng chỉ khoảng 6,5 mật khẩu, mỗi mật khẩu dùng chung cho gần 4 trang [5]. Một trang bị lộ dữ liệu là đủ mở các trang còn lại. Ký tự đặc biệt không giúp gì trước việc **dùng lại mật khẩu**, cũng không giúp gì khi người dùng tự gõ mật khẩu vào trang giả."
+    ]
+   },
+   {
+    "h": "NIST hiện yêu cầu gì",
+    "p": [
+     "Theo SP 800-63B-4, mật khẩu là yếu tố xác thực duy nhất phải dài tối thiểu 15 ký tự; nếu chỉ là một phần của xác thực đa yếu tố thì tối thiểu 8 ký tự. Hệ thống nên chấp nhận mật khẩu dài ít nhất 64 ký tự, phải đối chiếu mật khẩu mới với danh sách chặn gồm các mật khẩu phổ biến hoặc đã bị lộ, và chỉ buộc đổi khi có bằng chứng mật khẩu bị xâm phạm. Hệ thống phải cho phép dùng trình quản lý mật khẩu, nên cho phép dán, và không được dùng câu hỏi bí mật [2]. Trọng tâm chuyển từ **độ phức tạp sang độ dài và tính duy nhất**."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Thứ nhất, SP 800-63B là quy chuẩn cho bên vận hành hệ thống của chính phủ liên bang Mỹ, không phải luật ở Việt Nam. Nhiều tiêu chuẩn ngành và quy định nội bộ vẫn yêu cầu đổi định kỳ; tổ chức phải tuân theo văn bản đang ràng buộc mình.",
+     "Thứ hai, bỏ hết hạn chỉ an toàn khi có biện pháp thay thế. Chính Microsoft nêu rằng việc bỏ quy tắc này cần đi cùng danh sách mật khẩu cấm, xác thực đa yếu tố và phát hiện đăng nhập bất thường [4]. Thiếu những thứ đó, một mật khẩu đã lộ sẽ còn hiệu lực vô thời hạn.",
+     "Thứ ba, nghiên cứu của Zhang và cộng sự dựa trên một trường đại học, tỷ lệ ở nơi khác có thể khác [3]. Trình quản lý mật khẩu cũng dồn rủi ro về một điểm: mật khẩu chính yếu thì mọi thứ cùng lộ. Khóa truy cập (passkey) loại bỏ mật khẩu nhưng loại đồng bộ qua đám mây không được NIST chấp nhận ở mức bảo đảm cao nhất [2]."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với cá nhân: mỗi tài khoản một mật khẩu riêng, dài, do trình quản lý mật khẩu sinh ra. Mật khẩu chính của trình quản lý là một cụm nhiều từ, dài trên 15 ký tự, không dùng ở đâu khác, và có thêm lớp xác thực thứ hai. Chỉ đổi mật khẩu khi có tin dịch vụ bị lộ dữ liệu hoặc thấy dấu hiệu đăng nhập lạ, và khi đó đổi ngay.",
+     "Với tổ chức nhỏ tự quản trị hệ thống: bỏ quy tắc ký tự, đặt độ dài tối thiểu, chặn các mật khẩu phổ biến và đã lộ, bật xác thực đa yếu tố, và chỉ buộc đổi khi có sự cố."
+    ]
+   }
+  ],
+  "keys": [
+   "NIST SP 800-63B-4 (2025) cấm hệ thống áp quy tắc thành phần ký tự và cấm buộc đổi mật khẩu định kỳ.",
+   "Người dùng đối phó với quy tắc theo khuôn dễ đoán, nên mật khẩu «phức tạp» và mật khẩu mới sau mỗi kỳ đổi đều yếu hơn tưởng tượng.",
+   "Rủi ro lớn nhất là dùng lại một mật khẩu ở nhiều nơi; độ dài và tính duy nhất quan trọng hơn ký tự đặc biệt.",
+   "Bỏ đổi định kỳ chỉ an toàn khi đi kèm danh sách chặn mật khẩu đã lộ, xác thực đa yếu tố và đổi ngay khi có dấu hiệu bị xâm phạm."
+  ],
+  "terms": [
+   {
+    "t": "Quy tắc thành phần (composition rule)",
+    "d": "Yêu cầu mật khẩu phải chứa các loại ký tự nhất định như chữ hoa, chữ số, ký tự đặc biệt."
+   },
+   {
+    "t": "Danh sách chặn (blocklist)",
+    "d": "Tập hợp các mật khẩu phổ biến, dễ đoán hoặc đã bị lộ mà hệ thống từ chối khi người dùng đặt mật khẩu."
+   },
+   {
+    "t": "Trình quản lý mật khẩu (password manager)",
+    "d": "Phần mềm sinh và lưu mật khẩu riêng cho từng tài khoản, được mở bằng một mật khẩu chính."
+   },
+   {
+    "t": "Khóa truy cập (passkey)",
+    "d": "Cách đăng nhập bằng cặp khóa mật mã gắn với tên miền của dịch vụ, thay cho mật khẩu."
+   },
+   {
+    "t": "Tấn công ngoại tuyến (offline attack)",
+    "d": "Việc thử đoán mật khẩu trên bản dữ liệu đã đánh cắp, không bị hệ thống giới hạn số lần thử."
+   }
+  ],
+  "src": [
+   {
+    "c": "McMillan, R. (2017). The Man Who Wrote Those Password Rules Has a New Tip: N3v$r M1^d! The Wall Street Journal, 7/8/2017."
+   },
+   {
+    "c": "Temoshok, D. và cộng sự (2025). Digital Identity Guidelines: Authentication and Authenticator Management. NIST Special Publication 800-63B-4. National Institute of Standards and Technology.",
+    "u": "https://doi.org/10.6028/NIST.SP.800-63B-4"
+   },
+   {
+    "c": "Zhang, Y., Monrose, F., & Reiter, M. K. (2010). The Security of Modern Password Expiration: An Algorithmic Framework and Empirical Analysis. Proceedings of the 17th ACM Conference on Computer and Communications Security (CCS), tr. 176–186.",
+    "u": "https://doi.org/10.1145/1866307.1866328"
+   },
+   {
+    "c": "Margosis, A. (2019). Security baseline (FINAL) for Windows 10 v1903 and Windows Server v1903. Microsoft Security Guidance blog, tháng 5/2019."
+   },
+   {
+    "c": "Florêncio, D., & Herley, C. (2007). A Large-Scale Study of Web Password Habits. Proceedings of the 16th International Conference on World Wide Web (WWW), tr. 657–666.",
+    "u": "https://doi.org/10.1145/1242572.1242661"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một công ty buộc nhân viên đổi mật khẩu mỗi 60 ngày. Theo nghiên cứu của Zhang và cộng sự (2010), hệ quả dễ xảy ra nhất là gì?",
+    "o": [
+     "Mật khẩu mới thường chỉ là biến thể nhỏ của mật khẩu cũ nên dễ suy ra",
+     "Mật khẩu mới thường dài gấp đôi mật khẩu cũ nên kẻ tấn công không thể đoán ra",
+     "Nhân viên chuyển hết sang dùng khóa truy cập thay cho mật khẩu cũ",
+     "Số vụ lộ dữ liệu ở các dịch vụ bên ngoài công ty giảm đi rõ rệt"
+    ],
+    "a": 0,
+    "why": "Nghiên cứu cho thấy biết mật khẩu cũ thì đoán được mật khẩu mới ở tỷ lệ cao vì người dùng chỉ biến đổi chút ít. Đổi định kỳ không tự làm mật khẩu dài hơn và không liên quan đến sự cố ở dịch vụ khác."
+   },
+   {
+    "q": "Hai mật khẩu: «Hanoi@2026» và một cụm sáu từ ngẫu nhiên dài 28 ký tự toàn chữ thường. Theo hướng tiếp cận của SP 800-63B-4, nhận định nào đúng?",
+    "o": [
+     "Cái đầu mạnh hơn vì có đủ chữ hoa, chữ số và ký tự đặc biệt",
+     "Hai cái mạnh ngang nhau vì đều vượt qua mức tối thiểu 8 ký tự",
+     "Cụm dài đáng tin hơn vì độ dài quan trọng hơn loại ký tự",
+     "Cụm dài không hợp lệ vì hệ thống phải từ chối mật khẩu trên 20 ký tự"
+    ],
+    "a": 2,
+    "why": "NIST đặt trọng tâm vào độ dài và yêu cầu hệ thống chấp nhận ít nhất 64 ký tự. «Hanoi@2026» theo đúng khuôn phổ biến (tên riêng, ký hiệu, năm) nên dễ nằm trong danh sách đoán."
+   },
+   {
+    "q": "Vì sao dùng lại một mật khẩu mạnh cho nhiều trang vẫn nguy hiểm?",
+    "o": [
+     "Vì mật khẩu mạnh sẽ tự yếu đi sau khoảng 90 ngày sử dụng liên tục ở nhiều trang",
+     "Vì các trang web thường chia sẻ mật khẩu của người dùng cho nhau",
+     "Vì trình quản lý mật khẩu không lưu được hai trang dùng trùng một mật khẩu",
+     "Vì một trang bị lộ dữ liệu là đủ để mở các tài khoản dùng chung nó"
+    ],
+    "a": 3,
+    "why": "Độ mạnh không bảo vệ được mật khẩu khi chính kho dữ liệu của một dịch vụ bị lộ; kẻ tấn công thử lại cặp tên đăng nhập và mật khẩu ấy ở nơi khác. Mật khẩu không tự yếu đi theo thời gian."
+   },
+   {
+    "q": "Quản trị viên một công ty nhỏ muốn bỏ quy định đổi mật khẩu định kỳ theo NIST. Điều kiện nào cần có để việc này không làm giảm an toàn?",
+    "o": [
+     "Yêu cầu mọi mật khẩu phải có ít nhất ba ký tự đặc biệt khác nhau",
+     "Chặn mật khẩu đã lộ, bật xác thực đa yếu tố, buộc đổi khi có sự cố",
+     "Cấm nhân viên dùng trình quản lý mật khẩu trên máy tính công ty",
+     "Bổ sung câu hỏi bí mật để khôi phục tài khoản khi quên mật khẩu"
+    ],
+    "a": 1,
+    "why": "NIST và Microsoft đều gắn việc bỏ hết hạn với các biện pháp thay thế: danh sách chặn, đa yếu tố, đổi khi có bằng chứng bị lộ. Ba lựa chọn còn lại đều trái với SP 800-63B-4."
+   },
+   {
+    "q": "Điểm yếu nào của trình quản lý mật khẩu được bài nêu ra?",
+    "o": [
+     "Nó khiến mật khẩu của từng trang ngắn hơn mức tối thiểu cho phép",
+     "Nó buộc người dùng đổi toàn bộ mật khẩu mỗi lần cập nhật phần mềm",
+     "Nó dồn rủi ro về một điểm là mật khẩu chính của người dùng",
+     "Nó không dùng được với các trang có bật xác thực đa yếu tố"
+    ],
+    "a": 2,
+    "why": "Mọi mật khẩu nằm sau một mật khẩu chính, nên mật khẩu chính yếu hoặc bị lộ thì tất cả cùng lộ. Vì vậy mật khẩu chính cần dài, duy nhất và có thêm lớp xác thực thứ hai."
+   },
+   {
+    "q": "Bạn nhận tin một dịch vụ mua sắm mình đang dùng vừa bị lộ dữ liệu khách hàng. Việc nào phù hợp nhất với khuyến nghị hiện hành?",
+    "o": [
+     "Chờ đến kỳ đổi mật khẩu 90 ngày tiếp theo rồi đổi luôn một thể",
+     "Thêm một ký tự đặc biệt vào cuối mật khẩu đang dùng ở dịch vụ đó",
+     "Giữ nguyên vì mật khẩu ở đó đã có đủ chữ hoa và chữ số",
+     "Đổi ngay mật khẩu ở đó và ở mọi nơi dùng chung mật khẩu ấy"
+    ],
+    "a": 3,
+    "why": "NIST yêu cầu đổi khi có bằng chứng bị xâm phạm, và việc dùng lại khiến các tài khoản khác cũng gặp nguy. Thêm một ký tự vào cuối chính là kiểu biến đổi dễ đoán mà nghiên cứu đã chỉ ra."
+   }
+  ],
+  "think": {
+   "q": "Hãy rà lại quy định mật khẩu ở nơi bạn làm việc (hoặc thói quen của chính bạn). Điểm nào còn theo lối cũ, và nếu được đề xuất thay đổi, bạn sẽ đề xuất gì, kèm điều kiện gì?",
+   "pts": [
+    "Chỉ ra cụ thể quy tắc đang áp dụng: thành phần ký tự, chu kỳ đổi, độ dài tối thiểu, câu hỏi bí mật.",
+    "Đối chiếu với SP 800-63B-4: ưu tiên độ dài, danh sách chặn, chỉ đổi khi có bằng chứng bị lộ.",
+    "Nêu biện pháp bù phải có trước khi bỏ đổi định kỳ: xác thực đa yếu tố, phát hiện mật khẩu đã lộ.",
+    "Xét ràng buộc thực tế: tiêu chuẩn ngành hoặc quy định nội bộ đang bắt buộc điều gì.",
+    "Đề cập việc dùng lại mật khẩu và vai trò của trình quản lý mật khẩu."
+   ]
+  }
+ },
+ {
+  "id": "at-02",
+  "dom": "at",
+  "title": "Xác thực hai lớp không ngang nhau: SMS, ứng dụng và khóa bảo mật",
+  "q": "Nhiều nạn nhân mất tài khoản dù đã bật xác thực hai lớp. Lớp thứ hai nào chặn được kiểu tấn công nào, và vì sao có loại gần như không thể bị lừa lấy?",
+  "lv": 1,
+  "secs": [
+   {
+    "h": "Bật hai lớp rồi vẫn mất tài khoản",
+    "p": [
+     "Lời khuyên «hãy bật xác thực hai lớp» đúng nhưng thiếu một nửa. Trung tâm Khiếu nại Tội phạm Internet của FBI (IC3) cho biết riêng năm 2021 họ nhận 1.611 khiếu nại về hoán đổi SIM với thiệt hại hơn 68 triệu USD, trong khi cả ba năm 2018–2020 chỉ có 320 khiếu nại, thiệt hại khoảng 12 triệu USD [1]. Nạn nhân của kiểu tấn công này thường đã bật lớp thứ hai, chỉ có điều lớp ấy là mã gửi qua tin nhắn.",
+     "Vậy các lớp thứ hai khác nhau ở đâu?"
+    ]
+   },
+   {
+    "h": "Ba mức bảo vệ, đo bằng số liệu",
+    "p": [
+     "Nghiên cứu của Google cùng Đại học New York và Đại học California San Diego (Doerfler và cộng sự, 2019) đo hiệu quả của từng loại thử thách đăng nhập trên tài khoản Google. Mã gửi qua SMS chặn 100% bot tự động, 96% lừa đảo hàng loạt nhưng chỉ 76% tấn công có chủ đích. Lời nhắc xác nhận trên thiết bị chặn lần lượt 100%, 99% và 90%. Khóa bảo mật vật lý chặn 100% ở cả ba loại [2].",
+     "Khoảng cách ấy có nguyên nhân cấu trúc. **SMS** phụ thuộc vào quy trình của nhà mạng. Lee, Kaiser, Mayer và Narayanan (2020) thử yêu cầu đổi SIM trên 50 tài khoản trả trước của năm nhà mạng Mỹ và thấy cả năm nhà mạng đều dùng cách xác minh danh tính dễ bị vượt qua [3]. Khi số điện thoại sang tay kẻ khác, mọi mã gửi đến số đó cũng sang theo.",
+     "**Mã dùng một lần** (OTP), dù đến qua SMS hay sinh trong ứng dụng, có chung một điểm yếu: mã không biết mình đang được nhập vào đâu. Người dùng gõ mã vào trang giả hoặc đọc mã cho người gọi điện mạo danh thì kẻ đó dùng ngay mã ấy ở trang thật. **Lời nhắc bấm đồng ý** thì có thể bị gửi dồn dập đến khi nạn nhân bấm cho xong; Cơ quan An ninh mạng và Hạ tầng Hoa Kỳ (CISA) khuyến nghị dùng đối chiếu số (number matching) để giảm rủi ro này [4].",
+     "**Khóa bảo mật theo chuẩn FIDO2** và khóa truy cập (passkey) hoạt động khác hẳn: thiết bị ký một thử thách bằng khóa bí mật gắn với đúng tên miền của dịch vụ. Trang giả có tên miền khác nên không nhận được chữ ký dùng được. NIST gọi tính chất này là **chống lừa đảo** (phishing resistance). SP 800-63B-4 (2025) buộc hệ thống ở mức bảo đảm AAL2 phải cung cấp ít nhất một lựa chọn chống lừa đảo, và xếp việc xác thực qua mạng điện thoại vào loại «bị hạn chế» [5]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Số liệu của Doerfler và cộng sự chỉ đo trên tài khoản Google, trong hệ thống tự đánh giá rủi ro của Google; không thể bê nguyên sang ngân hàng hay mạng xã hội khác [2]. Chính số liệu đó cũng cho thấy SMS vẫn chặn gần hết tấn công đại trà. CISA nêu rõ: bất kỳ hình thức đa yếu tố nào cũng tốt hơn không có, và SMS là lựa chọn cuối cùng chứ không phải thứ nên tắt đi [4].",
+     "Khóa bảo mật có giá của nó: tốn tiền mua, có thể mất, và không phải dịch vụ nào cũng hỗ trợ. Khi mất khóa, người dùng quay về đường khôi phục tài khoản, vốn thường yếu hơn. Lee và cộng sự rà chính sách của hơn 140 trang web và tìm thấy 17 trang mà chỉ cần hoán đổi SIM là chiếm được tài khoản, không cần mật khẩu, vì số điện thoại vừa là lớp thứ hai vừa là cách đặt lại mật khẩu [3]. Một hệ thống chỉ mạnh bằng **đường khôi phục yếu nhất** của nó."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Xếp hạng tài khoản trước. Hộp thư chính, tài khoản ngân hàng, kho lưu trữ đám mây và tài khoản quản trị là nơi mất một lần thì mất dây chuyền; hãy dành cho chúng lớp mạnh nhất mà dịch vụ hỗ trợ: khóa truy cập hoặc khóa bảo mật, kế đến là ứng dụng sinh mã, sau cùng mới là SMS.",
+     "Không đọc mã OTP cho bất kỳ ai và không bấm đồng ý với lời nhắc đăng nhập mà mình không khởi tạo; theo cơ chế nêu trên, người hỏi mã chính là người đang đăng nhập thay bạn. Điện thoại đột ngột mất sóng kéo dài ở nơi vẫn có sóng là dấu hiệu cần gọi nhà mạng ngay [1].",
+     "Kiểm tra mục khôi phục của từng tài khoản quan trọng: nếu vẫn đặt lại được mật khẩu chỉ bằng tin nhắn thì lớp bảo vệ thật sự vẫn là chiếc SIM. Tổ chức nhỏ nên ưu tiên khóa bảo mật cho tài khoản quản trị và kế toán, có khóa dự phòng cất riêng."
+    ]
+   }
+  ],
+  "keys": [
+   "Các lớp xác thực thứ hai không ngang nhau: SMS yếu nhất, ứng dụng sinh mã và lời nhắc ở giữa, khóa FIDO2 và passkey mạnh nhất.",
+   "Mã OTP không biết mình được nhập vào đâu nên có thể bị lừa lấy; khóa FIDO2 gắn với tên miền nên trang giả không dùng được.",
+   "SMS phụ thuộc vào quy trình của nhà mạng, nên hoán đổi SIM là cách vượt qua nó mà không cần chạm vào điện thoại của nạn nhân.",
+   "Bất kỳ lớp thứ hai nào cũng tốt hơn không có, nhưng độ an toàn thật bằng đúng đường khôi phục tài khoản yếu nhất."
+  ],
+  "terms": [
+   {
+    "t": "Hoán đổi SIM (SIM swap)",
+    "d": "Việc kẻ gian thuyết phục hoặc mua chuộc nhà mạng chuyển số điện thoại của nạn nhân sang SIM do chúng kiểm soát."
+   },
+   {
+    "t": "Mã dùng một lần (OTP, one-time password)",
+    "d": "Mã ngắn chỉ có hiệu lực cho một lần đăng nhập hoặc trong một khoảng thời gian ngắn."
+   },
+   {
+    "t": "FIDO2",
+    "d": "Bộ tiêu chuẩn xác thực bằng cặp khóa mật mã, trong đó chữ ký đăng nhập gắn với tên miền của dịch vụ."
+   },
+   {
+    "t": "Chống lừa đảo (phishing resistance)",
+    "d": "Tính chất của phương thức xác thực khiến bí mật không thể bị chuyển tiếp sang một trang giả mạo."
+   },
+   {
+    "t": "Đối chiếu số (number matching)",
+    "d": "Cách xác nhận đăng nhập buộc người dùng nhập con số hiện trên màn hình đăng nhập vào ứng dụng, thay vì chỉ bấm đồng ý."
+   }
+  ],
+  "src": [
+   {
+    "c": "Federal Bureau of Investigation, Internet Crime Complaint Center (2022). Criminals Increasing SIM Swap Schemes to Steal Millions of Dollars from US Public. Public Service Announcement I-020822-PSA, 8/2/2022.",
+    "u": "https://www.ic3.gov/PSA/2022/PSA220208"
+   },
+   {
+    "c": "Doerfler, P. và cộng sự (2019). Evaluating Login Challenges as a Defense Against Account Takeover. Proceedings of The World Wide Web Conference (WWW '19), tr. 372–382.",
+    "u": "https://doi.org/10.1145/3308558.3313481"
+   },
+   {
+    "c": "Lee, K., Kaiser, B., Mayer, J., & Narayanan, A. (2020). An Empirical Study of Wireless Carrier Authentication for SIM Swaps. Sixteenth Symposium on Usable Privacy and Security (SOUPS 2020), tr. 61–79. USENIX Association.",
+    "u": "https://www.usenix.org/conference/soups2020/presentation/lee"
+   },
+   {
+    "c": "Cybersecurity and Infrastructure Security Agency (2022). Implementing Phishing-Resistant MFA; Implementing Number Matching in MFA Applications. CISA Fact Sheets, tháng 10/2022."
+   },
+   {
+    "c": "Temoshok, D. và cộng sự (2025). Digital Identity Guidelines: Authentication and Authenticator Management. NIST Special Publication 800-63B-4. National Institute of Standards and Technology.",
+    "u": "https://doi.org/10.6028/NIST.SP.800-63B-4"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một người nhận cuộc gọi tự xưng nhân viên ngân hàng, đề nghị đọc mã OTP vừa gửi về máy để «hủy giao dịch lạ». Vì sao làm theo là nguy hiểm, xét theo cơ chế của OTP?",
+    "o": [
+     "Vì mã OTP không gắn với nơi nhập nên người nghe dùng được ngay ở trang thật",
+     "Vì đọc mã qua điện thoại làm mã hết hạn sớm hơn thời gian quy định",
+     "Vì ngân hàng sẽ khóa hẳn tài khoản ngay khi phát hiện mã OTP bị đọc thành tiếng",
+     "Vì mã OTP chứa luôn mật khẩu đăng nhập của bạn ở dạng đã được mã hóa"
+    ],
+    "a": 0,
+    "why": "OTP chỉ là một chuỗi số, ai có nó trong thời gian hiệu lực đều dùng được. Người xin mã chính là người đang thực hiện giao dịch hoặc đăng nhập thay nạn nhân."
+   },
+   {
+    "q": "Điểm khác biệt nào khiến khóa FIDO2 chặn được trang đăng nhập giả mà ứng dụng sinh mã thì không?",
+    "o": [
+     "Khóa FIDO2 sinh mã dài hơn nên kẻ gian không kịp gõ lại",
+     "Khóa FIDO2 gửi mã qua kênh riêng của nhà mạng di động",
+     "Chữ ký của khóa FIDO2 gắn với tên miền nên vô dụng ở trang giả",
+     "Khóa FIDO2 tự động báo cho cơ quan chức năng khi gặp trang giả"
+    ],
+    "a": 2,
+    "why": "Khóa ký thử thách kèm tên miền thật của dịch vụ; trang giả có tên miền khác nên không thu được gì dùng lại được. Mã từ ứng dụng thì người dùng vẫn có thể tự tay gõ vào trang giả."
+   },
+   {
+    "q": "Theo Doerfler và cộng sự (2019), mã SMS chặn 96% lừa đảo hàng loạt nhưng chỉ 76% tấn công có chủ đích. Cách hiểu nào hợp lý nhất?",
+    "o": [
+     "SMS vô dụng nên người dùng tắt đi sẽ an toàn hơn là để bật",
+     "SMS đủ dùng cho mọi tài khoản vì đa số tấn công là đại trà",
+     "Con số này áp dụng nguyên vẹn cho mọi ngân hàng và mạng xã hội",
+     "SMS hữu ích với số đông nhưng yếu khi bị nhắm đích danh"
+    ],
+    "a": 3,
+    "why": "SMS vẫn chặn gần hết tấn công đại trà nên tốt hơn không có, nhưng tài khoản giá trị cao dễ bị nhắm riêng thì cần lớp mạnh hơn. Số liệu chỉ đo trên tài khoản Google nên không suy rộng nguyên vẹn được."
+   },
+   {
+    "q": "Một dịch vụ cho đăng nhập bằng khóa bảo mật nhưng cho đặt lại mật khẩu chỉ bằng mã gửi về số điện thoại. Mức an toàn thực tế của tài khoản được quyết định bởi điều gì?",
+    "o": [
+     "Bởi khóa bảo mật, vì đó là phương thức mạnh nhất đang được bật",
+     "Bởi đường khôi phục qua SMS, vì kẻ gian sẽ đi lối yếu nhất",
+     "Bởi độ dài mật khẩu, vì mật khẩu luôn là lớp bảo vệ đầu tiên",
+     "Bởi số lần đăng nhập mỗi ngày của chính chủ tài khoản đó"
+    ],
+    "a": 1,
+    "why": "Lee và cộng sự tìm thấy các trang mà chỉ hoán đổi SIM là đủ chiếm tài khoản vì số điện thoại dùng để đặt lại mật khẩu. Lớp mạnh ở cửa chính không bù được cửa phụ yếu."
+   },
+   {
+    "q": "Điện thoại liên tục hiện lời nhắc «Bạn đang đăng nhập? Bấm Đồng ý» dù bạn không làm gì. Xử lý nào đúng với cơ chế đã học?",
+    "o": [
+     "Bấm đồng ý một lần để các lời nhắc ngừng làm phiền",
+     "Tắt hẳn xác thực hai lớp để không còn nhận lời nhắc nữa",
+     "Từ chối, rồi đổi mật khẩu vì mật khẩu nhiều khả năng đã lộ",
+     "Chờ đến hôm sau xem lời nhắc có tự hết hay không"
+    ],
+    "a": 2,
+    "why": "Lời nhắc chỉ xuất hiện sau khi ai đó nhập đúng mật khẩu, nên mật khẩu đã lộ. Bấm đồng ý cho xong chính là điều kiểu tấn công gửi dồn dập nhắm tới."
+   },
+   {
+    "q": "Vì sao hoán đổi SIM được coi là điểm yếu của nhà mạng chứ không phải của chiếc điện thoại?",
+    "o": [
+     "Vì kẻ gian phải cài phần mềm vào điện thoại qua cổng sạc",
+     "Vì kẻ gian cần ở gần để thu sóng từ điện thoại nạn nhân",
+     "Vì kẻ gian phải biết mã mở khóa màn hình của nạn nhân",
+     "Vì kẻ gian chỉ cần vượt qua bước xác minh của nhà mạng"
+    ],
+    "a": 3,
+    "why": "Số điện thoại được chuyển sang SIM khác ở phía nhà mạng; chiếc máy của nạn nhân không bị đụng tới. Nghiên cứu của Lee và cộng sự cho thấy chính quy trình xác minh danh tính của nhà mạng là chỗ bị vượt qua."
+   }
+  ],
+  "think": {
+   "q": "Liệt kê ba tài khoản mà nếu mất bạn sẽ thiệt hại nặng nhất. Mỗi tài khoản đang dùng lớp thứ hai nào, đường khôi phục là gì, và bạn sẽ nâng cấp theo thứ tự nào?",
+   "pts": [
+    "Xác định tài khoản «gốc» (thường là hộp thư chính) mà các tài khoản khác đặt lại mật khẩu qua đó.",
+    "Phân loại lớp thứ hai đang dùng: SMS, ứng dụng sinh mã, lời nhắc, khóa FIDO2 hoặc passkey.",
+    "Kiểm tra đường khôi phục: có đặt lại được chỉ bằng số điện thoại hay không.",
+    "Nêu kế hoạch nâng cấp có tính đến chi phí và phương án dự phòng khi mất thiết bị.",
+    "Thừa nhận giới hạn: dịch vụ không hỗ trợ khóa bảo mật thì SMS vẫn tốt hơn không có."
+   ]
+  }
+ },
+ {
+  "id": "at-03",
+  "dom": "at",
+  "title": "Lừa đảo qua mạng nhắm vào tâm lý, và vì sao tập huấn thôi là chưa đủ",
+  "q": "Nếu lừa đảo qua mạng chủ yếu khai thác phản xạ tâm lý chứ không khai thác lỗ hổng kỹ thuật, thì dạy nhân viên «cảnh giác hơn» có thật sự hiệu quả?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Chưa đầy một phút",
+    "p": [
+     "Tổ chức thường chi tiền cho tường lửa và phần mềm diệt mã độc, nhưng báo cáo điều tra vi phạm dữ liệu của Verizon (DBIR) năm 2024 ghi nhận 68% số vụ vi phạm có yếu tố con người không mang ác ý, tức là một người mắc lỗi hoặc bị lừa [1]. Báo cáo năm 2025, với cách tính khác, đưa ra con số khoảng 60% [2].",
+     "Chi tiết đáng chú ý hơn nằm ở tốc độ. Trong các đợt diễn tập mà DBIR 2024 tổng hợp, trung vị thời gian từ lúc mở thư đến lúc bấm vào đường dẫn là 21 giây, và chỉ thêm 28 giây nữa là người nhận nhập xong dữ liệu [1]. Dưới một phút thì chưa có suy xét nào kịp diễn ra. Thứ bị tấn công ở đây là phản xạ."
+    ]
+   },
+   {
+    "h": "Kẻ lừa đảo dùng đúng những đòn bẩy của thuyết phục",
+    "p": [
+     "Nhà tâm lý học Robert Cialdini tổng kết các nguyên tắc khiến con người đồng ý gần như tự động: uy quyền, khan hiếm, đáp lễ, bằng chứng xã hội, thiện cảm, cam kết và nhất quán [3]. Đây là những lối tắt tư duy hữu ích trong đời thường: nghe lời bác sĩ, làm gấp việc sắp hết hạn. Kịch bản lừa đảo ghép chúng lại với nhau.",
+     "**Uy quyền**: người gọi xưng là công an, cán bộ thuế, ngân hàng hay cấp trên. **Khan hiếm và gấp gáp**: «tài khoản sẽ bị khóa trong 24 giờ». **Thiện cảm**: giọng nói, ảnh đại diện của người quen. **Cam kết**: bắt đầu bằng một yêu cầu nhỏ, vô hại, rồi tăng dần. Ủy ban Thương mại Liên bang Mỹ (FTC) năm 2023 cảnh báo rằng công nghệ nhân bản giọng nói chỉ cần một đoạn ghi âm ngắn để giả giọng người thân trong kịch bản «con đang gặp nạn, chuyển tiền gấp» [6]. Công nghệ ở đây chỉ làm cho tín hiệu uy quyền và thiện cảm thuyết phục hơn; cơ chế tâm lý vẫn như cũ."
+    ]
+   },
+   {
+    "h": "Tập huấn có giúp không? Bằng chứng thực địa",
+    "p": [
+     "Lain, Kostiainen và Čapkun (2022) theo dõi hơn 14.000 nhân viên của một công ty lớn trong 15 tháng. Kết quả: kiểu tập huấn nhúng phổ biến trong ngành (bấm vào thư giả thì hiện trang hướng dẫn) **không làm nhân viên vững vàng hơn**, thậm chí có tác dụng phụ ngoài dự kiến. Ngược lại, nhãn cảnh báo gắn trên thư đáng ngờ có hiệu quả, và nút báo cáo thư lừa đảo giúp phát hiện nhanh chiến dịch mới với khối lượng xử lý chấp nhận được [4].",
+     "Ho và cộng sự (2025) lặp lại câu hỏi này trên khoảng 19.500 nhân viên một hệ thống y tế đại học ở Mỹ, qua 10 đợt thư giả trong 8 tháng. Họ không thấy mối liên hệ đáng kể giữa việc vừa hoàn thành khóa học thường niên và khả năng bị lừa; phần lớn người dùng rời trang hướng dẫn trong vòng một phút. Tỷ lệ bấm thay đổi mạnh theo nội dung mồi nhử, và nhóm tác giả khuyến nghị dồn nguồn lực sang biện pháp kỹ thuật [5]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Mỗi nghiên cứu trên chỉ khảo sát một tổ chức, và đo việc bấm vào thư giả lập chứ không đo thiệt hại thật. Chúng bác bỏ một hình thức tập huấn cụ thể, không bác bỏ mọi nỗ lực giáo dục: chính nghiên cứu của Lain cho thấy nhân viên tích cực báo cáo thư lạ trong thời gian dài khi có công cụ thuận tiện [4].",
+     "Số liệu DBIR lấy từ các vụ việc do tổ chức đối tác đóng góp, không phải mẫu ngẫu nhiên, và hai con số 68% và 60% không so sánh trực tiếp được vì định nghĩa khác nhau [1][2]. Việc dùng nguyên tắc của Cialdini để giải thích lừa đảo là một khung mô tả; nó không dự đoán được ai sẽ mắc bẫy."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Nếu phản xạ là mục tiêu thì cách phòng vệ vững nhất là **thiết kế quy trình để một cú bấm không gây hậu quả**. Mọi yêu cầu chuyển tiền, đổi số tài khoản nhận tiền hay cấp quyền truy cập phải được xác minh qua kênh thứ hai do mình chủ động: gọi lại số đã lưu từ trước, không gọi số trong chính tin nhắn đó. Trong gia đình, thống nhất trước một câu hỏi mà chỉ người nhà trả lời được.",
+     "Coi tổ hợp «gấp + uy quyền + yêu cầu bất thường» là tín hiệu dừng lại. Về kỹ thuật: xác thực chống lừa đảo, trình quản lý mật khẩu không tự điền vào tên miền lạ, nhãn cảnh báo thư từ bên ngoài, và một nút báo cáo dễ dùng kèm nguyên tắc không trách phạt người báo."
+    ]
+   }
+  ],
+  "keys": [
+   "Lừa đảo qua mạng khai thác phản xạ tâm lý: trong diễn tập, người dùng bấm và nhập dữ liệu trong chưa đầy một phút (DBIR 2024).",
+   "Kịch bản lừa đảo ghép các nguyên tắc thuyết phục của Cialdini: uy quyền, gấp gáp, thiện cảm, cam kết từng bước.",
+   "Hai nghiên cứu thực địa lớn (2022, 2025) cho thấy tập huấn nhúng và khóa học thường niên gần như không giảm tỷ lệ bị lừa.",
+   "Phòng vệ hiệu quả hơn là quy trình xác minh qua kênh thứ hai và biện pháp kỹ thuật khiến một cú bấm nhầm không thành thảm họa."
+  ],
+  "terms": [
+   {
+    "t": "Lừa đảo qua thư và tin nhắn (phishing)",
+    "d": "Việc giả danh một bên đáng tin để khiến nạn nhân tiết lộ thông tin hoặc thực hiện một hành động có hại."
+   },
+   {
+    "t": "Kỹ thuật xã hội (social engineering)",
+    "d": "Cách tác động vào tâm lý con người để vượt qua biện pháp bảo vệ thay vì phá vỡ biện pháp kỹ thuật."
+   },
+   {
+    "t": "Tập huấn nhúng (embedded training)",
+    "d": "Hình thức hiện ngay nội dung hướng dẫn khi nhân viên bấm vào một thư lừa đảo giả lập."
+   },
+   {
+    "t": "Xác minh ngoài kênh (out-of-band verification)",
+    "d": "Việc kiểm tra một yêu cầu bằng kênh liên lạc khác với kênh mà yêu cầu ấy gửi đến."
+   },
+   {
+    "t": "Nhân bản giọng nói (voice cloning)",
+    "d": "Việc dùng mô hình máy học tạo ra giọng nói giống một người cụ thể từ mẫu ghi âm của người đó."
+   }
+  ],
+  "src": [
+   {
+    "c": "Verizon (2024). 2024 Data Breach Investigations Report. Verizon Business."
+   },
+   {
+    "c": "Verizon (2025). 2025 Data Breach Investigations Report. Verizon Business."
+   },
+   {
+    "c": "Cialdini, R. B. (2021). Influence, New and Expanded: The Psychology of Persuasion. Harper Business (ấn bản đầu: 1984)."
+   },
+   {
+    "c": "Lain, D., Kostiainen, K., & Čapkun, S. (2022). Phishing in Organizations: Findings from a Large-Scale and Long-Term Study. 2022 IEEE Symposium on Security and Privacy (SP), tr. 842–859.",
+    "u": "https://arxiv.org/abs/2112.07498"
+   },
+   {
+    "c": "Ho, G., Mirian, A., Luo, E., Tong, K., Lee, E., Liu, L., Longhurst, C. A., Dameff, C., Savage, S., & Voelker, G. M. (2025). Understanding the Efficacy of Phishing Training in Practice. 2025 IEEE Symposium on Security and Privacy (SP), tr. 37–54."
+   },
+   {
+    "c": "Federal Trade Commission (2023). Scammers use AI to enhance their family emergency schemes. FTC Consumer Alert, tháng 3/2023."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Kế toán nhận thư từ địa chỉ giống của giám đốc: «Anh đang họp, chuyển gấp 300 triệu cho đối tác trước 15 giờ, đừng gọi». Thư này ghép những đòn bẩy nào theo khung của Cialdini?",
+    "o": [
+     "Đáp lễ và bằng chứng xã hội, vì có nhắc đến đối tác",
+     "Thiện cảm và nhất quán, vì lời lẽ thân mật gần gũi",
+     "Uy quyền và gấp gáp, kèm chặn luôn đường xác minh",
+     "Khan hiếm và đáp lễ, vì số tiền được nêu cụ thể"
+    ],
+    "a": 2,
+    "why": "Người gửi mượn vị thế cấp trên (uy quyền), đặt hạn chót (gấp gáp) và cấm gọi lại để nạn nhân không kiểm tra qua kênh khác. Không có yếu tố đáp lễ hay bằng chứng xã hội trong thư."
+   },
+   {
+    "q": "Kết quả nào mô tả đúng nghiên cứu của Lain và cộng sự (2022) trên hơn 14.000 nhân viên?",
+    "o": [
+     "Tập huấn nhúng không tăng sức đề kháng; cảnh báo trên thư thì có ích",
+     "Tập huấn nhúng giảm một nửa tỷ lệ bấm; cảnh báo trên thư vô dụng",
+     "Nhân viên ngừng báo cáo thư lạ chỉ sau vài tuần đầu thử nghiệm",
+     "Người giỏi máy tính hoàn toàn không bao giờ bấm vào thư giả"
+    ],
+    "a": 0,
+    "why": "Nghiên cứu thấy tập huấn nhúng không làm nhân viên vững hơn và có tác dụng phụ, trong khi nhãn cảnh báo hiệu quả và việc báo cáo duy trì được lâu dài."
+   },
+   {
+    "q": "Vì sao con số «21 giây để bấm, thêm 28 giây để nhập dữ liệu» lại quan trọng với người thiết kế biện pháp phòng vệ?",
+    "o": [
+     "Vì nó chứng minh người dùng cố tình vi phạm quy định",
+     "Vì nó cho thấy hệ thống thư điện tử phản hồi quá chậm",
+     "Vì nó là thời gian tối thiểu để phần mềm diệt mã độc quét thư",
+     "Vì nó cho thấy quyết định diễn ra trước khi kịp suy xét kỹ"
+    ],
+    "a": 3,
+    "why": "Khoảng thời gian dưới một phút cho thấy hành vi mang tính phản xạ, nên biện pháp dựa vào việc «nghĩ kỹ trước khi bấm» có giới hạn; cần quy trình và kỹ thuật chặn hậu quả."
+   },
+   {
+    "q": "Một người nhận cuộc gọi có giọng giống hệt con mình, khóc và xin chuyển tiền gấp. Cách xác minh nào phù hợp nhất với nguyên tắc trong bài?",
+    "o": [
+     "Yêu cầu người gọi bật video ngay trong cuộc gọi đó",
+     "Cúp máy rồi gọi lại số của con đã lưu sẵn từ trước",
+     "Hỏi số tài khoản nhận tiền để xem có quen hay không",
+     "Chuyển trước một khoản nhỏ để xem phản ứng thế nào"
+    ],
+    "a": 1,
+    "why": "Xác minh phải qua kênh do mình chủ động và độc lập với kênh của yêu cầu. Giọng nói và hình ảnh trong chính cuộc gọi đó đều có thể bị giả; chuyển thử tiền vẫn là mất tiền."
+   },
+   {
+    "q": "Hai báo cáo DBIR nêu 68% (2024) và khoảng 60% (2025) vụ vi phạm có yếu tố con người. Kết luận nào thận trọng và đúng nhất?",
+    "o": [
+     "Yếu tố con người đã giảm 8 điểm phần trăm nhờ tập huấn tốt hơn",
+     "Hai con số sai vì Verizon là doanh nghiệp chứ không phải viện nghiên cứu",
+     "Con người góp phần trong đa số vụ việc, nhưng hai số khác định nghĩa",
+     "Khoảng 60% nhân viên ở mọi tổ chức sẽ bấm vào thư lừa đảo"
+    ],
+    "a": 2,
+    "why": "Hai năm dùng cách tính khác nhau nên không thể trừ cho nhau để nói về xu hướng. Con số nói về tỷ lệ vụ vi phạm có yếu tố con người, không phải tỷ lệ nhân viên bị lừa."
+   },
+   {
+    "q": "Giám đốc một công ty 30 người muốn giảm rủi ro bị lừa chuyển khoản. Dựa trên bằng chứng trong bài, khoản đầu tư nào đáng ưu tiên trước?",
+    "o": [
+     "Mua thêm khóa học trực tuyến thường niên cho toàn bộ nhân viên",
+     "Phạt nặng nhân viên nào bấm vào thư lừa đảo giả lập",
+     "Gửi thư nhắc nhở cảnh giác hàng tuần cho phòng kế toán",
+     "Quy định gọi lại xác minh mọi yêu cầu đổi tài khoản nhận tiền"
+    ],
+    "a": 3,
+    "why": "Quy trình xác minh qua kênh thứ hai chặn hậu quả ngay cả khi nhân viên đã tin thư giả. Các nghiên cứu thực địa cho thấy khóa học thường niên ít tác dụng, còn trách phạt làm giảm việc báo cáo."
+   }
+  ],
+  "think": {
+   "q": "Chọn một quy trình có liên quan đến tiền hoặc quyền truy cập ở nơi bạn làm việc (hay trong gia đình). Nếu một người trong quy trình ấy bị lừa trong vòng một phút, điều gì sẽ ngăn thiệt hại xảy ra?",
+   "pts": [
+    "Mô tả cụ thể quy trình và điểm mà một người duy nhất có thể tự quyết.",
+    "Chỉ ra đòn bẩy tâm lý nào dễ được dùng với người ở vị trí đó (uy quyền, gấp gáp, thiện cảm).",
+    "Đề xuất bước xác minh qua kênh độc lập do mình chủ động.",
+    "Nêu biện pháp kỹ thuật hỗ trợ và cách báo cáo không bị trách phạt.",
+    "Thừa nhận chi phí: quy trình chậm hơn, và cách giữ cho nó vẫn được tuân thủ."
+   ]
+  }
+ },
+ {
+  "id": "at-04",
+  "dom": "at",
+  "title": "Có sao lưu vẫn phải trả tiền chuộc: quy tắc 3-2-1 trước mã độc tống tiền",
+  "q": "Phần lớn tổ chức bị mã độc tống tiền tấn công đều có sao lưu. Vì sao nhiều nơi vẫn không khôi phục được, và một bản sao lưu «dùng được» cần những điều kiện gì?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Bản sao lưu là mục tiêu đầu tiên",
+    "p": [
+     "Trực giác thông thường: đã có sao lưu thì mã độc tống tiền (ransomware) không làm gì được. Khảo sát do Sophos đặt hàng đầu năm 2024 trên 2.974 tổ chức từng bị tấn công trong năm trước đó cho kết quả khác: 94% cho biết kẻ tấn công đã tìm cách phá bản sao lưu, và 57% số lần thử ấy thành công [1].",
+     "Điều này hợp với logic của kẻ tống tiền: nạn nhân chỉ trả tiền khi không còn đường nào khác. Hướng dẫn #StopRansomware của CISA, FBI, NSA và MS-ISAC (cập nhật 2023) nêu rằng nhiều biến thể mã độc chủ động tìm rồi xóa hoặc mã hóa các bản sao lưu truy cập được [2]. Câu hỏi đúng vì thế không phải «có sao lưu chưa» mà là «bản sao lưu có sống sót qua chính sự cố đó không»."
+    ]
+   },
+   {
+    "h": "Hậu quả khi bản sao lưu bị phá",
+    "p": [
+     "Cũng theo khảo sát trên, tổ chức có bản sao lưu bị phá trả tiền chuộc ở tỷ lệ 67%, so với 36% ở nhóm còn nguyên bản sao lưu. Trung vị chi phí khôi phục của nhóm đầu là 3 triệu USD, gấp tám lần mức 375.000 USD của nhóm sau. Chỉ 26% nhóm đầu khôi phục xong trong một tuần, so với 46% [1]."
+    ]
+   },
+   {
+    "h": "Logic của quy tắc 3-2-1",
+    "p": [
+     "Quy tắc 3-2-1 được Nhóm Ứng cứu Khẩn cấp Máy tính Hoa Kỳ (US-CERT, nay thuộc CISA) phổ biến trong tài liệu năm 2012: giữ **3 bản** dữ liệu, trên **2 loại** phương tiện lưu trữ khác nhau, trong đó **1 bản** ở nơi khác [3]. Ý tưởng cốt lõi là các bản sao không được hỏng cùng một lúc vì cùng một nguyên nhân: cháy nổ, trộm, hỏng ổ, hay một tài khoản bị chiếm.",
+     "Từ đó suy ra ba ngộ nhận. Một, **đồng bộ không phải sao lưu**: dịch vụ đồng bộ đám mây sao chép cả thay đổi xấu, nên tệp bị mã hóa hay bị xóa trên máy cũng lan lên bản trên mây; lịch sử phiên bản giúp được phần nào nhưng có giới hạn. Hai, ổ cứng ngoài hay ổ mạng cắm thường trực chịu chung số phận với máy chính. Ba, bản sao lưu mà tài khoản quản trị thông thường xóa được thì kẻ chiếm tài khoản ấy cũng xóa được. Vì vậy hướng dẫn #StopRansomware yêu cầu có bản sao lưu **ngoại tuyến**, được mã hóa, và phải thường xuyên kiểm tra khả năng khôi phục [2].",
+     "Kiểm tra khôi phục là phần hay bị bỏ qua nhất. Hồ sơ quản trị rủi ro mã độc tống tiền của NIST (NIST IR 8374, 2022) đưa việc lập kế hoạch, sao lưu, bảo vệ và **thử nghiệm** khôi phục vào nhóm biện pháp nền tảng [4]. Một bản sao lưu chưa từng được khôi phục thử chỉ là một giả thuyết."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Số liệu của Sophos là khảo sát tự khai, do một hãng bán sản phẩm bảo mật tài trợ; cần đọc với sự dè dặt đó. Tương quan cũng chưa phải nhân quả: tổ chức để mất bản sao lưu có thể vốn yếu về nhiều mặt khác, và chính điều ấy đẩy chi phí lên [1].",
+     "Sao lưu tốt cũng không giải quyết kiểu **tống tiền kép**: kẻ tấn công sao chép dữ liệu ra ngoài rồi dọa công bố. Bản cập nhật 2023 của hướng dẫn #StopRansomware bổ sung riêng nội dung về tống tiền bằng dữ liệu vì lý do này [2]. Khôi phục được hệ thống không lấy lại được bí mật đã lộ; việc đó cần đến giảm lượng dữ liệu lưu giữ, phân quyền và mã hóa.",
+     "Cuối cùng, 3-2-1 là quy tắc kinh nghiệm chứ không phải tiêu chuẩn có kiểm định. Nó không nói gì về tần suất sao lưu hay thời gian khôi phục chấp nhận được; hai con số ấy mỗi tổ chức phải tự quyết theo mức thiệt hại mình chịu nổi."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Cá nhân: ảnh và tài liệu quan trọng nên có một bản trên dịch vụ đám mây có lịch sử phiên bản và một bản trên ổ cứng ngoài chỉ cắm vào khi sao lưu rồi rút ra. Mỗi quý thử khôi phục vài tệp bất kỳ.",
+     "Tổ chức nhỏ: liệt kê những dữ liệu mà mất thì phải ngừng hoạt động (sổ kế toán, hợp đồng, dữ liệu khách hàng). Tài khoản quản lý sao lưu dùng thông tin đăng nhập riêng, có xác thực đa yếu tố, tách khỏi tài khoản quản trị hằng ngày. Giữ ít nhất một bản ngoại tuyến hoặc bản không thể sửa xóa trong thời hạn định trước. Mỗi năm diễn tập khôi phục toàn bộ một lần, đo thời gian thật. CISA và FBI khuyến cáo mạnh không trả tiền chuộc [2]; muốn có quyền lựa chọn đó thì phải chuẩn bị từ trước."
+    ]
+   }
+  ],
+  "keys": [
+   "Kẻ tống tiền tìm phá bản sao lưu trước: 94% tổ chức bị tấn công ghi nhận điều này, 57% số lần thử thành công (khảo sát Sophos, 2024).",
+   "Quy tắc 3-2-1 nhằm bảo đảm các bản sao không hỏng cùng lúc vì cùng một nguyên nhân.",
+   "Đồng bộ đám mây và ổ cắm thường trực không phải sao lưu an toàn; cần ít nhất một bản ngoại tuyến hoặc không thể sửa xóa.",
+   "Bản sao lưu chưa từng khôi phục thử thì chưa đáng tin, và sao lưu không chống được việc dữ liệu bị đánh cắp rồi dọa công bố."
+  ],
+  "terms": [
+   {
+    "t": "Mã độc tống tiền (ransomware)",
+    "d": "Phần mềm độc hại mã hóa dữ liệu của nạn nhân rồi đòi tiền để đổi lấy khóa giải mã."
+   },
+   {
+    "t": "Quy tắc 3-2-1",
+    "d": "Giữ ba bản dữ liệu trên hai loại phương tiện, trong đó một bản đặt ở địa điểm khác."
+   },
+   {
+    "t": "Sao lưu ngoại tuyến (offline backup)",
+    "d": "Bản sao lưu không kết nối với mạng hay máy chính, nên phần mềm trên máy không chạm tới được."
+   },
+   {
+    "t": "Sao lưu bất biến (immutable backup)",
+    "d": "Bản sao lưu không ai sửa hay xóa được trong một thời hạn định trước, kể cả quản trị viên."
+   },
+   {
+    "t": "Tống tiền kép (double extortion)",
+    "d": "Thủ đoạn vừa mã hóa dữ liệu vừa đánh cắp dữ liệu để dọa công bố nếu nạn nhân không trả tiền."
+   }
+  ],
+  "src": [
+   {
+    "c": "Sophos (2024). The Impact of Compromised Backups on Ransomware Outcomes. Sophos whitepaper, tháng 3/2024 (khảo sát do Vanson Bourne thực hiện)."
+   },
+   {
+    "c": "Cybersecurity and Infrastructure Security Agency, Federal Bureau of Investigation, National Security Agency, & Multi-State Information Sharing and Analysis Center (2023). #StopRansomware Guide. Bản cập nhật tháng 5/2023.",
+    "u": "https://www.cisa.gov/stopransomware/ransomware-guide"
+   },
+   {
+    "c": "Ruggiero, P., & Heckathorn, M. A. (2012). Data Backup Options. United States Computer Emergency Readiness Team (US-CERT)."
+   },
+   {
+    "c": "Barker, W. C., Fisher, W., Scarfone, K., & Souppaya, M. (2022). Ransomware Risk Management: A Cybersecurity Framework Profile. NIST Interagency Report 8374. National Institute of Standards and Technology.",
+    "u": "https://doi.org/10.6028/NIST.IR.8374"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một văn phòng lưu toàn bộ tài liệu trong thư mục đồng bộ đám mây và coi đó là sao lưu. Khi máy tính bị mã độc mã hóa tệp, điều gì dễ xảy ra nhất?",
+    "o": [
+     "Bản trên mây an toàn vì dịch vụ tự nhận ra tệp bị mã hóa",
+     "Bản trên mây an toàn vì đồng bộ chỉ chạy theo một chiều lên",
+     "Bản mã hóa được đồng bộ lên, ghi đè bản lành trên mây",
+     "Bản trên mây bị xóa vĩnh viễn ngay lập tức, không còn lịch sử"
+    ],
+    "a": 2,
+    "why": "Đồng bộ sao chép mọi thay đổi, kể cả thay đổi xấu. Lịch sử phiên bản có thể cứu được một phần nhưng có giới hạn, nên không thể coi đồng bộ là bản sao lưu độc lập."
+   },
+   {
+    "q": "Ý tưởng cốt lõi đứng sau quy tắc 3-2-1 là gì?",
+    "o": [
+     "Các bản sao không được hỏng cùng lúc vì cùng một nguyên nhân",
+     "Càng nhiều bản sao thì tốc độ khôi phục dữ liệu càng nhanh hơn",
+     "Ba bản sao là mức tối thiểu mà pháp luật hiện hành yêu cầu",
+     "Hai loại phương tiện giúp tiết kiệm chi phí lưu trữ"
+    ],
+    "a": 0,
+    "why": "Ba bản, hai loại phương tiện, một nơi khác đều nhằm tách rời các kiểu hỏng hóc. Quy tắc này là kinh nghiệm thực hành, không phải yêu cầu pháp lý và không nói về tốc độ."
+   },
+   {
+    "q": "Công ty A có ổ mạng sao lưu tự động hằng đêm, cắm thường trực, đăng nhập bằng chính tài khoản quản trị chung. Điểm yếu chính là gì?",
+    "o": [
+     "Sao lưu hằng đêm là quá thưa so với khuyến nghị chung",
+     "Kẻ chiếm tài khoản quản trị xóa được luôn bản sao lưu",
+     "Ổ mạng luôn có tuổi thọ ngắn hơn ổ cứng ngoài",
+     "Sao lưu tự động dễ sai sót hơn hẳn sao lưu làm thủ công"
+    ],
+    "a": 1,
+    "why": "Bản sao lưu luôn kết nối và dùng chung thông tin đăng nhập thì chịu chung số phận với hệ thống chính. Cần tài khoản riêng và ít nhất một bản ngoại tuyến hoặc bất biến."
+   },
+   {
+    "q": "Khảo sát Sophos cho thấy nhóm bị phá bản sao lưu có chi phí khôi phục trung vị gấp tám lần. Cách diễn giải nào thận trọng nhất?",
+    "o": [
+     "Mất bản sao lưu là nguyên nhân duy nhất làm tăng chi phí",
+     "Số liệu vô giá trị vì mọi khảo sát của doanh nghiệp đều sai",
+     "Chi phí gấp tám lần sẽ đúng với mọi tổ chức ở Việt Nam",
+     "Có tương quan mạnh, nhưng nhóm này có thể yếu ở nhiều mặt khác"
+    ],
+    "a": 3,
+    "why": "Đây là khảo sát tự khai do hãng bảo mật tài trợ và chỉ cho thấy tương quan. Tổ chức để mất bản sao lưu có thể kém về nhiều biện pháp khác, cũng góp phần đẩy chi phí."
+   },
+   {
+    "q": "Một bệnh viện tư có sao lưu ngoại tuyến hoàn hảo và khôi phục hệ thống trong hai ngày sau khi bị tấn công. Rủi ro nào vẫn còn nguyên?",
+    "o": [
+     "Mã độc tự kích hoạt lại từ bản sao lưu ngoại tuyến",
+     "Bản sao lưu ngoại tuyến hết hạn sử dụng sau khi khôi phục",
+     "Hồ sơ bệnh nhân đã bị sao chép và có thể bị dọa công bố",
+     "Nhà cung cấp phần mềm thu hồi giấy phép sau sự cố"
+    ],
+    "a": 2,
+    "why": "Sao lưu giải quyết việc mất quyền truy cập dữ liệu, không giải quyết việc dữ liệu đã bị lấy ra ngoài. Đây là lý do tống tiền kép vẫn gây sức ép lên tổ chức có sao lưu tốt."
+   },
+   {
+    "q": "Vì sao NIST IR 8374 và hướng dẫn #StopRansomware đều nhấn mạnh việc thử khôi phục định kỳ?",
+    "o": [
+     "Vì mỗi lần thử khôi phục làm bản sao lưu được mã hóa mạnh hơn",
+     "Vì thử khôi phục định kỳ giúp giảm dung lượng lưu trữ cần dùng",
+     "Vì thử khôi phục thay thế được hẳn bản sao lưu ngoại tuyến",
+     "Vì chỉ khôi phục thật mới biết bản sao lưu có dùng được không"
+    ],
+    "a": 3,
+    "why": "Bản sao lưu có thể thiếu dữ liệu, hỏng, hoặc mất quá lâu để khôi phục mà không ai biết cho đến khi cần. Thử định kỳ biến giả định thành điều đã được kiểm chứng."
+   }
+  ],
+  "think": {
+   "q": "Giả sử sáng mai mọi máy tính và ổ đĩa đang kết nối ở nơi bạn làm việc (hoặc ở nhà) đều bị mã hóa. Bạn còn lại những bản dữ liệu nào, mất bao lâu để làm việc lại, và lỗ hổng lớn nhất trong phương án hiện tại là gì?",
+   "pts": [
+    "Kê ra dữ liệu thiết yếu và từng bản sao hiện có, bản nào đang kết nối thường trực.",
+    "Đánh giá theo 3-2-1: số bản, loại phương tiện, bản ở nơi khác, bản ngoại tuyến hoặc bất biến.",
+    "Nêu lần gần nhất thử khôi phục và ước lượng thời gian khôi phục thực tế.",
+    "Xét tài khoản quản lý sao lưu có tách khỏi tài khoản dùng hằng ngày không.",
+    "Nhận diện phần sao lưu không giải quyết được: dữ liệu nhạy cảm bị lấy ra ngoài."
+   ]
+  }
+ },
+ {
+  "id": "at-05",
+  "dom": "at",
+  "title": "Mã hóa đầu cuối bảo vệ nội dung, không che được siêu dữ liệu",
+  "q": "Ứng dụng nhắn tin ghi «được mã hóa đầu cuối». Chính xác thì điều gì được bảo vệ, và những gì vẫn lộ ra dù không ai đọc được một chữ nào trong tin nhắn?",
+  "lv": 2,
+  "secs": [
+   {
+    "h": "Không đọc được nội dung vẫn biết rất nhiều",
+    "p": [
+     "Dòng chữ «mã hóa đầu cuối» khiến nhiều người tin rằng cuộc trò chuyện của mình vô hình. Nhưng ai liên lạc với ai, lúc nào, bao lâu, thường xuyên đến đâu thì vẫn còn đó. Loại thông tin ấy gọi là **siêu dữ liệu** (metadata).",
+     "Mayer, Mutchler và Mitchell (2016) nhờ 823 tình nguyện viên chia sẻ nhật ký điện thoại, gồm 251.788 cuộc gọi và 1.234.231 tin nhắn, hoàn toàn không có nội dung. Chỉ từ số gọi đi và thời điểm gọi, nhóm nghiên cứu suy ra được nơi ở, quan hệ tình cảm và cả những đặc điểm rất nhạy cảm, chẳng hạn một người nhiều khả năng mắc rối loạn nhịp tim, một người khác mắc bệnh đa xơ cứng [1]. Một cuộc gọi đến phòng khám chuyên khoa, rồi đến nhà thuốc, rồi đến đường dây hỗ trợ thiết bị y tế tự nó đã là một câu chuyện."
+    ]
+   },
+   {
+    "h": "Mã hóa đầu cuối làm được gì",
+    "p": [
+     "Trong mã hóa đầu cuối (end-to-end encryption), khóa giải mã chỉ nằm trên thiết bị của hai bên trò chuyện. Máy chủ của nhà cung cấp chỉ chuyển tiếp bản mã nên không đọc được nội dung, kể cả khi bị xâm nhập hay bị yêu cầu cung cấp. Giao thức Signal, nền tảng của nhiều ứng dụng nhắn tin, đã được phân tích hình thức: Cohn-Gordon và cộng sự (2020) chứng minh trong mô hình của họ rằng giao thức đạt các tính chất an toàn chính, trong đó có việc lộ khóa hiện tại không làm lộ tin nhắn cũ [2].",
+     "Việc một giao thức công khai lại đáng tin hơn giao thức giữ kín bắt nguồn từ nguyên tắc của Auguste Kerckhoffs (1883): một hệ mật mã phải an toàn ngay cả khi mọi thứ về nó, trừ khóa, đều rơi vào tay đối phương [3]. Thiết kế giấu kín không được ai kiểm chứng, và khi bí mật thiết kế lộ ra thì toàn bộ sự an toàn mất theo. Đây là lý do «bảo mật nhờ giấu kín» bị giới mật mã coi là nền móng yếu."
+    ]
+   },
+   {
+    "h": "Bốn thứ nằm ngoài phạm vi bảo vệ",
+    "p": [
+     "Một, **siêu dữ liệu**: máy chủ vẫn cần biết gửi tin cho ai; lượng siêu dữ liệu được ghi lại và lưu bao lâu tùy từng dịch vụ. Hai, **hai đầu cuối**: tin nhắn được giải mã trên thiết bị, nên điện thoại không khóa màn hình, máy nhiễm mã độc, hay người nhận chụp màn hình đều nằm ngoài tầm của mã hóa. Ba, **bản sao lưu**: bản sao lưu lịch sử trò chuyện lên đám mây có thể không được mã hóa đầu cuối nếu người dùng không tự bật. Bốn, **mặc định**: có ứng dụng chỉ mã hóa đầu cuối ở chế độ trò chuyện riêng phải chọn bằng tay."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Mẫu của Mayer và cộng sự là tình nguyện viên dùng điện thoại Android, không đại diện cho dân số, và một số suy luận được kiểm tra thủ công; nghiên cứu chứng minh điều có thể làm được, không đo tần suất nó xảy ra [1]. Chứng minh hình thức bảo đảm cho giao thức trong một mô hình toán học, không bảo đảm phần mềm cài đặt không có lỗi [2].",
+     "Về chính sách, đây là chủ đề **còn tranh luận**. Cơ quan thực thi pháp luật ở nhiều nước cho rằng mã hóa đầu cuối cản trở điều tra tội phạm nghiêm trọng và đề nghị có cơ chế truy cập đặc biệt. Nhóm mười lăm chuyên gia mật mã và bảo mật trong báo cáo «Keys Under Doormats» (Abelson và cộng sự, 2015) lập luận rằng mọi cơ chế như vậy làm hệ thống phức tạp hơn và tạo ra điểm yếu mà kẻ khác cũng khai thác được [4]. Hai phía chưa đi đến đồng thuận."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Trước khi dùng một ứng dụng cho việc nhạy cảm, hãy hỏi bốn câu: mã hóa đầu cuối có bật mặc định cho mọi cuộc trò chuyện không; bản sao lưu có được mã hóa đầu cuối không; nhà cung cấp công bố lưu những siêu dữ liệu nào; giao thức có công khai và được bên độc lập phân tích không.",
+     "Phần còn lại nằm ở hai đầu: khóa màn hình, cập nhật hệ điều hành, bật tin nhắn tự xóa cho nội dung nhạy cảm, và đối chiếu mã an toàn với người liên lạc quan trọng. Trong tổ chức, quy định rõ loại thông tin nào không đưa lên ứng dụng trò chuyện, vì mã hóa không ngăn được việc một thành viên trong nhóm chuyển tiếp."
+    ]
+   }
+  ],
+  "keys": [
+   "Mã hóa đầu cuối bảo vệ nội dung trên đường truyền và trên máy chủ, không bảo vệ siêu dữ liệu: ai liên lạc với ai, khi nào, bao lâu.",
+   "Siêu dữ liệu đủ để suy ra thông tin nhạy cảm như tình trạng sức khỏe (Mayer và cộng sự, 2016).",
+   "Theo nguyên tắc Kerckhoffs, hệ mật mã đáng tin là hệ vẫn an toàn khi thiết kế công khai; giấu kín thiết kế không thay được kiểm chứng.",
+   "Thiết bị ở hai đầu, bản sao lưu đám mây và cài đặt mặc định là những chỗ nội dung vẫn có thể lộ."
+  ],
+  "terms": [
+   {
+    "t": "Mã hóa đầu cuối (end-to-end encryption)",
+    "d": "Cách mã hóa mà chỉ thiết bị của người gửi và người nhận giữ khóa giải mã, máy chủ trung gian không đọc được nội dung."
+   },
+   {
+    "t": "Siêu dữ liệu (metadata)",
+    "d": "Dữ liệu mô tả một cuộc liên lạc như người gửi, người nhận, thời điểm, thời lượng, không gồm nội dung."
+   },
+   {
+    "t": "Nguyên tắc Kerckhoffs",
+    "d": "Một hệ mật mã phải an toàn ngay cả khi mọi chi tiết thiết kế, trừ khóa, đều công khai."
+   },
+   {
+    "t": "Bảo mật nhờ giấu kín (security through obscurity)",
+    "d": "Cách tiếp cận dựa vào việc giữ bí mật thiết kế của hệ thống thay vì dựa vào độ mạnh của khóa."
+   },
+   {
+    "t": "Bí mật chuyển tiếp (forward secrecy)",
+    "d": "Tính chất bảo đảm việc lộ khóa hiện tại không cho phép giải mã các tin nhắn đã gửi trước đó."
+   }
+  ],
+  "src": [
+   {
+    "c": "Mayer, J., Mutchler, P., & Mitchell, J. C. (2016). Evaluating the privacy properties of telephone metadata. Proceedings of the National Academy of Sciences, 113(20), 5536–5541.",
+    "u": "https://doi.org/10.1073/pnas.1508081113"
+   },
+   {
+    "c": "Cohn-Gordon, K., Cremers, C., Dowling, B., Garratt, L., & Stebila, D. (2020). A Formal Security Analysis of the Signal Messaging Protocol. Journal of Cryptology, 33, 1914–1983.",
+    "u": "https://doi.org/10.1007/s00145-020-09360-1"
+   },
+   {
+    "c": "Kerckhoffs, A. (1883). La cryptographie militaire. Journal des sciences militaires, tập IX, tháng 1 và tháng 2/1883."
+   },
+   {
+    "c": "Abelson, H. và cộng sự (2015). Keys under doormats: mandating insecurity by requiring government access to all data and communications. Journal of Cybersecurity, 1(1), 69–79.",
+    "u": "https://doi.org/10.1093/cybsec/tyv009"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một người chỉ dùng ứng dụng có mã hóa đầu cuối để liên lạc với luật sư ly hôn. Bên nắm nhật ký kết nối của dịch vụ có thể biết gì?",
+    "o": [
+     "Toàn bộ nội dung trao đổi nhưng không biết thời điểm gửi tin",
+     "Không biết gì vì mã hóa đầu cuối che toàn bộ hoạt động liên lạc",
+     "Chỉ biết dung lượng pin và loại điện thoại của người gửi",
+     "Việc hai bên liên lạc, vào lúc nào và thường xuyên ra sao"
+    ],
+    "a": 3,
+    "why": "Mã hóa đầu cuối che nội dung, không che việc ai liên lạc với ai và khi nào. Riêng việc liên lạc dày đặc với một luật sư ly hôn đã tiết lộ điều nhạy cảm."
+   },
+   {
+    "q": "Công ty X quảng cáo: «Thuật toán mã hóa của chúng tôi là bí mật độc quyền nên không ai phá được». Theo nguyên tắc Kerckhoffs, lập luận này có vấn đề gì?",
+    "o": [
+     "Thuật toán bí mật luôn chạy chậm hơn hẳn thuật toán công khai",
+     "An toàn phải dựa vào khóa; thiết kế giấu kín không ai kiểm chứng",
+     "Pháp luật cấm doanh nghiệp tự phát triển thuật toán mã hóa cho riêng mình",
+     "Thuật toán bí mật không thể chạy được trên điện thoại di động"
+    ],
+    "a": 1,
+    "why": "Kerckhoffs yêu cầu hệ thống vẫn an toàn khi mọi thứ trừ khóa đều công khai. Thiết kế giữ kín không được cộng đồng phân tích, và khi lộ ra thì không còn gì bảo vệ."
+   },
+   {
+    "q": "Hai người trò chuyện qua ứng dụng mã hóa đầu cuối. Người nhận bật sao lưu lịch sử trò chuyện lên đám mây ở chế độ mặc định, không bật mã hóa cho bản sao lưu. Điều gì đúng?",
+    "o": [
+     "Nội dung có thể đọc được từ bản sao lưu dù đường truyền an toàn",
+     "Nội dung vẫn an toàn tuyệt đối vì đã được mã hóa ngay từ khi gửi đi",
+     "Bản sao lưu chỉ chứa siêu dữ liệu chứ không có nội dung",
+     "Người gửi sẽ được ứng dụng thông báo và tự chặn được việc sao lưu"
+    ],
+    "a": 0,
+    "why": "Tin nhắn được giải mã trên thiết bị người nhận rồi mới sao lưu. Nếu bản sao lưu không được mã hóa đầu cuối thì nó là một bản nội dung nằm ngoài phạm vi bảo vệ."
+   },
+   {
+    "q": "Nghiên cứu của Mayer và cộng sự (2016) chứng minh điều gì, và không chứng minh điều gì?",
+    "o": [
+     "Chứng minh mã hóa đầu cuối bị phá được bằng phân tích nhật ký",
+     "Chứng minh nhà mạng thường xuyên bán nhật ký cuộc gọi",
+     "Chứng minh suy luận nhạy cảm là khả thi, không đo mức phổ biến",
+     "Chứng minh mọi người dùng điện thoại đều bị theo dõi sức khỏe"
+    ],
+    "a": 2,
+    "why": "Mẫu tình nguyện viên không đại diện cho dân số, nên nghiên cứu cho thấy điều có thể làm được từ siêu dữ liệu chứ không ước lượng tần suất ngoài đời. Nghiên cứu không liên quan đến việc phá mã hóa."
+   },
+   {
+    "q": "Về việc có nên buộc ứng dụng mã hóa đầu cuối mở lối truy cập đặc biệt cho cơ quan điều tra, cách tóm tắt nào trung thực nhất với hiện trạng?",
+    "o": [
+     "Giới chuyên môn đã thống nhất rằng mở lối truy cập riêng là an toàn",
+     "Cơ quan điều tra đã từ bỏ yêu cầu này từ sau năm 2015",
+     "Vấn đề chỉ là kỹ thuật và đã được giải quyết bằng giao thức mới",
+     "Còn tranh luận: một bên nêu nhu cầu điều tra, bên kia nêu rủi ro"
+    ],
+    "a": 3,
+    "why": "Cơ quan thực thi pháp luật nêu trở ngại cho điều tra; báo cáo của Abelson và cộng sự nêu rằng lối truy cập đặc biệt tạo điểm yếu cho mọi người dùng. Chưa có đồng thuận."
+   },
+   {
+    "q": "Một nhóm trò chuyện công việc 40 người dùng ứng dụng có mã hóa đầu cuối để gửi bảng lương. Rủi ro nào mã hóa không giảm được?",
+    "o": [
+     "Nhà cung cấp ứng dụng đọc được nội dung tệp trên máy chủ",
+     "Người nghe lén đường truyền Wi-Fi công cộng đọc được tệp",
+     "Một thành viên chuyển tiếp hoặc chụp lại tệp gửi ra ngoài",
+     "Tin nhắn cũ bị giải mã khi khóa phiên hiện tại bị lộ ra ngoài"
+    ],
+    "a": 2,
+    "why": "Mỗi thành viên là một đầu cuối hợp lệ và nhận bản đã giải mã, nên việc họ chuyển tiếp nằm ngoài phạm vi của mã hóa. Ba rủi ro còn lại chính là những thứ mã hóa đầu cuối và bí mật chuyển tiếp xử lý."
+   }
+  ],
+  "think": {
+   "q": "Chọn kênh liên lạc bạn dùng nhiều nhất cho công việc. Nội dung nào trên đó được bảo vệ, siêu dữ liệu nào bị lộ và lộ cho ai, và điểm yếu lớn nhất nằm ở giao thức hay ở hai đầu?",
+   "pts": [
+    "Xác định ứng dụng có mã hóa đầu cuối mặc định hay phải tự bật, và bản sao lưu được xử lý ra sao.",
+    "Nêu siêu dữ liệu phát sinh và ai có thể thấy: nhà cung cấp, quản trị viên của tổ chức.",
+    "Đánh giá hai đầu cuối: khóa thiết bị, cập nhật, số thành viên trong nhóm.",
+    "Phân biệt rủi ro mà mã hóa giải quyết với rủi ro phải giải quyết bằng quy định và thói quen.",
+    "Đề xuất một thay đổi cụ thể, khả thi."
+   ]
+  }
+ },
+ {
+  "id": "at-06",
+  "dom": "at",
+  "title": "Dữ liệu «ẩn danh» hiếm khi ẩn danh: tái định danh và giá trị của riêng tư",
+  "q": "Xóa họ tên và số định danh khỏi một bộ dữ liệu có đủ để gọi nó là ẩn danh? Và nếu không làm gì sai thì việc bị nhận diện có hại gì?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Ba thông tin vô hại",
+    "p": [
+     "Mã bưu chính, giới tính, ngày sinh: không thông tin nào trong ba thứ này bị coi là bí mật. Thế nhưng Latanya Sweeney (2000), dùng số liệu điều tra dân số Mỹ năm 1990, ước tính 87% dân số nước này (216 trên 248 triệu người) có tổ hợp ba thông tin ấy là **duy nhất** [1]. Một bộ dữ liệu y tế đã bỏ họ tên nhưng còn giữ ba cột này có thể được ghép với một danh sách công khai có tên, và hồ sơ «ẩn danh» có lại chủ.",
+     "Từ đó có hai câu hỏi. Về kỹ thuật: bỏ tên có đủ không? Về giá trị: nếu «không có gì phải giấu» thì bị nhận diện có sao không?"
+    ]
+   },
+   {
+    "h": "Tái định danh bằng cách ghép dữ liệu",
+    "p": [
+     "Những thuộc tính không định danh trực tiếp nhưng kết hợp lại thì chỉ ra một người được gọi là **định danh gián tiếp** (quasi-identifier). Tái định danh xảy ra khi bộ dữ liệu ẩn danh được ghép với một nguồn phụ có chung các thuộc tính đó.",
+     "Năm 2006, Netflix công bố dữ liệu chấm điểm phim của khoảng nửa triệu thuê bao, đã bỏ tên, để tổ chức một cuộc thi thuật toán. Narayanan và Shmatikov (2008) chỉ ra rằng chỉ cần biết 8 lần chấm điểm của một người (cho phép sai 2 lần) cùng ngày chấm sai lệch trong vòng 14 ngày là đủ xác định duy nhất 99% số hồ sơ; họ minh họa bằng cách đối chiếu với các bài đánh giá công khai trên một trang phim khác [2]. Lịch sử xem phim, thứ tưởng vô hại, có thể hé lộ khuynh hướng chính trị hay tôn giáo.",
+     "Rocher, Hendrickx và de Montjoye (2019) xây dựng mô hình thống kê và ước tính 99,98% người Mỹ sẽ bị tái định danh đúng trong bất kỳ bộ dữ liệu nào chứa 15 thuộc tính nhân khẩu học, kể cả khi bộ dữ liệu chỉ là một mẫu nhỏ. Họ kết luận việc lấy mẫu rồi công bố không đạt chuẩn ẩn danh của luật bảo vệ dữ liệu châu Âu [3]."
+    ]
+   },
+   {
+    "h": "«Tôi không có gì để giấu»",
+    "p": [
+     "Luật gia Daniel Solove (2007) cho rằng lập luận này sai ngay từ tiền đề: nó coi riêng tư chỉ là việc che giấu điều xấu. Theo ông, tác hại thật thuộc loại khác. **Tổng hợp**: nhiều mẩu thông tin vô hại ghép lại thành một hồ sơ nói lên điều mà từng mẩu riêng lẻ không nói. **Loại trừ**: người có dữ liệu không được biết, không được sửa và không kiểm soát được cách dữ liệu về mình bị dùng. **Bóp méo**: hồ sơ thiếu ngữ cảnh dẫn đến phán xét sai. Solove ví tình trạng này gần với thế giới quan liêu trong tiểu thuyết của Kafka hơn là sự giám sát kiểu Orwell [4]. Tái định danh chính là cơ chế kỹ thuật khiến việc tổng hợp trở thành hiện thực.",
+     "Ở Việt Nam, Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 được Quốc hội thông qua ngày 26/6/2025, có hiệu lực từ 01/01/2026. Luật quy định các quyền của chủ thể dữ liệu như được biết, đồng ý và rút lại đồng ý, xem, chỉnh sửa, yêu cầu xóa dữ liệu, đồng thời cấm mua, bán dữ liệu cá nhân trừ trường hợp luật có quy định khác [5]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "Con số 87% là ước tính, và có tranh luận về độ lớn. Philippe Golle (2006) tính lại với số liệu điều tra dân số năm 2000 và ra khoảng 63%: thấp hơn rõ rệt, song vẫn là đa số [6]. Con số 99,98% của Rocher và cộng sự là kết quả từ mô hình, không phải một cuộc tấn công thật [3].",
+     "Tái định danh cần nguồn dữ liệu phụ, kỹ năng và động cơ; phần lớn bộ dữ liệu công bố chưa từng bị tấn công. Chia sẻ dữ liệu cũng có giá trị thật cho nghiên cứu y học và chính sách công. Các kỹ thuật giảm rủi ro như gộp nhóm hay thêm nhiễu có kiểm soát đều phải đánh đổi bằng độ chính xác. Lập luận của Solove là lập luận pháp lý và triết học, không phải phép đo; người ta có thể đồng ý về cơ chế mà vẫn bất đồng về mức độ đánh đổi nên chấp nhận."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Với cá nhân: coi **tổ hợp** ngày sinh, giới tính, nơi ở, nơi làm việc như một mã định danh, dù từng mục riêng lẻ không bí mật. Trước khi điền một biểu mẫu, khảo sát hay cấp quyền cho ứng dụng, hãy hỏi tổ hợp này sẽ được ghép với gì.",
+     "Với tổ chức: không hứa «dữ liệu ẩn danh» chỉ vì đã xóa cột họ tên. Trước khi chia sẻ hay công bố, hãy thu hẹp cột (năm sinh thay cho ngày sinh, tỉnh thay cho phường), gộp nhóm nhỏ, giới hạn người nhận bằng hợp đồng, và tự hỏi nguồn công khai nào có thể dùng để ghép ngược. Đối chiếu nghĩa vụ theo Luật số 91/2025/QH15 trước khi thu thập thêm bất kỳ trường dữ liệu nào không thật cần."
+    ]
+   }
+  ],
+  "keys": [
+   "Xóa họ tên không làm dữ liệu thành ẩn danh: tổ hợp vài thuộc tính thông thường đủ để chỉ ra một người duy nhất.",
+   "Tái định danh xảy ra khi dữ liệu «ẩn danh» được ghép với nguồn phụ có chung thuộc tính, như trong vụ dữ liệu Netflix Prize.",
+   "Theo Solove, tác hại của mất riêng tư nằm ở tổng hợp, loại trừ và bóp méo, không chỉ ở việc lộ điều xấu.",
+   "Các ước tính về mức độ dễ nhận diện khác nhau (87% so với 63%) nhưng đều cho thấy đa số có thể bị nhận diện.",
+   "Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026 đặt ra quyền của chủ thể dữ liệu và nghĩa vụ của bên xử lý."
+  ],
+  "terms": [
+   {
+    "t": "Tái định danh (re-identification)",
+    "d": "Việc xác định lại danh tính của cá nhân trong một bộ dữ liệu đã được loại bỏ thông tin định danh trực tiếp."
+   },
+   {
+    "t": "Định danh gián tiếp (quasi-identifier)",
+    "d": "Thuộc tính không chỉ đích danh một người nhưng khi kết hợp với thuộc tính khác thì có thể."
+   },
+   {
+    "t": "Tấn công liên kết (linkage attack)",
+    "d": "Cách tái định danh bằng việc ghép bộ dữ liệu ẩn danh với một nguồn khác có chung một số thuộc tính."
+   },
+   {
+    "t": "Tổng hợp (aggregation)",
+    "d": "Theo Solove, việc ghép nhiều mẩu thông tin rời rạc thành một hồ sơ tiết lộ nhiều hơn tổng các mẩu riêng lẻ."
+   },
+   {
+    "t": "Chủ thể dữ liệu",
+    "d": "Cá nhân mà dữ liệu cá nhân phản ánh, theo cách gọi của pháp luật về bảo vệ dữ liệu cá nhân."
+   }
+  ],
+  "src": [
+   {
+    "c": "Sweeney, L. (2000). Simple Demographics Often Identify People Uniquely. Data Privacy Working Paper 3. Carnegie Mellon University, Pittsburgh."
+   },
+   {
+    "c": "Narayanan, A., & Shmatikov, V. (2008). Robust De-anonymization of Large Sparse Datasets. 2008 IEEE Symposium on Security and Privacy, tr. 111–125.",
+    "u": "https://doi.org/10.1109/SP.2008.33"
+   },
+   {
+    "c": "Rocher, L., Hendrickx, J. M., & de Montjoye, Y.-A. (2019). Estimating the success of re-identifications in incomplete datasets using generative models. Nature Communications, 10, 3069.",
+    "u": "https://doi.org/10.1038/s41467-019-10933-3"
+   },
+   {
+    "c": "Solove, D. J. (2007). 'I've Got Nothing to Hide' and Other Misunderstandings of Privacy. San Diego Law Review, 44, 745–772."
+   },
+   {
+    "c": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam (2025). Luật Bảo vệ dữ liệu cá nhân, số 91/2025/QH15, thông qua ngày 26/6/2025, có hiệu lực từ ngày 01/01/2026."
+   },
+   {
+    "c": "Golle, P. (2006). Revisiting the Uniqueness of Simple Demographics in the US Population. Proceedings of the 5th ACM Workshop on Privacy in the Electronic Society (WPES), tr. 77–80.",
+    "u": "https://doi.org/10.1145/1179601.1179615"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một bệnh viện muốn chia sẻ dữ liệu khám bệnh cho nhóm nghiên cứu. Họ xóa họ tên và số căn cước, giữ ngày sinh đầy đủ, giới tính và phường cư trú. Đánh giá nào đúng?",
+    "o": [
+     "Đã ẩn danh vì không còn trường nào chỉ đích danh một người",
+     "Đã ẩn danh vì dữ liệu y tế không thể ghép với nguồn nào khác",
+     "Vẫn có rủi ro vì tổ hợp ba trường còn lại có thể là duy nhất",
+     "Vẫn có rủi ro vì giới tính là thông tin bí mật theo luật"
+    ],
+    "a": 2,
+    "why": "Ba trường còn lại là định danh gián tiếp; theo Sweeney và Golle, tổ hợp tương tự là duy nhất với đa số dân cư. Giới tính tự nó không bí mật, rủi ro nằm ở sự kết hợp."
+   },
+   {
+    "q": "Điều kiện nào là cần thiết để một cuộc tấn công liên kết thành công?",
+    "o": [
+     "Có một nguồn dữ liệu phụ mang tên và chung một số thuộc tính",
+     "Có quyền quản trị trên máy chủ đang lưu trữ bộ dữ liệu gốc",
+     "Bộ dữ liệu ẩn danh phải chứa ít nhất một triệu hồ sơ cá nhân",
+     "Người bị nhắm đến phải tự công khai hồ sơ y tế của chính mình"
+    ],
+    "a": 0,
+    "why": "Tấn công liên kết ghép hai nguồn qua các thuộc tính chung; nguồn phụ cung cấp danh tính. Nó không cần xâm nhập hệ thống và không phụ thuộc vào quy mô bộ dữ liệu."
+   },
+   {
+    "q": "Bài học chính từ nghiên cứu về dữ liệu Netflix Prize (Narayanan và Shmatikov, 2008) là gì?",
+    "o": [
+     "Dữ liệu giải trí không bao giờ chứa thông tin nhạy cảm",
+     "Chỉ dữ liệu có ngày sinh và địa chỉ mới bị tái định danh",
+     "Bỏ tên là đủ nếu bộ dữ liệu có trên một trăm nghìn người",
+     "Dữ liệu hành vi thưa và chi tiết tự nó đã là dấu vân tay"
+    ],
+    "a": 3,
+    "why": "Vài lần chấm điểm kèm ngày tháng gần đúng đã đủ phân biệt gần như mọi hồ sơ, dù không có trường nhân khẩu học nào. Lịch sử hành vi vì thế cũng là định danh gián tiếp."
+   },
+   {
+    "q": "Theo Solove (2007), lập luận «tôi không làm gì sai nên không cần riêng tư» sai ở điểm nào?",
+    "o": [
+     "Nó giả định mọi người đều có điều xấu phải che giấu",
+     "Nó coi riêng tư chỉ là che giấu điều xấu, bỏ qua tác hại khác",
+     "Nó cho rằng dữ liệu cá nhân có giá trị kinh tế rất lớn",
+     "Nó đánh giá quá cao năng lực kỹ thuật của bên thu thập"
+    ],
+    "a": 1,
+    "why": "Solove chỉ ra các tác hại không liên quan đến «điều xấu»: tổng hợp thành hồ sơ, bị loại khỏi việc kiểm soát dữ liệu về mình, và bị phán xét qua hồ sơ thiếu ngữ cảnh."
+   },
+   {
+    "q": "Sweeney (2000) ước tính 87%, Golle (2006) ước tính khoảng 63% dân Mỹ có tổ hợp mã bưu chính, giới tính, ngày sinh duy nhất. Kết luận nào hợp lý nhất?",
+    "o": [
+     "Hai kết quả mâu thuẫn nhau nên không thể rút ra được điều gì",
+     "Kết quả sau chứng minh tái định danh là không khả thi",
+     "Độ lớn còn tranh luận, nhưng đa số vẫn có thể bị nhận diện",
+     "Kết quả đầu sai hoàn toàn vì dùng số liệu điều tra quá cũ"
+    ],
+    "a": 2,
+    "why": "Hai ước tính dùng dữ liệu của hai kỳ điều tra dân số và cho con số khác nhau, nhưng cùng hướng: phần lớn dân cư là duy nhất theo ba thuộc tính này."
+   },
+   {
+    "q": "Một doanh nghiệp bán lẻ ở Việt Nam định mua một danh sách số điện thoại kèm thu nhập ước tính từ bên môi giới để chạy quảng cáo trong năm 2026. Căn cứ nội dung bài, rủi ro pháp lý trước tiên là gì?",
+    "o": [
+     "Không có rủi ro vì danh sách không ghi số căn cước",
+     "Không có rủi ro nếu bên bán cam kết dữ liệu đã ẩn danh",
+     "Chỉ có rủi ro khi dữ liệu được chuyển ra nước ngoài",
+     "Luật số 91/2025/QH15 cấm mua, bán dữ liệu cá nhân"
+    ],
+    "a": 3,
+    "why": "Luật có hiệu lực từ 01/01/2026 cấm mua, bán dữ liệu cá nhân trừ trường hợp luật có quy định khác. Số điện thoại gắn với một người là dữ liệu cá nhân dù không kèm số căn cước."
+   }
+  ],
+  "think": {
+   "q": "Nghĩ về một bộ dữ liệu về con người mà bạn hoặc tổ chức của bạn đang giữ hay từng chia sẻ (khách hàng, nhân viên, học viên, khảo sát). Nếu ai đó muốn tìm ra một cá nhân trong đó, họ sẽ ghép với nguồn nào, và bạn sẽ thay đổi gì?",
+   "pts": [
+    "Liệt kê các định danh gián tiếp còn lại sau khi bỏ họ tên.",
+    "Chỉ ra nguồn phụ khả dĩ để ghép: mạng xã hội, danh bạ công khai, dữ liệu rò rỉ.",
+    "Nêu tác hại cụ thể với người trong dữ liệu theo ba loại của Solove.",
+    "Đề xuất biện pháp giảm rủi ro và cái giá về độ chính xác hay tiện lợi.",
+    "Liên hệ nghĩa vụ theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15."
+   ]
+  }
+ },
+ {
+  "id": "at-07",
+  "dom": "at",
+  "title": "Kinh tế học của an toàn thông tin: ai chịu thiệt mới có động lực bảo vệ",
+  "q": "Kỹ thuật để làm phần mềm và thiết bị an toàn hơn đã có từ lâu. Vì sao sản phẩm kém an toàn vẫn tràn lan, và điều gì thật sự khiến một tổ chức đầu tư cho bảo mật?",
+  "lv": 3,
+  "secs": [
+   {
+    "h": "Ngân hàng chi ít hơn mà ít bị gian lận hơn",
+    "p": [
+     "Trong những năm đầu của máy rút tiền tự động, luật ở Mỹ buộc ngân hàng phải chứng minh một giao dịch bị khiếu nại là hợp lệ; ở Anh và một số nước châu Âu, gánh nặng chứng minh nằm phía khách hàng. Ross Anderson ghi nhận kết quả ngược với trực giác: ngân hàng Mỹ chi ít tiền cho bảo mật hơn nhưng chịu ít gian lận hơn; ngân hàng Anh, vì có thể đổ lỗi cho khách, trở nên cẩu thả [1][2].",
+     "Từ quan sát này, Anderson đưa ra luận điểm trong bài «Why Information Security is Hard» (2001): nhiều thất bại bảo mật không bắt nguồn từ thiếu kỹ thuật mà từ **động lực đặt sai chỗ**. Khi người có khả năng bảo vệ hệ thống không phải là người chịu thiệt hại lúc nó thất bại, hệ thống sẽ được bảo vệ kém [1]."
+    ]
+   },
+   {
+    "h": "Bốn cơ chế kinh tế",
+    "p": [
+     "**Trách nhiệm đặt sai chỗ.** Ví dụ máy rút tiền là một trường hợp của rủi ro đạo đức (moral hazard): bên được che chắn khỏi hậu quả sẽ kém cẩn trọng. Anderson và Moore (2006) tổng kết rằng hệ thống dễ hỏng nhất khi người canh giữ nó không phải người gánh toàn bộ chi phí của sự cố [2].",
+     "**Ngoại ứng.** Một máy tính nhiễm mã độc bị dùng để tấn công người khác, trong khi chủ máy hầu như không thiệt gì. Lợi ích của việc giữ máy sạch rơi vào người ngoài, nên chủ máy đầu tư ít hơn mức xã hội cần, tương tự bài toán ô nhiễm [1].",
+     "**Thị trường «quả chanh».** George Akerlof (1970) mô tả thị trường mà người mua không phân biệt được hàng tốt với hàng xấu: họ chỉ chịu trả giá trung bình, và hàng tốt bị đẩy khỏi thị trường [3]. Anderson áp dụng cho sản phẩm bảo mật: người mua không kiểm chứng được lời quảng cáo «an toàn», nên nhà sản xuất làm thật không được trả công xứng đáng [1].",
+     "**Hiệu ứng mạng và lợi thế người đi trước.** Trong thị trường phần mềm, ai chiếm được người dùng trước thì thắng lớn. Động lực hợp lý vì thế là ra sản phẩm sớm, sửa sau; bảo mật làm chậm việc ra mắt và gây phiền cho các nhà phát triển đối tác mà nền tảng đang cần thu hút [1]. Thêm vào đó là bất cân xứng căn bản: bên phòng thủ phải bịt mọi lỗ hổng, bên tấn công chỉ cần tìm một [1]."
+    ]
+   },
+   {
+    "h": "Hệ quả chính sách",
+    "p": [
+     "Nếu gốc rễ là động lực thì giải pháp nằm ở việc phân bổ lại trách nhiệm. Đạo luật về khả năng chống chịu an ninh mạng của Liên minh châu Âu (Cyber Resilience Act, Quy định (EU) 2024/2847) đi theo hướng này: nhà sản xuất sản phẩm có yếu tố số phải xử lý lỗ hổng và cung cấp bản vá bảo mật. Quy định có hiệu lực từ 10/12/2024; nghĩa vụ báo cáo lỗ hổng và sự cố áp dụng từ 11/9/2026, các nghĩa vụ chính áp dụng từ 11/12/2027 [4]."
+    ]
+   },
+   {
+    "h": "Phản biện và giới hạn",
+    "p": [
+     "So sánh ngân hàng Mỹ và Anh là so sánh lịch sử, không phải thí nghiệm có đối chứng; hai hệ thống còn khác nhau ở nhiều điểm ngoài quy tắc trách nhiệm. Bằng chứng ủng hộ luận điểm nhưng không tách bạch được hoàn toàn nguyên nhân [1][2].",
+     "Chuyển trách nhiệm cũng có giá. Dồn hết về nhà cung cấp thì rủi ro đạo đức đổi chiều: người dùng được bồi thường mọi trường hợp sẽ bớt cẩn thận. Trong quá trình soạn thảo đạo luật của châu Âu, cộng đồng phần mềm nguồn mở và doanh nghiệp nhỏ đã nêu lo ngại về gánh nặng tuân thủ. Tính đến năm 2026, phần lớn nghĩa vụ của đạo luật chưa áp dụng nên **chưa có số liệu** để đánh giá tác động. Góc nhìn kinh tế bổ sung chứ không thay thế kỹ thuật: động lực đúng mà thiếu năng lực thì vẫn thất bại."
+    ]
+   },
+   {
+    "h": "Vận dụng",
+    "p": [
+     "Trước mỗi thỏa thuận, hãy hỏi: **nếu chỗ này hỏng, ai trả tiền?** Khi chọn nhà cung cấp phần mềm hay dịch vụ đám mây, đọc điều khoản về trách nhiệm khi lộ dữ liệu, thời hạn cam kết cập nhật bảo mật và nghĩa vụ thông báo sự cố; nhà cung cấp tự gánh rủi ro là tín hiệu đáng tin hơn lời quảng cáo. Khi mua thiết bị kết nối mạng, thời hạn hỗ trợ cập nhật được công bố là một trong số ít thông tin giúp phân biệt hàng tốt.",
+     "Trong tổ chức, kiểm tra xem người quyết định chấp nhận rủi ro có phải người chịu hậu quả không. Nếu phòng kinh doanh được thưởng theo tốc độ còn sự cố do phòng kỹ thuật gánh, kết quả đã đoán trước được. Giao từng tài sản quan trọng (sao lưu, tài khoản quản trị, dữ liệu khách hàng) cho một người có tên cụ thể và có quyền quyết định tương xứng."
+    ]
+   }
+  ],
+  "keys": [
+   "Theo Anderson (2001), nhiều thất bại bảo mật bắt nguồn từ động lực đặt sai chỗ chứ không phải từ thiếu kỹ thuật.",
+   "Hệ thống được bảo vệ kém khi người có khả năng bảo vệ không phải là người chịu thiệt hại lúc sự cố xảy ra.",
+   "Ngoại ứng, thị trường «quả chanh» và lợi thế người đi trước giải thích vì sao sản phẩm kém an toàn vẫn thắng trên thị trường.",
+   "Phân bổ lại trách nhiệm pháp lý là công cụ chính sách chính, nhưng có chi phí và tác động thực tế còn cần số liệu kiểm chứng."
+  ],
+  "terms": [
+   {
+    "t": "Rủi ro đạo đức (moral hazard)",
+    "d": "Hiện tượng một bên kém cẩn trọng hơn vì hậu quả của hành vi do bên khác gánh."
+   },
+   {
+    "t": "Ngoại ứng (externality)",
+    "d": "Chi phí hoặc lợi ích của một hành động rơi vào người không tham gia quyết định hành động đó."
+   },
+   {
+    "t": "Thị trường «quả chanh» (market for lemons)",
+    "d": "Thị trường mà người mua không phân biệt được chất lượng nên hàng tốt bị hàng xấu đẩy ra."
+   },
+   {
+    "t": "Bất cân xứng thông tin (information asymmetry)",
+    "d": "Tình trạng một bên trong giao dịch biết nhiều hơn hẳn bên kia về chất lượng của thứ được trao đổi."
+   },
+   {
+    "t": "Hiệu ứng mạng (network effect)",
+    "d": "Hiện tượng giá trị của một sản phẩm tăng lên khi có thêm nhiều người cùng dùng nó."
+   }
+  ],
+  "src": [
+   {
+    "c": "Anderson, R. (2001). Why Information Security is Hard – An Economic Perspective. Proceedings of the 17th Annual Computer Security Applications Conference (ACSAC), tr. 358–365.",
+    "u": "https://doi.org/10.1109/ACSAC.2001.991552"
+   },
+   {
+    "c": "Anderson, R., & Moore, T. (2006). The Economics of Information Security. Science, 314(5799), 610–613.",
+    "u": "https://doi.org/10.1126/science.1130992"
+   },
+   {
+    "c": "Akerlof, G. A. (1970). The Market for 'Lemons': Quality Uncertainty and the Market Mechanism. The Quarterly Journal of Economics, 84(3), 488–500.",
+    "u": "https://doi.org/10.2307/1879431"
+   },
+   {
+    "c": "Nghị viện châu Âu và Hội đồng Liên minh châu Âu (2024). Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act). Official Journal of the European Union, 20/11/2024."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Một nước quy định khách hàng phải tự chứng minh mình không thực hiện giao dịch thẻ gian lận. Theo lập luận của Anderson, hệ quả dài hạn dễ xảy ra nhất là gì?",
+    "o": [
+     "Ngân hàng đầu tư mạnh hơn hẳn vì muốn giữ uy tín với khách hàng",
+     "Khách hàng tự xây được hệ thống chống gian lận cho riêng mình",
+     "Ngân hàng ít động lực chống gian lận vì không chịu thiệt hại",
+     "Số vụ gian lận giảm mạnh vì khách hàng trở nên cẩn thận hơn hẳn"
+    ],
+    "a": 2,
+    "why": "Ngân hàng là bên có khả năng làm hệ thống an toàn hơn; khi hậu quả do khách gánh, động lực của ngân hàng yếu đi. Đây là điều Anderson ghi nhận ở Anh so với Mỹ."
+   },
+   {
+    "q": "Một hộ gia đình không cập nhật bộ phát Wi-Fi; thiết bị bị chiếm và dùng để tấn công trang web của một doanh nghiệp xa lạ. Khái niệm nào mô tả đúng nhất lý do hộ này không có động lực cập nhật?",
+    "o": [
+     "Ngoại ứng: thiệt hại rơi vào người khác chứ không phải chủ thiết bị",
+     "Hiệu ứng mạng: càng nhiều người dùng thì thiết bị càng có giá trị với chủ",
+     "Thị trường quả chanh: người mua không biết được chất lượng thật của thiết bị",
+     "Lợi thế người đi trước: hãng nào ra sớm thì chiếm được thị phần lớn"
+    ],
+    "a": 0,
+    "why": "Chi phí của việc không cập nhật do bên thứ ba chịu, nên chủ thiết bị đầu tư ít hơn mức xã hội cần. Các khái niệm còn lại giải thích hành vi của nhà sản xuất hay người mua, không phải tình huống này."
+   },
+   {
+    "q": "Hai hãng bán camera an ninh đều quảng cáo «bảo mật cao». Hãng A đầu tư thật, giá cao hơn 30%; hãng B không đầu tư. Người mua không kiểm chứng được. Theo mô hình của Akerlof, điều gì dễ xảy ra?",
+    "o": [
+     "Hãng A thắng vì chất lượng thật luôn được thị trường nhận ra",
+     "Hãng B thắng về giá, hãng A dần mất động lực làm thật",
+     "Người mua chia đều cho hai hãng vì quảng cáo giống nhau",
+     "Giá của hai hãng cùng tăng vì nhu cầu bảo mật tăng"
+    ],
+    "a": 1,
+    "why": "Khi không phân biệt được chất lượng, người mua chỉ trả giá trung bình nên hàng tốt giá cao bị loại dần. Tín hiệu kiểm chứng được, như cam kết cập nhật có thời hạn, là cách phá thế này."
+   },
+   {
+    "q": "Vì sao Anderson cho rằng việc phần mềm ra mắt khi chưa an toàn là hành vi hợp lý về kinh tế chứ không đơn thuần là cẩu thả?",
+    "o": [
+     "Vì kỹ thuật viết phần mềm an toàn chưa hề tồn tại",
+     "Vì người dùng chủ động yêu cầu sản phẩm kém an toàn",
+     "Vì pháp luật cấm nhà sản xuất kiểm thử trước khi bán",
+     "Vì thị trường thưởng lớn cho ai chiếm được người dùng trước"
+    ],
+    "a": 3,
+    "why": "Hiệu ứng mạng tạo lợi thế lớn cho người đi trước, nên ra sớm rồi sửa sau là chiến lược tối ưu với nhà sản xuất. Vấn đề nằm ở cấu trúc động lực, không phải ở việc thiếu kỹ thuật."
+   },
+   {
+    "q": "Nhận định nào phản ánh đúng giới hạn của bằng chứng về ngân hàng Mỹ và Anh?",
+    "o": [
+     "Đó là thí nghiệm ngẫu nhiên có đối chứng nên kết luận chắc chắn",
+     "Bằng chứng đã bị bác bỏ hoàn toàn bởi nghiên cứu sau này",
+     "Đó là so sánh lịch sử; hai hệ thống còn khác nhau ở điểm khác",
+     "Bằng chứng chỉ đúng với ngân hàng, vô nghĩa với lĩnh vực khác"
+    ],
+    "a": 2,
+    "why": "So sánh giữa hai nước không kiểm soát được mọi khác biệt, nên nó ủng hộ luận điểm chứ không chứng minh quan hệ nhân quả một cách tách bạch."
+   },
+   {
+    "q": "Một công ty nhỏ thuê dịch vụ kế toán trên đám mây. Điều khoản nào trong hợp đồng là tín hiệu tốt nhất cho thấy nhà cung cấp có động lực giữ an toàn dữ liệu?",
+    "o": [
+     "Cam kết dùng công nghệ mã hóa hiện đại nhất trên thị trường hiện nay",
+     "Danh sách dài các chứng nhận, giải thưởng và khách hàng lớn đã đạt được",
+     "Tuyên bố chưa từng xảy ra sự cố bảo mật nào kể từ khi thành lập",
+     "Nhận trách nhiệm bồi thường và báo sự cố trong thời hạn rõ ràng"
+    ],
+    "a": 3,
+    "why": "Theo góc nhìn kinh tế, bên tự gánh hậu quả mới có động lực đầu tư thật. Lời quảng cáo về công nghệ hay thành tích là thứ người mua khó kiểm chứng, đúng kiểu thị trường «quả chanh»."
+   }
+  ],
+  "think": {
+   "q": "Chọn một rủi ro an toàn thông tin cụ thể ở nơi bạn làm việc. Ai có khả năng giảm rủi ro đó, ai chịu thiệt hại nếu nó xảy ra, và nếu hai người ấy khác nhau thì có thể sắp xếp lại động lực thế nào?",
+   "pts": [
+    "Nêu rõ rủi ro, người hoặc bộ phận kiểm soát nó và người gánh hậu quả.",
+    "Nhận diện cơ chế kinh tế liên quan: rủi ro đạo đức, ngoại ứng hay bất cân xứng thông tin.",
+    "Đề xuất cách gắn trách nhiệm với quyền quyết định: hợp đồng, chỉ tiêu, phân công có tên cụ thể.",
+    "Xét tác dụng phụ của việc chuyển trách nhiệm: chi phí, rủi ro đạo đức đổi chiều.",
+    "Phân biệt phần giải quyết được bằng động lực với phần vẫn cần năng lực kỹ thuật."
+   ]
+  }
+ }
+]
