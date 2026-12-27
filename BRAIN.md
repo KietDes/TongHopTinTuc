@@ -137,6 +137,8 @@ Mã lĩnh vực: `cn` công nghệ · `ai` · `tt` truyền thông · `mk` marke
 
 **Video trong bài** (v2): trường tùy chọn `vid: { id (11 ký tự YouTube), t, ch, lang: 'vi'|'en' }`. Bài hiện ảnh bìa; bấm mới nạp khung `youtube-nocookie.com/embed/<id>` ngay trong bài (không mở trang khác). Khung video phải có `referrerpolicy="strict-origin-when-cross-origin"` vì trang đặt `no-referrer` (thiếu là YouTube báo lỗi 153). Video là của bên thứ ba, chỉ để nghe giảng thêm; câu hỏi dựa trên bài viết. Kiểm tra video còn sống: gọi `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<id>&format=json` phải ra 200. Bài AI soạn không bao giờ có video.
 
+**Phụ đề video** (v3): dưới video có nút «Phụ đề: Tiếng Việt · tiếng gốc · Tắt», lưu ở `S.vidSub`; mặc định là tiếng Việt cho video tiếng nước ngoài. App điều khiển khung YouTube bằng postMessage (`enablejsapi=1`): `loadModule captions` rồi `setOption captions track {languageCode: <gốc>, translationLanguage: {languageCode: 'vi'}}` để YouTube dịch máy. `vid.lang` nhận mọi mã 2 chữ (`en`, `zh`…). YouTube không có lệnh bật lồng tiếng cho khung nhúng, nên «dịch nói» chưa làm được; thay bằng phụ đề (đúng phương án dự phòng người học nêu).
+
 **Nghe đọc bài** (v2): nút «🔊 Nghe đọc bài» dùng `speechSynthesis` của trình duyệt, giọng `vi-VN`; tự dừng khi sang câu hỏi hoặc đổi trang. Máy không có giọng Việt thì báo cách thêm.
 
 **Sơ đồ hệ thống** (v2): `data/maps/<id>.json` = `{ dom, sum, flow[4–6 mắt xích], branches[4–6 × { t, d, kids[2–4 × { t, d, ls[id bài] }] }] }`. Hiện ở đầu trang lĩnh vực (`#lib/<id>`); mỗi ý con trỏ tới bài dạy nó, `ls: []` nghĩa là chưa có bài (chỗ cần soạn thêm). Thêm bài mới thì thêm `id` vào `ls` phù hợp. `A.loadMap(id)` nạp lười; thiếu tệp thì trang vẫn chạy.
@@ -255,3 +257,8 @@ Người học bật đồng bộ và ghi 6 ghi chú ở 💬 → Lỗi. Đã s�
 6. «Cài nhắc hẹn mail ngay trong app»: thẻ nhắc mail ở trang Tiến độ, chọn được giờ.
 Việc khác: gỡ 6 video quá dài (≥ 45 phút) hoặc lệch nội dung bài; sửa một câu hỏi của `gt-02` lệch số với thân bài.
 Video chỉ được chọn theo tiêu đề, kênh, thời lượng (không ai xem hết nội dung); thấy video lệch bài thì xóa `vid` của bài đó.
+
+### 2026-12-27 · Phiên 3 · phụ đề tiếng Việt cho video (v3)
+- Ghi chú của người học: video tiếng Anh/Trung phải có nút bật tiếng Việt, mặc định bật; không lồng tiếng được thì hiện phụ đề.
+- Đã làm: nút chọn phụ đề dưới video, mặc định tiếng Việt (YouTube dịch máy khi không có bản Việt). Thử trên trình duyệt với 2 video tiếng Anh: phụ đề Việt hiện đúng.
+- Chưa làm được: lồng tiếng Việt (YouTube không mở cho khung nhúng).

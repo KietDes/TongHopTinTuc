@@ -345,3 +345,9 @@ html.locked,html.locked body{overflow:hidden}
 .mm-l.done{background:var(--good);border-color:var(--good);color:#fff}
 .pm-row label{display:flex;flex-direction:column;gap:4px;font-size:.86rem;color:var(--muted)}
 .pm-row input{min-width:130px}
+
+/* v3: nút chọn phụ đề của video */
+.vid-sub{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 2px;font-size:.88rem}
+.vid-sub span{color:var(--muted);font-weight:600}
+.vid-sub button{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-weight:600;cursor:pointer;min-height:36px}
+.vid-sub button.on{background:var(--pri);border-color:var(--pri);color:#fff}

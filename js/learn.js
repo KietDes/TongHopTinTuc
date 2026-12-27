@@ -65,9 +65,24 @@
     const v = L.vid;
     return `<div class="l-media">
       ${v ? `<figure class="l-vid"><button class="vid-thumb" data-vid="${esc(v.id)}" aria-label="Phát video"><img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="vid-play">▶</span></button>
-        <figcaption><b>🎬 ${esc(v.t)}</b><small>${esc(v.ch)} · ${v.lang === 'vi' ? 'tiếng Việt' : 'tiếng Anh (bấm CC trong khung video để bật phụ đề, ⚙ → Dịch tự động → Tiếng Việt)'} · Video của bên thứ ba để nghe giảng thêm; câu hỏi dựa trên bài viết bên dưới.</small></figcaption></figure>` : ''}
+        <figcaption><b>🎬 ${esc(v.t)}</b><small>${esc(v.ch)} · ${LANG[v.lang] || v.lang} · Video của bên thứ ba để nghe giảng thêm; câu hỏi dựa trên bài viết bên dưới.</small>
+          <div class="vid-sub" data-src="${esc(v.lang)}"><span>Phụ đề:</span>${subBtns(v.lang)}</div>
+          ${v.lang === 'vi' ? '' : '<small>Phụ đề tiếng Việt do YouTube dịch máy từ lời gốc nên có chỗ chưa mượt. YouTube chưa cho app bật lồng tiếng Việt; muốn nghe tiếng Việt thì dùng nút «Nghe đọc bài» bên dưới.</small>'}</figcaption></figure>` : ''}
       ${canSpeak() ? `<button class="btn ghost sm l-speak" data-speak="${esc(L.id)}">🔊 Nghe đọc bài</button>` : ''}
     </div>`;
+  }
+  /* Phụ đề của video (góp ý người học: video tiếng nước ngoài phải có tiếng Việt, mặc định bật).
+     S.vidSub: 'vi' (mặc định) = phụ đề tiếng Việt, YouTube dịch máy từ lời gốc khi video không có sẵn bản Việt; 'src' = phụ đề tiếng gốc; 'off' = tắt.
+     Điều khiển qua postMessage của khung nhúng YouTube (enablejsapi=1). YouTube không có lệnh bật lồng tiếng cho khung nhúng. */
+  const LANG = { vi: 'tiếng Việt', en: 'tiếng Anh', zh: 'tiếng Trung', ja: 'tiếng Nhật', ko: 'tiếng Hàn', fr: 'tiếng Pháp', de: 'tiếng Đức' };
+  const subMode = src => { const m = S.vidSub; return m === 'off' || m === 'src' ? m : src === 'vi' ? 'off' : 'vi'; };
+  const subBtns = src => { const m = subMode(src), b = (k, t) => `<button type="button" data-sub="${k}" class="${m === k ? 'on' : ''}">${t}</button>`; return (src === 'vi' ? b('src', 'Tiếng Việt') : b('vi', 'Tiếng Việt') + b('src', LANG[src] ? LANG[src][0].toUpperCase() + LANG[src].slice(1) : 'Tiếng gốc')) + b('off', 'Tắt'); };
+  const ytSend = (f, o) => { try { f.contentWindow.postMessage(JSON.stringify(o), 'https://www.youtube-nocookie.com'); } catch { } };
+  function applySub(f, src, mode) {
+    const cmd = (func, ...args) => ytSend(f, { event: 'command', func, args });
+    if (mode === 'off') return cmd('unloadModule', 'captions');
+    cmd('loadModule', 'captions');
+    setTimeout(() => cmd('setOption', 'captions', 'track', mode === 'vi' && src !== 'vi' ? { languageCode: src, translationLanguage: { languageCode: 'vi', languageName: 'Vietnamese' } } : { languageCode: src }), 400);
   }
   let speaking = '';
   function stopSpeak() { if (!speaking) return; speaking = ''; try { speechSynthesis.cancel(); } catch { } $$('.l-speak').forEach(b => { b.textContent = '🔊 Nghe đọc bài'; b.classList.remove('on'); }); }
@@ -81,7 +96,20 @@
   }
   document.addEventListener('click', e => {
     const t = e.target.closest?.('.vid-thumb');
-    if (t) { stopSpeak(); const id = t.dataset.vid; if (!/^[\w-]{11}$/.test(id)) return; t.outerHTML = `<div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&hl=vi&cc_lang_pref=vi" title="Video bài học" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`; return; }
+    if (t) {
+      stopSpeak(); const id = t.dataset.vid; if (!/^[\w-]{11}$/.test(id)) return;
+      const cap = t.closest('.l-vid')?.querySelector('.vid-sub'), src = cap?.dataset.src || 'en', mode = subMode(src);
+      t.outerHTML = `<div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&hl=vi&enablejsapi=1&origin=${encodeURIComponent(location.origin)}${mode === 'off' ? '' : `&cc_load_policy=1&cc_lang_pref=${mode === 'vi' ? 'vi' : src}`}" title="Video bài học" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+      const f = cap?.closest('.l-vid')?.querySelector('iframe'); if (f) f.addEventListener('load', () => { ytSend(f, { event: 'listening', id: 1, channel: 'widget' }); [1500, 4000, 8000].forEach(ms => setTimeout(() => f.isConnected && applySub(f, src, subMode(src)), ms)); });
+      return;
+    }
+    const sb = e.target.closest?.('.vid-sub button');
+    if (sb) {
+      const box = sb.closest('.vid-sub'), src = box.dataset.src, mode = sb.dataset.sub;
+      S.vidSub = mode; save(); box.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === sb));
+      const f = box.closest('.l-vid')?.querySelector('iframe'); if (f) applySub(f, src, mode);
+      return;
+    }
     const b = e.target.closest?.('.l-speak'); if (b) { const L = D.byId[b.dataset.speak]; if (L) speak(L, b); }
   });
   addEventListener('hashchange', stopSpeak); addEventListener('pagehide', stopSpeak);

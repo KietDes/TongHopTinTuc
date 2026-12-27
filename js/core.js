@@ -162,7 +162,7 @@
     L.keys = Array.isArray(L.keys) ? L.keys.filter(x => typeof x === 'string') : []; L.terms = Array.isArray(L.terms) ? L.terms.filter(t => t && t.t && t.d) : [];
     L.src = Array.isArray(L.src) ? L.src.filter(s => s && typeof s.c === 'string') : []; L.q = typeof L.q === 'string' ? L.q : '';
     if (!L.think || typeof L.think.q !== 'string') L.think = null; else L.think.pts = Array.isArray(L.think.pts) ? L.think.pts.filter(x => typeof x === 'string') : [];
-    L.vid = L.vid && /^[\w-]{11}$/.test(L.vid.id || '') && !ai ? { id: L.vid.id, t: String(L.vid.t || ''), ch: String(L.vid.ch || ''), lang: L.vid.lang === 'vi' ? 'vi' : 'en' } : null;
+    L.vid = L.vid && /^[\w-]{11}$/.test(L.vid.id || '') && !ai ? { id: L.vid.id, t: String(L.vid.t || ''), ch: String(L.vid.ch || ''), lang: /^[a-z]{2}$/.test(L.vid.lang || '') ? L.vid.lang : 'en' } : null;
     if (ai) L.ai = true;
     L.ord = (D.byDom[L.dom] || []).length; /* thứ tự trong tệp = thứ tự học: từ nền đến nâng cao */
     D.lessons.push(L); D.byId[L.id] = L; (D.byDom[L.dom] ||= []).push(L); return true;
