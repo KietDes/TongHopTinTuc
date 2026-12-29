@@ -11,6 +11,9 @@ on:
     - cron: '10 9 * * *'
     - cron: '10 14 * * *'
   workflow_dispatch:
+  workflow_run: # làm xong giọng đọc bài học thì phát lại trang
+    workflows: ['Lam giong doc bai hoc']
+    types: [completed]
 permissions:
   contents: write
   pages: write
@@ -21,7 +24,7 @@ concurrency:
 jobs:
   site:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -45,10 +48,39 @@ jobs:
             git pull --rebase --autostash origin main || true
             git push || echo "::warning::Chua day duoc ban tin (se thu lai lan sau)"
           fi
+      # Giọng đọc: tệp bài học do giong-doc.yml làm sẵn (bộ nhớ đệm), tệp bản tin làm tại đây. Hỏng bước nào thì trang vẫn phát, app dùng giọng của máy.
+      - uses: actions/cache/restore@v4
+        continue-on-error: true
+        with:
+          path: audio/l
+          key: audio-l-${{ github.run_id }}
+          restore-keys: audio-l-
+      - uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: audio/n
+          key: audio-n-${{ github.run_id }}
+          restore-keys: audio-n-
+      - uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: voice
+          key: voice-vais1000-1
+      - name: Giong doc ban tin
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          OMP_NUM_THREADS: '1'
+        run: |
+          mkdir -p voice audio
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/vi/vi_VN/vais1000/medium/vi_VN-vais1000-medium.onnx
+          { pip install -q piper-tts==1.9.3 lameenc && { [ -s voice/vi.onnx ] || { curl -fsSL "$B" -o voice/vi.onnx && curl -fsSL "$B.json" -o voice/vi.onnx.json; }; } \
+            && python scripts/make_audio.py news --out audio --model voice/vi.onnx --budget 240; } || python scripts/make_audio.py index --out audio
       - name: Gom tep cua trang
         run: |
           mkdir _site
           cp -r index.html manifest.webmanifest css js data assets _site/
+          if [ -d audio ]; then cp -r audio _site/; fi
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

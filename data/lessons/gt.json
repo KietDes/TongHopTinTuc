@@ -185,7 +185,48 @@
     "Tách được mặt nội dung và mặt quan hệ của thông điệp trong tình huống đó.",
     "Nêu một thay đổi cụ thể cho lần sau: đổi kênh, thêm bước kiểm tra hiểu, hoặc viết rõ điều đang ngầm định."
    ]
-  }
+  },
+  "core": "Giao tiếp không chỉ là chuyển lời. Hai người cùng lúc gửi và nhận tín hiệu, cùng xây chỗ hiểu chung, và mỗi câu còn ngầm nói ta coi nhau thế nào.",
+  "ex": {
+   "t": "Bố sửa xe đạp, Tôm lấy đồ nghề",
+   "p": [
+    "Bố đang sửa xe, gọi: «Tôm, lấy cho bố cái to to kia!». Tôm chạy đi rồi mang về cái búa. Bố cần cái cờ lê to. Trong đầu bố, «cái to to» rõ như ban ngày. Trong đầu Tôm thì có tới ba thứ to.",
+    "Bố nhăn mặt vì tay đang kẹt. Bố chưa nói câu nào mà Tôm đã xịu xuống: «Bố chê con à?». Bố thấy mặt con, liền cười: «Không, bố đau tay thôi. Tại bố nói chưa rõ».",
+    "Rồi bố tả lại: «Cái dài, hai đầu có khe, để cạnh hộp đinh». Tôm hỏi: «Cái này hả bố?» và giơ lên. Bố gật đầu. Từ đó, hai bố con gọi nó là «cái hai khe», nói một lần là hiểu ngay."
+   ],
+   "map": [
+    [
+     "«Cái to to» có thể là ba thứ",
+     "Nhiễu ngữ nghĩa: cùng từ, khác nghĩa"
+    ],
+    [
+     "Bố nhăn mặt, Tôm xịu xuống, bố đổi lời",
+     "Hai bên đồng thời gửi và nhận"
+    ],
+    [
+     "«Bố chê con à?»",
+     "Mặt quan hệ của thông điệp"
+    ],
+    [
+     "Tôm giơ lên hỏi, bố gật đầu",
+     "Phản hồi giúp xác lập nền chung"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "AI: ra yêu cầu cho chatbot",
+    "d": "Viết rõ những điều bạn đang ngầm biết: người đọc là ai, độ dài, định dạng, thế nào là đạt. Yêu cầu nó tóm tắt lại nhiệm vụ trước khi làm. Nếu tóm tắt lệch, sửa ngay ở bước đó thay vì chờ kết quả cuối."
+   },
+   {
+    "w": "Quản lý: giao việc qua tin nhắn",
+    "d": "Ghi đủ bản nào, hạn mấy giờ và gửi cho ai trong cùng một tin. Đề nghị người nhận nhắc lại cách hiểu của họ. Một chữ «dạ» chỉ cho biết họ đã đọc, chưa chứng tỏ hai bên đang nghĩ giống nhau."
+   },
+   {
+    "w": "Tài chính: giải thích hợp đồng cho khách",
+    "d": "Tránh hỏi «anh chị hiểu chưa?». Mời khách kể lại điều khoản quan trọng nhất theo cách của họ, rồi chỉnh chỗ lệch. Giữ giọng tôn trọng, vì khách cảm thấy bị coi thường thì lời giải thích đúng cũng khó được nghe."
+   }
+  ]
  },
  {
   "id": "gt-01",
@@ -351,7 +392,45 @@
     "Chỉ ra một chỗ cụ thể mà giọng hoặc nét mặt có thể đã mâu thuẫn với câu chữ.",
     "Nêu một điều chỉnh cho lần sau: chuẩn bị nội dung, hoặc làm cho điệu bộ khớp với lời."
    ]
-  }
+  },
+  "core": "Con số 93% chỉ đến từ thí nghiệm đoán thái độ thích hay ghét khi lời và điệu bộ trái nhau. Với thông tin và lý lẽ, nội dung lời nói vẫn giữ vai trò quyết định.",
+  "ex": {
+   "t": "«Tớ không giận đâu!»",
+   "p": [
+    "Linh làm rách truyện của Mai. Linh hỏi: «Cậu giận à?». Mai khoanh tay, quay mặt đi, gằn giọng: «Tớ **không giận** đâu!». Linh biết ngay là Mai đang giận. Lời nói một đằng, giọng và mặt một nẻo, nên Linh tin giọng và mặt.",
+    "Chiều hôm đó, Linh muốn mua cuốn khác đền bạn. Linh hỏi đường đến hiệu sách. Mai vẫn làm mặt lạnh, nhưng nói: «Đi thẳng, qua hai ngã tư, rẽ trái».",
+    "Lần này Linh phải nghe từng chữ. Nhìn mặt Mai cả buổi cũng không biết rẽ trái hay rẽ phải!",
+    "Vậy muốn biết bạn **thấy thế nào** về mình, ta để ý giọng và nét mặt. Muốn biết **đường đi**, ta phải nghe lời."
+   ],
+   "map": [
+    [
+     "Nói «không giận» mà giọng gằn, mặt quay đi",
+     "Lời và điệu bộ mâu thuẫn về thái độ"
+    ],
+    [
+     "Linh tin giọng và mặt",
+     "Kết luận hẹp còn đứng vững của Mehrabian"
+    ],
+    [
+     "Chỉ đường thì phải nghe từng chữ",
+     "Thông tin nằm trong nội dung lời nói"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: trình bày ngân sách",
+    "d": "Dành phần lớn thời gian chuẩn bị cho số liệu, cấu trúc và câu hỏi khó, rồi mới luyện giọng và cử chỉ. Phong thái tự tin không cứu được con số sai. Nhờ một đồng nghiệp chỉ đọc bản chữ xem lập luận có đứng vững không."
+   },
+   {
+    "w": "Quản lý: khen hoặc báo tin buồn",
+    "d": "Dừng việc đang làm, nhìn người nghe và giữ giọng khớp với lời. Một câu khen nói lúc mắt dán vào điện thoại dễ bị hiểu là khen cho có. Nếu bạn đang mệt, nói thẳng điều đó để họ không đoán nhầm."
+   },
+   {
+    "w": "Truyền thông: kiểm tra số liệu trong bài",
+    "d": "Truy về nghiên cứu gốc trước khi trích một con số nổi tiếng. Hỏi nó đo loại thông điệp nào, trên ai và trong điều kiện nào. Nếu không tìm được câu trả lời, bỏ con số ấy và viết kết luận hẹp mà bạn chứng minh được."
+   }
+  ]
  },
  {
   "id": "gt-02",
@@ -530,7 +609,49 @@
     "Viết ra hai đến ba câu hỏi nối tiếp cụ thể có thể đã dùng trong tình huống đó.",
     "Nêu giới hạn của bằng chứng: nghiên cứu chủ yếu trên người lạ làm quen, hiệu ứng lắng nghe đo được còn nhỏ hoặc chỉ là tương quan."
    ]
-  }
+  },
+  "core": "Khi làm quen, hỏi tiếp vào điều người kia vừa kể khiến họ quý mình hơn, vì đó là dấu hiệu đã nghe. Hỏi chỉ để quay về kể chuyện mình thì phản tác dụng.",
+  "ex": {
+   "t": "Bạn mới ở trại hè",
+   "p": [
+    "Ngày đầu ở trại hè, Phúc ngồi một mình. Khoa đến trước: «Tớ có ba cúp bóng đá, nhà tớ có chó, tớ còn biết bơi!». Phúc gật gật rồi im.",
+    "Đạt đến sau: «Hè cậu hay làm gì?». Phúc đáp: «Tớ nuôi dế». Đạt chưa kịp nghe hết đã nói: «Còn tớ vừa đi biển về, vui cực!». Phúc lại im.",
+    "Rồi My đến. My cũng hỏi hè làm gì. Nghe Phúc nói nuôi dế, My hỏi **tiếp**: «Dế ăn gì? Làm sao cậu biết con nào gáy hay?». Phúc sáng mắt, kể một mạch. My nói: «À, vậy là cậu nhận ra từng con qua tiếng gáy!». Phúc gật lia lịa: «Đúng rồi!».",
+    "Tối đó, Phúc rủ My đi bắt dế. My có kể gì về mình đâu, vậy mà Phúc quý My nhất."
+   ],
+   "map": [
+    [
+     "My hỏi tiếp về con dế",
+     "Câu hỏi nối tiếp cho thấy đã nghe"
+    ],
+    [
+     "«Vậy là cậu nhận ra từng con»",
+     "Diễn đạt lại khiến người nói thấy được hiểu"
+    ],
+    [
+     "Đạt hỏi xong nói luôn chuyện mình",
+     "Hỏi boomerang bị coi là thiếu chân thành"
+    ],
+    [
+     "Khoa kể toàn thành tích",
+     "Phản xạ gây ấn tượng bằng cách nói về mình"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: phỏng vấn khách hàng",
+    "d": "Chuẩn bị ít câu hỏi chính và dành thời gian đào sâu vào điều khách vừa kể: xảy ra khi nào, vướng ở bước nào, đã thử cách gì. Đừng chen phần giới thiệu sản phẩm vào giữa, vì khách sẽ thấy câu hỏi chỉ là cái cớ."
+   },
+   {
+    "w": "Quản lý: trao đổi riêng với nhân viên",
+    "d": "Nói lại ý của nhân viên bằng lời của mình và hỏi «đúng không?» trước khi đưa giải pháp. Nếu hiểu sai, họ có dịp sửa. Đếm sau buổi họp: mình đã hỏi mấy câu nối tiếp và đã cắt lời mấy lần."
+   },
+   {
+    "w": "Công nghệ: thu thập yêu cầu phần mềm",
+    "d": "Hỏi tiếp khi người dùng nói «chậm quá»: chậm ở màn hình nào, lúc nào, họ đang cố làm việc gì. Ghi lại và đọc cho họ nghe để xác nhận. Yêu cầu thật thường nằm sau câu trả lời đầu tiên."
+   }
+  ]
  },
  {
   "id": "gt-03",
@@ -700,7 +821,48 @@
     "Đề ra một cách kiểm chứng trên người thật: cho làm thử, yêu cầu nói lại, hoặc quan sát chỗ họ dừng.",
     "Thay được ít nhất một câu đầy biệt ngữ bằng câu dùng từ thường và ví dụ cụ thể."
    ]
-  }
+  },
+  "core": "Đã biết rồi thì rất khó nhớ cảm giác chưa biết, nên ta tưởng mình nói rõ hơn thực tế. Cách chắc hơn là cho người thật làm thử hoặc nói lại.",
+  "ex": {
+   "t": "Tờ hướng dẫn gấp thuyền giấy",
+   "p": [
+    "Chị Thư gấp thuyền giấy giỏi nhất xóm. Chị viết hướng dẫn cho em Bống: «Gấp đôi, gập hai góc, **lật mép lên**, kéo ra là xong». Chị đọc lại, gật gù: «Dễ thế này ai cũng làm được, một phút là xong».",
+    "Bống loay hoay mười phút. «Gập góc vào đâu hả chị? Lật mép nào? Kéo ở chỗ nào?». Chị ngạc nhiên. Tay chị làm quen quá rồi, chị quên mất rằng ở giữa còn có mấy bước nữa.",
+    "Chị thử cố nhớ lại ngày mình mới học, nhưng vẫn bỏ sót. Thế là chị đổi cách: chị ngồi im, **nhìn Bống làm**. Bống dừng ở đâu, chị vẽ thêm một hình ở đó. Tờ hướng dẫn mới có tám hình. Đưa cho bạn Tít ở nhà bên, Tít gấp được ngay."
+   ],
+   "map": [
+    [
+     "«Dễ thế này ai cũng làm được»",
+     "Ước lượng quá cao mức người khác hiểu"
+    ],
+    [
+     "Tay quen nên quên các bước ở giữa",
+     "Kiến thức đã tự động hóa, khó nhận ra"
+    ],
+    [
+     "Cố nhớ ngày mới học vẫn sót",
+     "Tự hình dung người nghe là chưa đủ"
+    ],
+    [
+     "Ngồi nhìn Bống làm rồi vẽ thêm",
+     "Kiểm chứng trên người thật"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: viết tài liệu hướng dẫn",
+    "d": "Đưa bản nháp cho người chưa từng dùng hệ thống và ngồi xem họ làm, không giải thích thêm. Đánh dấu mỗi chỗ họ dừng lại, rồi bổ sung bước hoặc hình ở đó. Lặp lại với một người mới khác trước khi phát hành."
+   },
+   {
+    "w": "Thuế: hướng dẫn nhân viên nộp hồ sơ",
+    "d": "Thay mỗi chữ viết tắt bằng cụm từ đầy đủ và kèm một bộ hồ sơ mẫu đã điền với số minh họa. Nhờ một người ngoài phòng kế toán điền thử. Chỗ họ điền sai cho biết tờ hướng dẫn đang thiếu gì."
+   },
+   {
+    "w": "Đầu tư: giải thích rủi ro",
+    "d": "Bắt đầu bằng một ví dụ với số tiền nhỏ dễ hình dung, sau đó mới gọi tên khái niệm. Mời người nghe kể lại trường hợp xấu nhất có thể xảy ra. Nếu họ chỉ nhắc được phần lãi, giải thích lại phần rủi ro."
+   }
+  ]
  },
  {
   "id": "gt-04",
@@ -876,7 +1038,49 @@
     "Xác định loại nội dung nào của mình nên chuyển sang gọi điện hoặc gặp trực tiếp.",
     "Nêu được giới hạn: con số trong thí nghiệm đến từ nhiệm vụ nhân tạo với câu mỉa mai, không phải email công việc thường ngày."
    ]
-  }
+  },
+  "core": "Người viết nghe thấy giọng của mình trong đầu, còn người đọc chỉ thấy chữ và dễ hiểu theo hướng xấu. Hãy viết rõ ý và mức độ, chuyện nhạy cảm thì gọi hoặc gặp.",
+  "ex": {
+   "t": "Tin nhắn trước buổi diễn kịch",
+   "p": [
+    "Tối thứ sáu, Nga nhắn cho Khánh: «Mai cậu không cần đến sớm đâu». Nga nghĩ: «Khánh tập nhiều rồi, cho bạn ngủ thêm một chút». Trong đầu Nga, câu ấy nghe thật ấm áp.",
+    "Khánh đọc xong thì buồn thiu: «Nga chê mình diễn dở nên không cần mình». Chữ thì vẫn thế, nhưng cái giọng ấm áp đã ở lại trong đầu Nga, không đi theo tin nhắn.",
+    "Sáng hôm sau, Khánh hỏi thẳng: «Cậu không muốn tớ diễn à?». Nga tròn mắt: «Đâu có! Tớ muốn cậu được ngủ thêm mà!».",
+    "Từ đó, trước khi gửi, Nga đọc thử tin nhắn bằng một giọng lạnh tanh. Nghe thấy ghê, Nga sửa lại: «Cậu tập giỏi rồi, mai cứ ngủ thêm nhé, tám giờ đến là vừa!»."
+   ],
+   "map": [
+    [
+     "Giọng ấm áp ở lại trong đầu Nga",
+     "Người viết nghe câu chữ kèm ý định của mình"
+    ],
+    [
+     "Khánh đọc thành lời chê",
+     "Hiệu ứng tiêu cực hóa ở người đọc"
+    ],
+    [
+     "Đọc thử bằng giọng lạnh tanh",
+     "Đọc trái ý định để bớt tự tin thái quá"
+    ],
+    [
+     "Khánh hỏi thẳng trước khi kết luận",
+     "Người đọc hỏi lại để kiểm tra cách hiểu"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Quản lý: nhắn yêu cầu sửa bài",
+    "d": "Viết thành chữ ba điều người nhận sẽ phải đoán: phần nào đã ổn, cần sửa đúng chỗ nào, gấp đến mức nào. Đọc lại bằng giọng lạnh nhất trước khi gửi. Nếu câu nghe như mắng, sửa câu hoặc gọi điện."
+   },
+   {
+    "w": "Kinh doanh: trả lời khách phàn nàn",
+    "d": "Tránh câu cụt và câu đùa khi trả lời qua chat. Nêu rõ bạn hiểu khách đang vướng gì, sẽ làm gì và khi nào xong. Nếu khách đang căng, đề nghị gọi điện, rồi gửi tin chốt lại nội dung đã thống nhất."
+   },
+   {
+    "w": "Tâm lý: đọc một tin nhắn khó chịu",
+    "d": "Tạm coi cách hiểu đầu tiên là một giả thuyết, chưa phải sự thật. Viết ra một cách hiểu thiện chí hơn cho cùng dòng chữ ấy, rồi hỏi lại người gửi bằng câu cụ thể. Làm vậy trước khi đáp trả hoặc kể cho người khác."
+   }
+  ]
  },
  {
   "id": "gt-05",
@@ -1056,7 +1260,48 @@
     "Viết lại lời góp ý có đủ ba phần: chuẩn cần đạt, hiện trạng, bước tiếp theo.",
     "Cân nhắc mức độ thành thạo của người nhận để chọn trọng tâm tích cực hay tiêu cực."
    ]
-  }
+  },
+  "core": "Góp ý chỉ giúp khi hướng người nghe vào việc cần sửa: đích ở đâu, đang ở đâu, bước tiếp là gì. Góp ý vào con người dễ làm họ lo giữ thể diện.",
+  "ex": {
+   "t": "Quả bóng rổ không chịu vào",
+   "p": [
+    "Bin mới tập ném bóng rổ. Quả nào cũng trượt. Anh Hải kêu: «Em **vụng** quá!». Bin đỏ mặt. Từ lúc đó, Bin không nhìn rổ nữa mà nhìn quanh xem ai đang cười mình. Bin ném càng tệ.",
+    "Chị Lan đến và nói khác: «Chân em đứng thế là đúng rồi, cứ giữ nhé. Bóng đang rơi **trước rổ một gang tay**. Em thử nhún gối thêm rồi ném xem». Bin nghĩ đến đầu gối của mình, quên cả người xung quanh. Vài quả sau, bóng chạm vành, rồi vào!",
+    "Đến lượt anh Sơn, người ném giỏi nhất đội. Chị Lan không khen «giỏi lắm». Chị nói ngay: «Cổ tay trái còn đẩy bóng lệch, em sửa chỗ đó nhé». Anh Sơn gật đầu, vì đó đúng là điều anh cần."
+   ],
+   "map": [
+    [
+     "«Em vụng quá!», Bin lo người ta cười",
+     "Phản hồi kéo chú ý vào bản thân"
+    ],
+    [
+     "Bóng thiếu một gang, nhún gối thêm",
+     "Nêu hiện trạng và bước tiếp theo"
+    ],
+    [
+     "Bin được chỉ ra điều đã đúng",
+     "Người mới cần biết mình làm đúng gì"
+    ],
+    [
+     "Anh Sơn được chỉ lỗi cổ tay",
+     "Người thành thạo cần biết còn thiếu gì"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Quản lý: góp ý báo giá sai",
+    "d": "Chỉ ra đúng dòng sai, mức chuẩn cần đạt và một bước kiểm tra cho lần sau. Bỏ các chữ nói về tính cách như «cẩu thả». Khi phải phê bình nặng, nói rõ bạn đặt tiêu chuẩn cao và tin họ làm được."
+   },
+   {
+    "w": "AI: cải thiện câu trả lời của chatbot",
+    "d": "Nêu cụ thể câu nào sai, bạn cần kết quả thế nào và ví dụ đúng trông ra sao. Đừng chỉ viết «dở quá, làm lại». Nguyên tắc giống như với người: thông tin về việc cần sửa có ích hơn lời chê chung."
+   },
+   {
+    "w": "Tâm lý: nhận một lời phê bình",
+    "d": "Tách lời góp ý thành hai cột: phần nói về việc và phần nói về con người. Chỉ lấy cột thứ nhất để hành động. Nếu nó trống, hỏi lại người góp ý: «Lần sau anh muốn thấy điều gì khác đi?»."
+   }
+  ]
  },
  {
   "id": "gt-09",
@@ -1236,7 +1481,49 @@
     "Nối mục tiêu với con đường: cần ủng hộ bền thì phải tạo điều kiện cho suy xét kỹ.",
     "Nêu được giới hạn: bằng chứng chủ yếu từ thí nghiệm ngắn với sinh viên, và ELM còn bị tranh luận."
    ]
-  }
+  },
+  "core": "Khi thấy việc liên quan đến mình và có sức để nghĩ, người ta xét lý lẽ. Thiếu một trong hai, họ dựa vào người nói và ấn tượng. Ý kiến do nghĩ kỹ thường bền hơn.",
+  "ex": {
+   "t": "Đổi giờ ra chơi từ năm sau",
+   "p": [
+    "Trường hỏi ý kiến: có nên dời giờ ra chơi sang muộn hơn từ **năm sau** không? Anh Kiên, thủ môn nổi tiếng nhất trường, đứng lên ủng hộ.",
+    "Lớp Năm sắp ra trường, năm sau đâu còn học ở đây. Các bạn chẳng nghĩ nhiều: «Anh Kiên bảo hay thì chắc hay», rồi giơ tay đồng ý.",
+    "Lớp Ba thì khác, vì các em sẽ phải theo giờ mới. Các em hỏi dồn: «Muộn thế có đói không? Sân có nắng quá không?». Anh Kiên nổi tiếng cũng không đủ. Phải đến khi cô giáo giải thích giờ ấy sân có bóng mát và căng tin mở sớm hơn, các em mới đồng ý.",
+    "Tuần sau, một bạn hát hay nói: «Giờ cũ vui hơn». Nhiều bạn lớp Năm đổi ý ngay. Đa số lớp Ba vẫn giữ ý mình, vì các em đã nghĩ kỹ."
+   ],
+   "map": [
+    [
+     "Lớp Năm nghe theo anh Kiên",
+     "Đường ngoại vi: dựa vào tín hiệu người nói"
+    ],
+    [
+     "Lớp Ba hỏi đói không, nắng không",
+     "Đường trung tâm: xét kỹ lập luận"
+    ],
+    [
+     "Năm sau có phải theo giờ mới không",
+     "Động lực: vấn đề liên quan đến mình"
+    ],
+    [
+     "Lớp Năm đổi ý, lớp Ba giữ ý",
+     "Thái độ do suy xét kỹ thì bền hơn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: giới thiệu sản phẩm",
+    "d": "Tách nội dung cho hai kiểu người xem. Người đang cân nhắc mua cần so sánh, số liệu và điều kiện bảo hành rõ ràng. Người lướt qua chỉ kịp nhận tín hiệu gọn như lời xác nhận có thật từ nguồn đáng tin. Không dựng lời chứng thực giả."
+   },
+   {
+    "w": "Công nghệ: đưa quy trình bảo mật mới",
+    "d": "Chỉ cho nhân viên thấy quy trình này giảm rủi ro nào cho chính họ, dành thời gian hỏi đáp và bỏ biệt ngữ. Nếu chỉ dựa vào uy tín của giám đốc, sự ủng hộ có thể phai khi gặp một ý kiến khác."
+   },
+   {
+    "w": "Đầu tư: nghe người nổi tiếng gợi ý",
+    "d": "Che tên người nói đi rồi đọc lại lập luận. Ghi ra bằng chứng nào còn đứng vững khi không có tên tuổi ấy. Nếu còn quá ít, bạn đang đáp lại ấn tượng, và nên dành thời gian tìm hiểu trước khi quyết định."
+   }
+  ]
  },
  {
   "id": "gt-10",
@@ -1426,7 +1713,49 @@
     "Lập luận vì sao một kiểu ứng xử khác hợp hơn với mức quan trọng của việc và của quan hệ.",
     "Nêu được giới hạn của bằng chứng: chủ yếu là tương quan, và kết quả về xung đột nhiệm vụ chưa thống nhất."
    ]
-  }
+  },
+  "core": "Cãi về việc, cãi về người và cãi về cách chia việc là ba chuyện khác nhau. Đáng lo nhất là khi chuyện việc trượt thành chuyện người, và cách xử lý quan trọng không kém.",
+  "ex": {
+   "t": "Con diều của Nam và Hoa",
+   "p": [
+    "Nam và Hoa làm chung một con diều. Nam muốn đuôi ngắn, Hoa muốn đuôi dài. Lúc đầu hai bạn bàn khá vui, mỗi người nói lý do của mình.",
+    "Rồi hồ dán bị đổ. Chẳng ai rõ ai phải giữ lọ hồ. Nam buột miệng: «Cậu lúc nào cũng **hậu đậu**!». Hoa ném kéo xuống: «Còn cậu thì **độc đoán**!». Từ lúc đó, chẳng ai nghĩ đến con diều nữa.",
+    "Anh của Nam không bảo ai thắng. Anh hỏi: «Điều gì quan trọng nhất với từng em?». Nam muốn diều nhẹ để bay cao. Hoa muốn diều đẹp khi lượn. Hai bạn nghĩ ra cách: đuôi dài nhưng làm bằng giấy lụa thật mỏng. Vậy là được cả hai ý.",
+    "Trước khi làm tiếp, hai bạn ghi ra giấy: Nam buộc khung, Hoa giữ hồ và dán."
+   ],
+   "map": [
+    [
+     "Đuôi dài hay đuôi ngắn",
+     "Xung đột nhiệm vụ"
+    ],
+    [
+     "«Hậu đậu», «độc đoán»",
+     "Xung đột quan hệ"
+    ],
+    [
+     "Không rõ ai giữ lọ hồ",
+     "Xung đột quy trình"
+    ],
+    [
+     "Đuôi dài bằng giấy lụa, được cả hai ý",
+     "Cộng tác, khác với thỏa hiệp mỗi bên bớt"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: họp bàn kế hoạch doanh thu",
+    "d": "Nói vào giả định, đừng nói vào người: «Con số tăng trưởng này dựa trên căn cứ nào?». Khi nghe câu kiểu «anh lúc nào cũng thế», dừng lại và kéo cuộc họp về câu hỏi đang bàn trước khi tiếp tục."
+   },
+   {
+    "w": "Công nghệ: phân vai trong dự án",
+    "d": "Viết rõ ai quyết định, ai làm và ai kiểm tra ngay từ ngày đầu, vì cãi nhau về phân công thường gắn với kết quả kém. Nhìn lại bảng phân vai mỗi khi dự án đổi hướng, đừng để bất đồng bị lờ đi."
+   },
+   {
+    "w": "Tâm lý: mâu thuẫn trong gia đình",
+    "d": "Chọn cách ứng xử theo việc. Chuyện nhỏ thì có thể nhường, chuyện an toàn thì cần quyết, chuyện lớn thì ngồi lại hỏi điều gì quan trọng nhất với mỗi người. Im lặng cho qua không làm bất đồng biến mất."
+   }
+  ]
  },
  {
   "id": "gt-06",
@@ -1608,7 +1937,48 @@
     "Xác định một điều khoản có thể trao đổi vì hai bên coi trọng khác nhau.",
     "Chuẩn bị cách hóa giải nếu bên kia neo trước: nghĩ về mục tiêu của mình và phương án thay thế của họ."
    ]
-  }
+  },
+  "core": "Hỏi vì sao người kia muốn điều đó, bạn có thể tìm ra cách cả hai cùng được. Ra giá trước có lợi khi đủ thông tin, và luôn so đề nghị với phương án dự phòng.",
+  "ex": {
+   "t": "Một quả bưởi, hai chị em",
+   "p": [
+    "Hà và Tú tranh nhau quả bưởi cuối cùng. «Của chị!», «Của em!». Bà định bổ đôi cho công bằng, rồi bà hỏi: «**Để làm gì** hả các cháu?». Hà cần vỏ để làm đèn. Tú muốn ăn múi. Thế là Hà lấy trọn cái vỏ, Tú ăn hết múi. Cả hai được nhiều hơn là chia đôi.",
+    "Hôm sau, Tú muốn đổi bi lấy con quay của Quân. Quân nói trước: «Hai mươi viên!». Tú suýt trả mười tám. Nhưng Tú nhớ ra bạn Vinh đã chịu đổi một con quay giống thế với giá **mười viên**. Tú cũng biết Quân đang rất cần bi cho trận chiều nay.",
+    "Tú nói: «Tớ đổi chín viên nhé, đưa luôn bây giờ». Hai bạn chốt ở mười viên. Nếu Quân cứ đòi mười lăm, Tú sẽ sang nhà Vinh."
+   ],
+   "map": [
+    [
+     "«Của chị!», «Của em!»",
+     "Lập trường"
+    ],
+    [
+     "Cần vỏ làm đèn, cần múi để ăn",
+     "Lợi ích đằng sau lập trường"
+    ],
+    [
+     "Quân nói «Hai mươi viên» trước",
+     "Mỏ neo từ đề nghị đầu tiên"
+    ],
+    [
+     "Vinh chịu đổi mười viên",
+     "BATNA: phương án khi không thỏa thuận"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: thương lượng với nhà cung cấp",
+    "d": "Hỏi lý do đằng sau từng yêu cầu trước khi mặc cả con số. Nếu họ cần tiền sớm còn bạn cần giá tốt, thử đổi hai điều đó cho nhau. Viết sẵn phương án khi không ký được để biết lúc nào nên dừng."
+   },
+   {
+    "w": "Tài chính cá nhân: đàm phán lương",
+    "d": "Khảo sát mặt bằng lương trước. Nếu đã nắm chắc, đưa con số kèm căn cứ. Nếu chưa, hỏi khung lương thay vì ra giá. Khi bên kia nêu số trước, nhìn lại mục tiêu và phương án dự phòng rồi mới đáp."
+   },
+   {
+    "w": "Công nghệ: mua phần mềm cho công ty",
+    "d": "Lập danh sách điều khoản mỗi bên coi trọng: thời hạn, số tài khoản, hỗ trợ, thanh toán. Tìm điều khoản rẻ với bên này nhưng quý với bên kia để trao đổi. So bản chào cuối với lựa chọn thay thế tốt nhất, không so với giá niêm yết."
+   }
+  ]
  },
  {
   "id": "gt-07",
@@ -1793,6 +2163,47 @@
     "Soạn được câu phản ánh nêu cả lý do giữ nguyên lẫn lý do thay đổi mà không dùng chữ «nhưng» để phản bác.",
     "Nêu giới hạn: bằng chứng chủ yếu từ lâm sàng, hiệu ứng nhỏ, và không dùng cho yêu cầu bắt buộc."
    ]
-  }
+  },
+  "core": "Người đang phân vân mà bị ép thì sẽ cãi lại để giữ quyền chọn. Hỏi và lắng nghe để họ tự nói ra lý do đổi thường ít gây chống đối hơn.",
+  "ex": {
+   "t": "Cu Bin và hai bánh xe phụ",
+   "p": [
+    "Bin đi xe đạp vẫn còn hai bánh phụ. Chị Ngân bảo: «Tháo ra đi! Lớn rồi, bạn nào cũng tháo, đi nhanh hơn nữa!». Bin đáp: «Nhưng em sợ ngã. Bánh phụ vẫn tốt. Em thích thế này!». Chị nói thêm một câu, Bin cãi thêm một câu. Cuối cùng Bin ôm chặt cái xe.",
+    "Ông ngồi xuống cạnh Bin: «Đi xe thế này cháu thấy sao?». Bin kể: «Vững ạ. Nhưng cháu không theo kịp các bạn». Ông gật đầu: «Vậy là cháu thích vững, mà cũng **muốn theo kịp bạn**». Bin nghĩ một lúc: «Vâng… hay là mình thử một tí?».",
+    "Ông hỏi: «Cháu muốn tháo một bánh trước, hay tập trên cỏ trước?». Bin chọn tập trên cỏ. Không phải lần nào hỏi như ông cũng thành công, nhưng lần này Bin không phải ôm xe chống lại ai."
+   ],
+   "map": [
+    [
+     "Chị nói một câu, Bin cãi một câu",
+     "Phản kháng khi bị ép; nói thay phía giữ nguyên"
+    ],
+    [
+     "Bin vừa thích vững vừa muốn kịp bạn",
+     "Sự lưỡng lự: có lý do cho hai phía"
+    ],
+    [
+     "Ông hỏi mở rồi nhắc lại ý Bin",
+     "Câu hỏi mở và lắng nghe phản ánh"
+    ],
+    [
+     "Tháo một bánh hay tập trên cỏ",
+     "Giữ quyền lựa chọn cho người nghe"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: chuyển sang phần mềm mới",
+    "d": "Hỏi nhân viên khâu nào của cách cũ làm họ mất thời gian nhất, rồi nhắc lại đúng ý họ. Để họ chọn cách bắt đầu, chẳng hạn chạy song song hai tuần. Với yêu cầu bắt buộc về an toàn, nói thẳng đó là bắt buộc."
+   },
+   {
+    "w": "Tài chính: khuyên người thân tiết kiệm",
+    "d": "Thay bài giảng bằng câu hỏi: «Cuối tháng điều gì làm anh lo nhất?». Khi họ nêu lý do chưa làm, ghi nhận cả hai phía thay vì phản bác. Hỏi tiếp bước nhỏ nào họ thấy làm được, và để họ tự chọn."
+   },
+   {
+    "w": "Kinh doanh: khách còn ngần ngại",
+    "d": "Hỏi điều gì khiến khách tìm đến và điều gì khiến họ chưa yên tâm, rồi tóm lại cả hai phía. Mỗi khi định nói «nhưng mà», thử đổi thành một câu hỏi. Chấp nhận rằng có khách nghĩ kỹ rồi vẫn không mua."
+   }
+  ]
  }
 ]

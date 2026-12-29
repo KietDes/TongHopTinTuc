@@ -1,0 +1,45 @@
+# Làm giọng đọc cho bài học (mp3) bằng Piper, cất vào bộ nhớ đệm của Actions; site.yml lấy ra phát kèm trang.
+# Không commit mp3 vào kho: kho và Google Drive không phình ra. Mất bộ nhớ đệm thì chạy lại quy trình này.
+name: Lam giong doc bai hoc
+on:
+  push:
+    branches: [main]
+    paths: ['data/lessons/**', 'scripts/make_audio.py', '.github/workflows/giong-doc.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: giong-doc
+  cancel-in-progress: false
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: voice
+          key: voice-vais1000-1
+      - uses: actions/cache/restore@v4
+        with:
+          path: audio/l
+          key: audio-l-${{ github.run_id }}
+          restore-keys: audio-l-
+      - name: Cai Piper va tai giong
+        run: |
+          pip install -q piper-tts==1.9.3 lameenc
+          mkdir -p voice
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/vi/vi_VN/vais1000/medium/vi_VN-vais1000-medium.onnx
+          [ -s voice/vi.onnx ] || { curl -fsSL "$B" -o voice/vi.onnx; curl -fsSL "$B.json" -o voice/vi.onnx.json; }
+      - name: Doc bai hoc
+        env:
+          OMP_NUM_THREADS: '1'
+        run: python scripts/make_audio.py lessons --out audio --model voice/vi.onnx --budget 3000 && du -sh audio/l
+      - uses: actions/cache/save@v4
+        with:
+          path: audio/l
+          key: audio-l-${{ github.run_id }}

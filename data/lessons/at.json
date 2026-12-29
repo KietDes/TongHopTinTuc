@@ -186,7 +186,48 @@
    "t": "24. An ninh mạng và tội phạm mạng - An toàn Internet | Khan Academy Vietnam",
    "ch": "Khan Academy Vietnam",
    "lang": "vi"
-  }
+  },
+  "core": "An toàn thông tin là giữ cho thông tin không bị lộ, không bị sửa sai và luôn dùng được, trước cả kẻ xấu lẫn sự cố vô tình. Dồn sức vào chỗ hậu quả lớn và dễ xảy ra.",
+  "ex": {
+   "t": "Cuốn sổ công thức của bà",
+   "p": [
+    "Tiệm bánh nhà My sống nhờ một cuốn sổ công thức. Cả nhà họp xem cần lo điều gì. Anh trai nói ngay: «Lo kẻ trộm!»",
+    "Bà lắc đầu: «Ba chuyện lận. Người ngoài đọc lén thì mất bí quyết. Ai đó sửa một thìa muối thành mười thìa thì hỏng cả mẻ bánh. Còn sổ bị mưa dột ướt nhòe thì ngày mai không bán được gì, dù chẳng có tên trộm nào.»",
+    "Nhà My không đủ tiền lo hết mọi thứ. Mùa này mưa nhiều, mái lại dột, nên cả nhà sửa mái trước. Sau đó họ mua tủ khóa, cử My giữ chìa, mỗi tối xem sổ còn nguyên không, dặn nhau thấy lạ thì báo ai, và chép một bản để ở nhà cô. Khóa có hỏng thì vẫn còn cách làm bánh tiếp."
+   ],
+   "map": [
+    [
+     "Đọc lén, sửa số, ướt nhòe",
+     "Mất bảo mật, mất toàn vẹn, mất sẵn sàng"
+    ],
+    [
+     "Mưa dột chứ không phải trộm",
+     "Nguồn đe dọa vô tình"
+    ],
+    [
+     "Sửa mái dột trước tiên",
+     "Ưu tiên theo tác động và khả năng xảy ra"
+    ],
+    [
+     "Khóa, xem mỗi tối, bản chép ở nhà cô",
+     "Bảo vệ, phát hiện, khôi phục"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: cửa hàng nhỏ",
+    "d": "Liệt kê năm thứ quan trọng như sổ kế toán, danh sách khách. Với mỗi thứ, hỏi: lộ thì sao, bị sửa thì sao, mất ba ngày thì sao. Làm trước việc cho câu trả lời đáng sợ nhất."
+   },
+   {
+    "w": "Tài chính: thanh toán cho nhà cung cấp",
+    "d": "Đối chiếu số tài khoản trên hóa đơn với số đã lưu từ trước mỗi lần chuyển tiền. Đây là việc giữ cho thông tin không bị sửa sai, một rủi ro khác hẳn với chuyện lộ thông tin."
+   },
+   {
+    "w": "Truyền thông: quản lý trang mạng xã hội",
+    "d": "Chỉ định ai chịu trách nhiệm trang, ai được đăng, và viết sẵn các bước khi trang bị chiếm hoặc nhân viên xóa nhầm bài. Cất một bản nội dung quan trọng ở nơi khác để dựng lại."
+   }
+  ]
  },
  {
   "id": "at-09",
@@ -375,7 +416,48 @@
    "t": "Cybersecurity: Crash Course Computer Science #31",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Biết bạn là ai chưa có nghĩa là bạn được làm mọi thứ. Hệ thống tốt mặc định từ chối, chỉ trao quyền vừa đủ và kiểm tra lại ở từng cánh cửa.",
+  "ex": {
+   "t": "Trại hè và chiếc tủ số mười hai",
+   "p": [
+    "Ở cổng trại hè, bé nào cũng phải nói tên và đưa thẻ có ảnh. Bác bảo vệ xem rất kỹ. Người lạ không lọt vào được. Ai cũng khen trại an toàn.",
+    "Vậy mà bánh trong tủ của Hân cứ mất. Hóa ra tủ nào cũng mở được, miễn là đã ở trong trại. Bạn Phú có tủ số mười một, tò mò kéo thử tủ số mười hai, thế là nó mở. Phú đúng là trại viên thật, nhưng chiếc tủ ấy đâu phải của Phú.",
+    "Cô trưởng trại đổi cách làm. Tủ nào cũng khóa sẵn, chỉ chìa của đúng chủ mới mở được. Bạn trực bếp có chìa bếp, nhưng không có chìa phòng thuốc. Riêng hộp tiền quỹ thì cần hai cô cùng tra chìa mới mở. Từ đó bánh của Hân còn nguyên."
+   ],
+   "map": [
+    [
+     "Nói tên rồi đưa thẻ có ảnh",
+     "Định danh rồi xác thực"
+    ],
+    [
+     "Phú mở được tủ mười hai",
+     "Lỗi kiểm soát truy cập"
+    ],
+    [
+     "Khóa sẵn, bạn bếp chỉ có chìa bếp",
+     "Mặc định từ chối, quyền tối thiểu"
+    ],
+    [
+     "Hộp quỹ cần hai chìa",
+     "Tách đặc quyền"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: giao trang cho bên ngoài",
+    "d": "Cấp cho đối tác một tài khoản riêng chỉ có quyền đăng bài, không đưa mật khẩu chung và không cho quyền quản trị. Ghi ngày hết hợp đồng vào lịch để thu hồi quyền đúng hôm đó."
+   },
+   {
+    "w": "Tài chính: chuyển khoản công ty",
+    "d": "Tách người lập lệnh và người duyệt lệnh thành hai người khác nhau, nhất là với khoản lớn. Rà danh sách mỗi quý, xóa quyền của người đã nghỉ hoặc đã chuyển sang việc khác."
+   },
+   {
+    "w": "Công nghệ: đặt làm trang bán hàng",
+    "d": "Yêu cầu bên làm web chứng minh rằng khách này không xem được đơn của khách kia. Tự thử bằng hai tài khoản: đổi con số trên thanh địa chỉ xem có hiện ra đơn của người khác không."
+   }
+  ]
  },
  {
   "id": "at-01",
@@ -552,7 +634,48 @@
    "t": "How to Choose a Password - Computerphile",
    "ch": "Computerphile",
    "lang": "en"
-  }
+  },
+  "core": "Mật khẩu tốt là mật khẩu dài và mỗi nơi một cái. Ép thêm ký tự lạ hay đổi định kỳ chỉ khiến người ta làm theo khuôn dễ đoán.",
+  "ex": {
+   "t": "Mật hiệu của đội Sao Đỏ",
+   "p": [
+    "Đội Sao Đỏ có một căn lều bí mật, ai muốn vào phải nói mật hiệu. Đội trưởng ra luật: tuần nào cũng đổi, và phải có một con số. Tuần đầu là «Cam1», tuần sau «Cam2», rồi «Cam3». Đội bạn nghe lỏm được đúng một lần, thế là tuần sau đoán trúng ngay «Cam4».",
+    "Tệ hơn, bạn Tuấn lười nhớ nên dùng luôn «Cam3» cho hộp kẹo, tủ truyện và khóa xe đạp. Lộ một chỗ, mất cả bốn chỗ.",
+    "Đội trưởng đổi luật. Mỗi nơi một mật hiệu riêng, thật dài mà dễ nhớ, ví dụ: «bốn con mèo đội nón ăn chè bưởi». Không cần đổi hằng tuần nữa. Chỉ khi nghi có người nghe lỏm thì đổi **ngay lập tức**. Ai canh lều còn giữ một danh sách những câu ai cũng đoán ra, và không cho dùng."
+   ],
+   "map": [
+    [
+     "Cam1, Cam2, Cam3",
+     "Đổi định kỳ theo khuôn dễ đoán"
+    ],
+    [
+     "Một mật hiệu cho bốn chỗ",
+     "Dùng lại mật khẩu"
+    ],
+    [
+     "Câu dài về bốn con mèo",
+     "Độ dài và tính duy nhất"
+    ],
+    [
+     "Danh sách câu bị cấm dùng",
+     "Danh sách chặn mật khẩu phổ biến, đã lộ"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính: tài khoản ngân hàng",
+    "d": "Đặt cho hộp thư chính và tài khoản ngân hàng hai mật khẩu dài, không dùng ở đâu khác, do trình quản lý mật khẩu tạo. Bật thêm lớp xác thực thứ hai và đổi ngay nếu thấy đăng nhập lạ."
+   },
+   {
+    "w": "Kinh doanh: quy định mật khẩu công ty",
+    "d": "Kiểm tra trước văn bản nào đang ràng buộc mình. Nếu được phép, bỏ luật ký tự và đổi định kỳ, thay bằng độ dài tối thiểu, danh sách cấm và xác thực đa yếu tố. Đừng chỉ bỏ mà không thay."
+   },
+   {
+    "w": "Tâm lý: đặt ra một quy định mới",
+    "d": "Thử quy định với vài người và xem họ đối phó thế nào trước khi áp dụng rộng. Nếu ai cũng làm cho có theo cùng một kiểu, hãy sửa quy định thay vì trách họ thiếu ý thức."
+   }
+  ]
  },
  {
   "id": "at-02",
@@ -725,7 +848,49 @@
    "t": "2FA: Two Factor Authentication - Computerphile",
    "ch": "Computerphile",
    "lang": "en"
-  }
+  },
+  "core": "Lớp bảo vệ thứ hai nào cũng hơn không có, nhưng không ngang nhau: mã tin nhắn yếu nhất, khóa gắn với đúng trang web mạnh nhất. Đường lấy lại tài khoản yếu thì cả hệ thống yếu.",
+  "ex": {
+   "t": "Ba cách nhận quà ở kho đồ chơi",
+   "p": [
+    "Kho đồ chơi giữ quà cho Linh. Muốn lấy, ngoài tên phải có thêm một thứ nữa. **Cách một:** kho bỏ mã vào hộp thư khu nhà. Kẻ gian nói dối bác giữ hộp thư: «Cháu là Linh, cháu đổi hộp mới.» Bác tin, thế là mã rơi vào tay hắn.",
+    "**Cách hai:** Linh có máy tự hiện mã. Kẻ gian dựng một quầy giả giống hệt kho, hỏi: «Mã của cháu là gì?» Linh đọc, hắn chạy ngay sang kho thật. Tờ mã đâu biết mình đang được đọc cho ai.",
+    "**Cách ba:** Linh có chiếc chìa chỉ khớp ổ khóa của kho thật. Tra vào quầy giả thì chìa không quay, kẻ gian chẳng được gì.",
+    "Linh yên tâm chọn cách ba. Nhưng cửa sau kho chỉ cần báo tên là mở. Bố phải nhắc: khóa luôn cửa sau đã con."
+   ],
+   "map": [
+    [
+     "Bác giữ hộp thư bị nói dối",
+     "Nhà mạng bị lừa, hoán đổi SIM"
+    ],
+    [
+     "Đọc mã ở quầy giả",
+     "OTP bị lấy qua trang giả"
+    ],
+    [
+     "Chìa chỉ khớp ổ của kho thật",
+     "Khóa FIDO2, passkey gắn với tên miền"
+    ],
+    [
+     "Cửa sau chỉ cần báo tên",
+     "Đường khôi phục tài khoản yếu"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính: bảo vệ tiền và hộp thư",
+    "d": "Vào phần bảo mật của hộp thư chính và ngân hàng, chọn lớp mạnh nhất mà họ hỗ trợ. Kiểm tra luôn mục khôi phục: nếu chỉ cần tin nhắn là đặt lại được mật khẩu, hãy đổi cách khôi phục."
+   },
+   {
+    "w": "Truyền thông: trang của thương hiệu",
+    "d": "Trang bị khóa bảo mật cho những người có quyền quản trị trang, kèm một khóa dự phòng cất riêng. Dặn cả nhóm không bấm đồng ý với lời nhắc đăng nhập mà mình không tự tạo ra."
+   },
+   {
+    "w": "Giao tiếp: có người gọi xin mã",
+    "d": "Cúp máy khi ai đó xin mã xác thực, dù họ xưng là ngân hàng hay bạn thân. Người hỏi mã chính là người đang đăng nhập thay bạn. Sau đó gọi lại bằng số bạn đã lưu từ trước."
+   }
+  ]
  },
  {
   "id": "at-03",
@@ -902,7 +1067,49 @@
    "t": "Thật – Giả, Kiểm chứng: Kẻ lừa đảo thao túng bạn như thế nào? | VTV24",
    "ch": "VTV24",
    "lang": "vi"
-  }
+  },
+  "core": "Kẻ lừa đảo đánh vào phản xạ: gấp, uy quyền, thân quen. Nghe giảng thôi gần như không đủ; hãy đặt sẵn quy trình để một phút hấp tấp không gây ra hậu quả lớn.",
+  "ex": {
+   "t": "Người lạ ở cổng trường và câu hỏi về chú mèo",
+   "p": [
+    "Tan học, một người đàn ông đeo thẻ chạy tới chỗ Bống: «Chú là đồng nghiệp của bố cháu! Bố cháu đang cấp cứu, đi với chú ngay, nhanh lên!»",
+    "Tuần trước Bống vừa học bài «Không đi theo người lạ» và được điểm mười. Nhưng lúc này tim em đập thình thịch, chân đã bước theo. Chú ấy trông oai, nói gấp, lại biết tên bố. Khi hoảng, người ta không kịp nhớ bài.",
+    "May là nhà Bống có sẵn một luật: ai đến đón thay cũng phải trả lời được câu «Con mèo nhà mình sợ cái gì?». Bống hỏi như một thói quen. Người kia ấp úng rồi bỏ đi.",
+    "Cô bảo vệ gọi cho bố bằng số ghi trong sổ của trường, không gọi số người lạ đưa. Bố vẫn khỏe. Thứ cứu Bống là một bước kiểm tra đã đặt sẵn, chứ không phải điểm mười."
+   ],
+   "map": [
+    [
+     "Đeo thẻ, giục gấp, biết tên bố",
+     "Uy quyền, gấp gáp, thiện cảm"
+    ],
+    [
+     "Điểm mười mà chân vẫn bước theo",
+     "Tập huấn gần như không giảm tỷ lệ bị lừa"
+    ],
+    [
+     "Câu hỏi về con mèo",
+     "Quy trình xác minh thống nhất trước"
+    ],
+    [
+     "Gọi số trong sổ của trường",
+     "Kênh thứ hai do mình chủ động"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính: đổi số tài khoản nhận tiền",
+    "d": "Đặt luật cứng: mọi yêu cầu đổi số tài khoản phải được gọi lại bằng số đã lưu từ trước, không gọi số trong thư. Áp dụng cho cả yêu cầu mang tên giám đốc, và không ai bị trách vì làm chậm."
+   },
+   {
+    "w": "Thuế: cuộc gọi xưng cán bộ thuế",
+    "d": "Dừng lại khi nghe đủ ba dấu hiệu: xưng uy quyền, giục gấp, đòi việc lạ như cài ứng dụng. Cúp máy, tự tìm số chính thức của cơ quan thuế quản lý mình rồi gọi hỏi lại."
+   },
+   {
+    "w": "Marketing: viết thư gửi khách hàng",
+    "d": "Tránh kiểu «tài khoản sẽ bị khóa trong 24 giờ» trong thư của mình, vì khách sẽ quen phản xạ với thư lừa đảo. Nói rõ trong thư rằng công ty không bao giờ hỏi mật khẩu hay mã xác thực."
+   }
+  ]
  },
  {
   "id": "at-10",
@@ -1095,7 +1302,49 @@
    "t": "27. Mã hóa và mã hóa công khai - An toàn Internet | Khan Academy Vietnam",
    "ch": "Khan Academy Vietnam",
    "lang": "vi"
-  }
+  },
+  "core": "Ổ khóa trên trình duyệt bảo đảm đường truyền kín, không bị sửa và nối đúng tên miền đang hiện. Nó không bảo đảm người đứng sau tên miền ấy là người tốt.",
+  "ex": {
+   "t": "Chiếc rương và những ổ khóa mở sẵn",
+   "p": [
+    "Mèo Mun muốn gửi thư bí mật cho Lan, nhưng bác đưa thư hay tò mò. Lan bèn phát cho mọi người những ổ khóa **đang mở**. Ai cũng bấm khóa lại được, nhưng chỉ Lan có chìa mở.",
+    "Mun bỏ một chiếc chìa nhỏ vào rương, bấm khóa của Lan rồi gửi đi. Lan mở ra lấy chìa. Từ đó hai bạn cùng có một loại chìa giống nhau, gửi thư qua lại rất nhanh.",
+    "Lan còn đóng dấu sáp riêng lên thư. Dấu còn nguyên tức là chưa ai sửa, và đúng là Lan gửi.",
+    "Một hôm Mun nhận được ổ khóa có thẻ phường xác nhận: «Của nhà số 12B». Mun gửi luôn. Khóa rất chắc, bác đưa thư chịu thua. Nhưng Lan ở nhà số 12! Thẻ không nói dối, nhà 12B có thật, chỉ là Mun không đọc kỹ địa chỉ."
+   ],
+   "map": [
+    [
+     "Ổ khóa mở sẵn, chìa Lan giữ",
+     "Khóa công khai và khóa bí mật"
+    ],
+    [
+     "Hai chiếc chìa giống nhau",
+     "Khóa đối xứng dùng chung, chạy nhanh"
+    ],
+    [
+     "Dấu sáp của Lan",
+     "Chữ ký số"
+    ],
+    [
+     "Thẻ xác nhận nhà số 12B",
+     "Chứng thư hợp lệ cho tên miền na ná"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính: đăng nhập ngân hàng",
+    "d": "Đọc kỹ từng chữ của tên miền trước khi gõ mật khẩu, và mở trang bằng dấu trang đã lưu thay vì bấm đường dẫn trong tin nhắn. Thấy ổ khóa thì vẫn phải đọc tên miền."
+   },
+   {
+    "w": "Marketing: trang đích của chiến dịch",
+    "d": "Đặt trang khuyến mãi dưới tên miền chính của công ty thay vì mua một tên na ná cho lạ. Khách nhìn địa chỉ là nhận ra, và kẻ xấu khó bắt chước hơn."
+   },
+   {
+    "w": "Kinh doanh: laptop của nhân viên",
+    "d": "Bật mã hóa ổ đĩa có sẵn trên mọi máy mang ra ngoài và cất khóa khôi phục ở nơi công ty kiểm soát. Máy mất thì dữ liệu không lộ, mà nhân viên quên khóa thì vẫn mở lại được."
+   }
+  ]
  },
  {
   "id": "at-04",
@@ -1268,7 +1517,49 @@
    "t": "Ransomware - Mã Độc Tống Tiền: Nhận Diện Cách Thức Tấn Công Và Rủi Ro Dữ Liệu",
    "ch": "QPVN - Truyền Hình Quốc Phòng Việt Nam",
    "lang": "vi"
-  }
+  },
+  "core": "Kẻ tống tiền phá bản sao lưu trước tiên. Vì vậy hãy giữ vài bản không thể hỏng cùng lúc, ít nhất một bản tách rời khỏi máy, và thường xuyên thử khôi phục.",
+  "ex": {
+   "t": "Bộ truyện tranh của Nam và cậu em đòi kẹo",
+   "p": [
+    "Nam vẽ một tập truyện tranh. Em trai Tủn dọa: «Đưa kẹo đây, không em xé!» Nam cười: «Anh có bản chép rồi.» Nhưng bản chép để ngay trên cùng cái bàn. Tủn xé bản chép trước, rồi mới giấu bản chính. Nam đành nộp kẹo.",
+    "Lần sau, Nam nhờ chị chép lại mỗi ngày đúng y những gì trên bàn. Tủn bôi mực lên truyện, tối đến chị cũng chép y nguyên vết mực.",
+    "Lần thứ ba, Nam làm ba bản: một bản trên bàn, một bản chụp vào máy ảnh, một bản gửi nhà ngoại, nơi Tủn không với tới. Mỗi tháng Nam sang ngoại lật thử xem có thiếu trang nào không. Có lần thiếu thật, may mà phát hiện sớm.",
+    "Giờ Tủn dọa xé, Nam chỉ nhún vai. Tuy vậy, nếu Tủn dọa kể hết cốt truyện cho cả lớp thì ba bản cũng chẳng giúp được."
+   ],
+   "map": [
+    [
+     "Tủn xé bản chép trước",
+     "Kẻ tống tiền phá bản sao lưu trước"
+    ],
+    [
+     "Chị chép y nguyên vết mực",
+     "Đồng bộ không phải sao lưu"
+    ],
+    [
+     "Ba bản, một bản ở nhà ngoại",
+     "Quy tắc 3-2-1"
+    ],
+    [
+     "Dọa kể cốt truyện cho cả lớp",
+     "Tống tiền kép bằng dữ liệu bị lấy"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: sổ sách của cửa hàng",
+    "d": "Sao sổ kế toán và danh sách khách ra ổ cứng ngoài mỗi tuần rồi rút ổ, cất chỗ khác. Mỗi quý mở thử vài tệp từ ổ đó trên một máy khác, ghi lại mất bao lâu."
+   },
+   {
+    "w": "Truyền thông: kho ảnh và video gốc",
+    "d": "Giữ bản gốc ở hai loại nơi chứa, một trong đó tách khỏi tài khoản cả nhóm dùng hằng ngày. Đừng coi thư mục đồng bộ là sao lưu, vì ai xóa nhầm một tệp thì mọi máy cùng mất."
+   },
+   {
+    "w": "Thuế: lưu hồ sơ kê khai",
+    "d": "Chép hóa đơn, tờ khai đã nộp thành bản riêng theo từng năm và để một bản ngoại tuyến. Khi cơ quan thuế hỏi lại mà máy hỏng, bạn vẫn có đủ giấy tờ để giải trình."
+   }
+  ]
  },
  {
   "id": "at-05",
@@ -1440,7 +1731,49 @@
    "t": "End to End Encryption (E2EE) - Computerphile",
    "ch": "Computerphile",
    "lang": "en"
-  }
+  },
+  "core": "Mã hóa đầu cuối giấu nội dung tin nhắn với người ở giữa. Nó không giấu được ai nhắn cho ai, lúc nào, và không bảo vệ được chiếc điện thoại ở hai đầu.",
+  "ex": {
+   "t": "Bác đưa thư không đọc mà vẫn biết",
+   "p": [
+    "Chị Thảo gửi thư trong những phong bì dán kín, bác đưa thư không tài nào đọc được. Chị yên tâm lắm.",
+    "Nhưng bác vẫn thấy bên ngoài phong bì. Thứ hai, chị gửi thư cho phòng khám mắt. Thứ ba, chị gửi cho tiệm kính. Thứ tư, chị gửi cho lớp học chữ nổi. Bác chưa mở lá thư nào, mà đã đoán được chị đang lo chuyện gì.",
+    "Còn một chuyện nữa. Thư tới nơi, bạn chị đọc xong rồi để mở toang trên bàn, ai đi qua cũng thấy. Chị Thảo lại chép mỗi lá thành một bản, cất trong ngăn kéo không khóa.",
+    "Phong bì vẫn tốt, vẫn đáng dùng. Chỉ là nó lo được quãng đường đi, chứ không lo được cái bàn, ngăn kéo và dòng chữ ghi ngoài bìa."
+   ],
+   "map": [
+    [
+     "Phong bì dán kín",
+     "Mã hóa đầu cuối"
+    ],
+    [
+     "Tên người nhận, ngày gửi ngoài bìa",
+     "Siêu dữ liệu"
+    ],
+    [
+     "Thư mở toang trên bàn",
+     "Thiết bị ở hai đầu"
+    ],
+    [
+     "Bản chép trong ngăn kéo không khóa",
+     "Bản sao lưu đám mây chưa mã hóa"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: bàn việc nhạy cảm",
+    "d": "Kiểm tra ứng dụng nhắn tin: mã hóa đầu cuối có bật sẵn không, bản sao lưu có được mã hóa không. Viết quy định loại thông tin nào không đưa lên nhóm, vì ai trong nhóm cũng có thể chuyển tiếp."
+   },
+   {
+    "w": "Truyền thông: bảo vệ người cung cấp tin",
+    "d": "Hẹn trước kênh và thời điểm liên lạc với nguồn tin, nhớ rằng danh sách cuộc gọi tự nó đã nói lên nhiều điều. Bật tin nhắn tự xóa, khóa màn hình và tắt sao lưu cho cuộc trò chuyện đó."
+   },
+   {
+    "w": "Marketing: dữ liệu hành vi khách",
+    "d": "Coi giờ mở ứng dụng, số lần gọi tổng đài là thông tin nhạy cảm dù không có nội dung. Chỉ thu loại thật cần, đặt thời hạn xóa và nói rõ với khách mình đang lưu những gì."
+   }
+  ]
  },
  {
   "id": "at-06",
@@ -1621,7 +1954,49 @@
    "t": "Protecting Privacy with MATH (Collab with the Census)",
    "ch": "minutephysics",
    "lang": "en"
-  }
+  },
+  "core": "Xóa tên chưa phải là ẩn danh, vì vài chi tiết bình thường ghép lại có thể chỉ đúng một người. Riêng tư không phải chuyện che điều xấu mà là chuyện ai được ghép hồ sơ về mình.",
+  "ex": {
+   "t": "Phiếu khảo sát không ghi tên",
+   "p": [
+    "Lớp An làm phiếu khảo sát «Em sợ điều gì nhất?». Cô dặn không ghi tên, chỉ ghi tháng sinh, cách đến trường và chỗ ngồi. Ai cũng thấy ba thứ ấy chẳng có gì bí mật.",
+    "Phiếu được dán lên bảng. Một tờ viết: «Em sợ bóng tối. Sinh tháng hai, đi xe đạp, ngồi bàn cuối.» Trong lớp có nhiều bạn sinh tháng hai, nhiều bạn đi xe đạp, vài bạn ngồi bàn cuối. Nhưng có **cả ba** thì chỉ một mình An. Dũng nhìn bảng danh sách sinh nhật treo cạnh cửa, và biết ngay.",
+    "An không làm gì xấu cả. Em chỉ không muốn cả lớp biết chuyện đó theo cách này.",
+    "Lần sau cô chỉ hỏi «sinh nửa đầu năm hay nửa cuối năm» và bỏ hẳn chỗ ngồi. Cô biết ít hơn một chút về lớp, đổi lại khó ai đoán ra phiếu nào của bạn nào."
+   ],
+   "map": [
+    [
+     "Tháng sinh, xe đạp, bàn cuối",
+     "Định danh gián tiếp"
+    ],
+    [
+     "Bảng sinh nhật treo cạnh cửa",
+     "Nguồn dữ liệu phụ để ghép"
+    ],
+    [
+     "Dũng biết ngay là An",
+     "Tái định danh"
+    ],
+    [
+     "Chỉ hỏi nửa đầu hay nửa cuối năm",
+     "Gộp nhóm, đổi độ chính xác lấy riêng tư"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: chia sẻ dữ liệu khách",
+    "d": "Đổi ngày sinh thành nhóm tuổi, phường thành tỉnh trước khi gửi đối tác. Gộp những nhóm chỉ có vài người, ghi vào hợp đồng điều cấm ghép ngược, và đừng gọi là «ẩn danh» chỉ vì đã xóa cột tên."
+   },
+   {
+    "w": "Kinh doanh: khảo sát nhân viên",
+    "d": "Bỏ câu hỏi về phòng ban nếu phòng chỉ có hai ba người, vì cộng thêm giới tính và thâm niên là lộ ngay. Nói rõ trước ai được xem kết quả và kết quả gộp đến mức nào."
+   },
+   {
+    "w": "Công nghệ: điền biểu mẫu trên mạng",
+    "d": "Dừng lại khi một trò đố vui hỏi cả ngày sinh, giới tính và nơi ở. Tự hỏi tổ hợp này có thể ghép với danh sách nào khác, rồi bỏ trống những ô không bắt buộc."
+   }
+  ]
  },
  {
   "id": "at-07",
@@ -1789,6 +2164,48 @@
     "Xét tác dụng phụ của việc chuyển trách nhiệm: chi phí, rủi ro đạo đức đổi chiều.",
     "Phân biệt phần giải quyết được bằng động lực với phần vẫn cần năng lực kỹ thuật."
    ]
-  }
+  },
+  "core": "Thứ gì cũng được giữ kém khi người giữ không phải người chịu thiệt. Nhiều lỗ hổng bảo mật đến từ động lực đặt sai chỗ, nên hãy hỏi: hỏng thì ai trả tiền?",
+  "ex": {
+   "t": "Ai giữ chìa khóa, ai đền bóng",
+   "p": [
+    "Trường có một kho bóng. Lớp 5A giữ chìa, nhưng theo quy định, mất bóng thì lớp 4B phải góp tiền mua. Thế là 5A hay quên khóa cửa. Họ không xấu, cũng thừa biết cách khóa. Chỉ là quên thì họ chẳng mất gì. Lớp 4B sốt ruột lắm mà không có chìa.",
+    "Thầy hiệu trưởng định mua ổ khóa đắt tiền hơn. Cô thư viện can: «Khóa xịn mà không ai bấm thì cũng vậy thôi.» Thầy bèn đổi quy định: ai giữ chìa, người ấy đền.",
+    "Từ hôm sau, 5A tự cắt phiên trực, tối nào cũng đếm bóng. Vẫn ổ khóa cũ ấy, mà bóng mất ít hẳn.",
+    "Nhưng lại có chuyện mới: 4B biết mình không phải đền nên mượn bóng xong vứt ngoài sân. Thầy phải thêm một điều: ai mượn thì phải trả tận kho."
+   ],
+   "map": [
+    [
+     "5A giữ chìa, 4B phải đền",
+     "Trách nhiệm đặt sai chỗ, rủi ro đạo đức"
+    ],
+    [
+     "Mua ổ khóa đắt tiền hơn",
+     "Chỉ thêm kỹ thuật, không sửa động lực"
+    ],
+    [
+     "Ai giữ chìa, người ấy đền",
+     "Phân bổ lại trách nhiệm pháp lý"
+    ],
+    [
+     "4B mượn xong vứt ngoài sân",
+     "Rủi ro đạo đức đổi chiều"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: ký với nhà cung cấp",
+    "d": "Tìm trong hợp đồng ba điều: lộ dữ liệu thì ai đền, bao lâu phải báo, cập nhật bảo mật đến khi nào. Chỗ nào để trống thì yêu cầu bổ sung, đừng dựa vào chữ «an toàn» trong quảng cáo."
+   },
+   {
+    "w": "Tâm lý: thưởng phạt trong công ty",
+    "d": "Rà xem nhóm nào được thưởng vì nhanh còn nhóm nào phải gánh khi hỏng. Cho nhóm ra quyết định cùng chịu một phần kết quả, ví dụ đưa số sự cố vào tiêu chí thưởng của họ."
+   },
+   {
+    "w": "Đầu tư: hiểu lời khuyên từ người khác",
+    "d": "Hỏi người giới thiệu một sản phẩm tài chính được hưởng gì khi bạn mua và chịu gì khi bạn lỗ. Câu trả lời không nói sản phẩm tốt hay xấu, nhưng cho biết nên kiểm chứng kỹ đến đâu."
+   }
+  ]
  }
 ]

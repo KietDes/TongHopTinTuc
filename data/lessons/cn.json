@@ -185,7 +185,48 @@
    "t": "How Computers Work: Hardware and Software",
    "ch": "CodeAI",
    "lang": "en"
-  }
+  },
+  "core": "Hạ tầng số gồm nhiều tầng, mỗi tầng giấu việc bên trong và chỉ giữ một lời hẹn với tầng trên. Nhờ vậy ai cũng cải tiến được phần mình, nhưng tầng dưới hỏng thì tầng trên chịu.",
+  "ex": {
+   "t": "Phiếu cơm qua ô cửa nhà bếp",
+   "p": [
+    "Trưa nào lớp Bi cũng đưa một tờ phiếu ghi số suất cơm qua ô cửa nhỏ của nhà bếp. Lát sau, đúng chừng ấy suất được đưa ra. Bi không biết bên trong nấu thế nào. Cô bếp cũng không biết gạo do ai trồng, chỉ biết gọi điện thì cửa hàng giao gạo tới.",
+    "Một hôm nhà bếp đổi từ bếp than sang bếp gas. Lớp Bi chẳng phải làm gì khác, vẫn đưa tờ phiếu y như cũ. Ai lo việc nấy, chỉ cần giữ đúng cách đưa phiếu và nhận cơm.",
+    "Nhưng có hôm xe chở gạo hỏng giữa đường. Trưa ấy không có cơm. Bi ngạc nhiên lắm, vì trước đó em đâu biết bữa cơm của mình lại dựa vào một chiếc xe tải."
+   ],
+   "map": [
+    [
+     "Lớp học, nhà bếp, cửa hàng gạo",
+     "Các tầng xếp chồng, tầng trên dựa tầng dưới"
+    ],
+    [
+     "Tờ phiếu đưa qua ô cửa",
+     "Giao diện hẹp giữa hai tầng"
+    ],
+    [
+     "Đổi bếp than sang bếp gas",
+     "Thay bên trong mà tầng trên không phải sửa"
+    ],
+    [
+     "Xe gạo hỏng, lớp không có cơm",
+     "Sự cố tầng dưới trồi lên tầng trên"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: chọn phần mềm bán hàng",
+    "d": "Vẽ một cột từ trên xuống: ứng dụng, máy chủ, đường mạng, điện. Ghi tên bên phụ trách từng ô, rồi viết cạnh đó việc nào của cửa hàng sẽ dừng nếu ô ấy hỏng."
+   },
+   {
+    "w": "Truyền thông: buổi phát trực tiếp bị giật",
+    "d": "Dò lỗi theo tầng thay vì đoán mò: kiểm tra nguồn điện, máy quay, đường truyền, rồi tới nền tảng phát. Loại trừ từng tầng một và ghi lại kết quả để lần sau tìm nhanh hơn."
+   },
+   {
+    "w": "Giao tiếp: phối hợp giữa hai phòng ban",
+    "d": "Thống nhất một mẫu yêu cầu ngắn gồm việc cần, hạn và người nhận. Mỗi phòng tự do đổi cách làm bên trong, miễn mẫu ấy giữ nguyên, nên không phải họp lại mỗi lần có thay đổi."
+   }
+  ]
  },
  {
   "id": "cn-09",
@@ -376,12 +417,53 @@
    "t": "How are microchips made? - George Zaidan and Sajan Saini",
    "ch": "TED-Ed",
    "lang": "en"
-  }
+  },
+  "core": "Máy tính chỉ dùng công tắc bật và tắt. Ghép chúng theo vài kiểu đơn giản là tính toán được; cái khó là in hàng tỷ công tắc tí hon lên mảnh silicon, nên rất ít nơi làm nổi.",
+  "ex": {
+   "t": "Chiếc máy cộng làm bằng những cánh tay",
+   "p": [
+    "Giờ ra chơi, Lan và Hùng đứng cạnh nhau. Mỗi bạn chỉ được làm một trong hai việc: giơ tay hoặc không giơ tay. Giơ tay nghĩa là một, không giơ nghĩa là không.",
+    "Tí nhìn hai bạn và phất cờ đỏ khi **cả hai** cùng giơ. Tèo phất cờ xanh khi **chỉ một** bạn giơ. Cờ xanh nghĩa là tổng bằng một, cờ đỏ nghĩa là tổng bằng hai. Thế là bốn bạn thành một chiếc máy cộng. Không ai cần giỏi toán, mỗi người chỉ theo một luật nhỏ xíu.",
+    "Muốn cộng số lớn, cả trường ra sân, chia thành nhiều nhóm như thế, nhóm này nhìn cờ của nhóm kia. Sân chật thì phải đứng sát nhau hơn. Xếp hàng tỷ người tí hon vào một cái móng tay mới là chuyện thật khó."
+   ],
+   "map": [
+    [
+     "Giơ tay hoặc không giơ tay",
+     "Bit 1 hoặc 0, công tắc bật hoặc tắt"
+    ],
+    [
+     "Luật phất cờ của Tí và Tèo",
+     "Cổng logic"
+    ],
+    [
+     "Nhiều nhóm nhìn cờ của nhau",
+     "Mạch lớn và bộ xử lý ghép từ cổng logic"
+    ],
+    [
+     "Xếp hàng tỷ người lên móng tay",
+     "Quang khắc chip tiên tiến, rất ít nơi làm được"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: chọn mua máy tính",
+    "d": "Bỏ qua con số «nm» trên quảng cáo vì đó là tên thương mại. Chạy thử đúng việc mình hay làm, như dựng phim hoặc mở bảng tính lớn, trên hai máy rồi so thời gian."
+   },
+   {
+    "w": "Đầu tư: tìm hiểu công ty dùng chip",
+    "d": "Tìm trong báo cáo xem công ty mua chip từ mấy nguồn, đặt nhà máy ở đâu, có phương án thay thế không. Đây là câu hỏi hiểu rủi ro tập trung, không phải căn cứ duy nhất để quyết định."
+   },
+   {
+    "w": "Marketing: viết bài giới thiệu thiết bị",
+    "d": "Đổi thông số khó hiểu thành kết quả đo được trên việc thật, ví dụ xuất một đoạn phim mất bao lâu. Nêu rõ điều kiện thử, tránh gợi ý rằng số «nm» nhỏ hơn thì chắc chắn nhanh hơn."
+   }
+  ]
  },
  {
   "id": "cn-10",
   "dom": "cn",
-  "title": "Internet không có tổng đài: gói tin tự tìm đường thế nào?",
+  "title": "Internet không có tổng đài: gói tin đến đích bằng cách nào?",
   "q": "Không công ty hay cơ quan nào điều khiển đường đi của dữ liệu trên Internet. Vậy làm sao một tin nhắn tìm được đúng máy nhận, và vì sao một lỗi cấu hình ở một nơi lại có thể làm một dịch vụ biến mất khỏi toàn cầu?",
   "lv": 1,
   "secs": [
@@ -393,7 +475,7 @@
     ]
    },
    {
-    "h": "Chuyển mạch gói: cắt nhỏ, mỗi mảnh tự tìm đường",
+    "h": "Chuyển mạch gói: cắt nhỏ, mỗi mảnh được chuyển riêng",
     "p": [
      "Trong một bản ghi nhớ của Viện RAND năm 1964, Paul Baran so sánh mạng tập trung với mạng phân tán dạng lưới: mạng tập trung tê liệt khi nút trung tâm bị phá, còn mạng lưới vẫn giữ được liên lạc giữa phần lớn các trạm còn lại. Ông đề xuất cắt thông tin thành những «khối tin» có khuôn dạng chuẩn, mỗi khối mang kèm địa chỉ; mỗi nút nhận khối rồi chuyển tiếp theo tình trạng mạng lúc đó, không cần bộ điều khiển trung tâm. Theo tính toán của ông, chỉ cần số đường nối gấp ba đến bốn lần mức tối thiểu là mạng đã rất khó bị chia cắt, kể cả khi từng đường nối rẻ và kém tin cậy [1].",
      "Ngày nay các khối ấy được gọi là **gói tin** (packet), và cách làm này gọi là chuyển mạch gói. Một bức ảnh được cắt thành nhiều gói, có thể đi những đường khác nhau rồi ghép lại ở nơi nhận."
@@ -569,7 +651,48 @@
    "t": "The Internet: Packets, Routing & Reliability",
    "ch": "CodeAI",
    "lang": "en"
-  }
+  },
+  "core": "Internet cắt dữ liệu thành gói nhỏ, chuyền qua nhiều mạng không ai chỉ huy, hai đầu tự kiểm tra và gửi bù. Mạng rất bền, nhưng một lời chỉ đường sai vẫn khiến dịch vụ biến mất.",
+  "ex": {
+   "t": "Bức tranh ghép đi qua ba ngôi làng",
+   "p": [
+    "Mai muốn gửi bức tranh ghép ba mươi miếng cho Nam ở làng xa. Em ghi lên mỗi miếng số thứ tự và địa chỉ nhà Nam, rồi nhờ các bạn trên đường chuyền tay nhau. Không ai làm chỉ huy. Mỗi bạn chỉ xem địa chỉ rồi đưa cho người đứng gần nhà Nam hơn.",
+    "Một cây cầu bị ngập, thế là vài miếng đi vòng đường khác. Các miếng tới lộn xộn, nhưng Nam nhìn số để xếp lại. Thiếu miếng số bảy, Nam nhắn về và Mai gửi miếng khác thay vào.",
+    "Hôm sau có bạn chỉ nhầm: «Muốn tới nhà Nam thì qua ngõ nhà tớ!». Ai cũng tin, và các miếng tranh kẹt hết trong ngõ cụt. Nhà Nam vẫn ở đó, chỉ là không ai tìm được đường tới."
+   ],
+   "map": [
+    [
+     "Từng miếng tranh có số và địa chỉ",
+     "Gói tin"
+    ],
+    [
+     "Cầu ngập thì đi vòng",
+     "Mạng lưới vẫn chạy khi hỏng một phần"
+    ],
+    [
+     "Nam báo thiếu, Mai gửi lại",
+     "TCP lo độ tin cậy ở hai đầu"
+    ],
+    [
+     "Lời chỉ đường sai mà ai cũng tin",
+     "Thông báo BGP sai kéo lệch lưu lượng"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: giữ tên miền công ty",
+    "d": "Ghi vào lịch ngày hết hạn tên miền, người giữ tài khoản quản trị và nơi cấu hình DNS. Giao cho hai người cùng biết, vì cấu hình sai thì trang web và thư điện tử biến mất cùng lúc."
+   },
+   {
+    "w": "Marketing: ngày chạy chiến dịch lớn",
+    "d": "Chuẩn bị kênh dự phòng nằm ngoài nền tảng chính, chẳng hạn danh sách thư điện tử và một trang riêng. Khi mạng xã hội sập, bạn vẫn báo được cho khách biết phải xem ở đâu."
+   },
+   {
+    "w": "Công nghệ: khi một trang không mở được",
+    "d": "Mở thử vài trang khác trước. Nếu chúng vẫn chạy, lỗi nhiều khả năng ở tên miền hoặc ở dịch vụ kia, nên hãy xem trang trạng thái của họ thay vì khởi động lại bộ phát mạng."
+   }
+  ]
  },
  {
   "id": "cn-01",
@@ -739,7 +862,48 @@
    "t": "Thin underwater cables hold the internet. See a map of them all.",
    "ch": "Vox",
    "lang": "en"
-  }
+  },
+  "core": "Dữ liệu giữa các châu lục chủ yếu đi qua cáp quang dưới đáy biển, thứ hay đứt vì tàu cá và neo tàu. Nơi nào có nhiều tuyến thật sự tách biệt thì chịu đựng tốt hơn.",
+  "ex": {
+   "t": "Cù lao có một cầu và cù lao có năm cầu",
+   "p": [
+    "Giữa sông có hai cù lao. Rau, gạo, sách vở của cả hai đều chở từ đất liền qua cầu. Có vài chiếc thuyền nhỏ, nhưng thuyền chở ít mà tốn tiền, chỉ hợp cho những nơi chưa có cầu.",
+    "Cù lao Én có đúng một cầu. Một hôm, chiếc ghe cá vô ý va gãy chân cầu. Cả cù lao chờ nhiều tuần mới có hàng.",
+    "Cù lao Sẻ có năm cầu. Gãy một cái, xe đi sang bốn cầu còn lại, đông hơn, chậm hơn, nhưng chợ vẫn mở. Người ta tưởng thế là yên tâm. Rồi một trận lũ tràn qua, và ba cây cầu xây sát cạnh nhau hỏng cùng lúc. Từ đó dân Sẻ hiểu: đếm số cầu chưa đủ, phải xem các cầu có nằm cách xa nhau không."
+   ],
+   "map": [
+    [
+     "Những cây cầu nối đất liền",
+     "Tuyến cáp quang biển"
+    ],
+    [
+     "Thuyền nhỏ chở ít, tốn tiền",
+     "Vệ tinh, hợp với nơi cáp chưa tới"
+    ],
+    [
+     "Ghe cá vô ý làm gãy cầu",
+     "Tàu cá, neo tàu gây phần lớn sự cố"
+    ],
+    [
+     "Ba cầu sát nhau hỏng cùng lúc",
+     "Nhiều tuyến chung một chỗ vẫn dễ tổn thương"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: cửa hàng bán trên mạng",
+    "d": "Liệt kê những việc sẽ dừng nếu mạng quốc tế chậm hai tuần: nhận đơn, xem kho, in hóa đơn. Với việc quan trọng nhất, giữ một bản sao dữ liệu trong nước hoặc cách làm thủ công."
+   },
+   {
+    "w": "Truyền thông: làm việc với đội nước ngoài",
+    "d": "Gửi tệp nặng trước hạn vài ngày và lưu sẵn bản ngoại tuyến của tài liệu cần thuyết trình. Hẹn trước một kênh thay thế nhẹ hơn, như gọi thoại, để dùng khi gọi hình bị giật."
+   },
+   {
+    "w": "Đầu tư: hiểu phân tán rủi ro",
+    "d": "Kiểm tra xem các khoản đang có cùng phụ thuộc vào một nguyên nhân hay không, thay vì chỉ đếm số lượng. Nhiều khoản cùng một ngành giống ba cây cầu sát nhau: nhìn thì nhiều nhưng có thể hỏng cùng lúc."
+   }
+  ]
  },
  {
   "id": "cn-02",
@@ -912,7 +1076,48 @@
    "t": "Các trung tâm dữ liệu tiêu tốn lượng điện, nước khổng lồ  VTV24",
    "ch": "VTV24",
    "lang": "vi"
-  }
+  },
+  "core": "Dùng tiết kiệm hơn cho mỗi lần thì mỗi lần rẻ đi, nên người ta dùng nhiều lần hơn. Tổng lượng có thể vẫn giảm hoặc lại tăng, tùy nhu cầu lớn nhanh đến đâu.",
+  "ex": {
+   "t": "Chiếc xe ít tốn xăng của bố",
+   "p": [
+    "Xe cũ của bố Na đi mười cây số thì hết một lít xăng. Tuần nào nhà Na cũng đi đúng mười cây số, tốn một lít. Bố đổi xe mới, mười cây số chỉ hết nửa lít. Na reo lên: «Nhà mình sẽ tốn một nửa thôi!»",
+    "Tháng đầu, vì đi xe rẻ hơn, cả nhà ghé thăm bà thêm một chuyến. Mỗi tuần đi mười lăm cây số, hết ba phần tư lít. Vẫn ít hơn trước, nhưng không ít như Na tưởng.",
+    "Mùa hè đến, Na bắt đầu học bơi ở bên kia thành phố. Mỗi tuần xe chạy ba mươi cây số, hết một lít rưỡi. Chiếc xe vẫn tiết kiệm như cũ. Chỉ là bây giờ nhà Na đi nhiều quá, nên tổng số xăng lại cao hơn hồi dùng xe cũ."
+   ],
+   "map": [
+    [
+     "Xe mới tốn nửa số xăng mỗi chuyến",
+     "Hiệu suất tính toán tăng"
+    ],
+    [
+     "Đi thêm chút, vẫn đỡ tốn hơn trước",
+     "Hiệu ứng dội một phần, giai đoạn 2010–2018"
+    ],
+    [
+     "Lớp bơi khiến xe chạy gấp ba",
+     "Nhu cầu mới từ trí tuệ nhân tạo"
+    ],
+    [
+     "Tổng xăng vượt hồi dùng xe cũ",
+     "Phản tác dụng, tức nghịch lý Jevons"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính: hóa đơn đám mây",
+    "d": "Theo dõi hai con số cạnh nhau mỗi tháng: giá cho một đơn vị và tổng tiền phải trả. Nếu giá đơn vị giảm mà tổng vẫn tăng, hãy tìm xem nhóm nào chạy thêm việc và việc ấy có đáng không."
+   },
+   {
+    "w": "Marketing: dùng AI viết bài",
+    "d": "Đặt trần số bài mỗi tuần trước khi dùng công cụ viết nhanh. Bài rẻ đi thì dễ làm ra quá nhiều, kéo theo giờ duyệt và sửa; hãy đo tổng giờ cả nhóm chứ đừng chỉ đo giờ viết."
+   },
+   {
+    "w": "Tâm lý: quản lý thời gian cá nhân",
+    "d": "Quyết định trước phần thời gian tiết kiệm được sẽ dành cho việc gì, như ngủ sớm. Nếu không, trả lời tin nhắn nhanh hơn thường chỉ khiến bạn nhận thêm tin nhắn và bận y như cũ."
+   }
+  ]
  },
  {
   "id": "cn-03",
@@ -1090,7 +1295,48 @@
    "t": "Integrated Circuits & Moore's Law: Crash Course Computer Science #17",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Số linh kiện trên chip vẫn tăng, nhưng từ giữa thập niên 2000 chip nóng quá nên không tự nhanh lên như trước. Muốn nhanh hơn, phải sửa phần mềm, thuật toán hoặc dùng chip chuyên một việc.",
+  "ex": {
+   "t": "Căn bếp ngày càng đông đầu bếp",
+   "p": [
+    "Quán phở của cô Hạnh mỗi năm lại xếp thêm được nhiều đầu bếp vào cùng một căn bếp. Những năm đầu, bếp lò kiểu mới vừa nhỏ hơn vừa tỏa ít nhiệt hơn. Người đông gấp đôi mà bếp không nóng thêm, ai cũng nấu nhanh hơn. Khách cứ chờ sang năm là được ăn sớm hơn.",
+    "Rồi lò không giảm nhiệt được nữa. Thêm người là bếp nóng hầm hập. Cô Hạnh phải cho một số người đứng nghỉ, thay phiên nhau nấu. Bếp đông hơn trước, nhưng bát phở ra chẳng nhanh hơn mấy.",
+    "Cô bèn nghĩ cách khác. Cô xếp lại thứ tự công việc để không ai phải chờ ai. Cô mua một chiếc máy chỉ biết thái thịt, nhưng thái cực nhanh. Lần này phở ra nhanh hẳn, dù số người không đổi."
+   ],
+   "map": [
+    [
+     "Mỗi năm thêm nhiều đầu bếp",
+     "Định luật Moore: thêm linh kiện trên chip"
+    ],
+    [
+     "Lò nhỏ hơn, tỏa ít nhiệt hơn",
+     "Định luật co giãn Dennard"
+    ],
+    [
+     "Phải cho một số người đứng nghỉ",
+     "Silicon tối: một phần chip phải tắt"
+    ],
+    [
+     "Xếp lại việc, mua máy thái thịt",
+     "Tối ưu phần mềm và chip chuyên dụng"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: phần mềm công ty chạy chậm",
+    "d": "Hỏi đội kỹ thuật theo thứ tự: cách tổ chức dữ liệu đã hợp lý chưa, phần mềm đã dùng nhiều nhân chưa, rồi mới bàn mua máy. Yêu cầu đo thời gian trước và sau mỗi thay đổi."
+   },
+   {
+    "w": "Kinh doanh: quy trình bán hàng ùn ứ",
+    "d": "Tìm bước khiến mọi người phải chờ rồi sắp xếp lại bước đó trước khi tuyển thêm. Thêm người vào chỗ đã chật giống thêm đầu bếp vào bếp nóng: tốn lương mà đơn hàng không ra nhanh hơn."
+   },
+   {
+    "w": "Đầu tư: đọc tin chip thế hệ mới",
+    "d": "Tách tin thành hai câu hỏi: số linh kiện tăng bao nhiêu và hiệu năng trên việc thật tăng bao nhiêu. Khi bài báo chỉ nói về vế đầu, ghi chú rằng lợi ích thực tế còn chưa rõ."
+   }
+  ]
  },
  {
   "id": "cn-05",
@@ -1269,7 +1515,48 @@
    "t": "XZ Exploit - Computerphile",
    "ch": "Computerphile",
    "lang": "en"
-  }
+  },
+  "core": "Phần mềm nguồn mở giống giếng làng: ai cũng dùng miễn phí, nhưng chỉ vài người âm thầm sửa. Vì ai cũng chờ người khác góp sức, thứ quan trọng nhất có thể hỏng bất ngờ.",
+  "ex": {
+   "t": "Cái giếng làng và ông Tư",
+   "p": [
+    "Làng Hạ có một cái giếng cho cả trăm nhà. Quán chè, lò bánh, trường học đều lấy nước ở đó, không mất tiền. Ai cũng nghĩ: «Đông người dùng thế, chắc có người trông rồi.»",
+    "Thật ra chỉ có ông Tư. Tối nào làm đồng xong, ông cũng ra vá thành giếng, thay dây gàu. Không ai trả công. Cũng chẳng ai biết, vì giếng vẫn chạy tốt thì có gì để nhìn đâu.",
+    "Ông Tư mệt dần. Một người lạ tới giúp rất chăm, giúp suốt nhiều tháng, nên ông giao luôn chìa khóa nắp giếng. Hóa ra người ấy định làm bẩn nước. May sao một cô bán chè thấy nước hơi khác nên đi hỏi, và cả làng ngăn được kịp. Từ hôm đó, các nhà góp tiền và cắt cử người trông giếng cùng ông Tư."
+   ],
+   "map": [
+    [
+     "Giếng cả làng dùng miễn phí",
+     "Thư viện mã nguồn mở"
+    ],
+    [
+     "Một mình ông Tư sửa, không công",
+     "Người bảo trì ít ỏi, thường không được trả"
+    ],
+    [
+     "Ai cũng nghĩ đã có người trông",
+     "Bài toán hàng hóa công"
+    ],
+    [
+     "Người lạ chăm chỉ được giao chìa khóa",
+     "Vụ cửa hậu trong xz"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: sản phẩm của công ty",
+    "d": "Lập danh sách các thư viện miễn phí mà sản phẩm đang dùng, ghi mỗi thư viện có mấy người bảo trì. Chọn vài thư viện mà hỏng thì sản phẩm dừng, rồi tài trợ hoặc cử kỹ sư góp sức."
+   },
+   {
+    "w": "Kinh doanh: việc chỉ một người biết",
+    "d": "Rà xem việc nào trong công ty chỉ một người làm được, như chốt sổ hay giữ mật khẩu. Viết hướng dẫn, đào tạo người thứ hai và ghi nhận công sức của người đang âm thầm gánh."
+   },
+   {
+    "w": "Tài chính: lập ngân sách phần mềm",
+    "d": "Thêm một dòng chi phí duy trì cho những công cụ miễn phí, gồm giờ cập nhật, giờ vá lỗi và tiền tài trợ. Miễn phí bản quyền không có nghĩa là không tốn gì để giữ cho nó chạy."
+   }
+  ]
  },
  {
   "id": "cn-04",
@@ -1451,7 +1738,48 @@
    "t": "How solar energy got so cheap, and why it's not everywhere (yet)",
    "ch": "DW Planet A",
    "lang": "en"
-  }
+  },
+  "core": "Thứ đơn giản, giống nhau, làm hàng loạt thường rẻ dần khi càng làm nhiều. Thứ phức tạp, mỗi nơi một kiểu thì rẻ chậm, thậm chí đắt lên. Làm nhiều không tự động thành rẻ.",
+  "ex": {
+   "t": "Đèn lồng giấy và ngôi nhà trên cây",
+   "p": [
+    "Trước Trung thu, nhóm của Vy làm đèn lồng, chiếc nào cũng y hệt nhau. Chiếc đầu tiên tốn cả buổi. Rồi các bạn nghĩ ra kiểu gấp ít tốn giấy hơn, mua giấy cả xấp cho rẻ, trải một cái bàn dài để nhiều người cùng làm. Tay cũng quen dần. Đến chiếc thứ một trăm, tiền công và tiền giấy cho mỗi chiếc chỉ còn một phần nhỏ.",
+    "Nhóm của Khôi thì dựng nhà trên cây cho các bạn trong xóm. Cây nào cũng khác: cây nghiêng, cây thấp, cây có tổ kiến. Mỗi lần lại phải đo và vẽ lại từ đầu. Nhà sau còn đòi thêm cầu trượt, thêm mái che. Căn thứ năm hóa ra tốn hơn căn thứ nhất.",
+    "Cả hai nhóm đều chăm và đều có kinh nghiệm. Khác nhau ở thứ họ làm."
+   ],
+   "map": [
+    [
+     "Đèn lồng chiếc nào cũng y hệt",
+     "Tấm pin mặt trời: đơn giản, chuẩn hóa"
+    ],
+    [
+     "Kiểu gấp mới, bàn dài, tay quen",
+     "Nghiên cứu, quy mô, học qua làm"
+    ],
+    [
+     "Mỗi cây phải đo vẽ lại",
+     "Công nghệ phải tùy biến theo địa điểm"
+    ],
+    [
+     "Căn sau tốn hơn căn trước",
+     "«Học âm» ở điện hạt nhân Pháp"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: định giá dịch vụ",
+    "d": "Tách phần việc lặp lại y nguyên với phần phải làm riêng cho từng khách. Đóng gói phần lặp thành mẫu chuẩn để giảm chi phí dần, còn phần làm riêng thì tính giá riêng, đừng hứa sẽ rẻ đi."
+   },
+   {
+    "w": "Đầu tư: đọc kế hoạch mở rộng",
+    "d": "Hỏi câu «càng lớn càng rẻ» dựa trên cơ chế nào: nghiên cứu, quy mô nhà máy hay quy trình thuần thục. Nếu mỗi dự án phải thiết kế lại từ đầu, hãy coi lời hứa ấy là giả định cần chứng minh."
+   },
+   {
+    "w": "Truyền thông: sản xuất nội dung",
+    "d": "Dựng một khuôn cố định cho loạt video ngắn: mở đầu, phông chữ, thời lượng, danh sách cảnh. Ghi giờ làm từng tập để xem có nhanh lên không, và để riêng ngân sách cho các phim đặc biệt."
+   }
+  ]
  },
  {
   "id": "cn-07",
@@ -1629,7 +1957,44 @@
    "t": "Mythical Man Month - Computerphile",
    "ch": "Computerphile",
    "lang": "en"
-  }
+  },
+  "core": "Thêm người vào dự án phần mềm đang trễ thường làm nó trễ hơn, vì phải dạy người mới và trao đổi nhiều hơn. Chỉ khi việc chia được thành phần độc lập thì thêm người mới giúp.",
+  "ex": {
+   "t": "Tờ báo tường sắp trễ hạn",
+   "p": [
+    "Ba bạn làm một tờ báo tường, mai phải nộp mà mới xong một nửa. Cô giáo thương nên gọi thêm ba bạn nữa tới giúp.",
+    "Ba bạn mới hỏi liên tục: «Màu nền là gì? Bài thơ dán ở đâu? Chữ to cỡ nào?» Bạn vẽ giỏi nhất phải bỏ bút để giải thích. Lúc trước chỉ có ba cặp cần bàn với nhau, giờ sáu người thành mười lăm cặp. Hai bạn vẽ chồng lên cùng một góc, phải tẩy đi làm lại. Đến tối, tờ báo còn chậm hơn dự tính ban đầu.",
+    "Lần sau cả nhóm làm khác. Tờ báo được chia sẵn thành sáu ô rời, mỗi ô một tờ giấy riêng, kích cỡ đã thống nhất. Ai làm ô người nấy rồi dán lại. Lần này thêm người thì xong sớm thật."
+   ],
+   "map": [
+    [
+     "Bạn vẽ giỏi nhất phải bỏ bút giải thích",
+     "Chi phí hướng dẫn người mới"
+    ],
+    [
+     "Ba cặp tăng thành mười lăm cặp",
+     "Số kênh trao đổi n(n−1)/2"
+    ],
+    [
+     "Sáu ô giấy rời, cỡ thống nhất",
+     "Kiến trúc mô-đun, việc chia được"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: dự án phần mềm báo trễ",
+    "d": "Hỏi ba điều trước khi thêm người: việc còn lại chia rời được không, ai sẽ hướng dẫn, và bỏ bớt tính năng nào thì kịp hạn. So chi phí của việc thu hẹp phạm vi với việc tuyển thêm."
+   },
+   {
+    "w": "Marketing: chiến dịch gấp cần thêm tay",
+    "d": "Giao người mới những mảnh độc lập như cắt video hay dịch chú thích, kèm mẫu có sẵn. Giữ phần ý tưởng chung cho nhóm nhỏ ban đầu để không phải họp giải thích lại từ đầu."
+   },
+   {
+    "w": "Giao tiếp: cuộc họp quá đông",
+    "d": "Mời đúng những người phải ra quyết định, còn lại gửi biên bản. Mỗi người thêm vào làm số cặp cần hiểu nhau tăng rất nhanh, nên nhóm lớn hãy tách thành các nhóm nhỏ có một người đầu mối."
+   }
+  ]
  },
  {
   "id": "cn-06",
@@ -1809,6 +2174,43 @@
    "t": "Erik Brynjolfsson: The key to growth? Race with the machines",
    "ch": "TED",
    "lang": "en"
-  }
+  },
+  "core": "Mua công nghệ chưa làm năng suất tăng ngay. Lợi ích thường đến muộn, sau khi người ta đổi cách làm việc, và giai đoạn đầu con số còn có thể xấu đi.",
+  "ex": {
+   "t": "Chiếc máy tính ở tiệm tạp hóa bà Sáu",
+   "p": [
+    "Bà Sáu mua một chiếc máy tính cho tiệm tạp hóa. Bà vẫn ghi sổ tay như cũ, rồi tối đến lại gõ hết vào máy. Thế là một việc thành hai việc. Tháng đầu bà mệt hơn, khách còn phải chờ lâu hơn. Bà than: «Máy với móc, tốn tiền mà chẳng ích gì!»",
+    "Cháu gái bà nghĩ ra cách khác. Hai bà cháu bỏ hẳn sổ tay. Hàng được dán mã, quét một cái là xong. Kệ được xếp lại theo thứ bán chạy mà máy chỉ ra. Bà mất mấy tuần tập quét, tập xem, chưa bán thêm được đồng nào.",
+    "Rồi mọi thứ nhẹ hẳn. Bà biết món nào sắp hết để nhập trước, khách không phải chờ. Chiếc máy vẫn là chiếc máy cũ. Thứ thay đổi là cách bà bán hàng."
+   ],
+   "map": [
+    [
+     "Vẫn ghi sổ rồi gõ lại vào máy",
+     "Gắn động cơ điện vào hệ trục cũ"
+    ],
+    [
+     "Mấy tuần tập quét, chưa thấy lời",
+     "Vốn vô hình, đáy của đường cong J"
+    ],
+    [
+     "Bỏ sổ, dán mã, xếp lại kệ",
+     "Thiết kế lại quy trình và tổ chức"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: mua phần mềm quản lý mới",
+    "d": "Vẽ quy trình hiện tại rồi gạch bỏ những bước mà phần mềm khiến trở nên thừa. Dành riêng một khoản tiền và thời gian cho đào tạo, đừng dồn hết ngân sách vào việc mua."
+   },
+   {
+    "w": "Công nghệ: đưa AI vào nhóm nội dung",
+    "d": "Chọn một quy trình, ví dụ bản tin tuần, và thiết kế lại từ khâu nhận đề tài đến khâu duyệt. Ghi giờ làm trong ba tháng, chấp nhận tháng đầu chậm hơn trước khi kết luận."
+   },
+   {
+    "w": "Thuế: chuyển sang hóa đơn điện tử",
+    "d": "Nối dữ liệu bán hàng thẳng vào sổ kế toán thay vì in ra rồi nhập lại. Quy định rõ ai kiểm tra, kiểm tra lúc nào, để việc kê khai đúng và đủ trở thành một bước tự nhiên trong ngày."
+   }
+  ]
  }
 ]

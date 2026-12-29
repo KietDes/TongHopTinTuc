@@ -176,7 +176,48 @@
    "t": "What Is Strategy? It’s a Lot Simpler Than You Think",
    "ch": "Harvard Business Review",
    "lang": "en"
-  }
+  },
+  "core": "Doanh nghiệp tạo giá trị bằng mức khách sẵn lòng trả trừ chi phí cơ hội của nhà cung cấp. Giá chỉ chia phần đó, và ai khó thay thế mới giữ được nhiều.",
+  "ex": {
+   "t": "Chiếc bánh sinh nhật và ba phần vui",
+   "p": [
+    "Mẹ Bống rất thích bánh của tiệm chú Tâm. Mẹ sẵn sàng trả tới 200 nghìn cho một chiếc. Bác bán bột trứng thì chỉ cần được trả ít nhất 80 nghìn là chịu giao hàng. Khoảng cách từ 80 đến 200 là 120 nghìn. Đó là phần giá trị mới mà cả ba người cùng làm ra.",
+    "Chú Tâm mua bột trứng giá 100 nghìn, bán bánh giá 150 nghìn. Vậy mẹ Bống lợi 50, chú Tâm lợi 50, bác bột trứng lợi 20. Cộng lại vẫn đúng 120.",
+    "Nếu chú bán bánh giá 110 nghìn, khách xếp hàng dài nhưng chú chỉ còn 10. Còn nếu trong xóm mọc thêm năm tiệm bánh ngon y hệt, chú khó mà giữ phần 50 của mình."
+   ],
+   "map": [
+    [
+     "Mẹ sẵn sàng trả tới 200",
+     "Mức sẵn lòng trả"
+    ],
+    [
+     "Bác bột trứng cần ít nhất 80",
+     "Chi phí cơ hội của nhà cung cấp"
+    ],
+    [
+     "Giá 150 và giá 100",
+     "Giá chỉ chia giá trị, không tạo thêm"
+    ],
+    [
+     "Năm tiệm y hệt mọc lên",
+     "Dễ thay thế, giá trị gia tăng thấp"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: chọn thông điệp",
+    "d": "Hỏi mười khách vì sao họ chịu trả mức giá hiện tại và nếu không có bạn thì họ mua gì thay. Đưa đúng lý do xuất hiện nhiều nhất lên quảng cáo, vì đó là thứ đang tạo ra mức sẵn lòng trả."
+   },
+   {
+    "w": "Kinh doanh: bán chạy mà không lãi",
+    "d": "Vẽ ba cột khách hàng, nhà cung cấp, doanh nghiệp rồi ghi mỗi bên đang giữ khoảng bao nhiêu. Nếu phần lớn chảy về chủ mặt bằng hay nền tảng, việc cần làm là giảm phụ thuộc, không phải bán thêm."
+   },
+   {
+    "w": "Công nghệ: xét một tính năng mới",
+    "d": "Viết hai câu trước khi làm: tính năng này khiến người dùng sẵn lòng trả thêm vì điều gì, hoặc giảm chi phí ở khâu nào. Không trả lời được câu nào thì nó chỉ đang thêm chi phí."
+   }
+  ]
  },
  {
   "id": "kd-09",
@@ -362,7 +403,48 @@
    "t": "The Five Competitive Forces That Shape Strategy",
    "ch": "Harvard Business Review",
    "lang": "en"
-  }
+  },
+  "core": "Làm tốt hơn đối thủ là hiệu quả vận hành, dễ bị chép lại. Chiến lược là chọn làm khác đi, chịu bỏ bớt điều gì đó và ghép các việc ăn khớp nhau.",
+  "ex": {
+   "t": "Ba quán chè trước cổng trường",
+   "p": [
+    "Trước cổng trường có ba quán chè bán giống hệt nhau. Quán này múc nhanh hơn, tuần sau quán kia cũng múc nhanh. Quán này mua máy bào đá, quán kia cũng mua. Cuối cùng cả ba chỉ còn cách giảm giá, bán mệt mà lời ít.",
+    "Cô Thắm quyết định đi đường khác. Cô bán chè nóng ít ngọt, nấu mềm, múc vào cặp lồng để người già mang về. Cô mở cửa từ sáng sớm lúc các cụ đi bộ. Cô chấp nhận không bán đá bào và mất khách học sinh.",
+    "Các quán khác muốn bắt chước thì khó. Họ phải đổi cả món, giờ mở cửa lẫn cách bán, lại mất luôn đám học trò đang có."
+   ],
+   "map": [
+    [
+     "Múc nhanh hơn, mua máy như nhau",
+     "Hiệu quả vận hành"
+    ],
+    [
+     "Bỏ đá bào, mất khách học sinh",
+     "Đánh đổi"
+    ],
+    [
+     "Món, giờ mở, cách bán hợp nhau",
+     "Sự ăn khớp giữa các hoạt động"
+    ],
+    [
+     "Ba quán ganh nhau giảm giá",
+     "Cạnh tranh trong ngành bào mòn lợi nhuận"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: rà bản kế hoạch năm",
+    "d": "Gạch dưới mọi mục có chữ «tốt hơn», «nhanh hơn», rồi tìm xem có dòng nào ghi rõ khách không phục vụ hay việc không làm. Nếu không có, hãy buộc nhóm chọn ít nhất một điều để bỏ."
+   },
+   {
+    "w": "Truyền thông: định vị một kênh",
+    "d": "Chọn một nhóm người xem cụ thể và viết ra ba loại nội dung bạn sẽ không làm dù đang nóng. Sau đó chỉnh giờ đăng, độ dài và giọng kể cho cùng phục vụ nhóm ấy."
+   },
+   {
+    "w": "AI: tìm lợi thế khó chép",
+    "d": "Tách thứ đối thủ mua được ngay, như công cụ AI thuê theo tháng, khỏi thứ họ khó có, như uy tín hoặc quy trình riêng đã khớp nhiều năm. Dồn công sức vào nhóm thứ hai."
+   }
+  ]
  },
  {
   "id": "kd-01",
@@ -533,7 +615,48 @@
    "t": "Missing what’s missing: How survivorship bias skews our perception | David McRaney | TEDxJackson",
    "ch": "TEDx Talks",
    "lang": "en"
-  }
+  },
+  "core": "Bài học rút từ người thắng dễ sai vì lời kể bị kết quả tô màu, người thua không được hỏi, và may mắn thường không lặp lại ở kỳ sau.",
+  "ex": {
+   "t": "Nhà vô địch ném vòng ở hội trại",
+   "p": [
+    "Hội trại có trò ném vòng vào cổ chai. Một trăm bạn chơi, mỗi bạn ném mười lần. Bạn Đức trúng tám lần, đứng nhất. Cả trường xúm lại hỏi bí quyết. Đức kể: «Mình đứng một chân và hít thật sâu.»",
+    "Chiều đó ai cũng đứng một chân. Nhưng không ai hỏi những bạn thua. Nếu hỏi sẽ biết có mười bạn khác cũng đứng một chân mà chỉ trúng hai lần.",
+    "Hôm sau thi lại, Đức trúng năm lần. Có người chê: «Chắc nó kiêu rồi.» Thật ra Đức vẫn ném khá, chỉ là hôm qua vừa giỏi vừa gặp may. Hôm nay phần may không quay lại. Muốn biết ai giỏi thật, phải cho ném nhiều ngày."
+   ],
+   "map": [
+    [
+     "Khen kiểu đứng sau khi đã thắng",
+     "Hiệu ứng hào quang"
+    ],
+    [
+     "Không ai hỏi mười bạn thua",
+     "Thiên kiến kẻ sống sót"
+    ],
+    [
+     "Hôm sau trúng năm lần",
+     "Hồi quy về trung bình"
+    ],
+    [
+     "Cho ném nhiều ngày",
+     "Kiểm định trên giai đoạn khác"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: học từ bài lan truyền",
+    "d": "Tìm thêm mười bài dùng cùng công thức mà không ai xem trước khi bắt chước một bài nổi. Nếu công thức xuất hiện ở cả hai nhóm, nó không phải lý do thắng. Sau đó thử lại vài lần trên kênh của bạn."
+   },
+   {
+    "w": "Tâm lý: đánh giá nhân viên",
+    "d": "Ghi lại nhận xét về cách làm việc trước khi có kết quả quý. Khi tổng kết, so nhận xét cũ với lời khen mới để biết phần nào chỉ do con số đẹp tô màu, và xem kết quả qua nhiều kỳ."
+   },
+   {
+    "w": "Đầu tư: đọc sách về người thắng",
+    "d": "Áp bốn câu hỏi cho mỗi bí quyết: ghi nhận trước hay sau kết quả, có người làm giống mà thất bại không, có đúng ở giai đoạn khác không, và chuỗi thắng có đủ dài để loại may rủi không."
+   }
+  ]
  },
  {
   "id": "kd-10",
@@ -721,7 +844,48 @@
    "t": "Introduction to Business: Organisational Structure",
    "ch": "Westminster International University in Tashkent",
    "lang": "en"
-  }
+  },
+  "core": "Tổ chức nào cũng phải chia việc rồi ghép việc lại. Mỗi sơ đồ được điểm này thì mất điểm kia, nên hãy chọn cái hợp hoàn cảnh và bù chỗ yếu.",
+  "ex": {
+   "t": "Lớp 5C làm bốn tờ báo tường",
+   "p": [
+    "Lớp 5C phải làm bốn tờ báo tường. Lần đầu, lớp chia theo tài: nhóm vẽ, nhóm viết, nhóm trang trí. Nhóm vẽ vẽ rất đẹp. Nhưng tranh về biển lại dán cạnh bài thơ về núi, vì hai nhóm không nói chuyện với nhau.",
+    "Lần sau, lớp chia theo tờ: mỗi nhóm lo trọn một tờ. Tờ nào cũng ăn khớp và xong nhanh. Nhưng nhóm nào cũng phải tự mua màu, và có nhóm chẳng ai biết vẽ.",
+    "Lần thứ ba, bạn Vy vừa nghe trưởng nhóm vẽ, vừa nghe trưởng tờ số hai. Hai người giao việc trái nhau, Vy rối tung. Cô giáo cười: «Cách nào cũng có chỗ vướng. Các em chọn cách hợp nhất, rồi nghĩ thêm cách bù chỗ vướng đó.»"
+   ],
+   "map": [
+    [
+     "Chia theo tài: vẽ, viết, trang trí",
+     "Cấu trúc chức năng"
+    ],
+    [
+     "Mỗi nhóm lo trọn một tờ",
+     "Cấu trúc theo bộ phận"
+    ],
+    [
+     "Vy nghe hai trưởng nhóm",
+     "Cấu trúc ma trận"
+    ],
+    [
+     "Tranh biển dán cạnh thơ núi",
+     "Thiếu phối hợp, tích hợp"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: chia nhóm sản phẩm",
+    "d": "Viết ra hai người nào phải nói chuyện với nhau nhiều nhất để sản phẩm chạy đúng, rồi xếp họ vào cùng nhóm. Với mối nối còn lại bị cắt ngang, chọn sẵn cách bù như quy trình chuẩn hoặc một người điều phối."
+   },
+   {
+    "w": "Giao tiếp: người có hai sếp",
+    "d": "Hẹn một buổi ba bên khi hai người giao việc trái nhau, đem danh sách việc và xin thứ tự ưu tiên chung. Nói đây là chỗ vướng của cách tổ chức, để không ai thấy mình bị trách."
+   },
+   {
+    "w": "Kinh doanh: trước khi tái cơ cấu",
+    "d": "Lập bảng hai cột cho sơ đồ mới: vấn đề cũ được gỡ và vấn đề mới sẽ sinh ra. Nếu cột thứ hai để trống thì bản kế hoạch chưa nghĩ xong. Ghi thêm ai sẽ lo vấn đề mới đó."
+   }
+  ]
  },
  {
   "id": "kd-02",
@@ -897,7 +1061,48 @@
    "t": "What is transaction cost theory?",
    "ch": "FNEGE Médias",
    "lang": "en"
-  }
+  },
+  "core": "Mua ngoài tốn cả công tìm, mặc cả, giám sát, không chỉ giá. Thứ càng làm riêng và càng khó đoán trước thì càng nên tự làm hoặc gắn bó lâu dài.",
+  "ex": {
+   "t": "Mua trứng và đóng cái tủ góc cầu thang",
+   "p": [
+    "Nhà Mận cần trứng thì ra chợ. Mười hàng trứng như nhau, hàng này đắt thì sang hàng khác. Chẳng cần nuôi gà cho mệt.",
+    "Rồi bố muốn một cái tủ nhét vừa góc cầu thang méo. Bố thuê một chú thợ, mua gỗ và cho cắt theo đúng cái góc ấy. Cắt xong, chú nói: «Trả thêm tiền tôi mới làm tiếp.» Bố bí quá. Gỗ đã cắt không vừa góc nào khác, tìm thợ mới thì phải đo lại từ đầu.",
+    "Lần sau cần đồ đặc biệt, bố làm khác. Việc nhỏ thì hai bố con tự đóng. Việc lớn thì bố chọn bác thợ quen, hứa làm chung nhiều món và ghi rõ giá trước. Còn trứng thì bố vẫn ra chợ mua."
+   ],
+   "map": [
+    [
+     "Trứng, mười hàng như nhau",
+     "Hàng tiêu chuẩn, nên mua ngoài"
+    ],
+    [
+     "Gỗ cắt theo góc méo",
+     "Tài sản chuyên biệt"
+    ],
+    [
+     "Đòi thêm tiền giữa chừng",
+     "Vấn đề chèn ép"
+    ],
+    [
+     "Bác thợ quen, hứa làm lâu dài",
+     "Hợp đồng dài hạn, dạng lai"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "AI: tự làm hay thuê công cụ",
+    "d": "Chia việc thành hai nhóm. Việc phổ thông, nhiều nhà cung cấp thì thuê ngoài. Việc gắn chặt với dữ liệu và quy trình riêng, yêu cầu đổi liên tục thì giữ trong nhà hoặc ký dài hạn, có điều khoản lấy lại dữ liệu."
+   },
+   {
+    "w": "Marketing: thuê công ty quảng cáo",
+    "d": "Cộng vào báo giá số giờ tìm đối tác, giải thích sản phẩm, duyệt và sửa bài. So tổng ấy với chi phí nuôi người trong nhà. Kiểm tra ai giữ tài khoản và dữ liệu nếu hai bên chia tay."
+   },
+   {
+    "w": "Giao tiếp: đàm phán hợp đồng",
+    "d": "Hỏi trước khi ký: sau khi đầu tư, bên nào khó rút lui hơn? Đề nghị bên kia chia một phần chi phí làm riêng, và ghi sẵn cách tính giá khi yêu cầu thay đổi. Giữ giọng hợp tác để lòng tin không mòn."
+   }
+  ]
  },
  {
   "id": "kd-04",
@@ -1073,7 +1278,48 @@
    "t": "Eli Goldratt on What is the Theory of Constraints?",
    "ch": "TOCICO",
    "lang": "en"
-  }
+  },
+  "core": "Khâu chậm nhất quyết định tốc độ cả chuỗi. Các khâu khác nên theo nhịp của nó, và đừng ép ai bận 100% vì thời gian chờ sẽ tăng vọt.",
+  "ex": {
+   "t": "Ba chị em rửa chén sau đám giỗ",
+   "p": [
+    "Sau đám giỗ, ba chị em rửa chén. Chị Hai rửa xà phòng được 10 cái mỗi phút. Bé Út tráng nước chỉ được 4 cái. Anh Ba lau khô được 8 cái. Dù chị Hai nhanh đến đâu, mỗi phút cũng chỉ có 4 cái chén xong.",
+    "Chị Hai không muốn ngồi không nên cứ rửa thật nhanh. Chén xà phòng chất thành núi trước mặt bé Út. Bé cuống lên, làm rơi vỡ một cái.",
+    "Mẹ bảo: «Hai rửa vừa đủ cho Út thôi. Rảnh tay thì sang tráng phụ.» Bé Út cũng khỏi phải đi lấy khăn, để anh Ba lấy. Giờ mỗi phút xong 7 cái, bồn gọn gàng. Chị Hai rửa ít hơn trước mà cả nhà lại xong sớm hơn."
+   ],
+   "map": [
+    [
+     "Bé Út tráng 4 cái mỗi phút",
+     "Điểm nghẽn"
+    ],
+    [
+     "Núi chén xà phòng",
+     "Hàng dở dang"
+    ],
+    [
+     "Rửa vừa đủ cho Út",
+     "Khâu khác theo nhịp điểm nghẽn"
+    ],
+    [
+     "Út khỏi đi lấy khăn",
+     "Khai thác triệt để điểm nghẽn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: quy trình ra bài",
+    "d": "Nhìn xem bài đang dồn ở bước nào: viết, thiết kế hay duyệt. Nếu dồn ở người duyệt, giao bớt việc kiểm lỗi chính tả cho người khác và ngừng nhận thêm bài mới cho tới khi hàng chờ ngắn lại."
+   },
+   {
+    "w": "Công nghệ: nhóm lập trình",
+    "d": "Giới hạn số việc làm dở cùng lúc và chừa một phần thời gian trống ở người giữ khâu then chốt. Đo số ngày từ lúc nhận tới lúc giao, thay vì đo ai bận bao nhiêu phần trăm."
+   },
+   {
+    "w": "Tâm lý: lịch cá nhân",
+    "d": "Để trống vài khoảng trong tuần thay vì xếp kín từng giờ. Khi lịch gần đầy, chỉ một việc phát sinh cũng đẩy mọi thứ trễ theo. Chọn việc chỉ bạn làm được và bảo vệ khung giờ cho nó."
+   }
+  ]
  },
  {
   "id": "kd-05",
@@ -1255,7 +1501,48 @@
    "t": "What Is the Principal-Agent Problem?",
    "ch": "Marginal Revolution University",
    "lang": "en"
-  }
+  },
+  "core": "Người ta làm theo thứ được thưởng, không theo điều được mong. Thưởng mạnh vào phần dễ đếm sẽ kéo công sức khỏi phần quan trọng mà khó đo.",
+  "ex": {
+   "t": "Bà thưởng kẹo cho mỗi cuốn sách",
+   "p": [
+    "Bà muốn hai cháu mê đọc sách. Bà hứa: mỗi cuốn đọc xong được một viên kẹo. Tuần đầu, bà mừng lắm vì Bo đọc tới mười hai cuốn!",
+    "Nhưng bà để ý. Bo toàn chọn sách mỏng dính, lật cho nhanh rồi chạy đến xin kẹo. Hỏi truyện kể gì, Bo lắc đầu. Em Na mê một cuốn dày, ngày nào cũng cười khúc khích với nó, nhưng cả tuần chỉ được đúng không viên nào. Na buồn, định đổi sang sách mỏng.",
+    "Bo không hư. Bo chỉ làm đúng điều bà thưởng. Bà bèn đổi cách: bớt kẹo đi, mỗi tối ba bà cháu ngồi kể cho nhau nghe đoạn mình thích. Kể chuyện mất thời gian hơn đếm sách, nhưng Bo bắt đầu chọn truyện hay."
+   ],
+   "map": [
+    [
+     "Kẹo cho mỗi cuốn sách",
+     "Thưởng theo phần đo được"
+    ],
+    [
+     "Mê đọc, hiểu truyện",
+     "Phần quan trọng nhưng khó đo"
+    ],
+    [
+     "Bo toàn chọn sách mỏng",
+     "Lách chỉ tiêu"
+    ],
+    [
+     "Bớt kẹo, tối kể chuyện",
+     "Giảm cường độ thưởng, đánh giá tổng hợp"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: chỉ tiêu lượt xem",
+    "d": "Tưởng tượng cách rẻ nhất để đạt chỉ tiêu, ví dụ đặt tiêu đề giật gân. Nếu đó không phải điều bạn muốn, giảm trọng số của lượt xem và cho một người không hưởng thưởng chấm chất lượng bài mỗi tháng."
+   },
+   {
+    "w": "AI: giao mục tiêu cho hệ thống",
+    "d": "Viết ra điều bạn thật sự mong bên cạnh con số hệ thống được chấm. Đọc thử những kết quả điểm cao nhất để xem có cái nào đạt điểm mà sai ý không, rồi sửa cách chấm trước khi dùng rộng."
+   },
+   {
+    "w": "Kinh doanh: hoa hồng bán hàng",
+    "d": "Rà các ngưỡng và mốc cuối quý trong bảng hoa hồng. Xem hợp đồng có dồn vào vài ngày cuối kỳ kèm giảm giá sâu không. Nếu có, làm mức thưởng tăng đều hơn và theo dõi thêm giá bán bình quân."
+   }
+  ]
  },
  {
   "id": "kd-03",
@@ -1429,7 +1716,48 @@
    "t": "Disruptive Innovation Explained",
    "ch": "Harvard Business Review",
    "lang": "en"
-  }
+  },
+  "core": "Đổi mới đột phá khởi đầu kém hơn nhưng rẻ và tiện, rồi leo dần từ đáy lên. Lý thuyết hữu ích, song chỉ khoảng 9% ví dụ gốc khớp trọn vẹn.",
+  "ex": {
+   "t": "Tiệm bánh kem sang và xe bánh bông lan",
+   "p": [
+    "Tiệm bánh kem của ông Phú nổi tiếng nhất phố. Khách sang muốn bánh ba tầng, ông làm bốn tầng. Đầu hẻm, chị Lài đẩy xe bán bánh bông lan nhỏ, không đẹp, nhưng giá rẻ và mua là ăn ngay. Khách của chị là học sinh, trước giờ chẳng mua nổi bánh kem.",
+    "Con ông Phú bảo: «Mình cũng bán loại nhỏ đi!» Ông tính sổ rồi lắc đầu. Một bánh nhỏ lời quá ít, lại sợ khách bỏ bánh to. Tính vậy rất hợp lý.",
+    "Mỗi năm bánh chị Lài một ngon và đẹp hơn. Đến ngày nọ, nhiều nhà thấy bánh của chị đủ tốt cho tiệc sinh nhật. Nhưng không phải tiệm lớn nào vắng khách cũng vì chuyện này. Tiệm bên cạnh đóng cửa chỉ vì đường bị rào."
+   ],
+   "map": [
+    [
+     "Bánh nhỏ, kém đẹp, rẻ, tiện",
+     "Đổi mới đột phá lúc khởi đầu"
+    ],
+    [
+     "Bánh ba tầng thành bốn tầng",
+     "Đổi mới duy trì, vượt quá nhu cầu"
+    ],
+    [
+     "Sợ khách bỏ bánh to",
+     "Tự ăn doanh thu cũ"
+    ],
+    [
+     "Tiệm bên đóng vì đường rào",
+     "Thất bại có nguyên nhân khác"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "AI: nhìn một công cụ mới",
+    "d": "Hỏi nó đang phục vụ ai trước khi chê yếu: người đã có công cụ tốt, hay người trước nay chưa dùng gì. Nếu là nhóm sau và nó tiến bộ đều, ghi mốc kiểm tra lại mỗi quý."
+   },
+   {
+    "w": "Truyền thông: dùng từ cho đúng",
+    "d": "Kiểm tra điểm khởi đầu trước khi viết chữ «đột phá»: có đi từ đáy thị trường hoặc người chưa từng mua, và ban đầu có kém hơn không. Nếu không, dùng từ khác như «cải tiến» hay «cạnh tranh mạnh»."
+   },
+   {
+    "w": "Kinh doanh: duyệt dự án nhỏ",
+    "d": "Lập một danh sách riêng cho các dự án bị loại vì lời ít hoặc sợ ăn vào hàng đang bán. Mỗi nửa năm xem lại danh sách này, thử một ý với ngân sách nhỏ và tiêu chí đánh giá riêng."
+   }
+  ]
  },
  {
   "id": "kd-06",
@@ -1604,7 +1932,48 @@
     "Phân biệt phần sai lệch do lạc quan với phần do động cơ muốn kế hoạch được duyệt.",
     "Đề xuất ai nên là người thẩm định độc lập ước tính."
    ]
-  }
+  },
+  "core": "Ta hay ước lượng lạc quan dù biết việc cũ đều trễ. Cách sửa: xem các việc tương tự thật sự mất bao lâu, rồi chỉnh con số của mình theo đó.",
+  "ex": {
+   "t": "Nam và cái lồng đèn hai ngày",
+   "p": [
+    "Còn một tuần nữa tới Trung thu. Nam nói chắc nịch: «Con làm lồng đèn hai ngày là xong. Ngày một dựng khung, ngày hai dán giấy.» Kế hoạch nghe rất gọn.",
+    "Dì hỏi: «Mấy lần trước con làm đồ thủ công mất bao lâu?» Nam gãi đầu. Con diều định hai ngày, làm mất năm. Cái nhà giấy định một ngày, mất ba. Nam vội nói: «Nhưng lần đó hết keo, lần này khác!»",
+    "Dì cười: «Lần nào cũng có một chuyện khác, chỉ là con không đoán trước được chuyện gì thôi.» Hai dì cháu mở sổ, thấy việc nào cũng lâu gấp hơn hai lần dự tính. Nam ghi lại: năm ngày. Hôm thứ ba tre bị gãy, Nam vẫn kịp rước đèn."
+   ],
+   "map": [
+    [
+     "Ngày một dựng khung, ngày hai dán",
+     "Góc nhìn bên trong"
+    ],
+    [
+     "«Lần này khác!»",
+     "Ngụy biện lập kế hoạch"
+    ],
+    [
+     "Sổ ghi con diều, nhà giấy",
+     "Lớp tham chiếu, góc nhìn bên ngoài"
+    ],
+    [
+     "Đổi hai ngày thành năm ngày",
+     "Hiệu chỉnh ước tính theo quá khứ"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: hẹn ngày ra mắt",
+    "d": "Mở lại năm đến mười dự án gần nhất, ghi ngày hứa và ngày xong thật. Lấy tỷ lệ chênh trung bình nhân vào ước tính mới trước khi báo ngày cho khách, kể cả khi nhóm tin rằng lần này trơn tru."
+   },
+   {
+    "w": "Tài chính: ngân sách sửa nhà",
+    "d": "Hỏi ba nhà vừa sửa tương tự về số tiền dự tính và số tiền thật chi. Dùng mức chênh đó để đặt khoản dự phòng ngay từ đầu, thay vì cộng từng món trong báo giá rồi hy vọng đủ."
+   },
+   {
+    "w": "Giao tiếp: hỏi người trình kế hoạch",
+    "d": "Thay câu «các bước hợp lý chưa» bằng câu «việc như thế này lần trước mất bao lâu». Nhờ một người không hưởng lợi từ dự án kiểm tra con số, vì người muốn được duyệt dễ nói thấp đi."
+   }
+  ]
  },
  {
   "id": "kd-07",
@@ -1782,6 +2151,47 @@
    "t": "John Van Reenen: What determines productivity?",
    "ch": "CORE Econ",
    "lang": "en"
-  }
+  },
+  "core": "Cách quản lý đo được và cải thiện nó làm tăng năng suất, có thực nghiệm chứng minh. Nhưng thói quen tốt dễ mất khi đổi người, nên phải gắn vào quy trình.",
+  "ex": {
+   "t": "Hai nhóm luống rau trong vườn trường",
+   "p": [
+    "Vườn trường có mười tổ trồng rau, đất và hạt giống như nhau. Cô Hạnh muốn biết cách làm việc có quan trọng không. Nếu chỉ nhìn tổ nào rau tốt rồi khen họ ngăn nắp thì chưa chắc, có khi rau tốt nên họ mới vui mà ngăn nắp.",
+    "Cô cho bốc thăm. Năm tổ được dạy ghi lịch tưới, đếm cây bị sâu, cuối tuần họp mười phút. Năm tổ kia làm như cũ. Cuối vụ, các tổ được dạy hái nhiều rau hơn hẳn. Các bạn ngạc nhiên: chuyện đơn giản vậy mà trước giờ không ai nghĩ tới.",
+    "Năm sau cô ghé lại. Vài tổ đổi tổ trưởng, cuốn sổ tưới biến mất. Tổ nào dán lịch lên cửa vườn và dặn người mới thì vẫn giữ được."
+   ],
+   "map": [
+    [
+     "Bốc thăm chọn tổ được dạy",
+     "Thực nghiệm ngẫu nhiên có đối chứng"
+    ],
+    [
+     "Rau tốt nên mới ngăn nắp",
+     "Nhân quả ngược"
+    ],
+    [
+     "Trước giờ không ai nghĩ tới",
+     "Rào cản thông tin"
+    ],
+    [
+     "Đổi tổ trưởng, sổ biến mất",
+     "Thực hành mất khi thay quản lý"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: khởi động cải tiến nhỏ",
+    "d": "Chọn một thói quen cơ bản như ghi lỗi mỗi ngày, cho nửa số cửa hàng bốc thăm làm trước. So hai nửa sau vài tháng rồi mới nhân rộng, thay vì chỉ khen cửa hàng vốn đã tốt."
+   },
+   {
+    "w": "Tâm lý: tự chấm điểm đội mình",
+    "d": "Nhờ một người ngoài không biết kết quả kinh doanh phỏng vấn và chấm theo thang có mô tả rõ. So với điểm bạn tự cho để thấy mình lệch bao nhiêu, vì người trong cuộc thường khó khách quan."
+   },
+   {
+    "w": "Công nghệ: giữ quy trình khi đổi người",
+    "d": "Đưa thói quen tốt vào danh mục bàn giao, lịch nhắc tự động và tài liệu chung. Khi có trưởng nhóm mới, dành buổi đầu đi qua từng mục và lý do của nó, để không mất theo người cũ."
+   }
+  ]
  }
 ]

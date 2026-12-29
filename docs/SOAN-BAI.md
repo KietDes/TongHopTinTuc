@@ -83,3 +83,8 @@ Quy tắc từng trường:
 - **`vid` (tùy chọn)**: `{"id": "<11 ký tự YouTube>", "t": "tiêu đề", "ch": "tên kênh", "lang": "vi" | "en"}`. Chỉ lấy kênh đáng tin, 4–25 phút, đã kiểm bằng oembed (trả 200). Lấy `t` và `ch` từ chính oembed. Không có video đạt thì bỏ trống.
 - **Sơ đồ**: sau khi thêm bài, ghi `id` bài vào `ls` của ý con phù hợp trong `data/maps/<lĩnh vực>.json`.
 - **Con số**: chỉ ghi khi đã thấy trong nguồn mở được lúc soạn; không thì viết định tính.
+
+## Phần dễ hiểu và vận dụng (v4, bài mới nên có đủ)
+- `core`: cô đọng cả bài, 1–2 câu, tối đa 40 từ.
+- `ex`: `{t, p[], map[]}`: một câu chuyện đời thường 90–160 từ mà em lớp 5 hiểu, đúng cơ chế của bài; `map` 2–4 cặp `[chi tiết trong chuyện, khái niệm trong bài]`, vế phải không trùng nhau (dùng cho trò ghép cặp).
+- `use`: 3 tình huống `{w, d}` ở 3 lĩnh vực khác nhau, mỗi mục 25–55 từ, bắt đầu bằng hành động.

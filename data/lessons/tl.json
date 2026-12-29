@@ -187,7 +187,48 @@
    "t": "Intro to Psychology: Crash Course Psychology #1",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Tâm lý học mô tả con người vận hành ra sao; Phật, Nho, Đạo bàn nên sống thế nào. Muốn so hai bên phải đọc đúng gốc, xét bằng chứng và ghi rõ chỗ lệch.",
+  "ex": {
+   "t": "Cái nhiệt kế và lời dặn của bà",
+   "p": [
+    "Trời trở lạnh, bà dặn Na: «Ra đường nên nhường áo ấm cho em nhỏ hơn mình.» Anh Tí cầm nhiệt kế chạy ra, đọc to: «Ngoài sân 12 độ!» Rồi anh tuyên bố: «Nhiệt kế chứng minh bà nói đúng.»",
+    "Na nghĩ mãi thấy lạ. Nhiệt kế chỉ cho biết trời lạnh bao nhiêu. Nó đâu biết ai nên nhường áo cho ai. Mà có nhiệt kế rồi thì lời bà cũng không thành thừa.",
+    "Nhưng hai thứ vẫn giúp được nhau. Bà bảo nhường áo thì em sẽ đỡ rét. Chuyện em có đỡ rét không thì đo được. Còn chuyện có nên nhường hay không, Na phải tự nghĩ, chẳng cái máy nào trả lời thay."
+   ],
+   "map": [
+    [
+     "Nhiệt kế báo 12 độ",
+     "Phát biểu mô tả, kiểm tra được bằng đo đạc"
+    ],
+    [
+     "Bà dặn nên nhường áo",
+     "Phát biểu chuẩn tắc về cách sống"
+    ],
+    [
+     "Đo xem em có đỡ rét không",
+     "Phần của lời dạy kiểm tra được bằng bằng chứng"
+    ],
+    [
+     "Anh Tí nói máy chứng minh lời bà",
+     "Lỗi coi hai loại câu hỏi là một"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: bài viết về minh triết cổ",
+    "d": "Tách mỗi câu trong bản thảo thành hai cột «thực tế là» và «nên làm». Cột đầu phải có nguồn nghiên cứu, cột sau ghi rõ là quan điểm của kinh sách, rồi sửa chữ «chứng minh» thành «tương thích với» nếu cần."
+   },
+   {
+    "w": "Tâm lý: tìm hiểu vì sao mất ngủ",
+    "d": "Ghi ra ba tầng trước khi đổ lỗi cho một thứ: cơ thể có gì lạ, đầu óc hay nghĩ gì, công việc và gia đình đang ra sao. Nếu kéo dài thì mang ghi chép ấy đi khám."
+   },
+   {
+    "w": "AI: hỏi trợ lý ảo về lời khuyên",
+    "d": "Yêu cầu AI trả lời thành hai phần riêng: điều gì đã được đo và đo thế nào, điều gì là lựa chọn giá trị. Phần thứ hai hãy tự quyết, đừng để giọng văn chắc chắn của máy quyết thay."
+   }
+  ]
  },
  {
   "id": "tl-09",
@@ -374,7 +415,49 @@
    "t": "Confucianism, Buddhism, and Daoism: Chinese Popular Religion",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Phật, Nho, Đạo xuất phát từ ba câu hỏi khác nhau: hết khổ thế nào, làm người giữa người khác ra sao, sống sao cho thuận tự nhiên. Vì thế ba bên có chỗ bất đồng thật.",
+  "ex": {
+   "t": "Ba vị khách ghé lớp hay cãi nhau",
+   "p": [
+    "Lớp 5C ngày nào cũng cãi nhau. Cô mời ba vị khách đến giúp.",
+    "Bác thứ nhất hỏi: «Các cháu khổ vì đâu?» Bác thấy ai cũng khư khư muốn thắng. Bác dạy các bạn tập nhận ra cơn muốn ấy mỗi ngày, cho nó dịu xuống.",
+    "Bác thứ hai hỏi: «Các cháu đối xử với nhau thế nào?» Bác dạy chào hỏi, xin lỗi, nhường lượt, làm mãi cho thành nếp. Bác thứ ba nhìn quanh, gỡ bớt nội quy trên tường: «Bớt ép đi. Càng nhiều phép tắc, các cháu càng làm cho có.»",
+    "Lớp trưởng nói: «Ba bác dạy cùng một điều.» Cô cười: «Không đâu, bác thứ ba vừa chê cách của bác thứ hai đấy. Mỗi bác hỏi một câu khác nhau, nên phải nghe riêng từng bác.»"
+   ],
+   "map": [
+    [
+     "Tìm gốc khổ là cơn muốn, tập dịu",
+     "Phật giáo: khổ, khát ái, con đường thực hành"
+    ],
+    [
+     "Chào hỏi, nhường lượt thành nếp",
+     "Nho gia: nhân, lễ, tu thân"
+    ],
+    [
+     "Gỡ bớt, đừng ép",
+     "Đạo gia: tự nhiên và vô vi"
+    ],
+    [
+     "Bác thứ ba chê bác thứ hai",
+     "Đạo Đức Kinh chương 19 phê phán nhân nghĩa"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: chọn triết lý quản lý",
+    "d": "Viết ra cho mỗi cách quản lý ba dòng: nó coi vấn đề là gì, nguyên nhân ở đâu, cách chữa nào. So ba dòng ấy với chuyện thật của công ty trước khi chép về một câu khẩu hiệu."
+   },
+   {
+    "w": "Giao tiếp: tranh luận trong gia đình",
+    "d": "Hỏi mỗi người đang lo điều gì trước khi cãi về giải pháp. Người lo mệt mỏi, người lo phép tắc, người lo bị ép buộc cần ba câu trả lời khác nhau, dù cùng bàn một việc."
+   },
+   {
+    "w": "Marketing: dùng lời cổ trong quảng cáo",
+    "d": "Tra câu trích thuộc truyền thống nào và đang trả lời câu hỏi gì, rồi mới ghép vào thông điệp. Ví dụ, tránh lấy «vô vi» để khen sự lười biếng, vì vô vi không có nghĩa là bất động."
+   }
+  ]
  },
  {
   "id": "tl-10",
@@ -564,7 +647,49 @@
    "t": "Is Most Published Research Wrong?",
    "ch": "Veritasium",
    "lang": "en"
-  }
+  },
+  "core": "Một nghiên cứu là điểm bắt đầu, chưa phải kết luận. Hãy hỏi: có thử nghiệm so sánh không, mẫu là ai, hiệu ứng lớn cỡ nào, đã lặp lại chưa, đo có đúng thứ cần đo không.",
+  "ex": {
+   "t": "Đôi giày thần kỳ của Bin",
+   "p": [
+    "Bin mang giày đỏ và ghi hai bàn. Bin khoe: «Giày đỏ giúp đá hay!» Cả lớp đòi mua.",
+    "Lan bảo khoan. Hôm ấy đội bạn thiếu thủ môn, biết đâu nhờ thế. Mà mới có một trận, một người. Lan rủ lớp thử lại: hai mươi bạn bốc thăm, nửa mang giày đỏ, nửa mang giày xanh cùng loại, rồi mỗi bạn sút mười quả.",
+    "Kết quả: nhóm giày đỏ hơn được một quả, tính chung cả nhóm. Ít xíu, có khi chỉ do may. Tuần sau lớp bên thử lại thì hai nhóm bằng nhau.",
+    "Lan còn hỏi thêm: «Sút mười quả đứng yên có phải là đá hay không?» Bin gãi đầu. Bin không nói dối, Bin chỉ vội tin sau một lần."
+   ],
+   "map": [
+    [
+     "Bốc thăm giày đỏ, giày xanh",
+     "Phân nhóm ngẫu nhiên và nhóm đối chứng"
+    ],
+    [
+     "Chỉ hơn một quả",
+     "Cỡ hiệu ứng nhỏ"
+    ],
+    [
+     "Lớp bên thử lại",
+     "Lặp lại độc lập"
+    ],
+    [
+     "Sút đứng yên khác đá hay",
+     "Thứ được đo chưa chắc đúng khái niệm"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: đọc kết quả thử quảng cáo",
+    "d": "Chốt trước khi chạy: đo chỉ số nào, bao lâu, chia khách ngẫu nhiên ra sao. Khi có kết quả, xem mức chênh lớn cỡ nào và chạy lại một lần nữa trước khi dồn ngân sách."
+   },
+   {
+    "w": "Nhân sự: chọn bài trắc nghiệm tính cách",
+    "d": "Hỏi nhà cung cấp bài được thử trên bao nhiêu người, là những ai, nhóm độc lập nào đã làm lại. Nếu nhiều câu trả lời là «chưa rõ», chỉ dùng thử ở quy mô nhỏ, đừng dùng để loại ứng viên."
+   },
+   {
+    "w": "Đầu tư: nghe công thức «đã kiểm chứng»",
+    "d": "Hỏi người giới thiệu đã thử bao nhiêu công thức rồi mới khoe công thức này, và nó có đúng trên dữ liệu mới không. Thử nhiều cách rồi chỉ kể cách ra kết quả rất dễ tạo thành công giả."
+   }
+  ]
  },
  {
   "id": "tl-01",
@@ -746,7 +871,49 @@
    "t": "How does your brain respond to pain? - Karen D. Davis",
    "ch": "TED-Ed",
    "lang": "en"
-  }
+  },
+  "core": "Cơn đau là một lớp, phản ứng khổ sở với cơn đau là lớp khác. Lớp thứ hai có thể thay đổi phần nào, nhưng thiền chỉ hỗ trợ khiêm tốn, không thay thế điều trị.",
+  "ex": {
+   "t": "Cú ngã ở sân trường",
+   "p": [
+    "Giờ ra chơi, Minh và Tú cùng vấp, cùng trầy đầu gối. Cô y tế rửa vết thương cho cả hai. Đầu gối ai cũng rát.",
+    "Tú nhăn mặt, thở một hơi rồi ngồi xem các bạn chơi. Minh thì nghĩ: «Sao mình vụng thế? Cả lớp cười mình rồi! Mai chắc còn đau hơn.» Minh càng nghĩ càng khổ, đến tối vẫn bực.",
+    "Hai bạn đều bị một mũi tên bắn trúng là cú ngã. Nhưng Minh như bị thêm mũi thứ hai, làm từ những ý nghĩ của chính mình.",
+    "Hôm sau Minh tự nhủ: «Rát thì có rát, còn chuyện xấu hổ là mình nghĩ thêm.» Đầu gối vẫn rát, nhưng lòng nhẹ hơn. Và Minh vẫn phải thay băng, vì nghĩ khác đi không làm lành vết thương."
+   ],
+   "map": [
+    [
+     "Đầu gối rát",
+     "Mũi tên thứ nhất: cảm giác đau"
+    ],
+    [
+     "Ý nghĩ xấu hổ, lo lắng",
+     "Mũi tên thứ hai: phản ứng của tâm"
+    ],
+    [
+     "Vẫn rát nhưng lòng nhẹ hơn",
+     "Độ khó chịu có thể đổi khác với cường độ"
+    ],
+    [
+     "Vẫn phải thay băng",
+     "Không thay thế điều trị chuyên môn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Giao tiếp: bị phê bình trong cuộc họp",
+    "d": "Kẻ hai cột sau cuộc họp: người ta đã nói đúng câu gì, mình đã nghĩ thêm những gì. Cột đầu thì sửa việc, cột sau thì nhận ra là phản ứng của mình và thôi nhai lại."
+   },
+   {
+    "w": "Đầu tư: khi giá trị tài sản giảm",
+    "d": "Tách khoản lỗ trên sổ khỏi cơn hoảng do liên tục mở bảng giá và tưởng tượng điều tệ nhất. Xem lại kế hoạch đã viết lúc bình tĩnh, rồi mới quyết định, thay vì quyết để dập cảm giác khó chịu."
+   },
+   {
+    "w": "Truyền thông: xử lý bình luận ác ý",
+    "d": "Ghi nhận nội dung nào cần trả lời, giao một người phản hồi đúng một lần, rồi đóng cửa sổ bình luận. Đọc lại nhiều lần không thêm thông tin, chỉ kéo dài phần khổ do mình tự thêm vào."
+   }
+  ]
  },
  {
   "id": "tl-02",
@@ -918,7 +1085,48 @@
     "Nêu cái giá cụ thể (thời gian, sức khỏe, rủi ro nghề nghiệp) tương ứng với «nhục» và «nguy» của chương 44.",
     "Thừa nhận giới hạn: dữ liệu là tương quan ở Mỹ, không quyết định thay cho trường hợp cá nhân."
    ]
-  }
+  },
+  "core": "Lão Tử nói biết đủ là năng lực biết dừng, không phải một mức tiền. Dữ liệu cho thấy thu nhập tăng vẫn đi cùng hạnh phúc, nhưng lợi ích mỗi đồng giảm dần và bị so sánh chi phối.",
+  "ex": {
+   "t": "Những viên bi của Tèo",
+   "p": [
+    "Tèo có 10 viên bi. Được thêm 10 viên, Tèo nhảy cẫng lên. Lúc có 100 viên, được thêm 10 viên, Tèo chỉ cười nhẹ. Phải thêm hẳn 100 viên nữa, Tèo mới vui như lần đầu. Thêm bi thì vẫn vui thêm, chỉ là mỗi viên đem lại ít niềm vui hơn.",
+    "Rồi Tí dọn đến cạnh nhà với 500 viên. Bi của Tèo không mất viên nào, vậy mà Tèo thấy mình nghèo hẳn. Tèo bỏ cả bữa trưa, chơi ăn thua đến tối để đuổi kịp Tí, và suýt mất sạch.",
+    "Ông hỏi: «Cháu cần thêm bi, hay cần biết lúc nào nên dừng?» Ông không bảo bao nhiêu bi là đủ. Ông chỉ dạy Tèo nhìn xem mình đang phải trả giá gì."
+   ],
+   "map": [
+    [
+     "10 lên 20 vui như 100 lên 200",
+     "Quan hệ logarit giữa thu nhập và cảm nhận"
+    ],
+    [
+     "Tí đến, Tèo thấy mình nghèo",
+     "So sánh xã hội làm giảm hạnh phúc"
+    ],
+    [
+     "Ông không nêu con số",
+     "Tri túc không phải một mức tài sản"
+    ],
+    [
+     "Bỏ ăn, suýt mất sạch",
+     "Nguy cơ khi không biết dừng"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính cá nhân: việc lương cao hơn",
+    "d": "Tính mức tăng theo phần trăm, không theo số tiền. Bên cạnh đó ghi giờ làm, đường đi, sức khỏe và nhóm bạn mới mình sẽ đem ra so. Nhìn đủ bốn dòng rồi mới trả lời."
+   },
+   {
+    "w": "Kinh doanh: đặt mục tiêu tăng trưởng",
+    "d": "Viết trước điều kiện dừng mở rộng, ví dụ khi tiền dự phòng xuống dưới mức đã định hoặc chất lượng phục vụ giảm. Biết dừng ở đây là quản lý rủi ro, không phải chê việc kiếm tiền."
+   },
+   {
+    "w": "Truyền thông: tin về tiền và hạnh phúc",
+    "d": "Bỏ câu «quá một ngưỡng thì tiền vô ích» khỏi tiêu đề, vì phân tích mới hơn không ủng hộ. Ghi rõ đây là tương quan trên dữ liệu Mỹ, và nghiên cứu không hề đo sự biết đủ."
+   }
+  ]
  },
  {
   "id": "tl-03",
@@ -1097,7 +1305,48 @@
     "Nêu được phần hài lòng nào đã phai do thích nghi và phần nào còn lại lâu dài.",
     "Không kết luận cực đoan: thích nghi không hoàn toàn, và không phải mọi mong muốn đều là khát ái."
    ]
-  }
+  },
+  "core": "Lực «muốn» và niềm vui «thích» là hai chuyện khác nhau, nên được rồi vẫn có thể muốn tiếp. Niềm vui phai dần do thích nghi, nhưng không phải lúc nào cũng phai hết.",
+  "ex": {
+   "t": "Chiếc xe đạp mới và túi quà bí mật",
+   "p": [
+    "Suốt mùa hè, Bống ước một chiếc xe đạp đỏ. Ngày nhận xe, Bống vui đến mức ngủ cạnh xe. Hai tháng sau, xe thành chuyện thường. Bống vẫn vui hơn hồi đi bộ một chút, nhưng đầu óc đã nghĩ đến ván trượt.",
+    "Bống còn mê túi quà bí mật ở cổng trường. Cứ nghe tiếng chuông xe hàng là chân tự chạy ra. Mở túi, thấy món đồ nhựa, Bống chơi một phút rồi bỏ. Chiều hôm sau chuông reo, Bống lại chạy.",
+    "Chị hỏi: «Em thích đồ trong túi không?» Bống ngẩn ra: «Không thích lắm. Nhưng nghe chuông là em muốn!» Chị gật đầu: «Đấy, muốn với thích là hai bạn khác nhau. Hai bạn hay đi chung, nhưng có lúc một bạn chạy trước.»"
+   ],
+   "map": [
+    [
+     "Xe đỏ thành chuyện thường",
+     "Thích nghi khoái lạc"
+    ],
+    [
+     "Vẫn vui hơn hồi đi bộ",
+     "Thích nghi không hoàn toàn"
+    ],
+    [
+     "Nghe chuông là chạy",
+     "Hệ «muốn» bị tín hiệu phần thưởng kích hoạt"
+    ],
+    [
+     "Mở ra không thích lắm",
+     "Hệ «thích» tách khỏi hệ «muốn»"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: thiết kế thông báo ứng dụng",
+    "d": "Đo riêng số lần mở ứng dụng và mức hài lòng sau khi dùng. Nếu người dùng mở nhiều mà hài lòng thấp, hãy bớt chấm đỏ và thông báo, vì lượt mở chỉ cho thấy họ bị thôi thúc."
+   },
+   {
+    "w": "Tài chính cá nhân: trước món mua lớn",
+    "d": "Chờ một thời gian tự đặt rồi hỏi hai câu: mình thèm nó đến đâu, và món tương tự lần trước dùng có vui lâu không. Trả lời câu thứ hai bằng việc đã xảy ra, đừng bằng cảm giác nôn nao."
+   },
+   {
+    "w": "Tâm lý: nghĩ về lần thăng chức tới",
+    "d": "Liệt kê việc hằng ngày của vị trí mới, rồi đánh dấu việc nào mình thật sự thích làm. Niềm vui được bổ nhiệm sẽ phai một phần, còn những việc ấy thì ngày nào cũng gặp."
+   }
+  ]
  },
  {
   "id": "tl-04",
@@ -1283,7 +1532,49 @@
    "t": "The secret habits that control your life | Wendy Wood",
    "ch": "Big Think",
    "lang": "en"
-  }
+  },
+  "core": "Tu thân bền không nhờ nghiến răng chống cám dỗ mà nhờ khuôn mẫu gắn với bối cảnh, lặp lại đến khi thành tự nhiên. Lễ còn mang giá trị đạo đức, thói quen thì không.",
+  "ex": {
+   "t": "Hai anh em và cái điều khiển ti vi",
+   "p": [
+    "Tối nào Khoa cũng thề: «Hôm nay mình sẽ học!» Rồi Khoa ngồi vào ghế trước ti vi, điều khiển nằm ngay tay. Khoa cố nhịn, nhịn mãi, cuối cùng vẫn bấm.",
+    "Em gái Khoa không thề gì. Ăn cơm xong, em rửa bát, lau bàn, bật đèn góc học tập, mở vở. Điều khiển thì cất trong ngăn tủ. Tuần đầu em hay quên, mẹ phải nhắc. Vài tháng sau, cứ đèn bật là tay em tự mở vở.",
+    "Khoa bảo: «Em giỏi chịu đựng thật!» Em lắc đầu: «Em có phải nhịn đâu, em có thấy cái điều khiển nào đâu.»",
+    "Bà thêm: «Nếp thì tốt hay xấu đều thành quen được. Cháu nhớ chọn nếp tử tế mà tập.»"
+   ],
+   "map": [
+    [
+     "Khoa ngồi cạnh điều khiển và cố nhịn",
+     "Dựa vào ý chí từng lúc"
+    ],
+    [
+     "Đèn bật là tay mở vở",
+     "Bối cảnh tự kích hoạt thói quen"
+    ],
+    [
+     "Điều khiển cất trong tủ",
+     "Dời tín hiệu cám dỗ khỏi tầm mắt"
+    ],
+    [
+     "Bà dặn chọn nếp tử tế",
+     "Lễ có giá trị đạo đức, thói quen thì trung tính"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: giữ nếp gọi lại cho khách",
+    "d": "Gắn việc gọi khách cũ vào một mốc cố định, ví dụ ngay sau khi pha cà phê sáng, tại cùng một bàn, với danh sách in sẵn. Đừng trông vào lời hứa sẽ chăm chỉ hơn."
+   },
+   {
+    "w": "Công nghệ: tập trung khi làm việc",
+    "d": "Đăng xuất mạng xã hội trên máy làm việc và để điện thoại ở phòng khác trong giờ viết. Mỗi lần khỏi phải thấy biểu tượng là một lần khỏi phải dùng ý chí để cưỡng lại."
+   },
+   {
+    "w": "Tài chính cá nhân: để dành đều đặn",
+    "d": "Đặt lệnh chuyển tiền tiết kiệm tự động đúng ngày nhận lương, trước khi nhìn thấy số dư để tiêu. Bối cảnh ngày lương sẽ làm việc thay cho quyết tâm, dù cách này vẫn cần chỉnh theo từng người."
+   }
+  ]
  },
  {
   "id": "tl-05",
@@ -1463,7 +1754,49 @@
    "t": "Why we choke under pressure -- and how to avoid it | Sian Leah Beilock",
    "ch": "TED",
    "lang": "en"
-  }
+  },
+  "core": "Vô vi là hành động không cưỡng ép, đến sau nhiều năm khổ luyện. Khi kỹ năng đã thành tự động, để ý từng bước hoặc tự nhủ «đừng run» dễ làm hỏng nó.",
+  "ex": {
+   "t": "Con rết và buổi diễn nhảy dây",
+   "p": [
+    "Hà nhảy dây giỏi nhất khối. Hồi mới tập, Hà phải đếm: tay quay, chân bật, mắt nhìn dây. Vấp hàng trăm lần rồi mới quen. Giờ Hà vừa nhảy vừa hát.",
+    "Hôm diễn trước toàn trường, Hà lo quá nên nghĩ: «Chân nào bật trước nhỉ? Đừng vấp, đừng vấp!» Thế là vấp ngay. Giống con rết trong chuyện cô kể, bị hỏi chân nào bước trước thì đứng luôn tại chỗ.",
+    "Cô không bảo Hà nghỉ tập. Cô mời vài lớp ra ngồi xem mỗi lần Hà tập, cho Hà quen bị nhìn. Cô dặn thay câu «đừng vấp» bằng «nghe nhịp trống».",
+    "Lần sau, Hà nhảy nhẹ như không. Nhưng cái nhẹ ấy có được là nhờ hàng trăm lần vấp."
+   ],
+   "map": [
+    [
+     "Hồi đầu phải đếm từng bước",
+     "Kỹ năng đang học cần chú ý có ý thức"
+    ],
+    [
+     "Nghĩ chân nào bật trước rồi vấp",
+     "Giám sát tường minh phá kỹ năng tự động"
+    ],
+    [
+     "«Đừng vấp» lại vấp",
+     "Quá trình trớ trêu của Wegner"
+    ],
+    [
+     "Nhẹ như không sau nhiều lần vấp",
+     "Vô vi đến sau khổ luyện"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Giao tiếp: chuẩn bị thuyết trình",
+    "d": "Tập trước vài đồng nghiệp hoặc trước máy quay cho quen bị nhìn. Trên thẻ ghi chú, đổi «đừng nói vấp» thành việc cần làm, như «nhìn người ở hàng cuối, nói chậm câu đầu»."
+   },
+   {
+    "w": "Kinh doanh: đào tạo nhân viên bán hàng",
+    "d": "Cho người mới theo từng bước và nhận góp ý sau mỗi lần. Với người đã thạo, góp ý trước hoặc sau buổi gặp khách, đừng nhắc từng động tác ngay lúc họ đang nói chuyện."
+   },
+   {
+    "w": "AI: học viết câu lệnh cho máy",
+    "d": "Luyện vào đúng chỗ yếu, như nêu bối cảnh hay kiểm tra kết quả, và so từng bản. Chấp nhận giai đoạn chậm và khó chịu này, vì sự trôi chảy là kết quả của luyện tập, không phải cách luyện."
+   }
+  ]
  },
  {
   "id": "tl-06",
@@ -1644,7 +1977,48 @@
    "t": "PHILOSOPHY - Ancient: Mengzi (Mencius) on Human Nature [HD]",
    "ch": "Wireless Philosophy",
    "lang": "en"
-  }
+  },
+  "core": "Mạnh Tử muốn nuôi mầm thiện, Tuân Tử muốn uốn nắn tính ham lợi; cả hai đều cần giáo dưỡng. Thí nghiệm trẻ sơ sinh chưa phân xử được, vì kết quả đẹp ban đầu không lặp lại vững.",
+  "ex": {
+   "t": "Hạt giống hay cành cong?",
+   "p": [
+    "Hai bác thợ vườn cãi nhau. Bác Mạnh nói: «Trong hạt đã có sẵn mầm. Ta chỉ cần tưới và đừng giẫm lên.» Bác Tuân nói: «Cành nào cũng mọc cong về phía có lợi cho nó. Phải buộc cọc mà uốn.»",
+    "Bọn trẻ muốn biết ai đúng, bèn xem một khay mầm mới nhú. Lần đầu, phần lớn mầm trông thẳng. Cả bọn reo: «Bác Mạnh thắng!» Nhưng khi nhiều lớp cùng gieo nhiều khay, số mầm thẳng chẳng hơn số mầm cong. Vậy là chưa biết được.",
+    "Bạn Vy nhận ra một điều: «Hai bác cãi nhau, nhưng bác nào cũng ra vườn mỗi sáng.» Vườn bỏ mặc thì cả hai bác đều bảo sẽ hỏng. Từ hôm ấy, bọn trẻ thôi hỏi ai đúng mà hỏi: «Hôm nay vườn được chăm chưa?»"
+   ],
+   "map": [
+    [
+     "Mầm có sẵn trong hạt",
+     "Mạnh Tử: bốn «đoan» cần được nuôi"
+    ],
+    [
+     "Buộc cọc uốn cành",
+     "Tuân Tử: lễ nghĩa uốn nắn tính ác"
+    ],
+    [
+     "Nhiều lớp gieo lại, không còn chênh",
+     "Các đợt lặp lại không ủng hộ kết quả ban đầu"
+    ],
+    [
+     "Bác nào cũng chăm vườn",
+     "Cả hai đồng ý cần giáo dưỡng"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Quản trị: khi nhân viên gian dối",
+    "d": "Rà lại môi trường trước khi kết luận về bản chất con người: chỉ tiêu có ép quá không, ai làm đúng có bị thiệt không. Sửa chỗ đang bào mòn hành vi tốt, song song với xử lý vi phạm."
+   },
+   {
+    "w": "Truyền thông: đưa tin «bản chất con người»",
+    "d": "Tìm xem kết quả đã được nhóm độc lập làm lại chưa, với bao nhiêu người, rồi mới chọn tiêu đề. Nếu các lần làm lại không khớp, hãy viết rõ là tranh luận chưa khép."
+   },
+   {
+    "w": "Công nghệ: dựng cộng đồng trực tuyến",
+    "d": "Thiết kế cả hai phía: chỗ để người dùng dễ giúp nhau, và quy tắc rõ ràng để chặn quấy rối. Theo dõi xem hành vi tốt tăng hay giảm, thay vì tranh cãi người dùng vốn tốt hay xấu."
+   }
+  ]
  },
  {
   "id": "tl-07",
@@ -1679,7 +2053,7 @@
    {
     "h": "Chỗ gặp nhau có thể bảo vệ được",
     "p": [
-     "Phát biểu thận trọng mà dữ liệu cho phép là: phần lớn thời gian thức, tâm trí tự vận hành theo hướng nghĩ về mình và về chuyện không có mặt; trạng thái này đi kèm cảm giác kém vui hơn [3]; và ở người luyện tập lâu năm, hoạt động não liên quan đến nó có khác [4]. Điều đó tương thích với nhận xét của kinh rằng ta không «ra lệnh» được cho các tiến trình tâm ý của mình [1], nhưng tương thích không phải là chứng minh. Khoa học thần kinh mô tả cơ chế; kinh đưa ra một kết luận về cách nên nhìn nhận các hiện tượng ấy để dứt khổ. Kết luận thứ hai không rút ra được từ máy chụp não."
+     "Phát biểu thận trọng mà dữ liệu cho phép là: gần một nửa thời gian thức, tâm trí tự vận hành theo hướng nghĩ về mình và về chuyện không có mặt; trạng thái này đi kèm cảm giác kém vui hơn [3]; và ở người luyện tập lâu năm, hoạt động não liên quan đến nó có khác [4]. Điều đó tương thích với nhận xét của kinh rằng ta không «ra lệnh» được cho các tiến trình tâm ý của mình [1], nhưng tương thích không phải là chứng minh. Khoa học thần kinh mô tả cơ chế; kinh đưa ra một kết luận về cách nên nhìn nhận các hiện tượng ấy để dứt khổ. Kết luận thứ hai không rút ra được từ máy chụp não."
     ]
    },
    {
@@ -1827,6 +2201,48 @@
    "t": "Want to be happier? Stay in the moment | Matt Killingsworth",
    "ch": "TED",
    "lang": "en"
-  }
+  },
+  "core": "Não có mạng hoạt động mạnh khi tâm trí lang thang, và ở người thiền lâu năm mạng ấy yếu hơn. Điều này tương thích với vô ngã nhưng không chứng minh, vì mạng ấy không phải «cái tôi».",
+  "ex": {
+   "t": "Góc đèn trong đầu cu Bi",
+   "p": [
+    "Cu Bi ngồi học mà đầu cứ chạy đi chơi: nghĩ đến trận bóng, đến bữa tối, đến chuyện bị trêu hôm qua. Bi ra lệnh: «Đầu ơi, đứng yên!» Đầu chẳng nghe.",
+    "Ông nói: «Ý nghĩ giống dòng sông, cứ tự trôi. Có người xưa bảo: đã không ra lệnh được cho nó thì đừng vội nhận nó là mình.»",
+    "Chị Bi vừa xem tivi, hớn hở: «Người ta soi thấy một góc đèn trong não sáng lên lúc mình mơ màng. Ở người tập ngồi yên lâu năm, đèn ấy mờ hơn. Vậy là chứng minh lời ông rồi!»",
+    "Ông cười: «Đèn mờ chỉ cho biết đèn mờ thôi. Đèn ấy còn sáng khi cháu nhớ chuyện cũ hay hiểu lòng bạn. Nó đâu phải là «cháu». Hai chuyện hợp nhau, chứ chưa chứng minh cho nhau.»"
+   ],
+   "map": [
+    [
+     "Đầu tự chạy đi chơi",
+     "Tâm trí lang thang"
+    ],
+    [
+     "Không ra lệnh được cho ý nghĩ",
+     "Lập luận của kinh Vô ngã tướng"
+    ],
+    [
+     "Góc đèn trong não",
+     "Mạng mặc định, làm nhiều việc khác nhau"
+    ],
+    [
+     "Hợp nhau, chưa chứng minh",
+     "Tương thích không phải là chứng minh"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công việc: giữ sự chú tâm",
+    "d": "Đặt chuông vài lần trong ngày và ghi lại lúc ấy mình đang nghĩ gì, có đúng việc đang làm không. Sau một tuần, xem lúc nào hay trôi nhất để dời việc khó sang giờ khác."
+   },
+   {
+    "w": "Marketing: quảng cáo ứng dụng thiền",
+    "d": "Bỏ câu «khoa học chứng minh thiền tắt cái tôi». Chỉ nêu điều nghiên cứu đã đo, trên ai, hiệu quả ở mức nào, và ghi rõ ứng dụng không thay thế khám và điều trị trầm cảm hay lo âu."
+   },
+   {
+    "w": "AI: đọc tin so sánh máy với não",
+    "d": "Gạch chân chỗ bài viết nhảy từ «vùng này hoạt động» sang «đây là ý thức» hay «đây là cái tôi». Đòi thêm bằng chứng cho bước nhảy ấy, vì số đo về hoạt động không tự trả lời câu hỏi triết học."
+   }
+  ]
  }
 ]

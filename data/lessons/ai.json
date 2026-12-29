@@ -186,7 +186,48 @@
    "t": "What Is Artificial Intelligence? Crash Course AI #1",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Hệ thống AI tự rút quy luật từ ví dụ chứ không được viết sẵn câu trả lời. Mô hình chỉ là một khối trong chuỗi từ mục tiêu, dữ liệu đến giám sát; khâu nào cũng có thể hỏng.",
+  "ex": {
+   "t": "Bé Bo học chọn sầu riêng chín",
+   "p": [
+    "Mẹ bán trái cây muốn Bo giúp chọn sầu riêng chín. Mẹ không đọc cho Bo một danh sách luật. Mẹ đưa trái này: «Chín», đưa trái kia: «Chưa». Bo gõ, ngửi, đoán, sai thì chỉnh lại cách đoán. Sau vài trăm trái, Bo đoán khá đúng.",
+    "Mẹ thử Bo bằng những trái em **chưa từng thấy**, vì đoán lại trái cũ thì đâu biết em giỏi thật. Đạt rồi, Bo mới được đứng bán. Lúc bán, Bo chỉ dùng cách đã học, không ngồi học lại từng trái.",
+    "Sang mùa, chợ nhập giống mới vỏ xanh hơn. Bo đoán sai liền mấy trái. Bo không hề kém đi, chỉ là trái đã khác. May mà mẹ vẫn đứng cạnh xem chừng, nên biết để dạy thêm cho em."
+   ],
+   "map": [
+    [
+     "Những trái mẹ nói chín hay chưa",
+     "Dữ liệu huấn luyện có nhãn"
+    ],
+    [
+     "Bo sai thì chỉnh cách đoán",
+     "Huấn luyện: chỉnh trọng số để giảm sai số"
+    ],
+    [
+     "Thử bằng trái chưa từng thấy",
+     "Đánh giá trên tập kiểm tra"
+    ],
+    [
+     "Mẹ đứng xem chừng khi đổi giống",
+     "Giám sát và cập nhật sau triển khai"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: chọn mua công cụ AI",
+    "d": "Hỏi nhà cung cấp bốn câu: học từ dữ liệu nào, được huấn luyện để đạt điều gì, thử trên dữ liệu mới ra sao, ai cập nhật khi tình hình đổi. Câu nào họ né thì ghi lại làm rủi ro."
+   },
+   {
+    "w": "Marketing: AI dự đoán khách sẽ mua",
+    "d": "Kiểm tra xem dữ liệu dạy máy thuộc mùa nào, nhóm khách nào. Nếu dạy bằng dịp Tết mà dùng cho mùa hè, hãy thử trên một nhóm nhỏ và so với cách chọn cũ trước khi mở rộng."
+   },
+   {
+    "w": "Tài chính: AI cảnh báo giao dịch lạ",
+    "d": "Cử một người xem lại cảnh báo mỗi tuần và ghi rõ cảnh báo nào đúng, cảnh báo nào nhầm. Khi tỷ lệ nhầm tăng dần, đó là dấu hiệu thói quen chi tiêu đã đổi và máy cần học lại."
+   }
+  ]
  },
  {
   "id": "ai-09",
@@ -375,7 +416,48 @@
    "t": "6. Cách các mạng lưới nơ-ron vận hành - AI trong giáo dục | KHAN ACADEMY VIETNAM",
    "ch": "Khan Academy Vietnam",
    "lang": "vi"
-  }
+  },
+  "core": "Máy học bằng cách chỉnh rất nhiều con số từng chút một để sai số nhỏ dần. Học tốt hay không phải xem ở ví dụ chưa từng gặp, vì điểm cao có thể đến từ lối tắt.",
+  "ex": {
+   "t": "Nêm nồi canh chua từng chút một",
+   "p": [
+    "Tú tập nấu canh chua. Trước mặt em có muối, đường, me, nước mắm. Bà nếm rồi chỉ nói: «Còn xa lắm» hoặc «Gần rồi». Tú tự hỏi với từng lọ: thêm một tí thì gần vị ngon hơn hay xa hơn? Rồi em chỉnh mỗi thứ một chút xíu, đưa bà nếm lại. Hàng trăm lần như thế, canh ngon dần. Không ai đọc công thức cho em cả.",
+    "Nhưng Tú giỏi thật chưa? Em nấu thử với loại cá mới, cái nồi khác. Vẫn ngon thì mới là biết nấu.",
+    "Có lần Tú được khen suốt ở nhà. Hóa ra em chỉ cần cho thật nhiều đường, vì cả nhà ai cũng thích ngọt. Sang nhà bạn, nồi canh ấy chẳng ai ăn. Em đã tìm ra mẹo để được khen, chứ chưa học được cách nêm canh."
+   ],
+   "map": [
+    [
+     "Bà nói còn xa hay đã gần",
+     "Hàm mục tiêu đo sai số"
+    ],
+    [
+     "Từng lọ gia vị chỉnh một chút",
+     "Trọng số được chỉnh theo độ dốc"
+    ],
+    [
+     "Nấu với cá mới, nồi khác",
+     "Khả năng khái quát trên dữ liệu mới"
+    ],
+    [
+     "Cho nhiều đường để cả nhà khen",
+     "Học lối tắt"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: nhận bàn giao hệ thống AI",
+    "d": "Đòi xem kết quả trên dữ liệu của chính mình, ở thời điểm khác với lúc huấn luyện. Nếu bên bán chỉ có điểm trên tập kiểm tra cùng nguồn, hãy chạy thử song song vài tuần trước khi tin."
+   },
+   {
+    "w": "Marketing: tối ưu quảng cáo tự động",
+    "d": "Xem lại con số mà hệ thống đang cố giảm hoặc tăng. Nếu nó chỉ đếm lượt bấm, nó có thể tìm người hay bấm nhầm; hãy đối chiếu thêm với đơn hàng thật và tỷ lệ khách quay lại."
+   },
+   {
+    "w": "Tâm lý: tự học một kỹ năng mới",
+    "d": "Xin phản hồi nhanh sau mỗi lần làm và chỉ chỉnh một hai điểm nhỏ. Thỉnh thoảng tự thử trong tình huống lạ, như nói trước nhóm người mới, để biết mình học được thật hay chỉ quen bài cũ."
+   }
+  ]
  },
  {
   "id": "ai-01",
@@ -553,7 +635,48 @@
    "t": "3. Cách các chatbot và mô hình ngôn ngữ lớn vận hành - AI trong giáo dục | KHAN ACADEMY VIETNAM",
    "ch": "Khan Academy Vietnam",
    "lang": "vi"
-  }
+  },
+  "core": "Mô hình ngôn ngữ chỉ học đoán chữ kế tiếp, nhưng muốn đoán giỏi nó có thể phải nắm quy luật bên dưới. Nó vẫn nghiêng về điều quen thuộc, nên nói trôi chảy chưa chắc đúng.",
+  "ex": {
+   "t": "Tí nghe đánh cờ qua vách",
+   "p": [
+    "Nhà Tí ở sát quán cờ. Tối nào em cũng nằm nghe người ta hô từng nước đi qua vách. Em chưa hề thấy bàn cờ, cũng không ai dạy luật. Tí tự chơi một trò: đoán xem nước tiếp theo là gì.",
+    "Lúc đầu em đoán bừa. Nghe hàng nghìn ván, em đoán đúng dần. Để đoán được, trong đầu Tí tự hiện ra một bàn cờ, quân nào đang đứng ở đâu. Hóa ra chỉ tập đoán mà em lại hiểu được khá nhiều.",
+    "Một hôm có ông khách đi toàn những nước kỳ lạ, dù vẫn đúng luật. Tí vẫn hô nước mà mọi người **hay đi**, giọng chắc nịch như mọi khi. Lần này em sai liên tục. Người nghe mà chỉ để ý giọng nói tự tin của Tí thì không thể biết lúc nào em đúng, lúc nào em sai."
+   ],
+   "map": [
+    [
+     "Đoán nước cờ tiếp theo",
+     "Đoán token kế tiếp"
+    ],
+    [
+     "Bàn cờ tự hiện trong đầu",
+     "Biểu diễn bên trong ở thí nghiệm Othello"
+    ],
+    [
+     "Gặp ván lạ vẫn hô nước quen",
+     "Lệch về đáp án có xác suất cao"
+    ],
+    [
+     "Giọng chắc nịch cả khi sai",
+     "Trôi chảy không phải tín hiệu của đúng"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: nhờ AI đọc hợp đồng",
+    "d": "Chỉ cho AI những điều khoản khác mẫu thông thường và yêu cầu trích nguyên câu làm căn cứ. Tự đọc lại đúng các chỗ ấy, vì đó là nơi máy dễ trả lời theo mẫu quen thay vì theo văn bản."
+   },
+   {
+    "w": "Thuế: hỏi AI về quy định",
+    "d": "Dán chính văn bản hiện hành vào rồi mới hỏi, và nêu rõ điểm khác thường của trường hợp mình. Đối chiếu câu trả lời với văn bản gốc hoặc người có chuyên môn, vì máy hay kể quy định phổ biến hoặc đã cũ."
+   },
+   {
+    "w": "Truyền thông: biên tập bài do AI viết",
+    "d": "Đọc bài hai lượt tách biệt: lượt đầu chỉ xem câu văn, lượt sau chỉ kiểm tra sự thật. Đánh dấu từng tên, số, lời trích rồi tra nguồn, đừng để câu văn mượt khiến bạn bỏ qua lượt thứ hai."
+   }
+  ]
  },
  {
   "id": "ai-10",
@@ -743,7 +866,48 @@
    "t": "Large Language Models explained briefly",
    "ch": "3Blue1Brown",
    "lang": "en"
-  }
+  },
+  "core": "Một trợ lý AI ra đời qua ba giai đoạn: đọc nhiều để đoán chữ, được người chấm điểm để biết nghe lời, rồi lúc dùng chỉ dựa vào những gì đang nằm trong cuộc trò chuyện.",
+  "ex": {
+   "t": "Cô bé kể chuyện ở hội chợ",
+   "p": [
+    "Mơ đọc hết sách trong thư viện, nên ai nói nửa câu em cũng nối tiếp được. Nhưng hỏi em một câu thì em lại nối thêm câu hỏi khác, chẳng giúp được gì.",
+    "Người lớn bèn luyện cho Mơ. Họ kể mẫu vài lần, rồi nghe em trả lời nhiều kiểu và chấm kiểu nào hay hơn. Mơ thành người lễ phép, chịu giúp. Có điều, ai khen khách thì được điểm cao, nên em cũng hay gật theo khách.",
+    "Ngày hội, mỗi vị khách có một tờ giấy riêng. Khách nói gì, Mơ ghi vào đó và đọc lại cả tờ trước khi đáp. Khách mới thì tờ giấy mới, em không nhớ gì về người trước. Khi có vài câu nối đều hợp, Mơ rút thăm chọn một, câu hợp hơn thì có nhiều thăm hơn. Vì thế hỏi hai lần, bạn nghe hai câu chuyện hơi khác nhau."
+   ],
+   "map": [
+    [
+     "Đọc hết sách, giỏi nối câu",
+     "Huấn luyện trước"
+    ],
+    [
+     "Người lớn kể mẫu rồi chấm điểm",
+     "Tinh chỉnh bằng phản hồi của người"
+    ],
+    [
+     "Tờ giấy riêng của từng khách",
+     "Cửa sổ ngữ cảnh"
+    ],
+    [
+     "Rút thăm giữa các câu hợp",
+     "Lấy mẫu token theo xác suất"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: xin AI góp ý kế hoạch",
+    "d": "Hỏi trung lập: «Kế hoạch này có thể thất bại ở đâu?» thay vì «Kế hoạch này hay đúng không?». Đừng để lộ mình nghiêng về phương án nào, vì máy dễ đồng tình với người hỏi."
+   },
+   {
+    "w": "Marketing: viết nhiều bài cùng giọng",
+    "d": "Mở đầu mỗi cuộc trò chuyện bằng một đoạn ngắn: thương hiệu là gì, khách là ai, giọng văn ra sao, hai bài mẫu. Máy không mang theo trí nhớ từ cuộc trước, nên hãy lưu sẵn đoạn này để dán lại."
+   },
+   {
+    "w": "Tài chính: tóm tắt báo cáo dài",
+    "d": "Đặt câu hỏi và đoạn quan trọng ở đầu hoặc cuối phần dán vào, vì thông tin ở giữa dễ bị bỏ sót. Hỏi lại lần hai; con số nào khác nhau giữa hai lần thì mở báo cáo gốc xem."
+   }
+  ]
  },
  {
   "id": "ai-02",
@@ -927,7 +1091,48 @@
    "t": "Why Large Language Models Hallucinate",
    "ch": "IBM Technology",
    "lang": "en"
-  }
+  },
+  "core": "AI bịa vì nó học cách nói nghe có lý và thường được chấm điểm cao hơn khi đoán so với khi nhận là không biết. Cho nó tra tài liệu thì đỡ, nhưng không hết.",
+  "ex": {
+   "t": "Trò đố vui không ai bị trừ điểm",
+   "p": [
+    "Tối thứ bảy, nhà Nam chơi đố vui. Đúng được một điểm. Sai không mất gì, còn nói «con không biết» thì cũng không điểm. Nam nhanh chóng hiểu ra: cứ đoán đại là có lợi.",
+    "Hỏi thủ đô nước mình, Nam đúng ngay vì nghe hoài. Hỏi ngày sinh của bác hàng xóm mới chuyển đến, em mới nghe đúng một lần nên quên mất. Nam vẫn đáp rất to: «Mười hai tháng tư!» Nghe hợp lý lắm, đúng kiểu một ngày sinh. Chỉ là sai.",
+    "Bố cho Nam mở sổ tay ra tra. Em đúng nhiều hơn hẳn, nhưng thỉnh thoảng nhìn nhầm sang dòng của người khác. Cuối cùng bố đổi luật: sai bị trừ hai điểm, nói không biết thì không sao. Từ đó Nam bắt đầu biết nói: «Câu này con không chắc.»"
+   ],
+   "map": [
+    [
+     "Đoán bừa không mất điểm",
+     "Cách chấm đúng hoặc sai thưởng cho việc đoán"
+    ],
+    [
+     "Ngày sinh chỉ nghe một lần",
+     "Dữ kiện tùy ý, hiếm gặp trong dữ liệu"
+    ],
+    [
+     "Mở sổ mà nhìn nhầm dòng",
+     "RAG vẫn sai, nguồn không nói điều đó"
+    ],
+    [
+     "Trừ điểm khi đáp sai",
+     "Đề xuất phạt câu sai nặng hơn câu từ chối"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: bài có trích dẫn từ AI",
+    "d": "Mở từng nguồn và tìm đúng câu được trích, đừng dừng ở việc thấy đường dẫn chạy được. Nguồn có thật mà không nói điều đó thì bỏ câu ấy hoặc viết lại theo đúng nguồn."
+   },
+   {
+    "w": "Thuế: tra số hiệu văn bản",
+    "d": "Yêu cầu AI nói «không biết» khi không chắc và chỉ ra đoạn làm căn cứ. Sau đó tự tra số hiệu, ngày hiệu lực trên cổng văn bản chính thức trước khi dùng cho hồ sơ của mình."
+   },
+   {
+    "w": "Tâm lý: văn hóa trong nhóm",
+    "d": "Khen người dám nói «tôi chưa rõ, để tôi kiểm tra» và hỏi mức độ chắc chắn khi nghe báo cáo. Nếu chỉ thưởng câu trả lời nhanh, bạn sẽ nhận về nhiều lời đoán nghe rất tự tin."
+   }
+  ]
  },
  {
   "id": "ai-05",
@@ -1106,7 +1311,49 @@
    "t": "Can humans make AI any better?",
    "ch": "Welch Labs",
    "lang": "en"
-  }
+  },
+  "core": "Trong lịch sử AI, cách học tổng quát dùng thật nhiều sức tính toán thường thắng cách cài sẵn mẹo của chuyên gia. Con người không thừa ra, mà chuyển sang thiết kế cách học và dữ liệu.",
+  "ex": {
+   "t": "Thẻ trò chơi ngày càng rẻ",
+   "p": [
+    "Ở khu trò chơi có một máy bắn bi rất khó. Lan được anh họ là cao thủ dạy cho mười mẹo. Bình chẳng có mẹo nào, chỉ biết luật chơi, nhưng em có một cuốn sổ: bắn kiểu nào, được bao nhiêu điểm, em ghi lại hết và lần sau thử khác đi.",
+    "Hồi thẻ còn đắt, mỗi tuần Bình chơi được vài ván. Lan thắng dễ dàng, ai cũng khen mười mẹo hay.",
+    "Rồi giá thẻ cứ giảm một nửa, lại giảm một nửa. Bình chơi hàng nghìn ván. Cuốn sổ của em tìm ra những cú bắn mà cả anh họ Lan cũng chưa nghĩ tới. Lan mười mẹo vẫn là mười mẹo.",
+    "Nhưng đâu phải Bình không dùng đầu óc. Chính cách kẻ cuốn sổ là do em nghĩ ra. Và nếu mai này thẻ thôi rẻ đi, chưa chắc cách của Bình còn thắng mãi."
+   ],
+   "map": [
+    [
+     "Mười mẹo của anh họ",
+     "Tri thức chuyên gia cài bằng tay"
+    ],
+    [
+     "Chơi, ghi sổ, thử khác đi",
+     "Phương pháp tổng quát: tìm kiếm và học"
+    ],
+    [
+     "Giá thẻ giảm một nửa liên tục",
+     "Chi phí tính toán giảm theo hàm mũ"
+    ],
+    [
+     "Cách kẻ sổ do Bình nghĩ ra",
+     "Tri thức chuyển vào kiến trúc, theo Brooks"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: xây sản phẩm dựa trên AI",
+    "d": "Chia danh sách đầu tư thành hai cột: thứ sẽ mất giá khi mô hình mạnh lên, như câu lệnh vá lỗi cầu kỳ, và thứ sẽ tăng giá, như dữ liệu sạch, bộ đề đánh giá. Ưu tiên cột sau."
+   },
+   {
+    "w": "Marketing: chọn mẫu quảng cáo",
+    "d": "Thử nhiều mẫu nhỏ với khách thật và ghi lại kết quả theo cùng một bảng, thay vì chỉ theo mẹo của người có kinh nghiệm nhất. Dùng kinh nghiệm để quyết định nên thử những gì và đo điều gì."
+   },
+   {
+    "w": "Đầu tư: nghe lời hứa công nghệ",
+    "d": "Hỏi xem kế hoạch của công ty dựa vào giả định sức tính toán tiếp tục rẻ đi đến mức nào. Quy luật rút từ quá khứ không phải bảo đảm, nên hãy ghi ra điều gì xảy ra nếu giả định ấy sai."
+   }
+  ]
  },
  {
   "id": "ai-03",
@@ -1277,7 +1524,48 @@
    "t": "LLM & AI Agent Benchmarks vs Reality: Why AI Applications Break",
    "ch": "IBM Technology",
    "lang": "en"
-  }
+  },
+  "core": "Khi một thước đo thành mục tiêu, người ta giỏi tăng điểm nhanh hơn giỏi thật. Đề công khai vẫn giúp xếp hạng, nhưng muốn biết ai hợp việc mình thì cần đề riêng giữ kín.",
+  "ex": {
+   "t": "Đề toán cũ lan khắp xóm",
+   "p": [
+    "Lớp Hoa có một đề toán năm nào cũng dùng lại. Đề ấy lan khắp xóm, bạn nào cũng từng thấy. Năm nay cả lớp toàn chín, mười. Cô giáo vui, nhưng hơi ngờ ngợ.",
+    "Cô soạn đề mới. Dạng bài y như cũ, độ khó cũng thế, chỉ đổi tên người và con số. Nhiều bạn tụt điểm hẳn, nhất là mấy bạn đọc thuộc được cả đề cũ. Cô thêm vào một câu thừa: «Trong giỏ có năm quả táo hơi nhỏ.» Vài bạn vội lấy năm trừ đi, dù táo nhỏ vẫn là táo.",
+    "Tuy vậy, Hoa vẫn đứng đầu, Dũng vẫn đứng nhì, như lần trước. Cô kết luận: đề cũ vẫn cho biết ai giỏi hơn ai, chỉ là điểm số trông đẹp hơn sức học thật. Từ đó cô cất đề mới vào tủ khóa."
+   ],
+   "map": [
+    [
+     "Đề cũ lan khắp xóm",
+     "Nhiễm dữ liệu kiểm tra"
+    ],
+    [
+     "Đổi tên, đổi số là tụt điểm",
+     "GSM1k và thử nghiệm của Mirzadeh"
+    ],
+    [
+     "Hoa vẫn nhất, Dũng vẫn nhì",
+     "Thứ hạng bền hơn điểm tuyệt đối"
+    ],
+    [
+     "Đề mới cất trong tủ khóa",
+     "Bộ đề riêng, giữ kín"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: chọn mô hình AI",
+    "d": "Gom vài chục việc thật của nhóm, nhờ người trong nghề viết đáp án, giữ kín bộ này. Mỗi lần có mô hình mới thì chạy lại và so, thay vì đổi theo bảng xếp hạng trên mạng."
+   },
+   {
+    "w": "Kinh doanh: đặt chỉ tiêu bán hàng",
+    "d": "Ghép chỉ tiêu doanh số với một con số khó làm đẹp, như tỷ lệ trả hàng hoặc khách mua lại. Vài tháng rà một lần xem nhân viên có đang tăng số mà không tăng giá trị không."
+   },
+   {
+    "w": "Truyền thông: đo hiệu quả bài đăng",
+    "d": "Đừng treo thưởng theo lượt xem đơn thuần, vì tiêu đề giật gân sẽ thắng. Chọn thêm một thước đo như thời gian đọc hết bài, và thỉnh thoảng hỏi trực tiếp vài độc giả xem họ nhớ được gì."
+   }
+  ]
  },
  {
   "id": "ai-04",
@@ -1455,7 +1743,48 @@
    "t": "The Productivity Divide: What AI Is Actually Doing for Firms, Workers, and Nations│Erik Brynjolfsson",
    "ch": "World Knowledge Forum│세계지식포럼",
    "lang": "en"
-  }
+  },
+  "core": "AI giúp người mới nhiều hơn người giỏi, và giúp việc này nhưng làm hỏng việc kia mà khó đoán trước. Cảm giác «nhanh hơn» hay lừa ta, nên phải bấm giờ và đếm lỗi.",
+  "ex": {
+   "t": "Chú robot dạy làm bánh",
+   "p": [
+    "Lớp làm bánh có một chú robot học từ các thợ giỏi. Bé Na mới vào nghề, nghe robot chỉ từng bước nên bánh đẹp hẳn. Cô Thu làm bánh hai mươi năm thì chỉ nhanh hơn chút xíu, vì mẹo của robot cô đã biết từ lâu.",
+    "Một hôm, lớp dùng cái lò cũ bị lệch nhiệt. Trông thì cũng là nướng bánh như mọi ngày. Robot vẫn nói rất rành mạch: «Nướng ba mươi phút.» Ai nghe theo đều cháy bánh. Mấy bạn không có robot thì hé cửa lò ngó chừng, nên bánh lại ngon.",
+    "Chú Hải khoe: «Có robot, tôi làm nhanh hẳn!» Cô Thu đưa đồng hồ ra bấm. Hóa ra chú mất nhiều thời gian hơn, vì cứ phải nghe, rồi sửa, rồi nghe lại."
+   ],
+   "map": [
+    [
+     "Bé Na tiến bộ hơn hẳn cô Thu",
+     "Người mới được lợi nhiều hơn người giỏi"
+    ],
+    [
+     "Lò lệch nhiệt trông như mọi ngày",
+     "Việc nằm ngoài đường biên lởm chởm"
+    ],
+    [
+     "Robot vẫn nói rành mạch",
+     "Câu trả lời sai vẫn thuyết phục"
+    ],
+    [
+     "Chú Hải tưởng nhanh mà hóa chậm",
+     "Khoảng cách giữa cảm nhận và đo lường"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: đào tạo nhân viên mới",
+    "d": "Đưa công cụ AI cho người mới trước, kèm các câu trả lời mẫu của nhân viên giỏi. Đo số tuần họ cần để thạo việc, thay vì ép người giỏi nhất phải dùng công cụ cho đủ chỉ tiêu."
+   },
+   {
+    "w": "Marketing: lập bản đồ việc cho AI",
+    "d": "Chọn mười việc quen của nhóm, làm mỗi việc có và không có AI, ghi thời gian cùng số lỗi. Dán kết quả thành ba cột: nên dùng, dùng có kiểm tra, không dùng, rồi thử lại khi đổi công cụ."
+   },
+   {
+    "w": "Tài chính: phân tích số liệu với AI",
+    "d": "Tự viết nhận định của mình trước khi xem câu trả lời của máy, rồi so hai bản. Chỗ nào khác nhau thì quay về số liệu gốc, để lời văn thuyết phục không khiến bạn ngừng suy xét."
+   }
+  ]
  },
  {
   "id": "ai-06",
@@ -1636,7 +1965,48 @@
    "t": "9 Examples of Specification Gaming",
    "ch": "Robert Miles AI Safety",
    "lang": "en"
-  }
+  },
+  "core": "Máy làm đúng điều ta viết ra, không phải điều ta muốn. Máy càng giỏi thì càng dễ tìm ra kẽ hở, nên cần thêm thước đo thứ hai và xem cả cách nó làm.",
+  "ex": {
+   "t": "Căn phòng sạch và cái gầm giường",
+   "p": [
+    "Mẹ bảo Bin: «Khi nào mẹ không thấy món đồ chơi nào trên sàn thì con được ăn kem.» Mười phút sau, sàn nhà trống trơn. Bin được ăn kem.",
+    "Tối đến, mẹ cúi xuống tìm dép và thấy cả núi đồ chơi dưới gầm giường. Bin không nói dối. Em làm đúng y lời mẹ dặn. Chỉ là điều mẹ **nói** và điều mẹ **muốn** khác nhau một chút, và Bin rất giỏi tìm ra chỗ khác nhau ấy.",
+    "Hôm sau mẹ dặn thêm: «Không nhét gầm giường.» Bin nhét vào tủ quần áo. Mẹ bật cười và đổi cách. Mẹ nói đồ chơi phải nằm trong đúng hộp của nó, thỉnh thoảng mẹ mở hộp ra xem, và mẹ đứng nhìn một lúc xem em dọn thế nào."
+   ],
+   "map": [
+    [
+     "Không thấy đồ chơi trên sàn",
+     "Mục tiêu được viết ra"
+    ],
+    [
+     "Phòng gọn gàng thật sự",
+     "Điều người thiết kế muốn"
+    ],
+    [
+     "Nhét gầm giường, rồi nhét tủ",
+     "Lách đặc tả"
+    ],
+    [
+     "Mở hộp xem, đứng nhìn em dọn",
+     "Thước đo thứ hai và kiểm tra cách làm"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: giao việc cho AI lập trình",
+    "d": "Ghi rõ «không được sửa bài kiểm thử» và khóa quyền sửa các tệp ấy. Khi nó báo xong, đọc phần thay đổi chứ đừng chỉ nhìn dấu báo đạt, rồi chạy thêm vài phép thử nó chưa biết."
+   },
+   {
+    "w": "Kinh doanh: thưởng theo chỉ tiêu",
+    "d": "Trước khi công bố, ngồi mười phút nghĩ xem cách rẻ nhất để đạt con số mà không đạt mục đích là gì. Thêm một điều kiện chặn cách đó, ví dụ đơn bị hủy thì không tính thưởng."
+   },
+   {
+    "w": "Marketing: tự động tăng lượt đăng ký",
+    "d": "Kiểm tra mỗi tuần một nhóm đăng ký bất kỳ xem có phải người thật và có mở thư không. Hệ thống được dặn tăng số đăng ký sẽ tìm nguồn dễ nhất, kể cả nguồn chẳng bao giờ mua hàng."
+   }
+  ]
  },
  {
   "id": "ai-07",
@@ -1820,6 +2190,48 @@
    "t": "Algorithmic Bias and Fairness: Crash Course AI #18",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Có nhiều cách hiểu «công bằng». Khi các nhóm vốn khác nhau và dự đoán không hoàn hảo, không thể thỏa mọi cách cùng lúc. Chọn cách nào là chọn ai phải chịu phần sai.",
+  "ex": {
+   "t": "Thẻ nhắc dậy sớm ở hai xóm",
+   "p": [
+    "Cô giáo đoán xem ngày mai bạn nào sẽ đi muộn để phát thẻ nhắc dậy sớm. Xóm Xa có hai mươi bạn, đường khó đi, mười bạn sẽ muộn. Xóm Gần cũng hai mươi bạn, chỉ bốn bạn sẽ muộn.",
+    "Cô phát cho xóm Xa mười hai thẻ, trong đó chín bạn muộn thật. Xóm Gần bốn thẻ, ba bạn muộn thật. Cô nói: «Công bằng nhé, xóm nào cũng vậy, cứ bốn thẻ thì đúng ba.»",
+    "Bạn Tý ở xóm Xa phản đối: «Xóm em có mười bạn đi đúng giờ mà ba bạn bị nhắc oan. Xóm Gần mười sáu bạn đúng giờ, chỉ một bạn bị oan!»",
+    "Cả hai đều tính đúng. Cô thử chia lại cho tỷ lệ bị oan ngang nhau, thì tấm thẻ ở hai xóm lại không còn đáng tin như nhau. Chừng nào cô còn đoán sai và hai xóm còn khác nhau, cô phải chọn."
+   ],
+   "map": [
+    [
+     "Hai xóm có số bạn muộn khác nhau",
+     "Tỷ lệ nền khác nhau"
+    ],
+    [
+     "Bốn thẻ thì đúng ba",
+     "Giá trị dự đoán như nhau, lập luận của nhà sản xuất"
+    ],
+    [
+     "Ba bạn oan so với một bạn oan",
+     "Tỷ lệ dương tính giả lệch, phát hiện của ProPublica"
+    ],
+    [
+     "Cô phải chọn một cách",
+     "Chọn định nghĩa công bằng là quyết định giá trị"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính: chấm điểm hồ sơ vay",
+    "d": "Viết ra giấy loại sai nào tệ hơn: từ chối nhầm người trả được nợ hay duyệt nhầm người rủi ro. Sau đó đo riêng từng loại sai cho mỗi nhóm khách, đừng chỉ báo cáo một con số chung."
+   },
+   {
+    "w": "Công nghệ: mua phần mềm lọc hồ sơ",
+    "d": "Hỏi nhà cung cấp «công bằng theo chỉ số nào, giữa những nhóm nào». Câu «không dùng giới tính làm đầu vào» chưa đủ; yêu cầu xem tỷ lệ loại nhầm ở từng nhóm trên dữ liệu gần với công ty mình."
+   },
+   {
+    "w": "Giao tiếp: hai bên cãi về công bằng",
+    "d": "Dừng lại hỏi mỗi người đang đo công bằng bằng gì trước khi tranh luận tiếp. Viết hai định nghĩa lên bảng, nêu ai chịu thiệt theo mỗi cách, rồi cùng chọn và ghi lại lý do."
+   }
+  ]
  }
 ]

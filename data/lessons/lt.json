@@ -191,7 +191,49 @@
    "t": "The Map of Quantum Physics",
    "ch": "Domain of Science",
    "lang": "en"
-  }
+  },
+  "core": "Thế giới nhỏ bé gồm ba tầng: hạt và lực, bốn quy tắc lượng tử, rồi mọi thứ mọc lên từ đó như hóa học, con chip, năng lượng hạt nhân.",
+  "ex": {
+   "t": "Hộp đồ chơi xếp hình của Bi",
+   "p": [
+    "Bi được tặng hộp xếp hình. Trong hộp có mảnh ghép và hai loại keo. Keo đỏ cực dính nhưng chạm sát mới ăn. Keo xanh yếu hơn mà kéo được từ xa.",
+    "Bi đổ ra ghép bừa thì hỏng. Chị chỉ tờ luật: mảnh chỉ được đặt đúng nấc, không đặt lưng chừng. Mỗi ô chỉ chứa một mảnh, ô thấp đầy thì phải lên ô cao.",
+    "Theo luật ấy, Bi ghép được cả xe, nhà, cầu. Trông chẳng giống nhau, nhưng đều từ một hộp, một tờ luật.",
+    "Hôm sau có người bán «mảnh ghép thần kỳ». Bi hỏi: «Nó là mảnh nào, dính bằng keo gì, theo luật nào?» Người ấy ấp úng. Bi không mua."
+   ],
+   "map": [
+    [
+     "Mảnh ghép, keo đỏ, keo xanh",
+     "Hạt, lực mạnh tầm ngắn, lực điện từ tầm xa"
+    ],
+    [
+     "Chỉ đặt đúng nấc",
+     "Lượng tử hóa: mức năng lượng rời rạc"
+    ],
+    [
+     "Mỗi ô một mảnh",
+     "Nguyên lý loại trừ"
+    ],
+    [
+     "Ba câu hỏi với người bán",
+     "Hỏi tầng, lực và quy tắc"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: đọc tin có chữ «lượng tử»",
+    "d": "Ghi cạnh bài báo ba dòng: chuyện này ở tầng nào, lực nào chi phối, quy tắc nào được dùng. Dòng nào bài báo không trả lời được thì đi hỏi nguồn trước khi chia sẻ."
+   },
+   {
+    "w": "Marketing: duyệt lời quảng cáo",
+    "d": "Yêu cầu nhóm sản phẩm chỉ ra chữ «lượng tử» ứng với linh kiện hay hiện tượng cụ thể nào. Nếu không chỉ ra được, hãy bỏ chữ ấy và nói thẳng công dụng đo được của sản phẩm."
+   },
+   {
+    "w": "Đầu tư: tìm hiểu công ty công nghệ",
+    "d": "Xếp sản phẩm của họ vào đúng tầng: con chip thông thường, năng lượng hạt nhân hay máy tính lượng tử. Mỗi tầng có độ chín khác nhau, nên đừng lấy thành tựu tầng này làm bằng chứng cho tầng kia."
+   }
+  ]
  },
  {
   "id": "lt-09",
@@ -386,7 +428,49 @@
    "t": "Photoelectric effect | Electronic structure of atoms | Chemistry | Khan Academy",
    "ch": "Khan Academy Organic Chemistry",
    "lang": "en"
-  }
+  },
+  "core": "Ánh sáng trao năng lượng theo từng gói. Gói đủ lớn mới bật được electron ra; nhiều gói nhỏ không góp lại được. Sáng hơn chỉ là nhiều gói hơn.",
+  "ex": {
+   "t": "Máy bán kẹo chỉ nhận một đồng xu",
+   "p": [
+    "Trước cổng trường có cái máy bán kẹo khó tính. Mỗi lượt máy chỉ nhận đúng một đồng xu, và đồng ấy phải từ 5 nghìn trở lên.",
+    "Tí có cả túi xu 1 nghìn. Tí nhét liền một trăm đồng. Máy nhả ra hết, chẳng được viên nào. Tí kêu: «Tớ nhiều tiền thế cơ mà!» Máy không cộng dồn, nên nhiều cũng vô ích.",
+    "Na chỉ có một đồng 10 nghìn. Bỏ vào, kẹo rơi ra ngay, máy còn trả lại 5 nghìn tiền thừa.",
+    "Bạn khác mang mười đồng 10 nghìn thì được mười viên. Kẹo nhiều hơn, nhưng tiền thừa mỗi lượt vẫn là 5 nghìn. Muốn thừa nhiều hơn, phải dùng đồng xu to hơn."
+   ],
+   "map": [
+    [
+     "Một đồng xu",
+     "Một photon mang năng lượng theo tần số"
+    ],
+    [
+     "Giá 5 nghìn",
+     "Công thoát của kim loại"
+    ],
+    [
+     "Trăm đồng 1 nghìn vẫn vô ích",
+     "Ánh sáng đỏ rất mạnh không bật được electron"
+    ],
+    [
+     "Tiền thừa mỗi lượt",
+     "Động năng của electron bật ra"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: chọn nguồn sáng, cảm biến",
+    "d": "Tách hai thông số khi đọc bảng kỹ thuật: bước sóng cho biết mỗi photon mang bao nhiêu năng lượng, cường độ cho biết có bao nhiêu photon. Sai bước sóng thì tăng độ sáng cũng không cứu được."
+   },
+   {
+    "w": "Truyền thông: viết về bức xạ",
+    "d": "Trả lời đủ hai câu trước khi viết chữ «mạnh»: nhiều photon hay mỗi photon mang nhiều năng lượng. Rồi chọn từ cho đúng, để người đọc không nhầm đèn sáng rực với tia tử ngoại yếu."
+   },
+   {
+    "w": "Kinh doanh: dùng cụm «bước nhảy lượng tử»",
+    "d": "Thay cụm ấy trong bài trình bày bằng con số cụ thể về mức tăng. Trong vật lý, bước nhảy lượng tử là thay đổi rất nhỏ theo nấc, nên dùng để khoe đột phá là nói ngược."
+   }
+  ]
  },
  {
   "id": "lt-01",
@@ -562,13 +646,54 @@
    "t": "How Electron Spin Makes Matter Possible",
    "ch": "PBS Space Time",
    "lang": "en"
-  }
+  },
+  "core": "Nguyên tử không rỗng như căn phòng trống: đám mây electron trải khắp nó. Vật rắn chắc vì lực điện cộng với luật hai electron không được chung một trạng thái.",
+  "ex": {
+   "t": "Khán đài kín chỗ",
+   "p": [
+    "Trường mở hội, khán đài có luật: mỗi ghế đúng một người. Hàng thấp dễ ngồi nên đầy trước, ai đến sau phải leo lên hàng cao.",
+    "Lớp 5B kéo tới, muốn chen hết vào khu của lớp 5A. Nhưng ghế thấp đã kín. Muốn vào thêm, phải có người trèo lên tận hàng trên cùng, mệt bở hơi tai. Đẩy thêm một chút là tốn thêm bao nhiêu sức. Thế là lớp 5B bị chặn lại, dù trước mặt chẳng có bức tường nào.",
+    "Dũng bảo: «Tại các bạn ghét ngồi sát nhau nên đẩy ra thôi.» Cô lắc đầu: «Có đẩy nhau thật. Nhưng nếu không có luật mỗi ghế một người, ai cũng dồn xuống hàng thấp thì khán đài đông mấy cũng bị ép lại được.»"
+   ],
+   "map": [
+    [
+     "Mỗi ghế đúng một người",
+     "Nguyên lý loại trừ Pauli"
+    ],
+    [
+     "Phải trèo lên hàng cao, tốn sức",
+     "Electron bị đẩy lên năng lượng cao hơn"
+    ],
+    [
+     "Lớp 5B bị chặn lại",
+     "Mặt ghế đỡ người, vật chất chiếm chỗ"
+    ],
+    [
+     "Chỉ ghét ngồi sát là chưa đủ",
+     "Lực đẩy tĩnh điện một mình không đủ"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: dùng ẩn dụ để giải thích",
+    "d": "Viết thêm một câu sau mỗi ẩn dụ: nó đúng ở điểm nào, sai ở điểm nào. Với «nguyên tử rỗng», nói rõ chỉ đúng khi so kích thước hạt nhân, không đúng cho đám mây electron."
+   },
+   {
+    "w": "Kinh doanh: xét lời giải thích hợp lý",
+    "d": "Chọn một lý do cả nhóm vẫn tin về việc doanh số giảm, rồi thử chứng minh bằng số liệu. Nếu lý do ấy một mình không đủ tạo ra kết quả, hãy tìm phần còn thiếu."
+   },
+   {
+    "w": "Công nghệ: vì sao vật liệu khác nhau",
+    "d": "Hỏi electron trong vật liệu được xếp ra sao khi học về chip hay vỏ máy. Độ cứng, màu sắc, khả năng dẫn điện đều nối về cách xếp ấy, nên học một gốc sẽ hiểu nhiều ngọn."
+   }
+  ]
  },
  {
   "id": "lt-02",
   "dom": "lt",
   "title": "Thí nghiệm hai khe: «đo» là gì nếu không cần ai đứng nhìn?",
-  "q": "Bắn từng hạt một qua hai khe vẫn thu được vân giao thoa; hễ có cách biết hạt qua khe nào thì vân biến mất. Trong câu chuyện ấy, cái gì thực sự đóng vai «người quan sát»?",
+  "q": "Bắn từng hạt một qua hai khe vẫn thu được vân giao thoa; càng có cách biết hạt qua khe nào thì vân càng mờ, biết chắc thì vân mất hẳn. Trong câu chuyện ấy, cái gì thực sự đóng vai «người quan sát»?",
   "lv": 1,
   "secs": [
    {
@@ -743,7 +868,48 @@
    "t": "Single Photon Interference",
    "ch": "Veritasium",
    "lang": "en"
-  }
+  },
+  "core": "Từng hạt đi qua hai khe vẫn tích thành vân sáng tối. Vân mờ dần khi dấu vết về đường đi lọt ra môi trường, dù không có ai đứng nhìn.",
+  "ex": {
+   "t": "Hai cửa nước và đàn vịt",
+   "p": [
+    "Bờ ao có hai cửa nước nhỏ. Sóng qua hai cửa rồi gặp nhau. Có chỗ sóng dâng cao gấp đôi, có chỗ nước đứng im, vì sóng bên này lên đúng lúc bên kia xuống. Bịt một cửa lại, chỗ đứng im lại nhấp nhô.",
+    "Rồi vài chú vịt bơi quanh một cửa, làm sóng ở đó lệch nhịp. Chỗ nước đứng im bắt đầu mờ đi. Càng nhiều vịt càng mờ, đến lúc mất hẳn. Lúc ấy chẳng có ai đứng trên bờ. Không phải mắt người làm sóng đổi, mà là đàn vịt.",
+    "Thế giới tí hon còn lạ hơn cái ao. Ở đó, mỗi lần thả chỉ hiện đúng một chấm nhỏ. Thả thật nhiều lần, các chấm mới xếp thành những dải giống hình sóng gặp nhau."
+   ],
+   "map": [
+    [
+     "Chỗ nước đứng im",
+     "Vân tối: hai biên độ triệt tiêu nhau"
+    ],
+    [
+     "Đàn vịt làm lệch nhịp",
+     "Môi trường gây mất kết hợp"
+    ],
+    [
+     "Càng nhiều vịt càng mờ",
+     "Vân mờ dần theo thông tin rò ra"
+    ],
+    [
+     "Không ai đứng trên bờ",
+     "Đo không cần ý thức quan sát"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tâm lý: câu «suy nghĩ tạo thực tại»",
+    "d": "Hỏi lại người nói: «người quan sát» trong thí nghiệm là gì? Câu trả lời là vài photon hay phân tử khí. Suy nghĩ tích cực có ích hay không thì cần bằng chứng tâm lý riêng, đừng mượn vật lý."
+   },
+   {
+    "w": "Công nghệ: tin về máy tính lượng tử",
+    "d": "Tìm trong bài viết xem qubit giữ được trạng thái bao lâu và được cách ly thế nào. Thông tin rò ra môi trường làm hỏng phép tính, nên con số ấy quan trọng không kém số lượng qubit."
+   },
+   {
+    "w": "Truyền thông: kể lại một thí nghiệm",
+    "d": "Chia bài thành ba đoạn: máy đo thấy gì, lý thuyết tính ra sao, người ta diễn giải thế nào. Câu «hạt ở hai nơi cùng lúc» đặt ở đoạn thứ ba và ghi rõ là cách nói."
+   }
+  ]
  },
  {
   "id": "lt-03",
@@ -926,7 +1092,49 @@
    "t": "The more general uncertainty principle, regarding Fourier transforms",
    "ch": "3Blue1Brown",
    "lang": "en"
-  }
+  },
+  "core": "Bất định không phải do đo vụng làm nhiễu. Bản thân trạng thái không thể có cả vị trí và động lượng cùng sắc nét, giống âm thanh không thể vừa cực ngắn vừa có cao độ rõ.",
+  "ex": {
+   "t": "Tiếng tách và tiếng đàn ngân",
+   "p": [
+    "Trong giờ nhạc, cô đố lớp nhắm mắt nghe rồi trả lời hai câu: tiếng ấy vang lên lúc nào, và là nốt gì.",
+    "Cô kéo một nốt đàn thật dài. Cả lớp đồng thanh: «Nốt La!» Còn lúc nào ư? Nó kéo dài mãi, chẳng chỉ được vào một khoảnh khắc nào.",
+    "Cô gõ thước đánh «tách». Ai cũng chỉ đúng lúc. Nhưng nốt gì thì chịu.",
+    "Phúc nói: «Tại tai mình kém. Mua máy thu xịn là biết cả hai!» Cô lắc đầu: «Máy xịn mấy cũng thế thôi. Tiếng tách ngắn quá, trong nó trộn đủ thứ nốt, đâu có một nốt để mà tìm. Muốn rõ nốt thì tiếng phải kéo dài, mà kéo dài thì không còn là một khoảnh khắc nữa.»"
+   ],
+   "map": [
+    [
+     "Đúng lúc nào",
+     "Vị trí của hạt"
+    ],
+    [
+     "Nốt gì",
+     "Động lượng của hạt"
+    ],
+    [
+     "Máy xịn mấy cũng thế",
+     "Không dụng cụ nào giảm được bất định"
+    ],
+    [
+     "«Tại tai mình kém»",
+     "Hiểu lầm: bất định do phép đo gây nhiễu"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Quản trị: đo hiệu suất nhân viên",
+    "d": "Gọi đúng tên hiện tượng: nhân viên đổi cách làm vì biết bị đo là hiệu ứng người quan sát. Giảm nó bằng cách đo gọn, báo trước mục đích, dùng số liệu sẵn có, đừng viện vật lý để bỏ cuộc."
+   },
+   {
+    "w": "Marketing: hỏi ý kiến khách hàng",
+    "d": "Thiết kế khảo sát sao cho câu hỏi ít gợi ý câu trả lời, rồi so với hành vi mua thật. Nhiễu ở đây do cách hỏi, nên sửa cách hỏi là bớt được, khác hẳn bất định lượng tử."
+   },
+   {
+    "w": "Công nghệ: xử lý âm thanh, tín hiệu",
+    "d": "Chọn trước điều cần rõ hơn: thời điểm hay tần số. Đoạn phân tích ngắn cho thời điểm rõ, đoạn dài cho tần số rõ. Đừng đi tìm bộ lọc cho cả hai cùng sắc nét tuyệt đối."
+   }
+  ]
  },
  {
   "id": "lt-10",
@@ -1122,7 +1330,49 @@
    "t": "Nuclear Physics: Crash Course Physics #45",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Trong hạt nhân, lực hút chỉ nối hàng xóm, lực đẩy lan khắp nơi. Hạt nhân cỡ sắt bền nhất, nên ghép hạt nhẹ hay tách hạt nặng về phía đó đều tỏa năng lượng.",
+  "ex": {
+   "t": "Những vòng tròn nắm tay trên sân",
+   "p": [
+    "Giờ thể dục, các bạn nắm tay thành cụm cho khỏi ngã. Mỗi bạn chỉ nắm được bạn đứng sát mình. Nhưng bạn nào cũng đeo một cái loa ồn, cả cụm đều phải nghe.",
+    "Cụm ba bạn thì ít tay để nắm, ai cũng phải gồng. Cụm một trăm bạn thì tay nắm đủ rồi, nhưng trăm cái loa ầm ĩ, ai cũng muốn chạy, lại phải gồng. Cụm vừa vừa là dễ chịu nhất.",
+    "Thầy cho mấy cụm bé nhập lại. Các bạn đỡ phải gồng, còn dư sức reo hò. Thầy tách cụm khổng lồ làm đôi. Lạ chưa, các bạn cũng đỡ gồng, cũng dư sức reo hò!",
+    "Một bên nhập, một bên tách, nhưng cả hai đều tiến về cỡ vừa."
+   ],
+   "map": [
+    [
+     "Chỉ nắm tay bạn đứng sát",
+     "Lực hạt nhân mạnh, tầm rất ngắn"
+    ],
+    [
+     "Loa cả cụm đều nghe",
+     "Lực đẩy điện giữa mọi proton"
+    ],
+    [
+     "Cụm vừa dễ chịu nhất",
+     "Vùng sắt, liên kết chặt nhất"
+    ],
+    [
+     "Dư sức reo hò",
+     "Năng lượng tỏa ra khi tới gần vùng sắt"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: đọc tin nhiệt hạch «có lãi»",
+    "d": "Kiểm tra năng lượng thu được đang so với cái gì: laser chạm bia hay toàn bộ điện mà cơ sở tiêu thụ. Ghi rõ mốc so sánh trong bài, vì hai cách tính cho cảm giác rất khác nhau."
+   },
+   {
+    "w": "Đầu tư: xem dự án năng lượng mới",
+    "d": "Hỏi dự án dùng phân hạch hay nhiệt hạch và đã phát điện thật chưa. Tách kết quả trong phòng thí nghiệm khỏi nhà máy bán được điện, rồi ghi các bước kỹ thuật còn thiếu trước khi tin vào thời hạn."
+   },
+   {
+    "w": "Giao tiếp: người nhà lo về «phóng xạ»",
+    "d": "Hỏi cùng họ hai điều thay vì trấn an chung chung: chất gì, chu kỳ bán rã bao lâu. Với cùng số hạt nhân, chu kỳ ngắn thì mạnh nhưng chóng hết, chu kỳ rất dài thì yếu mà dai dẳng."
+   }
+  ]
  },
  {
   "id": "lt-04",
@@ -1301,7 +1551,49 @@
    "t": "Quantum Tunneling Explained | Perimeter Institute for Theoretical Physics",
    "ch": "Perimeter Institute for Theoretical Physics",
    "lang": "en"
-  }
+  },
+  "core": "Hạt tí hon có xác suất nhỏ lọt qua hàng rào mà nó không đủ sức vượt. Hàng rào dày thêm chút ít thì xác suất tụt rất nhanh; nhờ thế flash giữ được dữ liệu.",
+  "ex": {
+   "t": "Trò chơi qua cửa bằng đồng xu",
+   "p": [
+    "Hội chợ có trò qua cửa. Trước mỗi lớp cửa, bạn tung đồng xu một lần: ngửa thì qua, sấp thì quay về chỗ cũ.",
+    "Một lớp cửa thì cứ hai bạn có một bạn qua. Mười lớp thì cả nghìn bạn mới có chừng một bạn. Hai mươi lớp thì cả triệu bạn mới có một. Thêm có mấy lớp cửa mà khó hơn khủng khiếp!",
+    "Nhưng nếu người chơi đông không đếm xuể, ngày nào cũng có vài bạn qua lọt. Bạn nào qua được cũng chẳng mệt hơn, vẫn khỏe y như lúc đầu.",
+    "Chú chủ trò cười: «Muốn cho người ra, chú tháo bớt cửa. Muốn giữ người lại, chú lắp thêm cửa. Lâu lâu vẫn có bạn lọt, nhưng hiếm lắm.»"
+   ],
+   "map": [
+    [
+     "Thêm vài lớp cửa, khó gấp nghìn lần",
+     "Xác suất giảm theo hàm mũ với bề dày"
+    ],
+    [
+     "Người chơi đông không đếm xuể",
+     "Vô số va chạm proton trong Mặt Trời"
+    ],
+    [
+     "Qua cửa vẫn khỏe như cũ",
+     "Hạt giữ nguyên năng lượng, không vay"
+    ],
+    [
+     "Tháo cửa, lắp cửa",
+     "Ghi xóa và giữ dữ liệu trong flash"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: cất ảnh, tài liệu quan trọng",
+    "d": "Sao lưu ra ít nhất hai loại phương tiện, đừng chỉ để trong một USB cất ngăn kéo. Hẹn lịch mở kiểm tra định kỳ, vì electron trong ô nhớ có thể rò dần khi để lâu không cấp điện."
+   },
+   {
+    "w": "Tài chính: hiểu phép tính lãi kép",
+    "d": "Lập bảng tính với hai mức lãi hay phí chỉ chênh nhau chút ít, rồi kéo dài nhiều năm. Nhìn khoảng cách ở cuối bảng để thấy vì sao trực giác cộng đều hay đoán sai quan hệ theo hàm mũ."
+   },
+   {
+    "w": "Marketing: chuỗi bước mua hàng",
+    "d": "Đếm số bước khách phải qua và tỉ lệ còn lại sau mỗi bước, rồi nhân các tỉ lệ với nhau. Bỏ thử một bước thừa và đo lại, vì mỗi bước đều cắt bớt một phần số khách còn lại."
+   }
+  ]
  },
  {
   "id": "lt-05",
@@ -1489,7 +1781,48 @@
    "t": "Quantum Entanglement & Spooky Action at a Distance",
    "ch": "Veritasium",
    "lang": "en"
-  }
+  },
+  "core": "Hai hạt rối ăn khớp với nhau hơn mức mọi đáp án soạn sẵn cho phép. Nhưng mỗi bên chỉ thấy kết quả ngẫu nhiên, nên không thể dùng để gửi tin.",
+  "ex": {
+   "t": "Hai phòng thi và cặp xúc xắc lạ",
+   "p": [
+    "Lan và Long ngồi hai phòng, không nói được với nhau. Cô vào mỗi phòng, chọn hỏi một trong hai câu, chỉ đáp «có» hoặc «không». Luật chấm oái oăm: soạn sẵn đáp án kiểu gì thì trong bốn cặp câu hỏi cũng sai ít nhất một cặp.",
+    "Hai bạn soạn đủ cách, điểm vẫn không vượt được mức ấy. Rồi có cặp xúc xắc lạ. Mỗi bạn lắc một viên theo câu cô hỏi rồi đáp theo nó. Chơi thật nhiều ván, điểm vượt mức kia, dù chưa phải ván nào cũng đúng.",
+    "Long mừng: «Vậy tớ dùng xúc xắc nhắn tin cho Lan!» Nhưng viên của Long ra «có» hay «không» hoàn toàn may rủi, Long chẳng chọn được. Lan nhìn viên của mình cũng chỉ thấy may rủi. Phải đem hai cuốn sổ ra so mới thấy chúng khớp nhau."
+   ],
+   "map": [
+    [
+     "Đáp án soạn sẵn luôn sai một cặp",
+     "Giới hạn Bell cho biến ẩn định xứ"
+    ],
+    [
+     "Xúc xắc lạ vượt mức ấy",
+     "Hạt rối vi phạm bất đẳng thức Bell"
+    ],
+    [
+     "Long không chọn được kết quả",
+     "Không gửi được tin qua rối"
+    ],
+    [
+     "So sổ mới thấy khớp",
+     "Phải dùng kênh liên lạc thông thường"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: gặp quảng cáo «chữa lành lượng tử»",
+    "d": "Hỏi sản phẩm có đòi truyền tác động từ xa qua rối hay không. Nếu có, lời ấy trái với định lý không truyền tin, nên đừng nhận quảng bá và đừng mua."
+   },
+   {
+    "w": "Công nghệ: tìm hiểu đường truyền bảo mật",
+    "d": "Hỏi nhà cung cấp cách phát hiện nghe lén: họ có đo mức vi phạm Bell không, và phần liên lạc thông thường được xác thực thế nào. Rối giúp kiểm tra đường truyền, không thay cho kênh gửi tin."
+   },
+   {
+    "w": "Kinh doanh: hai số liệu cùng lên xuống",
+    "d": "Liệt kê ba khả năng trước khi kết luận: có nguyên nhân chung, có trao đổi thông tin, hoặc trùng hợp. Trong đời thường thường gặp nguyên nhân chung, nên kiểm tra nó trước và đừng viện đến rối lượng tử."
+   }
+  ]
  },
  {
   "id": "lt-06",
@@ -1675,7 +2008,49 @@
    "t": "But what is quantum computing?  (Grover's Algorithm)",
    "ch": "3Blue1Brown",
    "lang": "en"
-  }
+  },
+  "core": "Máy tính lượng tử không thử hết đáp án rồi chọn. Nó làm đáp án sai triệt tiêu, đáp án đúng nổi lên, chỉ lợi lớn ở vài loại bài toán, và còn bị lỗi cản trở.",
+  "ex": {
+   "t": "Hộp thăm biết rung theo nhịp",
+   "p": [
+    "Lớp có một hộp thăm kỳ lạ chứa mọi đáp án, nhưng mỗi lần chỉ rút được một lá. Tin reo lên: «Có đủ đáp án rồi, thế là biết hết!» Tin rút liền, trúng ngay lá sai. Có đủ mà rút bừa thì vẫn là may rủi.",
+    "Cô chỉ cách khác: đừng rút vội, hãy rung hộp theo nhịp. Rung đúng nhịp thì lá sai mờ dần, lá đúng đậm dần. Lúc ấy mới rút thì dễ trúng.",
+    "Có câu đố chứa quy luật ẩn, tìm được nhịp rất hay nên chỉ rung ít lần. Có câu đố chẳng có quy luật gì, vẫn phải rung khá nhiều, chỉ đỡ hơn mò từng lá.",
+    "Khổ nỗi, ai đi ngang va vào bàn là nhịp hỏng. Cả lớp phải cử nhiều bạn đứng giữ cho một chiếc hộp."
+   ],
+   "map": [
+    [
+     "Rút bừa vẫn may rủi",
+     "Đo chồng chập chỉ được một kết quả ngẫu nhiên"
+    ],
+    [
+     "Rung cho lá sai mờ, lá đúng đậm",
+     "Giao thoa của các biên độ"
+    ],
+    [
+     "Câu đố có hoặc không có quy luật",
+     "Thuật toán Shor và thuật toán Grover"
+    ],
+    [
+     "Nhiều bạn giữ một chiếc hộp",
+     "Nhiều qubit vật lý cho một qubit logic"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Đầu tư: thông cáo «đột phá lượng tử»",
+    "d": "Ghi ra bốn điều: bài toán gì, qubit vật lý hay logic, so với thuật toán thường nào, đã bình duyệt chưa. Thiếu điều nào thì coi là chưa biết, đừng lấp bằng lời hứa của công ty."
+   },
+   {
+    "w": "AI: lời hứa tăng tốc mọi thứ",
+    "d": "Hỏi người nói bài toán cụ thể có cấu trúc nào để khai thác. Với tìm kiếm không có cấu trúc, mức lợi đã bị chặn ở bậc hai, nên lời hứa nhanh hơn theo hàm mũ là không có cơ sở."
+   },
+   {
+    "w": "Quản trị: lập kế hoạch công nghệ",
+    "d": "Dành công sức cho việc kiểm kê mật mã đang dùng trước khi nghĩ tới mua hay thuê máy lượng tử. Giao một người theo dõi tin về tỉ lệ lỗi và qubit logic, mỗi năm cập nhật một lần."
+   }
+  ]
  },
  {
   "id": "lt-07",
@@ -1863,6 +2238,47 @@
    "t": "What makes quantum computers SO powerful?",
    "ch": "Veritasium",
    "lang": "en"
-  }
+  },
+  "core": "Kẻ gian có thể chép dữ liệu khóa hôm nay, chờ máy lượng tử mở sau này. Thời gian cần giữ kín cộng thời gian đổi khóa mà dài hơn thời gian chờ ấy thì đã muộn.",
+  "ex": {
+   "t": "Cuốn nhật ký viết bằng mật mã",
+   "p": [
+    "Vy viết nhật ký bằng mật mã tự chế. Cu Tèo nghịch ngợm chưa giải được, nhưng đã lén chụp lại từng trang. Tèo cười: «Để dành! Mấy năm nữa tớ học giỏi, tớ sẽ giải.»",
+    "Vy nghĩ: «Chừng nào Tèo giải được thì mình đổi mật mã.» Chị Vy bảo thế là trễ. Bí mật này Vy muốn giữ 5 năm. Đổi sang mật mã mới và tập cho quen mất 2 năm. Cộng lại là 7. Mà có khi chỉ 6 năm là Tèo giải được. Những trang Tèo đã chụp thì đâu đòi lại được.",
+    "Vy bèn đổi ngay, bắt đầu từ chuyện cần giữ kín lâu nhất. Vì mật mã mới chưa ai thử phá nhiều, Vy khóa hai lớp: cả kiểu cũ lẫn kiểu mới."
+   ],
+   "map": [
+    [
+     "Tèo chụp trang để dành",
+     "Thu trước, giải sau"
+    ],
+    [
+     "5 năm cộng 2 năm lớn hơn 6 năm",
+     "Bất đẳng thức Mosca: x + y > z"
+    ],
+    [
+     "Mật mã mới của Vy",
+     "Mật mã hậu lượng tử, chạy trên máy thường"
+    ],
+    [
+     "Khóa hai lớp cũ và mới",
+     "Triển khai lai (hybrid)"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: bảo vệ hồ sơ khách hàng",
+    "d": "Lập bảng các loại dữ liệu cần giữ kín hơn mười năm, ghi nơi lưu và kênh truyền của từng loại. Đưa nhóm này lên đầu danh sách chuyển đổi, vì bị chép hôm nay là không đòi lại được."
+   },
+   {
+    "w": "Công nghệ: mua phần mềm dùng nhiều năm",
+    "d": "Đưa vào yêu cầu mua hàng hai câu: có lộ trình hỗ trợ ML-KEM, ML-DSA không, và có thay được thuật toán mà không phải làm lại hệ thống không. Giữ thư viện mật mã luôn cập nhật."
+   },
+   {
+    "w": "Tài chính: hồ sơ thuế cá nhân",
+    "d": "Cập nhật trình duyệt, hệ điều hành trên máy dùng để nộp và lưu hồ sơ. Bớt gửi bản chụp giấy tờ qua nhiều kênh, vì mỗi bản sao thừa là thêm một chỗ có thể bị cất giữ chờ giải."
+   }
+  ]
  }
 ]

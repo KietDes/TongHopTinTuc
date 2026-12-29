@@ -180,7 +180,49 @@
    "t": "Marketing căn bản - Chuong 1 - Tiet 2 & 3 - Đại học Luật - Tp. Hồ Chí Minh",
    "ch": "Trường Đại Học Luật TPHCM - Học liệu mở",
    "lang": "vi"
-  }
+  },
+  "core": "Marketing là một vòng nối nhau: hiểu khách, chọn nhóm phục vụ, làm sản phẩm với giá và nơi bán phù hợp, truyền thông rồi đo lại. Quảng cáo chỉ là một mắt xích.",
+  "ex": {
+   "t": "Quầy nước chanh ở hội trường",
+   "p": [
+    "Tổ của Tí bán nước chanh ở hội trường. Ngày đầu chỉ bán được năm cốc. Tí nói ngay: «Tại áp phích nhỏ quá, vẽ to lên!». Áp phích to gấp đôi, vẫn chỉ bán được sáu cốc.",
+    "Bạn Hoa đi hỏi mọi người. Hóa ra ai cũng biết có nước chanh rồi. Nhưng quầy nằm tít góc sân, còn các bạn đá bóng khát nhất thì ở đầu kia. Các bạn ấy lại muốn cốc to, ít ngọt.",
+    "Cả tổ dời quầy ra cạnh sân bóng, rót cốc to, bớt đường, tính giá vừa túi tiền học sinh. Áp phích giờ viết: «Đá xong, uống ngay!». Hôm ấy bán được bốn mươi cốc.",
+    "Cuối ngày, Hoa ghi lại ai mua, ai chê, để ngày mai làm tốt hơn."
+   ],
+   "map": [
+    [
+     "Hoa đi hỏi ai khát, muốn gì",
+     "Khối hiểu thị trường"
+    ],
+    [
+     "Chọn phục vụ các bạn đá bóng",
+     "Khối chọn nơi cạnh tranh"
+    ],
+    [
+     "Cốc to, giá vừa, cạnh sân, áp phích",
+     "4P: sản phẩm, giá, phân phối, xúc tiến"
+    ],
+    [
+     "Ghi lại để mai làm tốt hơn",
+     "Khối đo và điều chỉnh, tạo thành vòng lặp"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: doanh số đang yếu",
+    "d": "Kiểm tra lần lượt bốn chỗ trước khi chi thêm cho quảng cáo: sản phẩm có đúng nhu cầu không, giá có lệch không, hàng có mặt nơi khách mua không, khách có biết đến không. Chỉ trường hợp cuối mới giải được bằng quảng cáo."
+   },
+   {
+    "w": "Công nghệ: ra mắt ứng dụng mới",
+    "d": "Phỏng vấn người dùng trước khi viết tính năng, rồi chọn một nhóm cụ thể để phục vụ. Kiểm tra giá, kho tải và lời giới thiệu có cùng phù hợp với nhóm ấy không, vì một thành phần lệch có thể làm hỏng phần còn lại."
+   },
+   {
+    "w": "Tài chính: đọc kế hoạch doanh thu",
+    "d": "Tách mục tiêu doanh thu thành ba phần: số người mua, số lần mua và giá trị mỗi lần. Hỏi mỗi khoản chi marketing dự định tác động vào phần nào, để phát hiện khoản chi không gắn với phần nào cả."
+   }
+  ]
  },
  {
   "id": "mk-09",
@@ -364,7 +406,49 @@
    "t": "Lecture 40: Customer-based Brand Equity -1",
    "ch": "IIT Roorkee July 2018",
    "lang": "en"
-  }
+  },
+  "core": "Thương hiệu nằm trong trí nhớ người mua: có biết tên không và nhớ đến điều gì. Sự quen thuộc giúp chọn nhanh, nhưng đôi khi làm ta bỏ qua món tốt hơn.",
+  "ex": {
+   "t": "Hộp bánh Gấu Vàng và hai cái đĩa",
+   "p": [
+    "Mẹ nhờ Mai mua bánh quy. Trên kệ có mười loại. Mai lấy ngay hộp Gấu Vàng trong ba giây, vì hộp này Tết nào bà cũng bày. Mai chẳng nhìn chín loại kia.",
+    "Hôm sau, anh Hai bày trò. Anh để bánh Gấu Vàng và một loại bánh lạ lên hai cái đĩa trơn, không cho ai biết tên. Cả nhà nếm rồi chọn: bánh lạ ngon hơn!",
+    "Anh làm lại, lần này đặt vỏ hộp bên cạnh từng đĩa. Bánh y như cũ, vậy mà nhiều người lại đổi ý: «Gấu Vàng vẫn ngon nhất, ăn vào là nhớ Tết».",
+    "Cái làm họ đổi ý không nằm trong bánh. Nó nằm trong đầu mỗi người, từ những cái Tết đã qua. Mai nghĩ: «Mua bánh thì chọn cho nhanh cũng được, chứ mua xe đạp thì mình phải thử vài cái»."
+   ],
+   "map": [
+    [
+     "Mai lấy hộp quen trong ba giây",
+     "Nhận biết là lối tắt khi chọn"
+    ],
+    [
+     "Nhớ Tết khi thấy Gấu Vàng",
+     "Liên tưởng thương hiệu trong trí nhớ"
+    ],
+    [
+     "Thêm vỏ hộp, mọi người đổi ý",
+     "Tài sản thương hiệu: phần chênh do cái tên"
+    ],
+    [
+     "Bánh lạ ngon hơn nhưng bị bỏ qua",
+     "Cái giá của lối tắt quen thuộc"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: đo sức mạnh thương hiệu",
+    "d": "Cho hai nhóm khách tương tự xem cùng một sản phẩm, cùng mức giá, một nhóm thấy tên và một nhóm không. So mức sẵn lòng mua của hai nhóm. Khoảng chênh là phần cái tên đang đóng góp, dùng để theo dõi qua thời gian."
+   },
+   {
+    "w": "Công nghệ: chọn phần mềm cho công ty",
+    "d": "Viết tiêu chí trước khi xem tên nhà cung cấp, rồi cho nhóm dùng thử ít nhất ba công cụ, có cả tên lạ. Với quyết định lớn, đừng để cái tên quen thay cho việc so sánh chất lượng thật."
+   },
+   {
+    "w": "Kinh doanh: đặt thông điệp cho quán nhỏ",
+    "d": "Chọn một tình huống mua cụ thể, chẳng hạn bữa trưa ngày mưa, rồi nhắc tên quán gắn với đúng tình huống đó. Giữ màu sắc và biển hiệu nhất quán, để khách dễ nhận ra và nhớ đến quán vào lúc cần."
+   }
+  ]
  },
  {
   "id": "mk-01",
@@ -533,7 +617,49 @@
     "Phân biệt giá trị trên từng khách với nguồn gốc tăng trưởng thị phần.",
     "Chỉ ra giới hạn: quy luật là mô tả thống kê, có ngoại lệ như thương hiệu ngách."
    ]
-  }
+  },
+  "core": "Trong cùng ngành, thương hiệu lớn hơn chủ yếu vì có nhiều người mua hơn, còn mức trung thành chỉ nhỉnh hơn chút ít. Quy luật này có ngoại lệ và không tự chỉ cách chi tiền.",
+  "ex": {
+   "t": "Hai xe bánh mì đầu phố",
+   "p": [
+    "Đầu phố có hai xe bánh mì. Xe bác Lớn có một trăm khách, mỗi người mua chừng mười lần một tháng. Xe cô Út có ba mươi khách, mỗi người mua chừng chín lần.",
+    "Cô Út buồn: «Khách không yêu mình bằng bác Lớn». Cô làm thẻ: mua mười ổ tặng một. Cuối tháng, người nhận bánh tặng toàn là khách sáng nào cũng ghé sẵn. Cô tặng nhiều bánh mà số bánh bán ra gần như không đổi.",
+    "Con gái cô chỉ vào sổ: «Mẹ ơi, chín với mười có khác mấy đâu. Khác nhất là **ba mươi** với **một trăm** người!».",
+    "Thế là cô đẩy xe thêm sang cổng xóm bên, nơi nhiều người chưa biết đến cô. Có người cả tháng chỉ mua một hai ổ, nhưng gộp lại thì số bánh bán ra tăng hẳn."
+   ],
+   "map": [
+    [
+     "Ba mươi khách so với một trăm",
+     "Độ thâm nhập chênh nhau nhiều"
+    ],
+    [
+     "Chín lần so với mười lần",
+     "Mức trung thành chênh nhau ít"
+    ],
+    [
+     "Thẻ tặng rơi vào khách vẫn mua sẵn",
+     "Hạn chế của chương trình khách thân thiết"
+    ],
+    [
+     "Người cả tháng mua một hai ổ",
+     "Người mua nhẹ cộng lại thành đáng kể"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: đọc báo cáo thương hiệu",
+    "d": "Đặt số người mua và tần suất mua của mình cạnh các đối thủ. Nếu tần suất chỉ thấp hơn chút ít như thường thấy ở thương hiệu nhỏ, đừng vội kết luận khách kém gắn bó. Xem lại cách để nhiều người biết và mua được hơn."
+   },
+   {
+    "w": "Công nghệ: dịch vụ thuê bao",
+    "d": "Theo dõi riêng tỷ lệ khách rời bỏ, vì với thuê bao dài hạn, mất khách tác động thẳng vào lợi nhuận. Đặt cạnh đó số khách mới mỗi tháng, để biết tăng trưởng đến từ nguồn nào thay vì chỉ nhìn một con số chung."
+   },
+   {
+    "w": "Đầu tư: đọc báo cáo công ty",
+    "d": "Tìm xem doanh thu tăng nhờ thêm người mua hay nhờ khách cũ mua nhiều hơn, rồi so với đối thủ cùng ngành. Đây là câu hỏi để hiểu doanh nghiệp, không phải tín hiệu mua bán. Nhớ rằng thương hiệu ngách có thể lệch quy luật."
+   }
+  ]
  },
  {
   "id": "mk-02",
@@ -703,7 +829,49 @@
    "t": "Sheena Iyengar: How to make choosing easier",
    "ch": "TED",
    "lang": "en"
-  }
+  },
+  "core": "Nhiều lựa chọn không luôn làm khách khó mua. Tình trạng rối dễ xảy ra khi các món khó so sánh, việc chọn khó, khách chưa biết mình thích gì và phải chọn ngay.",
+  "ex": {
+   "t": "Sạp lồng đèn Trung thu",
+   "p": [
+    "Sạp cô Hạnh treo bốn mươi chiếc lồng đèn. Từ xa ai cũng trầm trồ và ghé vào xem.",
+    "Bé Su cũng ghé. Su chưa biết mình thích gì, mẹ lại giục: «Nhanh lên con, sắp mưa rồi!». Chiếc này có nhạc, chiếc kia đổi màu, chiếc nọ xoay được. Su nhìn mãi, rối quá, rồi về tay không.",
+    "Còn anh Khoa thì khác. Khoa muốn đúng một chiếc hình cá chép đỏ. Sạp nhiều đèn nên Khoa tìm thấy ngay và mua luôn.",
+    "Cô Hạnh không cất bớt đèn. Cô chia đèn thành ba dây: có nhạc, phát sáng, bằng giấy. Cô treo thêm tấm biển nhỏ: «Bé dưới sáu tuổi hay chọn chiếc này». Hôm sau Su quay lại, chọn xong rất nhanh. Cô đếm cả hai thứ: bao nhiêu người ghé và bao nhiêu người mua."
+   ],
+   "map": [
+    [
+     "Sạp nhiều đèn, ai cũng ghé xem",
+     "Danh mục rộng thu hút khách"
+    ],
+    [
+     "Su chưa rõ sở thích, bị giục, đèn khó so",
+     "Các điều kiện gây quá tải lựa chọn"
+    ],
+    [
+     "Khoa biết mình cần gì, mua ngay",
+     "Sở thích rõ thì nhiều lựa chọn có lợi"
+    ],
+    [
+     "Chia ba dây, có biển gợi ý",
+     "Giảm độ khó thay vì giảm số lượng"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: trang chọn gói phần mềm",
+    "d": "Thêm hai câu hỏi về nhu cầu rồi đề xuất một gói, đồng thời giữ bảng đầy đủ cho người đã biết mình cần gì. Thử trên khách thật và đo cả số người xem lẫn số người mua, trước khi quyết định bỏ gói nào."
+   },
+   {
+    "w": "Tài chính: chọn sản phẩm bảo hiểm",
+    "d": "Viết ra ba nhu cầu quan trọng nhất của mình trước khi xem các gói, rồi đưa mọi gói về cùng một bảng so sánh. Đừng chốt lúc đang bị giục. Khi các phương án khó so sánh, làm chậm lại giúp giảm rối."
+   },
+   {
+    "w": "Giao tiếp: xin ý kiến của sếp",
+    "d": "Gom nhiều phương án thành hai hoặc ba nhóm theo mục tiêu, nêu rõ phương án bạn đề xuất và lý do. Gửi trước để người quyết định có thời gian. Danh sách đầy đủ để ở phụ lục cho ai muốn xem kỹ."
+   }
+  ]
  },
  {
   "id": "mk-03",
@@ -885,7 +1053,44 @@
    "t": "Are we in control of our decisions? | Dan Ariely",
    "ch": "TED",
    "lang": "en"
-  }
+  },
+  "core": "Con số thấy trước có thể kéo mức giá ta chịu trả, và một lựa chọn kém rõ ràng có thể đẩy ta sang món bên cạnh. Hai hiệu ứng này có điều kiện, không phải lúc nào cũng mạnh.",
+  "ex": {
+   "t": "Ba cốc nước ép ở hội chợ",
+   "p": [
+    "Chú bán nước ép hỏi Hùng: «Cốc này đáng giá hơn hay kém **năm mươi nghìn**?». Rồi chú hỏi Lan: «Hơn hay kém **năm nghìn**?». Sau đó cả hai nói giá mình chịu trả. Hùng nói hai mươi nghìn, Lan nói mười hai nghìn. Cùng một cốc, chỉ khác con số nghe trước.",
+    "Chú viết bảng giá: cốc nhỏ mười nghìn, cốc lớn hai mươi nghìn. Khách chia đôi. Chú thêm cốc vừa giá mười chín nghìn. Gần như không ai mua cốc vừa, nhưng nhìn nó, nhiều người bảo: «Thêm một nghìn được hẳn cốc lớn!», rồi mua cốc lớn.",
+    "Hôm sau chú cho nếm thử miễn phí. Nước hơi chua. Lúc này khách chọn theo cái lưỡi của mình, và cốc vừa không còn đẩy được ai sang cốc lớn nữa."
+   ],
+   "map": [
+    [
+     "Năm mươi nghìn hay năm nghìn nghe trước",
+     "Mỏ neo"
+    ],
+    [
+     "Cốc vừa giá mười chín nghìn",
+     "Mồi nhử bị cốc lớn lấn át"
+    ],
+    [
+     "Nếm thử xong, trò cốc vừa hết tác dụng",
+     "Mồi nhử yếu đi khi trải nghiệm sản phẩm thật"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: thiết kế bảng giá dịch vụ",
+    "d": "Coi việc thêm một gói thứ ba là giả thuyết cần thử, không phải công thức chắc thắng. Cho một nửa khách xem bảng hai gói, nửa kia xem ba gói, rồi so doanh thu và mức hài lòng. Giữ mọi thông tin về gói trung thực."
+   },
+   {
+    "w": "Tài chính cá nhân: mua món giảm giá",
+    "d": "Che mức giá gạch bỏ đi và tự viết ra số tiền tối đa bạn chịu trả, dựa trên giá ở vài nơi khác. Sau đó mới nhìn lại nhãn. Nếu không có con số cũ mà bạn vẫn muốn mua, hãy cân nhắc tiếp."
+   },
+   {
+    "w": "Giao tiếp: bàn về lương hoặc ngân sách",
+    "d": "Chuẩn bị con số tham chiếu của riêng mình từ dữ liệu thị trường trước cuộc họp. Khi bên kia nêu một con số trước, hỏi nó được tính từ đâu, rồi quay về bảng của mình thay vì điều chỉnh từ con số vừa nghe."
+   }
+  ]
  },
  {
   "id": "mk-05",
@@ -1061,7 +1266,49 @@
    "t": "Les Binet - How balanced marketing creates business effects",
    "ch": "IHM Business School",
    "lang": "en"
-  }
+  },
+  "core": "Giảm giá cho kết quả nhanh rồi tắt, xây thương hiệu đến chậm nhưng tích lũy. Chỉ đo vài tuần sẽ luôn đánh giá thấp vế sau, và tỷ lệ 60/40 không phải công thức chung.",
+  "ex": {
+   "t": "Tiệm bánh của mẹ Thảo",
+   "p": [
+    "Mẹ Thảo mở tiệm bánh. Tuần nào mẹ phát phiếu giảm giá, tuần đó khách đông nghịt. Hết phiếu, tiệm lại vắng.",
+    "Mẹ còn làm một việc khác: sáng chủ nhật, mẹ cho trẻ con trong phố vào nặn bánh. Tuần đầu, doanh số không nhích chút nào. Bố nói: «Bỏ đi, chỉ tốn bột».",
+    "Mẹ vẫn làm đều. Nửa năm sau, hễ nhà nào có sinh nhật là bọn trẻ kêu: «Mua bánh ở tiệm cô ấy đi!». Chẳng cần phiếu, khách vẫn đến.",
+    "Mẹ cũng nhận ra một điều lạ. Tháng nào phát phiếu quá nhiều, khách quen lại hỏi: «Bao giờ có phiếu? Để hôm đó tôi mua». Mẹ quyết định giữ cả hai việc: ít phiếu hơn và đều đặn buổi nặn bánh. Còn mỗi việc bao nhiêu tiền, mẹ vừa làm vừa xem, không chép y nguyên tiệm khác."
+   ],
+   "map": [
+    [
+     "Phát phiếu thì đông, hết phiếu thì vắng",
+     "Kích hoạt bán hàng: nhanh nhưng tắt nhanh"
+    ],
+    [
+     "Buổi nặn bánh, nửa năm sau mới thấy",
+     "Xây thương hiệu: chậm và tích lũy"
+    ],
+    [
+     "Bố chê ngay tuần đầu",
+     "Khoảng thời gian đo quá ngắn"
+    ],
+    [
+     "Khách quen chờ có phiếu mới mua",
+     "Khuyến mãi kéo dài làm tăng nhạy cảm giá"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: duyệt báo cáo tháng",
+    "d": "Ghi cạnh mỗi hoạt động khoảng thời gian cần để thấy tác động. Đừng cắt hoạt động xây thương hiệu chỉ vì tuần này doanh số chưa tăng. Hẹn trước mốc xem lại sau sáu tháng với những chỉ số đã chọn sẵn."
+   },
+   {
+    "w": "Kinh doanh: cửa hàng hay giảm giá",
+    "d": "Theo dõi tỷ trọng doanh số bán ở giá đầy đủ qua từng tháng. Nếu tỷ trọng này giảm dần, khách có thể đang học cách chờ khuyến mãi. Thử giãn các đợt giảm giá và quan sát trước khi thay đổi lớn."
+   },
+   {
+    "w": "Đầu tư: đọc kết quả của doanh nghiệp",
+    "d": "Hỏi quý tăng trưởng vừa rồi đến từ khuyến mãi hay từ sức mua ở giá thường. Đọc chi phí quảng cáo và biên lợi nhuận qua nhiều năm thay vì một quý. Đây là cách hiểu chất lượng doanh thu, không phải lời khuyên mua bán."
+   }
+  ]
  },
  {
   "id": "mk-10",
@@ -1244,7 +1491,49 @@
    "t": "Correlation and causality | Statistical studies | Probability and Statistics | Khan Academy",
    "ch": "Khan Academy",
    "lang": "en"
-  }
+  },
+  "core": "Đo marketing cần nhìn cả ba tầng: khách biết gì, làm gì và tiền thu về. Muốn biết phần tăng thêm thật sự do marketing, phải so với một nhóm giống vậy mà không nhận marketing.",
+  "ex": {
+   "t": "Tờ rơi của xe kem chú Tám",
+   "p": [
+    "Chú Tám phát tờ rơi vào mấy ngày nắng to. Mấy hôm đó kem bán chạy gấp đôi. Chú reo: «Tờ rơi hiệu quả quá!».",
+    "Bé Ngân hỏi: «Hay là tại **trời nắng** hả chú?». Chú gãi đầu, không trả lời được.",
+    "Ngân bày cách. Trường có hai cổng đông như nhau. Mỗi sáng hai chú cháu tung đồng xu để chọn một cổng phát tờ rơi, cổng kia thì không. Trời nắng thì cả hai cổng cùng nắng. Làm vậy nhiều ngày, cổng có tờ rơi bán hơn cổng kia trung bình năm que. Năm que mới là phần nhờ tờ rơi.",
+    "Ngân ghi ba dòng: bao nhiêu bạn nhớ tên xe kem, bao nhiêu bạn mua, và chú lời thêm bao nhiêu sau khi trừ tiền in. Có hôm nhiều bạn nhớ tên mà ít bạn mua, nên phải nhìn cả ba dòng."
+   ],
+   "map": [
+    [
+     "Ngày phát tờ rơi cũng là ngày nắng",
+     "Bẫy tương quan"
+    ],
+    [
+     "Tung đồng xu chọn cổng",
+     "Nhóm đối chứng chia ngẫu nhiên"
+    ],
+    [
+     "Hơn cổng kia năm que",
+     "Phần tăng thêm"
+    ],
+    [
+     "Nhớ tên, mua kem, tiền lời",
+     "Ba tầng: nhận thức, hành vi, tài chính"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính: duyệt chỉ số lợi suất marketing",
+    "d": "Yêu cầu mỗi con số lợi suất đi kèm bốn thông tin: loại lợi suất, phạm vi khoản chi, cách định giá kết quả và khoảng thời gian. Hỏi thêm đồng chi tiếp theo còn mang về hơn một đồng lợi nhuận gộp không, thay vì chỉ chọn lợi suất cao nhất."
+   },
+   {
+    "w": "Công nghệ: đánh giá thông báo đẩy",
+    "d": "Chia ngẫu nhiên người dùng thành nhóm nhận và nhóm không nhận thông báo, rồi so tỷ lệ quay lại. Đừng so người bấm với người không bấm, vì người bấm vốn đã dùng ứng dụng nhiều hơn vào hôm đó."
+   },
+   {
+    "w": "Truyền thông: báo cáo cho lãnh đạo",
+    "d": "Trình bày ít nhất một chỉ số ở mỗi tầng: mức nhận biết, hành vi mua và kết quả tài chính. Ghi rõ số nào chỉ là tương quan, số nào đến từ thử nghiệm, để người đọc không coi mọi con số có giá trị bằng nhau."
+   }
+  ]
  },
  {
   "id": "mk-04",
@@ -1421,7 +1710,49 @@
    "t": "Downsides of the Net Promoter Score",
    "ch": "NNgroup",
    "lang": "en"
-  }
+  },
+  "core": "Điểm sẵn lòng giới thiệu là một tín hiệu dễ hiểu nhưng không phải la bàn duy nhất. Giá trị của nó tùy hỏi ai, bao nhiêu người, và có ai bị thúc ép chấm cao không.",
+  "ex": {
+   "t": "Câu lạc bộ cờ xin điểm",
+   "p": [
+    "Thầy phụ trách câu lạc bộ cờ hỏi: «Từ không đến mười, em có muốn rủ bạn vào đây không?». Thầy lấy số bạn cho chín, mười trừ đi số bạn cho từ không đến sáu. Kết quả rất cao, thầy tin năm sau câu lạc bộ sẽ đông.",
+    "Năm sau, số người lại ít đi. Vì sao? Thầy chỉ hỏi những bạn **đang ngồi đó**. Những bạn đã bỏ đi và những bạn chưa từng đến thì không ai hỏi.",
+    "Còn chuyện này nữa. Nhà trường hứa thưởng kẹo cho câu lạc bộ có điểm cao. Thế là đội trưởng đi năn nỉ: «Cho tớ mười điểm nhé!».",
+    "Bạn Vy vốn cho không điểm, nay đã thích hơn nên cho sáu, vậy mà điểm chung chẳng đổi. Lần này thầy hỏi cả trường, bỏ phần thưởng kẹo, và đếm thêm số bạn thật sự quay lại mỗi tuần."
+   ],
+   "map": [
+    [
+     "Chỉ hỏi các bạn đang ngồi đó",
+     "Mẫu chỉ gồm khách hiện tại"
+    ],
+    [
+     "Thưởng kẹo nên đi xin điểm",
+     "Chỉ số méo khi gắn với tiền thưởng"
+    ],
+    [
+     "Vy từ không lên sáu, điểm chung không đổi",
+     "Công thức gộp nhóm làm mất thông tin"
+    ],
+    [
+     "Đếm số bạn thật sự quay lại",
+     "Đối chiếu với hành vi thật"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: đọc báo cáo NPS",
+    "d": "Hỏi ba điều trước khi vui hay lo: mẫu gồm những ai, bao nhiêu người trả lời, và điểm có đi cùng hành vi mua lại hay rời bỏ không. Dao động vài điểm với mẫu vài trăm người có thể chỉ là nhiễu."
+   },
+   {
+    "w": "Quản lý: đặt chỉ tiêu cho nhân viên",
+    "d": "Tránh gắn thẳng tiền thưởng với điểm khách tự chấm. Nếu vẫn cần dùng, giao việc khảo sát cho một bộ phận độc lập và xem kèm số khiếu nại, tỷ lệ quay lại, để nhân viên không tốn sức đi xin điểm."
+   },
+   {
+    "w": "Công nghệ: khảo sát trong ứng dụng",
+    "d": "Khảo sát cả người đã ngừng dùng và người chưa từng dùng, không chỉ người vừa hoàn tất giao dịch. Theo dõi thay đổi qua nhiều kỳ với cùng cách hỏi, thay vì so sánh một điểm số đơn lẻ với công ty khác."
+   }
+  ]
  },
  {
   "id": "mk-06",
@@ -1602,12 +1933,53 @@
    "t": "Study Finds Paid Search Ads Don't Always Pay Off",
    "ch": "UC Berkeley Haas",
    "lang": "en"
-  }
+  },
+  "core": "Đơn hàng đi qua quảng cáo chưa chắc do quảng cáo tạo ra. Câu hỏi đúng là nếu không có quảng cáo thì mất bao nhiêu đơn, và cần nhóm đối chứng để trả lời.",
+  "ex": {
+   "t": "Bi phát phiếu trước cửa căng tin",
+   "p": [
+    "Căng tin nhờ Bi phát phiếu mời ăn xôi. Bi khôn lắm, đứng ngay **cửa căng tin**, đưa phiếu cho các bạn đang bước vào. Cuối buổi, một trăm bạn mua xôi thì chín mươi bạn cầm phiếu của Bi. Bi khoe: «Nhờ em mà bán được chín mươi gói!».",
+    "Cô bán xôi thử cho Bi nghỉ vài hôm, chọn ngày bằng cách bốc thăm. Những hôm không có Bi, căng tin vẫn bán được chín mươi tám gói. Vậy là phiếu của Bi chỉ giúp thêm chừng hai gói. Các bạn kia đói thì đằng nào cũng vào.",
+    "Cô bảo: «Mai cháu ra khu lớp Một nhé, nhiều em chưa biết căng tin ở đâu». Hôm đó Bi phát ít phiếu hơn, nhưng có thêm mười lăm em lần đầu đến mua."
+   ],
+   "map": [
+    [
+     "Chín mươi bạn cầm phiếu của Bi",
+     "Quy kết: đơn hàng đi qua quảng cáo"
+    ],
+    [
+     "Nghỉ phát, chỉ mất chừng hai gói",
+     "Phần tăng thêm thật sự"
+    ],
+    [
+     "Bốc thăm ngày cho Bi nghỉ",
+     "Thử tắt có kiểm soát"
+    ],
+    [
+     "Các em lớp Một chưa biết căng tin",
+     "Người mới chịu tác động nhiều hơn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: ngân sách từ khóa thương hiệu",
+    "d": "Tạm tắt quảng cáo từ khóa tên mình ở một số khu vực, giữ nguyên ở khu vực tương tự, rồi so tổng doanh số. Đừng chỉ so doanh số được quy cho quảng cáo. Nếu đối thủ đang mua tên bạn, kết quả có thể khác."
+   },
+   {
+    "w": "Công nghệ: chấm điểm hệ thống gợi ý",
+    "d": "Giữ một nhóm người dùng ngẫu nhiên không thấy mục gợi ý, rồi so tổng số món họ mua với nhóm còn lại. Cách này cho biết gợi ý thêm được bao nhiêu, thay vì nhận công cho những món khách vốn đã định mua."
+   },
+   {
+    "w": "Tài chính: xét hiệu quả một khoản chi",
+    "d": "Hỏi «so với cái gì?» trước khi chấp nhận một con số hiệu quả. Yêu cầu đội đề xuất mô tả kịch bản không chi khoản này và cách họ ước lượng. Ghi rõ mức bất định thay vì chỉ trình một con số đẹp."
+   }
+  ]
  },
  {
   "id": "mk-07",
   "dom": "mk",
-  "title": "Thử nghiệm A/B: vì sao phần lớn «chiến thắng» không lặp lại được",
+  "title": "Thử nghiệm A/B: vì sao nhiều «chiến thắng» không lặp lại được",
   "q": "Một thử nghiệm A/B đạt ý nghĩa thống kê ở mức 5%. Vì sao xác suất phương án «thắng» thật ra không hơn gì phương án cũ lại có thể cao hơn 5% rất nhiều?",
   "lv": 3,
   "secs": [
@@ -1787,6 +2159,47 @@
    "t": "Is Most Published Research Wrong?",
    "ch": "Veritasium",
    "lang": "en"
-  }
+  },
+  "core": "Thử nghiệm A/B chỉ đáng tin khi định trước đo gì, bao nhiêu mẫu và lúc nào dừng. Nhìn trộm rồi dừng, hoặc chọn chỉ số thắng, dễ biến may rủi thành chiến thắng.",
+  "ex": {
+   "t": "Đôi giày đỏ có đá hay hơn không?",
+   "p": [
+    "Long tin rằng giày đỏ sút hay hơn giày xanh, dù hai đôi giống hệt nhau, chỉ khác màu. Long sút thử, cứ vài quả lại đếm. Lúc giày xanh dẫn, Long nói: «Đá tiếp!». Đến lúc giày đỏ dẫn năm bốn, Long hét: «Dừng! Giày đỏ thắng!».",
+    "Hôm khác, giày đỏ không vào nhiều hơn. Long bèn xem sang chuyện khác: quả nào bay cao hơn, quả nào nhanh hơn, quả nào trúng cột. Tìm mãi cũng có một thứ giày đỏ hơn.",
+    "Chị Vân cười: «Em chờ đến lúc may mắn rồi mới dừng, thì đôi nào chẳng thắng». Chị viết luật ra giấy trước: mỗi đôi sút đúng **năm mươi quả**, chỉ đếm bàn thắng, xong thì tuần sau làm lại lần nữa. Kết quả cả hai lần: hai đôi giày gần như nhau."
+   ],
+   "map": [
+    [
+     "Đợi giày đỏ dẫn mới hô dừng",
+     "Nhìn trộm rồi dừng"
+    ],
+    [
+     "Đổi sang đếm bay cao, trúng cột",
+     "Chọn chỉ số sau khi thấy dữ liệu"
+    ],
+    [
+     "Viết luật năm mươi quả, chỉ đếm bàn",
+     "Định trước chỉ số, cỡ mẫu, ngày dừng"
+    ],
+    [
+     "Tuần sau làm lại lần nữa",
+     "Lặp lại kết quả để kiểm chứng"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: thử hai tiêu đề email",
+    "d": "Ghi ra giấy trước khi gửi: một chỉ số chính, số người nhận mỗi bên và ngày chốt. Không công bố bên thắng giữa chừng. Nếu kết quả tốt bất ngờ, chạy lại trên danh sách khác trước khi đổi toàn bộ mẫu email."
+   },
+   {
+    "w": "AI: so sánh hai câu lệnh cho chatbot",
+    "d": "Chuẩn bị sẵn bộ câu hỏi kiểm tra và tiêu chí chấm trước khi chạy cả hai câu lệnh. Đừng thêm bớt câu hỏi sau khi thấy điểm. Khi một bên hơn sít sao, thử lại với bộ câu hỏi mới rồi mới kết luận."
+   },
+   {
+    "w": "Đầu tư: xem một chiến lược quá khứ",
+    "d": "Hỏi người giới thiệu đã thử bao nhiêu phiên bản, chọn khoảng thời gian thế nào và kết quả có lặp lại trên dữ liệu chưa dùng không. Chiến lược đẹp nhất trong hàng trăm lần thử có thể chỉ là phiên bản gặp may."
+   }
+  ]
  }
 ]

@@ -185,7 +185,48 @@
    "t": "Introduction to Media Literacy: Crash Course Media Literacy #1",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Truyền thông là một vòng gồm người nói, thông điệp, kênh, người nghe và hiệu quả. Người nghe hiểu theo trải nghiệm của mình rồi đáp lại, nên trục trặc có thể nằm ở bất kỳ khâu nào.",
+  "ex": {
+   "t": "Lời mời ăn cơm sớm của mẹ",
+   "p": [
+    "Mẹ nhờ Nam gọi điện mời bà ngoại: «Tối nay nhà mình ăn cơm **sớm**, mời bà sang». Điện thoại hơi rè, nhưng bà vẫn nghe đủ từng chữ.",
+    "Bốn giờ chiều bà đã đứng ở cửa. Mẹ còn chưa vo gạo! Nhà Nam thường ăn lúc bảy giờ, nên với mẹ, «sớm» là sáu giờ. Còn bà quen ăn lúc năm giờ, nên với bà, «sớm» là bốn giờ. Câu nói đến nơi nguyên vẹn, vậy mà ý lại khác đi.",
+    "Lần sau, Nam nói: «Mời bà sang lúc sáu giờ ạ». Bà hỏi lại: «Sáu giờ tối nay phải không cháu?». Nam đáp: «Dạ đúng rồi». Thế là bà đến vừa lúc cơm chín. Nhờ bà hỏi lại, hai bên biết chắc mình đang nghĩ giống nhau."
+   ],
+   "map": [
+    [
+     "Mẹ và Nam gọi điện mời bà",
+     "Nguồn phát gửi thông điệp qua kênh"
+    ],
+    [
+     "Điện thoại rè",
+     "Nhiễu trên đường truyền"
+    ],
+    [
+     "Mỗi người hiểu «sớm» theo giờ ăn nhà mình",
+     "Trường kinh nghiệm chi phối cách giải mã"
+    ],
+    [
+     "Bà hỏi lại giờ cho chắc",
+     "Phản hồi khép kín vòng truyền thông"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: thông báo trong ứng dụng",
+    "d": "Kiểm tra từng khâu khi người dùng bỏ qua một thông báo: nó có hiện ra không, câu chữ có quá kỹ thuật không, người đọc có hiểu giống đội phát triển không. Hỏi vài người dùng xem họ hiểu gì rồi mới sửa đúng khâu hỏng."
+   },
+   {
+    "w": "Marketing: đánh giá chiến dịch",
+    "d": "Chốt trước chiến dịch cần thay đổi điều gì: khách biết đến, khách thích hơn hay khách mua hàng. Chọn cách đo khớp với mục tiêu ấy, để sau này không chê một chiến dịch giới thiệu là thất bại chỉ vì doanh số chưa tăng ngay."
+   },
+   {
+    "w": "Tài chính: giải thích báo cáo cho sếp",
+    "d": "Đổi thuật ngữ kế toán thành ví dụ gần với công việc hằng ngày của người nghe, rồi mời họ nói lại ý chính bằng lời của mình. Chỗ họ nói lệch chính là chỗ hai bên chưa có trải nghiệm chung, cần giải thích thêm."
+   }
+  ]
  },
  {
   "id": "tt-09",
@@ -378,7 +419,49 @@
    "t": "How to choose your news - Damon Brown",
    "ch": "TED-Ed",
    "lang": "en"
-  }
+  },
+  "core": "Tin tức là sản phẩm được chọn qua nhiều cổng theo những tiêu chí như xấu, bất ngờ, xung đột. Vì thế tin nổi bật chưa chắc là tin quan trọng nhất với bạn.",
+  "ex": {
+   "t": "Tờ báo tường chỉ có ba chỗ trống",
+   "p": [
+    "Lớp 5A làm báo tường. Cả tuần có ba mươi mẩu tin gửi về, mà tờ báo chỉ còn ba chỗ. Bạn Hà được giao chọn tin.",
+    "Hà loại ngay mẩu «Vòi nước sân sau chảy yếu» vì thấy chán. Hà giữ mẩu «Hai bạn cãi nhau to giữa sân», mẩu «Chó lạ chạy vào lớp» và mẩu «Đội bóng thua đậm». Tin nào cũng lạ hoặc gay cấn. Giờ ra chơi, các bạn xúm lại đọc rất đông. Tuần sau, Hà lại càng muốn chọn tin kiểu ấy.",
+    "Người chỉ đọc báo tường sẽ tưởng trường mình toàn chuyện ồn ào. Chẳng ai biết vòi nước sắp hỏng, dù ngày nào cả trường cũng rửa tay ở đó.",
+    "May là Hà có một nguyên tắc: tin nào cũng phải hỏi lại người chứng kiến, và viết sai thì dán giấy sửa."
+   ],
+   "map": [
+    [
+     "Hà chọn ba trong ba mươi mẩu",
+     "Người gác cổng lọc tin"
+    ],
+    [
+     "Tin cãi nhau, tin lạ dễ được giữ",
+     "Giá trị tin: xung đột, bất ngờ, tin xấu"
+    ],
+    [
+     "Bạn đọc xúm lại, Hà chọn thêm kiểu ấy",
+     "Phản ứng độc giả tác động lên việc chọn tin"
+    ],
+    [
+     "Hỏi người chứng kiến, dán giấy sửa",
+     "Nghĩa vụ xác minh và cải chính của báo chí"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: viết thông cáo cho doanh nghiệp",
+    "d": "Đọc lại bản thảo và tự hỏi nó có giá trị tin nào: gần gũi, bất ngờ, tầm vóc hay hình ảnh đẹp. Nếu chỉ có lời tự khen, tìm một chi tiết thật sự đáng quan tâm với độc giả trước khi gửi tòa soạn."
+   },
+   {
+    "w": "Đầu tư: đọc tin thị trường",
+    "d": "Tách hai câu hỏi khi thấy một tít giật mình: vì sao tin này được đưa lên đầu, và nó có thay đổi dữ kiện mình đang theo dõi không. Tìm báo cáo gốc để đọc, thay vì coi độ nổi bật là độ quan trọng."
+   },
+   {
+    "w": "Quản lý: họp giao ban",
+    "d": "Dành vài phút cuối buổi hỏi về những việc chưa được nhắc vì nghe tẻ nhạt, chẳng hạn bảo trì hay lỗi nhỏ lặp lại. Cách này bù cho thói quen chỉ báo cáo chuyện gay cấn, vốn dễ chiếm hết thời gian của mọi người."
+   }
+  ]
  },
  {
   "id": "tt-02",
@@ -562,7 +645,45 @@
    "t": "The Illusion of Truth",
    "ch": "Veritasium",
    "lang": "en"
-  }
+  },
+  "core": "Một câu nghe lại lần nữa sẽ dễ tiếp nhận hơn, và cảm giác dễ ấy bị nhầm thành «đúng». Biết sẵn đáp án vẫn có thể mắc, trừ khi chủ động xét đúng sai ngay từ đầu.",
+  "ex": {
+   "t": "Con dơi biến thành con chim",
+   "p": [
+    "Lan đã học rằng dơi là loài thú, vì dơi mẹ cho con bú sữa. Một hôm, bạn cùng bàn nói: «Dơi là loài chim». Lan nghe loáng thoáng rồi thôi, vì đang mải tô màu.",
+    "Hôm sau, Lan lại nghe câu ấy ở sân trường. Lần này nó nghe quen quen, trôi tuột vào tai.",
+    "Cuối tuần có trò đố nhanh. Cô đọc: «Dơi là loài chim, đúng hay sai?». Lan giơ ngay bảng «Đúng». Vừa giơ xong, Lan ôm đầu: «Ơ, mình biết là sai mà!». Điều đúng vẫn nằm trong đầu, chỉ là Lan không kịp lấy ra, vì câu kia nghe quá quen.",
+    "Bạn Minh thì khác. Ngay lần đầu nghe, Minh tự hỏi: «Có đúng không nhỉ? Dơi cho con bú mà». Đến lúc đố, Minh trả lời đúng."
+   ],
+   "map": [
+    [
+     "Câu nói nghe quen, trôi tuột vào tai",
+     "Sự trôi chảy khi xử lý"
+    ],
+    [
+     "Lan biết đáp án mà vẫn giơ «Đúng»",
+     "Bỏ quên kiến thức"
+    ],
+    [
+     "Minh xét đúng sai ngay lần đầu",
+     "Cách chặn hiệu ứng khi có sẵn kiến thức"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "AI: kiểm tra câu trả lời của chatbot",
+    "d": "Đánh dấu những khẳng định bạn thấy quen tai rồi tìm nguồn gốc cho từng câu. Hỏi lại chatbot nhiều lần và nhận cùng một ý không phải là thêm bằng chứng, vì các câu trả lời ấy không đến từ những nguồn độc lập."
+   },
+   {
+    "w": "Kinh doanh: phổ biến quy trình an toàn",
+    "d": "Nhắc lại quy tắc đúng bằng cùng một câu ngắn, ít nhất hai lần ở hai dịp khác nhau. Lần nhắc thứ hai đáng giá nhất, nên đừng dừng ở một email duy nhất rồi cho rằng mọi người đã nhớ và đã tin."
+   },
+   {
+    "w": "Đầu tư: nghe lời đồn về tài sản",
+    "d": "Đếm số nguồn độc lập thay vì đếm số lần nghe thấy. Mười bài đăng chép lại cùng một tin chỉ là một nguồn. Ghi nhận xét đúng, sai hay chưa rõ ngay lần đầu gặp, trước khi lời đồn kịp trở nên quen tai."
+   }
+  ]
  },
  {
   "id": "tt-01",
@@ -738,7 +859,49 @@
    "t": "How we can protect truth in the age of misinformation | Sinan Aral",
    "ch": "TED",
    "lang": "en"
-  }
+  },
+  "core": "Trong dữ liệu Twitter được nghiên cứu, tin sai đã kiểm chứng lan nhanh hơn tin đúng chủ yếu do người thật. Tin lạ, gây sốc dễ được chuyển tiếp khi ta quên hỏi nó có chính xác không.",
+  "ex": {
+   "t": "Hai tin đồn ở khu chợ",
+   "p": [
+    "Sáng nay chợ có hai tin. Tin đúng: «Mai chợ mở cửa sáu giờ như mọi ngày». Tin sai: «Mai chợ đóng cửa vì có trăn khổng lồ!».",
+    "Chiếc loa tự động ở cổng chợ đọc cả hai tin, mỗi tin đúng mười lần. Loa không thiên vị tin nào. Nhưng đến trưa, tin con trăn đã sang tận xóm bên, còn tin giờ mở cửa nằm yên một chỗ.",
+    "Vì sao? Vì nghe chuyện con trăn, ai cũng giật mình rồi chạy đi kể. Chuyện giờ mở cửa thì chẳng có gì lạ.",
+    "Bác Sáu hỏi cô bán rau: «Cô tin có trăn thật à?». Cô gãi đầu: «Ừ nhỉ, chắc không đâu. Lúc kể tôi có nghĩ đến chuyện thật hay không đâu!». Từ đó, trước khi kể, cô tự hỏi: «Có thật không?». Và cô kể ít chuyện bịa hẳn."
+   ],
+   "map": [
+    [
+     "Loa đọc hai tin số lần như nhau",
+     "Bot đẩy tin đúng và tin sai ngang nhau"
+    ],
+    [
+     "Chuyện con trăn làm ai cũng giật mình",
+     "Tính mới lạ và cảm xúc mạnh"
+    ],
+    [
+     "Cô bán rau kể mà không nghĩ thật giả",
+     "Chia sẻ do thiếu chú ý, không hẳn vì tin"
+    ],
+    [
+     "Tự hỏi «Có thật không?» trước khi kể",
+     "Lời nhắc nghĩ về độ chính xác"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Giao tiếp: nhóm chat gia đình",
+    "d": "Dừng lại khi một tin vừa rất lạ vừa làm bạn sợ hoặc giận. Hỏi «điều này có chính xác không» và tìm nguồn gốc trước khi chuyển tiếp. Nếu chưa kiểm tra được, để tin đó lại thay vì gửi kèm câu «không biết thật không»."
+   },
+   {
+    "w": "Truyền thông: theo dõi dư luận thương hiệu",
+    "d": "Đếm xem lượt chia sẻ đến từ bao nhiêu tài khoản khác nhau trước khi báo cáo rằng cả mạng đang bàn tán. Nếu phần lớn dồn vào một nhóm nhỏ, ghi rõ điều đó để ban lãnh đạo chọn mức phản ứng vừa phải."
+   },
+   {
+    "w": "Công nghệ: thiết kế nút chia sẻ",
+    "d": "Thử thêm một câu nhắc nhẹ về độ chính xác ngay trước bước chia sẻ, rồi so sánh chất lượng tin được chia sẻ giữa nhóm có và không có lời nhắc. Mục tiêu là kéo sự chú ý về đúng chỗ, không phải cấm người dùng."
+   }
+  ]
  },
  {
   "id": "tt-03",
@@ -919,7 +1082,49 @@
    "t": "Max McCombs on Agenda-Setting Theory",
    "ch": "A First Look at Communication Theory",
    "lang": "en"
-  }
+  },
+  "core": "Truyền thông ảnh hưởng mạnh ở hai chỗ: chọn điều gì để ta bận tâm, và chọn cách kể làm nổi một mặt của sự việc. Cùng dữ kiện, kể khác đi có thể dẫn đến lựa chọn khác.",
+  "ex": {
+   "t": "Tấm bảng trên tủ lạnh nhà Bi",
+   "p": [
+    "Nhà Bi có tấm bảng nhỏ trên tủ lạnh. Suốt tuần, bố viết lên đó: «Hè này đi biển nào?». Bố không hề bảo phải chọn biển nào. Nhưng bữa cơm nào cả nhà cũng bàn chuyện đi biển. Không ai nhắc cái mái bếp đang dột, vì nó không có trên bảng.",
+    "Rồi đến lúc chọn ngày. Bố nói: «Tuần đó, mười ngày thì **tám ngày nắng**». Cả nhà reo lên: «Đi thôi!».",
+    "Chị Na nói: «Tuần đó, mười ngày thì **hai ngày mưa**». Cả nhà lại ngập ngừng: «Hay là hoãn nhỉ?».",
+    "Bi lấy bút tính. Tám ngày nắng, hai ngày mưa: hai câu là một! Bi viết cả hai câu lên bảng, rồi viết thêm một dòng: «Mái bếp dột». Lúc này cả nhà mới bàn cho đủ."
+   ],
+   "map": [
+    [
+     "Bảng ghi gì, cả nhà bàn chuyện đó",
+     "Thiết lập chương trình nghị sự"
+    ],
+    [
+     "Mái bếp dột không có trên bảng",
+     "Vấn đề vắng mặt nên bị coi nhẹ"
+    ],
+    [
+     "«Tám ngày nắng» và «hai ngày mưa»",
+     "Đóng khung: cùng dữ kiện, khác lựa chọn"
+    ],
+    [
+     "Bi viết cả hai câu",
+     "Trình bày hai chiều để giảm lệ thuộc khung"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: báo cáo giữ chân khách hàng",
+    "d": "Viết cả hai cách nói trên cùng một dòng, ví dụ «giữ được 90%, mất 10%». Người ra quyết định sẽ thấy trọn dữ kiện và tự hỏi mình có chọn khác đi không nếu chỉ đọc một nửa câu ấy."
+   },
+   {
+    "w": "Đầu tư: đọc bản giới thiệu sản phẩm",
+    "d": "Đổi mỗi câu nói về khả năng được thành câu nói về khả năng mất, giữ nguyên con số. Nếu cảm giác của bạn thay đổi dù dữ kiện không đổi, hãy tạm dừng và đọc kỹ phần rủi ro trước khi quyết định."
+   },
+   {
+    "w": "Truyền thông: đọc tin xã hội",
+    "d": "Để ý bài báo kể chuyện một người hay nói về bối cảnh chung. Nếu chỉ có một câu chuyện cá nhân, tìm thêm số liệu về xu hướng, vì kiểu kể ấy dễ khiến ta đổ hết trách nhiệm cho riêng người trong bài."
+   }
+  ]
  },
  {
   "id": "tt-10",
@@ -1105,7 +1310,48 @@
    "t": "Social Media: Crash Course Navigating Digital Information #10",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Bảng tin thường được xếp theo khả năng bạn phản ứng, không theo mức bạn hài lòng. Mỗi lần xem, bình luận hay chia sẻ, kể cả để phản đối, đều là tín hiệu cho lần xếp sau.",
+  "ex": {
+   "t": "Chú Ba cho thuê truyện",
+   "p": [
+    "Chú Ba có một xe truyện cho thuê. Truyện nhiều quá, nên khách nào đến chú cũng chọn sẵn vài cuốn đặt lên trên. Chú có sổ chấm điểm: đọc hết cuốn được một điểm, kêu to được ba điểm, kéo bạn đến xem cùng được mười điểm. Cuốn nào chú đoán sẽ được nhiều điểm thì nằm trên cùng.",
+    "Tí mở trúng một cuốn truyện ma. Tí hét ầm lên, chạy đi gọi bạn: «Ghê quá, đừng ai đọc!». Chú Ba ghi: mười ba điểm. Hôm sau, trên cùng toàn truyện ma.",
+    "Tí nhăn mặt: «Cháu có thích đâu, đêm cháu mất ngủ!». Chú ngạc nhiên: «Chú chỉ thấy cháu hét và gọi bạn, chú tưởng cháu mê». Sổ của chú đếm được tiếng hét, chứ không biết đó là tiếng hét vì thích hay vì sợ."
+   ],
+   "map": [
+    [
+     "Chọn vài cuốn đặt lên trên",
+     "Thuật toán xếp hạng nội dung"
+    ],
+    [
+     "Đọc, kêu to, gọi bạn có điểm khác nhau",
+     "Mỗi loại tương tác có một trọng số"
+    ],
+    [
+     "Chê truyện mà vẫn được cộng điểm",
+     "Tương tác để phản đối vẫn là tín hiệu"
+    ],
+    [
+     "Hét nhiều nhưng không thích",
+     "Hành vi bộc lộ khác sở thích nói ra"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: đọc số liệu bài đăng",
+    "d": "Tách bình luận khen, chê và hỏi mua trước khi kết luận một bài thành công. Lượt tương tác cao chỉ cho biết bài gây phản ứng. Hỏi thêm một nhóm người xem xem họ có hài lòng hay tin thương hiệu hơn không."
+   },
+   {
+    "w": "AI: thiết kế hệ thống gợi ý",
+    "d": "Ghi rõ hệ thống đang tối ưu cho hành vi nào, rồi định kỳ hỏi thẳng người dùng họ có muốn thấy các gợi ý ấy không. So hai kết quả để phát hiện chỗ hành vi và mong muốn lệch nhau, sau đó xem lại trọng số."
+   },
+   {
+    "w": "Tâm lý: chăm sóc bảng tin của mình",
+    "d": "Lướt qua hoặc chọn ẩn bài làm bạn bực thay vì vào bình luận cãi lại, vì cãi cũng là tương tác. Chủ động dừng lại ở những nội dung bạn thật sự muốn gặp thêm, rồi quan sát xem bảng tin thay đổi thế nào."
+   }
+  ]
  },
  {
   "id": "tt-04",
@@ -1282,7 +1528,49 @@
     "Không kỳ vọng rằng chỉ cần thấy thêm ý kiến đối lập là thái độ tự thay đổi.",
     "Nêu giới hạn của bằng chứng: chủ yếu từ Mỹ, ngắn hạn, khó suy rộng sang bối cảnh khác."
    ]
-  }
+  },
+  "core": "Bong bóng thông tin có thật nhưng thường mỏng hơn lời đồn, và lựa chọn của chính ta góp phần lớn. Thử đổi bảng tin trong ba tháng chưa làm thái độ thay đổi đo được.",
+  "ex": {
+   "t": "Khay cơm toàn gà rán",
+   "p": [
+    "Ở nhà ăn của trường, cô phục vụ biết Minh mê gà rán nên đẩy đĩa rau lùi vào một chút. Minh bảo: «Tại cô nên con chẳng thấy rau!».",
+    "Cô cười: «Cô chỉ lùi một đĩa thôi. Còn chín đĩa rau kia, con đi ngang mà đâu có lấy. Con lại toàn ngồi với hội mê gà». Minh nghĩ lại, thấy cô nói đúng.",
+    "Trường thử đổi: trong một học kỳ, rau được bày ngay phía trước. Minh nhìn thấy rau nhiều hơn thật. Nhưng cuối kỳ hỏi lại, Minh vẫn thích gà y như cũ. Nếu bày như thế nhiều năm thì sao? Chưa ai biết.",
+    "Còn hội chỉ ăn gà, ngày nào cũng hô vang, làm ai cũng tưởng cả trường ghét rau. Đếm kỹ thì hội ấy có năm bạn. Phần lớn các bạn khác vẫn ăn đủ món."
+   ],
+   "map": [
+    [
+     "Cô lùi một đĩa rau",
+     "Thuật toán bớt một phần nhỏ nội dung trái chiều"
+    ],
+    [
+     "Minh tự bỏ qua chín đĩa còn lại",
+     "Lựa chọn của người dùng có vai trò lớn hơn"
+    ],
+    [
+     "Bày rau trước, Minh vẫn thích gà",
+     "Đổi bảng tin, thái độ không đổi đo được"
+    ],
+    [
+     "Năm bạn hô to như cả trường",
+     "Nhóm nhỏ hoạt động mạnh, hiện diện quá lớn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: kiểm kê nguồn tin cá nhân",
+    "d": "Liệt kê mười nguồn tin bạn tự chọn theo dõi và ghi cạnh mỗi nguồn góc nhìn của nó. Nếu tất cả nghiêng một phía, thêm một nguồn đáng tin có góc nhìn khác. Việc này nằm trong tay bạn, không phải chờ nền tảng thay đổi."
+   },
+   {
+    "w": "Quản lý: ý kiến trên mạng nội bộ",
+    "d": "Đếm số người lên tiếng rồi so với tổng số nhân viên trước khi kết luận «mọi người đều phản đối». Làm thêm một khảo sát ngắn để nghe nhóm im lặng, vì vài người viết rất nhiều có thể trông như số đông."
+   },
+   {
+    "w": "Đầu tư: tham gia hội nhóm trực tuyến",
+    "d": "Nhận diện rằng bạn đã chọn nhóm này vì nó hợp ý mình. Tự tìm ít nhất một phân tích có lập luận ngược lại và ghi ra điểm mạnh nhất của nó, trước khi coi sự đồng thuận trong nhóm là bằng chứng."
+   }
+  ]
  },
  {
   "id": "tt-05",
@@ -1461,7 +1749,49 @@
     "Phân biệt hai mục tiêu: người nghe hiểu đúng dữ kiện và người nghe đổi thái độ; không kỳ vọng mục tiêu thứ hai tự đến.",
     "Dự liệu ảnh hưởng kéo dài: cần nhắc lại hoặc theo dõi sau một thời gian."
    ]
-  }
+  },
+  "core": "Đính chính nhìn chung làm giảm niềm tin sai chứ không phản tác dụng. Nó hiệu quả hơn khi sớm, mạch lạc và do chính nguồn sai đưa ra, nhưng không xóa sạch dấu vết hay đổi thiện cảm.",
+  "ex": {
+   "t": "Tin đồn bể bơi có đỉa",
+   "p": [
+    "Tuấn kể khắp xóm: «Bể bơi có đỉa!». Bọn trẻ sợ, không đứa nào dám xuống nước. Bác bảo vệ phân vân: «Mình giải thích, chúng nó có càng tin là có đỉa không?».",
+    "Bác vẫn làm ngay chiều hôm đó. Bác vớt lên một sợi dây thun đen và nói: «Đây là thứ Tuấn nhìn thấy. Nước bể được thay và lọc hằng ngày, không có đỉa». Tuấn cũng đứng ra nói: «Tớ nhìn nhầm».",
+    "Hầu hết bọn trẻ hết tin và lại xuống bơi. Không ai tin vào con đỉa mạnh hơn trước. Nhưng bé Mít vẫn hơi rờn rợn mỗi khi thấy cái gì đen đen dưới nước.",
+    "Còn cu Tèo thì hiểu là không có đỉa, nhưng vẫn không ưa bác bảo vệ, vì bác hay nhắc nó đừng chạy."
+   ],
+   "map": [
+    [
+     "Bác lo càng giải thích càng tin",
+     "Nỗi lo về hiệu ứng phản tác dụng"
+    ],
+    [
+     "Đưa sợi dây thun ra giải thích, Tuấn nhận nhầm",
+     "Đính chính mạch lạc, do chính nguồn sai sửa"
+    ],
+    [
+     "Mít vẫn hơi rờn rợn",
+     "Ảnh hưởng kéo dài của tin sai"
+    ],
+    [
+     "Tèo hiểu đúng mà vẫn không ưa bác",
+     "Đổi niềm tin về dữ kiện, không đổi thái độ"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: tin đồn về sản phẩm",
+    "d": "Đính chính sớm bằng một lời giải thích trọn vẹn: điều gì đúng, vì sao có sự nhầm lẫn, kiểm tra ở đâu. Đừng chỉ viết «thông tin trên là sai». Đo xem khách nắm đúng dữ kiện chưa, tách riêng với việc họ có thích thương hiệu không."
+   },
+   {
+    "w": "Tài chính: gửi nhầm số liệu báo cáo",
+    "d": "Tự gửi bản sửa ngay khi phát hiện, ghi rõ con số cũ, con số đúng và nguyên nhân nhầm. Nhờ người nhận thay số ở các bảng đã dùng, vì con số sai có thể vẫn ảnh hưởng dù mọi người đã đọc bản sửa."
+   },
+   {
+    "w": "AI: trợ lý ảo trả lời sai",
+    "d": "Cho chính trợ lý đưa ra lời đính chính trong cùng cuộc trò chuyện, kèm giải thích ngắn về điều đúng. Kiểm tra lại các bước sau đó người dùng đã làm dựa trên câu trả lời cũ, thay vì cho rằng một dòng sửa là đủ."
+   }
+  ]
  },
  {
   "id": "tt-06",
@@ -1646,7 +1976,49 @@
    "t": "The Vaccine for Fake News",
    "ch": "Cambridge University",
    "lang": "en"
-  }
+  },
+  "core": "Cho người ta gặp trước một liều yếu của chiêu lừa kèm lời giải giúp họ chống đỡ tốt hơn. Nhưng cần nhắc lại, và phải kiểm tra xem họ phân biệt giỏi hơn hay chỉ nghi ngờ tất cả.",
+  "ex": {
+   "t": "Ông nội dạy trò ba cái cốc",
+   "p": [
+    "Trước hôm đi hội chợ, ông nội lấy ba cái cốc và một viên bi ra diễn: «Nhanh lên cháu, chỉ còn một lượt, ai chơi cũng thắng!». Na chọn và thua. Ông cười rồi chỉ cho Na xem: «Người ta **giục** để cháu không kịp nghĩ, và giấu viên bi trong tay».",
+    "Ở hội chợ, một chú mời ném vòng: «Nhanh lên, chỉ còn một lượt, ai chơi cũng thắng!». Trò khác hẳn, nhưng Na nhận ra ngay kiểu giục ấy và lắc đầu.",
+    "Em Bo cũng học ông, nhưng Bo lại nghi ngờ tất cả. Cô bán kem bán đúng giá, Bo cũng bảo cô lừa. Thế là Bo cảnh giác hơn chứ chưa hẳn **tinh** hơn.",
+    "Tết năm sau, Na suýt quên bài học. Ông lại lấy ba cái cốc ra diễn thêm lần nữa."
+   ],
+   "map": [
+    [
+     "Ông diễn trò lừa rồi giải thích",
+     "Liều yếu kèm lời bác lại"
+    ],
+    [
+     "Na nhận ra kiểu giục ở trò khác",
+     "Nhận diện thủ thuật, không chỉ từng tin sai"
+    ],
+    [
+     "Bo nghi cả cô bán kem",
+     "Thiên hướng nghi ngờ, không phải năng lực phân biệt"
+    ],
+    [
+     "Ông diễn lại vào năm sau",
+     "Hiệu quả phai dần, cần nhắc lại"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: huấn luyện chống email lừa đảo",
+    "d": "Trộn email thật và email giả trong bài kiểm tra sau khóa học. Chấm riêng hai tỷ lệ: bắt đúng email giả và nhận đúng email thật. Nếu nhân viên báo cáo mọi email là lừa đảo thì khóa học mới tạo ra sự nghi ngờ, chưa tạo ra kỹ năng."
+   },
+   {
+    "w": "Quản lý: trước khi đổi chính sách",
+    "d": "Nêu trước một phản đối dễ đoán ở dạng ngắn gọn, rồi giải thích vì sao nó chưa đúng và chỗ nào còn phải bàn. Nhắc lại sau vài tuần, vì sức đề kháng giảm dần. Chỉ bác lập luận sai, đừng gạt góp ý hợp lý."
+   },
+   {
+    "w": "Tài chính: giúp người thân tránh lừa đảo",
+    "d": "Cùng người thân diễn thử một cuộc gọi giục chuyển tiền gấp, rồi chỉ ra từng chiêu: hối thúc, dọa dẫm, mạo danh. Hẹn vài tháng diễn lại một lần. Kèm theo ví dụ về cuộc gọi thật để họ biết cách xác minh, không hoảng sợ mọi cuộc gọi."
+   }
+  ]
  },
  {
   "id": "tt-07",
@@ -1832,6 +2204,48 @@
    "t": "SITUATIONAL CRISIS COMMUNICATION THEORY - Timothy Coombs",
    "ch": "asbcast",
    "lang": "en"
-  }
+  },
+  "core": "Danh tiếng khi có sự cố phụ thuộc nhiều vào việc công chúng cho rằng bạn có lỗi đến đâu. Báo cách tự bảo vệ trước, tự nói sớm, rồi nhận trách nhiệm đúng mức.",
+  "ex": {
+   "t": "Ba lần nồi chè cô Tư bị hỏng",
+   "p": [
+    "Cô Tư bán chè ở đầu ngõ. Lần đầu, có kẻ nghịch ngợm đổ muối vào nồi. Cô kể rõ chuyện, mọi người thương cô vì cô cũng bị hại.",
+    "Lần thứ hai, tủ lạnh bỗng hỏng trong đêm, chè bị chua. Cô nói rõ lý do rồi sửa tủ. Khách hơi phiền nhưng thông cảm.",
+    "Lần thứ ba, cô biết chè đã để lâu mà vẫn bán. Lần này lỗi rõ là của cô. Chỉ giải thích thôi thì không đủ. Cô phải xin lỗi và trả lại tiền.",
+    "Cả ba lần, câu đầu tiên cô nói đều là: «Ai mua chè sáng nay thì **đừng ăn nữa** nhé!». Và cô tự ra ngõ báo, trước khi có người phát hiện. Khách vẫn giận chuyện chè cũ, nhưng họ bảo: «Ít ra cô ấy nói thật». Từ đó cô không bán chè cũ nữa."
+   ],
+   "map": [
+    [
+     "Bị đổ muối, hỏng tủ, cố bán chè cũ",
+     "Ba cụm: nạn nhân, tai nạn, có thể ngăn ngừa"
+    ],
+    [
+     "Lỗi càng rõ, cô càng nhận nhiều",
+     "Phản hồi tương xứng mức trách nhiệm bị quy"
+    ],
+    [
+     "«Đừng ăn nữa nhé!» nói đầu tiên",
+     "Thông tin bảo vệ người bị ảnh hưởng đi trước"
+    ],
+    [
+     "Cô tự ra ngõ báo",
+     "Tự công bố trước khi bị phanh phui"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: sự cố lộ dữ liệu",
+    "d": "Báo ngay cho người dùng việc họ cần làm để tự bảo vệ, như đổi mật khẩu. Sau đó mới trình bày nguyên nhân và mức trách nhiệm. Tìm hiểu xem người dùng đang nghĩ lỗi thuộc về ai, đừng chỉ dựa vào cách nhìn của ban lãnh đạo."
+   },
+   {
+    "w": "Kinh doanh: giao hàng lỗi",
+    "d": "Tự liên hệ khách trước khi họ phát hiện, nói rõ lô nào bị lỗi và cách xử lý. Nếu lỗi do quy trình của mình, nhận lỗi kèm bồi thường. Nếu lỗi do sự cố bất ngờ, giải thích trung thực và nêu cách khắc phục."
+   },
+   {
+    "w": "Giao tiếp: lỡ trễ hạn với đồng nghiệp",
+    "d": "Báo tin trễ trước khi bị hỏi, bắt đầu bằng thông tin giúp họ xoay xở: phần nào đã xong, phần còn lại khi nào có. Nhận lỗi đúng phần của mình. Nếu bạn từng trễ nhiều lần, nhận trách nhiệm rõ hơn vì lòng tin đã giảm."
+   }
+  ]
  }
 ]

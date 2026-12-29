@@ -183,7 +183,48 @@
    "t": "Money and Finance: Crash Course Economics #11",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Hệ thống tài chính đưa tiền từ người thừa sang người thiếu, qua trung gian hoặc trực tiếp. Trước mỗi sản phẩm, câu hỏi quan trọng nhất là ai đang giữ rủi ro.",
+  "ex": {
+   "t": "Lò bánh của cô Ba và mười con heo đất",
+   "p": [
+    "Cô Ba muốn xây lò bánh, cần 10 triệu. Trong xóm có mười bạn nhỏ, mỗi bạn có một heo đất 1 triệu. Các bạn không biết cô Ba có trả được không, lại muốn lấy tiền ra bất cứ lúc nào.",
+    "Cách thứ nhất: bác Tư đứng giữa. Bác nhận heo đất của cả mười bạn, rồi lấy tiền của mình đang giữ cho cô Ba mượn hai năm. Bạn nào cần tiền thì hỏi bác Tư. Nếu cô Ba trả chậm, bác Tư phải lo trước.",
+    "Cách thứ hai: bạn Bin đưa thẳng tiền cho cô Ba và cầm tờ giấy hẹn trả. Cô hứa trả thêm nhiều bánh hơn. Nhưng nếu lò bánh hỏng, chính Bin mất tiền, không ai đứng giữa đỡ giúp."
+   ],
+   "map": [
+    [
+     "Bác Tư nhận heo đất rồi cho mượn",
+     "Ngân hàng, con đường gián tiếp"
+    ],
+    [
+     "Bin đưa thẳng tiền cho cô Ba",
+     "Mua trái phiếu, con đường trực tiếp"
+    ],
+    [
+     "Mười heo nhỏ thành một khoản lớn",
+     "Chuyển đổi quy mô"
+    ],
+    [
+     "Rút lúc nào cũng được, cho mượn hai năm",
+     "Chuyển đổi kỳ hạn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính cá nhân",
+    "d": "Kẻ bảng mọi nơi đang giữ tiền của bạn, ghi bên cạnh từng khoản ai phải trả tiền cho bạn. Khoản mua tại quầy ngân hàng nhưng do công ty khác phát hành thì ghi tên công ty đó, không ghi ngân hàng."
+   },
+   {
+    "w": "Truyền thông: đọc tin kinh tế",
+    "d": "Gắn mỗi tin vào một ô của bản đồ trước khi bình luận: lãi suất điều hành là tầng điều tiết, nợ xấu là con đường gián tiếp, phát hành cổ phiếu là thị trường sơ cấp. Làm vậy bài viết sẽ không trộn các chuyện khác nhau."
+   },
+   {
+    "w": "Kinh doanh: tìm vốn mở rộng",
+    "d": "So hai đường trước khi gọi vốn: vay ngân hàng, hay phát hành trái phiếu, cổ phần cho người góp trực tiếp. Với mỗi đường, viết rõ thời hạn, ai chịu rủi ro và người bỏ tiền cần biết thông tin gì để tin bạn."
+   }
+  ]
  },
  {
   "id": "tc-09",
@@ -371,7 +412,48 @@
    "t": "Introduction to Balance Sheets | Housing | Finance & Capital Markets | Khan Academy",
    "ch": "Khan Academy",
    "lang": "en"
-  }
+  },
+  "core": "Tài sản bằng nợ cộng vốn chủ. Thiếu tiền đúng hạn khác với mất hết vốn: một bên cần thời gian và tiền bắc cầu, bên kia cần vốn mới hoặc giảm nợ.",
+  "ex": {
+   "t": "Hai bạn cùng không trả nổi tiền ở hội chợ",
+   "p": [
+    "Ở hội chợ trường, An nợ bạn 50 nghìn, phải trả ngay chiều nay. An có chiếc xe đạp đáng giá 1 triệu, nhưng trong túi chỉ còn 5 nghìn. An không nghèo, chỉ là chưa kịp có tiền mặt. Mẹ cho mượn tạm vài hôm là xong.",
+    "Bình thì nợ 80 nghìn. Bình khoe có hộp thẻ hình đáng giá 100 nghìn và vẫn còn tiền lẻ trong túi. Nhưng mở hộp ra, phần lớn thẻ đã ướt nát, giờ chỉ đáng 30 nghìn.",
+    "Bán hết đồ, Bình vẫn không đủ trả. Cho Bình mượn thêm chỉ làm món nợ to hơn. Bình cần được cho thêm hẳn hoặc được bớt nợ."
+   ],
+   "map": [
+    [
+     "An có xe đạp nhưng thiếu tiền lẻ",
+     "Thiếu thanh khoản"
+    ],
+    [
+     "Bình bán hết đồ vẫn không đủ trả",
+     "Hết vốn, vốn chủ âm"
+    ],
+    [
+     "Hộp thẻ ướt vẫn ghi 100 nghìn",
+     "Giá trị sổ sách khác giá trị thật"
+    ],
+    [
+     "Mẹ cho An mượn vài hôm",
+     "Nguồn tiền bắc cầu"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính gia đình",
+    "d": "Liệt kê tài sản theo giá bán được hôm nay, trừ hết nợ để ra giá trị ròng. Sau đó đánh dấu món nào đổi ra tiền trong một tháng và so với các khoản phải trả trong cùng thời gian."
+   },
+   {
+    "w": "Kinh doanh: xét khách mua chịu",
+    "d": "Đọc ba chỗ trong báo cáo của khách trước khi cho nợ: tài sản ngắn hạn so với nợ ngắn hạn, vốn chủ so với tổng tài sản, và khoản phải thu có đòi được thật không. Lãi đẹp mà phải thu xấu vẫn đáng lo."
+   },
+   {
+    "w": "Giao tiếp: nói chuyện với chủ nợ",
+    "d": "Nói rõ mình thuộc trường hợp nào khi xin giãn nợ: đưa danh sách tài sản, ngày tiền về dự kiến và số tiền thiếu. Người nghe dễ đồng ý hơn khi thấy đây là chuyện lệch thời điểm, có kế hoạch, không phải mất khả năng trả."
+   }
+  ]
  },
  {
   "id": "tc-01",
@@ -551,7 +633,48 @@
    "t": "Real vs. nominal interest rate | Banking | Financial Literacy | Khan Academy",
    "ch": "Khan Academy",
    "lang": "en"
-  }
+  },
+  "core": "Lãi thật là mức tăng sức mua, xấp xỉ lãi trên giấy trừ lạm phát. Ta biết cách trừ, nhưng cảm xúc vẫn hay chạy theo con số trên giấy.",
+  "ex": {
+   "t": "Heo đất béo lên mà mua được ít bánh hơn",
+   "p": [
+    "Đầu năm, Na có 100 nghìn. Bánh mì giá 10 nghìn một ổ, vậy Na mua được 10 ổ. Na gửi tiền cho bà giữ, bà hứa cuối năm trả 110 nghìn.",
+    "Cuối năm Na nhận đúng 110 nghìn và nhảy lên vui sướng. Nhưng ra tiệm, bánh mì đã lên 12 nghìn một ổ. Na mua được 9 ổ, còn thừa vài đồng. Tiền nhiều hơn mà bánh lại ít đi.",
+    "Bạn Tí gửi bà khác, chỉ được 103 nghìn. Ở chỗ Tí, bánh vẫn giá 10 nghìn. Tí mua được 10 ổ và còn dư 3 nghìn. Số tiền của Tí nhỏ hơn, nhưng Tí mới là người khá lên. Vậy mà nghe kể, ai cũng tưởng Na lời hơn."
+   ],
+   "map": [
+    [
+     "Tiền từ 100 lên 110 nghìn",
+     "Lãi suất danh nghĩa"
+    ],
+    [
+     "Bánh lên giá 12 nghìn",
+     "Lạm phát"
+    ],
+    [
+     "Số ổ bánh mua được",
+     "Sức mua, lãi suất thực"
+    ],
+    [
+     "Ai cũng tưởng Na lời hơn",
+     "Ảo giác tiền tệ"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Giao tiếp: đàm phán lương",
+    "d": "Tính mức tăng lương sau khi trừ mức tăng giá trong cùng năm rồi mới đề nghị con số. Khi trình bày, nêu cả số trên giấy lẫn sức mua, vì người nghe hiểu số thực nhưng thường vẫn phản ứng theo số trên giấy."
+   },
+   {
+    "w": "Kinh doanh: đọc doanh thu",
+    "d": "Tách doanh thu tăng thành hai phần: do bán nhiều hơn và do tăng giá. Nếu doanh thu tăng 8% trong năm giá bán cũng tăng 8% thì lượng hàng không tăng, đừng thưởng như thể thị phần vừa mở rộng."
+   },
+   {
+    "w": "Tâm lý: tự kiểm tra cảm xúc",
+    "d": "Dừng lại khi thấy vui hoặc buồn vì một con số tiền. Tự hỏi số đó mua được bao nhiêu thứ mình thật sự dùng so với năm trước, rồi mới quyết định. Câu hỏi này kéo ta khỏi thói quen nhìn mặt số."
+   }
+  ]
  },
  {
   "id": "tc-02",
@@ -729,7 +852,48 @@
    "t": "Comparing accrual and cash accounting | Finance & Capital Markets | Khan Academy",
    "ch": "Khan Academy",
    "lang": "en"
-  }
+  },
+  "core": "Lợi nhuận ghi khi bán, tiền chỉ có khi thu. Bán chịu, trữ hàng và lớn nhanh có thể làm doanh nghiệp đang lãi cạn tiền, nên phải đọc cả hai số.",
+  "ex": {
+   "t": "Quầy nước chanh lãi to mà hết sạch tiền",
+   "p": [
+    "Hè này Mi mở quầy nước chanh. Mỗi ly tốn 5 nghìn tiền chanh và đường, bán 8 nghìn, vậy lời 3 nghìn. Các bạn trong xóm thích lắm nhưng xin: «Cuối tháng tụi mình trả nhé!» Mi gật đầu và ghi vào sổ.",
+    "Ngày đầu bán 10 ly, tuần sau 50 ly. Sổ của Mi ghi lời thật nhiều. Nhưng cô bán chanh đòi tiền ngay mỗi sáng. Càng đông khách, Mi càng phải bỏ nhiều tiền mua chanh trước.",
+    "Đến giữa tháng, ví trống trơn. Sáng hôm đó cô bán chanh không cho mua thiếu, quầy phải nghỉ. Mi vẫn đang lời trên sổ, chỉ là tiền còn nằm trong túi các bạn. Nếu xin trả trước một nửa, quầy đã chạy tiếp được."
+   ],
+   "map": [
+    [
+     "Sổ ghi lời 3 nghìn mỗi ly",
+     "Lợi nhuận kế toán dồn tích"
+    ],
+    [
+     "Các bạn cuối tháng mới trả",
+     "Khoản phải thu"
+    ],
+    [
+     "Trả tiền chanh ngay mỗi sáng",
+     "Nhà cung cấp không cho nợ"
+    ],
+    [
+     "Càng đông khách ví càng cạn",
+     "Tăng trưởng làm vốn lưu động phình ra"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh nhỏ",
+    "d": "Lập bảng thu chi theo từng tuần cho tám tuần tới, chỉ ghi ngày tiền thật sự về và đi. Tuần nào số dư âm thì xử lý sớm: xin khách đặt cọc, xin nhà cung cấp giãn hạn hoặc nhập ít hàng hơn."
+   },
+   {
+    "w": "Marketing: chạy khuyến mãi lớn",
+    "d": "Cộng số ngày giữ hàng với số ngày chờ sàn hoặc đại lý trả tiền, rồi trừ số ngày được nợ nhà cung cấp. Nhân với quy mô chiến dịch để biết cần chuẩn bị bao nhiêu tiền trước khi bấm chạy quảng cáo."
+   },
+   {
+    "w": "Đầu tư: đọc báo cáo công ty",
+    "d": "Đặt lợi nhuận sau thuế cạnh dòng tiền kinh doanh trong nhiều năm liền. Nếu lãi dương kéo dài mà tiền âm kéo dài, tìm lời giải thích ở phải thu, tồn kho và nợ vay trước khi tin vào câu chuyện tăng trưởng."
+   }
+  ]
  },
  {
   "id": "tc-03",
@@ -907,7 +1071,48 @@
    "t": "Money creation in the modern economy - Quarterly Bulletin",
    "ch": "Bank of England",
    "lang": "en"
-  }
+  },
+  "core": "Khi cho vay, ngân hàng ghi cùng lúc một khoản cho vay và một khoản tiền gửi mới, nên tiền được tạo ra. Vốn, lợi nhuận, nhu cầu vay và lãi suất giữ giới hạn.",
+  "ex": {
+   "t": "Cuốn sổ căng tin làm ra tiền của cô Sáu",
+   "p": [
+    "Ở trường nọ, ai cũng mua bán bằng số điểm ghi trong sổ của cô Sáu căng tin. Bạn có 20 điểm nghĩa là cô Sáu nợ bạn 20 điểm quà.",
+    "Tèo muốn mượn 10 điểm mua bóng. Cô Sáu không trừ điểm của bạn nào. Cô chỉ viết hai dòng: «Tèo nợ cô 10 điểm» và «Tài khoản của Tèo có thêm 10 điểm». Thế là cả trường có thêm 10 điểm để tiêu.",
+    "Tháng sau, Tèo kiếm đủ điểm và trả cô. Cô gạch cả hai dòng, và 10 điểm biến mất. Cô Sáu cũng không viết bừa được. Nếu nhiều bạn mượn rồi không trả, cô phải lấy quà của mình ra bù. Mà bạn nào không cần mượn thì cô cũng chẳng viết thêm được gì."
+   ],
+   "map": [
+    [
+     "Hai dòng viết cùng lúc",
+     "Bút toán cho vay và tiền gửi mới"
+    ],
+    [
+     "Điểm trong sổ là cô Sáu nợ bạn",
+     "Tiền gửi là nợ của ngân hàng"
+    ],
+    [
+     "Trả xong, 10 điểm biến mất",
+     "Trả nợ làm lượng tiền giảm"
+    ],
+    [
+     "Cô phải lấy quà mình ra bù",
+     "Vốn chủ giới hạn việc cho vay"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: viết về tín dụng",
+    "d": "Giải thích tin tăng trưởng tín dụng như tin về lượng tiền mới trong nền kinh tế, thay vì viết rằng ngân hàng lấy tiền tiết kiệm của người này đưa cho người kia. Kèm một câu về giới hạn để tránh hiểu là in tiền vô hạn."
+   },
+   {
+    "w": "Kinh doanh: dự báo nhu cầu",
+    "d": "Theo dõi tốc độ tín dụng nếu khách của bạn thường mua bằng tiền vay, như nhà hoặc xe. Ghi hai kịch bản: vay nới ra và vay chậm lại, rồi định trước mức tồn kho cho từng kịch bản."
+   },
+   {
+    "w": "Tài chính cá nhân",
+    "d": "Xem số dư tài khoản như một lời hứa trả tiền của ngân hàng. Tìm hiểu nơi bạn gửi có tham gia bảo hiểm tiền gửi không, hạn mức bao nhiêu, và đọc tỷ lệ an toàn vốn khi số tiền của bạn vượt hạn mức."
+   }
+  ]
  },
  {
   "id": "tc-10",
@@ -1100,7 +1305,48 @@
    "t": "What's all the Yellen About? Monetary Policy and the Federal Reserve: Crash Course Economics #10",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Lãi suất điều hành đi hai chặng: tới lãi vay, tỷ giá thì nhanh; tới chi tiêu, việc làm, giá cả thì chậm. Vì vậy phải quyết theo dự báo, không theo số vừa công bố.",
+  "ex": {
+   "t": "Bác giữ cống và cánh đồng lúa xa",
+   "p": [
+    "Bác Năm giữ cái cống đầu làng. Bác không tưới từng cây lúa, bác chỉ vặn cống to hay nhỏ. Vặn xong, nước trong mương lên xuống ngay trong buổi sáng.",
+    "Nhưng lúa thì chậm. Nước phải ngấm vào đất, rễ hút lên, nhiều tuần sau lá mới đổi màu. Ruộng gần thấy trước, ruộng xa thấy sau. Có nhà còn đắp bờ khác nên nước vào nhiều ít không giống nhau.",
+    "Năm đầu làm việc, bác chờ lá vàng mới mở cống. Nước tới thì đã muộn. Hôm sau thấy lúa chưa xanh, bác lại mở to thêm, thế là ngập. Từ đó bác nhìn trời, nhìn đất, đoán vài tuần tới rồi mới vặn. Bác vặn từng chút và chờ xem."
+   ],
+   "map": [
+    [
+     "Vặn cống",
+     "Đổi lãi suất điều hành"
+    ],
+    [
+     "Nước mương lên xuống ngay",
+     "Chặng một: lãi vay, tỷ giá"
+    ],
+    [
+     "Nhiều tuần sau lúa mới đổi màu",
+     "Chặng hai: việc làm, giá cả"
+    ],
+    [
+     "Đoán trời rồi mới vặn",
+     "Quyết định theo dự báo"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: vay lãi thả nổi",
+    "d": "Lập kế hoạch với hai mốc riêng khi lãi suất điều hành đổi: chi phí lãi đổi sớm, sức mua của khách đổi muộn hơn. Đừng tăng sản lượng ngay tháng sau chỉ vì vừa nghe tin giảm lãi suất."
+   },
+   {
+    "w": "Truyền thông: đưa tin lãi suất",
+    "d": "Viết rõ tác động nào đến trước, tác động nào phải tính bằng quý hoặc năm. Khi dẫn con số của nước khác, ghi tên nước, giai đoạn và nói thẳng rằng không áp nguyên cho Việt Nam."
+   },
+   {
+    "w": "Công nghệ: chỉnh hệ thống có độ trễ",
+    "d": "Áp cùng cách nghĩ khi đổi thuật toán gợi ý hay giá dịch vụ: tách chỉ số phản ứng ngay với chỉ số phản ứng chậm như tỷ lệ khách ở lại. Đổi từng bước nhỏ và chờ đủ lâu trước khi đổi tiếp."
+   }
+  ]
  },
  {
   "id": "tc-04",
@@ -1277,7 +1523,48 @@
    "t": "Why 2% Is the Fed’s Magic Inflation Number | WSJ",
    "ch": "The Wall Street Journal",
    "lang": "en"
-  }
+  },
+  "core": "Lạm phát thấp nhưng dương giúp tránh sai số đo, giúp lương thực điều chỉnh mà không cắt lương và chừa chỗ hạ lãi suất. Con số 2% là quy ước, không phải công thức.",
+  "ex": {
+   "t": "Đội múa lân và chuyện không ai chịu bớt tiền",
+   "p": [
+    "Đội múa lân của anh Hải trả mỗi bạn 100 nghìn một buổi. Năm nay ít người mời, đội chỉ đủ sức trả phần công đáng giá ít hơn một chút.",
+    "Nếu giá cả trong làng đứng yên, anh Hải phải nói: «Từ nay còn 97 nghìn.» Cả đội giận ngay. Vài bạn đòi nghỉ. Không cắt được, anh đành cho một bạn thôi múa.",
+    "Ở làng bên, mỗi năm bánh trái đắt lên một chút xíu. Đội bên đó cũng ít khách, nhưng anh trưởng đội chỉ giữ nguyên 100 nghìn. Số tiền ấy mua được ít bánh hơn năm trước một tí. Ai cũng hơi tiếc, nhưng không ai phải nghỉ. Dĩ nhiên giá mà tăng vọt thì đội nào cũng khổ. Chỉ một chút xíu thôi."
+   ],
+   "map": [
+    [
+     "Cắt từ 100 xuống 97 nghìn",
+     "Cắt lương danh nghĩa, rất khó làm"
+    ],
+    [
+     "Giữ nguyên 100 khi bánh đắt lên",
+     "Lương thực giảm nhờ lạm phát"
+    ],
+    [
+     "Một bạn phải thôi múa",
+     "Thất nghiệp khi lạm phát bằng 0"
+    ],
+    [
+     "Đắt lên chút xíu, không tăng vọt",
+     "Mục tiêu lạm phát thấp, dương"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính gia đình: tiền học cho con",
+    "d": "Tính chi phí tương lai theo ít nhất hai kịch bản giá tăng, ví dụ 2% và 4% mỗi năm, nhân dồn qua từng năm. Lấy con số đã tăng làm mục tiêu tiết kiệm, đừng dùng giá hôm nay."
+   },
+   {
+    "w": "Kinh doanh: chính sách lương",
+    "d": "Nói rõ với nhân viên mức tăng lương năm nay so với mức tăng giá. Nếu giữ nguyên lương trong năm giá tăng, thừa nhận đó là giảm sức mua và giải thích lý do, thay vì để mọi người tự phát hiện."
+   },
+   {
+    "w": "Truyền thông: kể chuyện con số 2%",
+    "d": "Giải thích cả hai phần khi viết về mục tiêu lạm phát: ba lý do cần mức dương và việc con số 2 hình thành từ thói quen thực hành. Nêu luôn rằng mức tối ưu vẫn còn tranh luận."
+   }
+  ]
  },
  {
   "id": "tc-05",
@@ -1455,7 +1742,48 @@
    "t": "35 years later: Diamond-Dybvig model of bank runs",
    "ch": "WashU Olin Business School",
    "lang": "en"
-  }
+  },
+  "core": "Ngân hàng nhận tiền rút ngay để cho vay dài, nên nỗi sợ có thể tự thành sự thật. Bảo hiểm tiền gửi chặn hoảng loạn nhưng cần hạn mức và giám sát đi kèm.",
+  "ex": {
+   "t": "Quỹ lớp và tin đồn giờ ra chơi",
+   "p": [
+    "Cả lớp gửi tiền ăn vặt cho lớp trưởng Lan giữ, ai cần thì xin lại. Lan dùng phần lớn tiền mua vải may đồ diễn, cuối tháng bán vé sẽ có lại đủ. Mỗi ngày chỉ vài bạn xin tiền nên trong hộp luôn đủ.",
+    "Giờ ra chơi có bạn thì thầm: «Nghe nói quỹ sắp hết tiền!» Bạn nào cũng nghĩ: nếu người khác lấy trước, mình sẽ mất phần. Thế là cả lớp xếp hàng đòi. Lan phải bán vội vải với giá rẻ. Mấy bạn đứng cuối không còn gì. Lời đồn đã thành thật.",
+    "Lần sau, thầy hứa: «Ai gửi dưới 50 nghìn, thầy bảo đảm trả đủ.» Không ai chen lấn nữa. Nhưng thầy cũng xem sổ của Lan mỗi tuần, kẻo Lan ỷ lại mà mua đồ linh tinh."
+   ],
+   "map": [
+    [
+     "Mua vải, cuối tháng mới có tiền",
+     "Tài sản dài hạn, chuyển đổi kỳ hạn"
+    ],
+    [
+     "Xếp hàng vì sợ bạn khác lấy trước",
+     "Rút tiền hàng loạt"
+    ],
+    [
+     "Thầy bảo đảm dưới 50 nghìn",
+     "Bảo hiểm tiền gửi có hạn mức"
+    ],
+    [
+     "Thầy xem sổ mỗi tuần",
+     "Giám sát để giảm rủi ro đạo đức"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính: tiền gửi của bạn",
+    "d": "Cộng mọi sổ của bạn tại cùng một ngân hàng, gồm cả gốc và lãi, rồi so với hạn mức bảo hiểm hiện hành. Phần vượt là phần chịu rủi ro, nên cần tìm hiểu sức khỏe của ngân hàng đó."
+   },
+   {
+    "w": "Truyền thông: xử lý tin đồn",
+    "d": "Tách hai câu hỏi trong thông báo: tổ chức có vấn đề thật không, và mọi người có đang rút không. Trả lời từng câu bằng số liệu kiểm chứng được, vì lời trấn an chung chung dễ làm người nghe lo thêm."
+   },
+   {
+    "w": "Kinh doanh: tiền của công ty",
+    "d": "Kiểm tra bao nhiêu phần trăm tiền công ty đang nằm ở một nơi. Đặt mức tối đa cho mỗi nơi và chuẩn bị một tài khoản dự phòng đủ trả lương, vì số dư doanh nghiệp thường vượt xa hạn mức bảo hiểm."
+   }
+  ]
  },
  {
   "id": "tc-06",
@@ -1637,7 +1965,48 @@
    "t": "The Impossible Trinity - 60 Second Adventures in Economics (5/6)",
    "ch": "OpenLearn from The Open University",
    "lang": "en"
-  }
+  },
+  "core": "Một nước không thể cùng lúc giữ tỷ giá cố định, để vốn ra vào tự do và tự quyết lãi suất. Lãi suất đô la tăng thì phải nhượng ít nhất một phần.",
+  "ex": {
+   "t": "Phiếu sao của lớp 5A và lớp 5B",
+   "p": [
+    "Lớp 5A dùng phiếu sao đỏ, lớp 5B dùng phiếu sao xanh. Cô 5A hứa: một đỏ luôn đổi được một xanh, và ai muốn đổi lúc nào cũng được. Cô giữ sẵn một hộp phiếu xanh để đổi.",
+    "Bỗng lớp 5B thông báo: ai giữ 10 phiếu xanh tới cuối tháng được tặng thêm 2 phiếu. Lớp 5A chỉ tặng 1. Cả lớp 5A chạy đi đổi đỏ lấy xanh. Hộp phiếu xanh của cô cạn dần.",
+    "Cô chỉ còn ba cách. Một là cũng tặng 2 phiếu như lớp bên. Hai là không giữ giá một đổi một nữa. Ba là cấm đổi hoặc cho đổi ít thôi. Cô không thể giữ nguyên cả ba lời hứa: giá cố định, đổi thoải mái, và tự chọn phần thưởng."
+   ],
+   "map": [
+    [
+     "Một đỏ luôn bằng một xanh",
+     "Tỷ giá cố định"
+    ],
+    [
+     "Ai muốn đổi lúc nào cũng được",
+     "Dòng vốn tự do"
+    ],
+    [
+     "Tự chọn tặng 1 hay 2 phiếu",
+     "Chính sách tiền tệ độc lập"
+    ],
+    [
+     "Hộp phiếu xanh cạn dần",
+     "Dự trữ ngoại hối có hạn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: nợ và doanh thu lệch tiền",
+    "d": "Liệt kê khoản thu, chi, nợ bằng ngoại tệ và khoản vay tiền đồng lãi thả nổi. Đánh dấu khoản nào đau khi tỷ giá tăng, khoản nào đau khi lãi suất tăng, rồi bàn cách giảm khoản đau nhất trước."
+   },
+   {
+    "w": "Truyền thông: phân tích tin quốc tế",
+    "d": "Dùng ba câu hỏi khi Mỹ tăng lãi suất: tỷ giá trong nước có trượt không, lãi suất trong nước có lên không, quy định ngoại hối có siết không. Áp lực thường lộ ra ở ít nhất một trong ba chỗ."
+   },
+   {
+    "w": "Giao tiếp: dạy nghĩ theo đánh đổi",
+    "d": "Vẽ tam giác ba mục tiêu khi cả nhóm đòi được hết mọi thứ, rồi hỏi mọi người chịu nới góc nào và nới bao nhiêu. Nhắc rằng có thể đứng ở khoảng giữa, nhưng không góc nào miễn phí."
+   }
+  ]
  },
  {
   "id": "tc-07",
@@ -1822,6 +2191,47 @@
    "t": "Minsky's Financial Instability Hypothesis I A Level and IB Economics",
    "ch": "tutor2u",
    "lang": "en"
-  }
+  },
+  "core": "Yên ổn lâu khiến người ta vay liều hơn và cho vay dễ hơn, nên rủi ro tích dần. Đòn bẩy phóng to cả lãi lẫn lỗ khi giá quay đầu.",
+  "ex": {
+   "t": "Cơn sốt thẻ cầu thủ ở sân trường",
+   "p": [
+    "Thẻ cầu thủ ở trường tuần nào cũng lên giá. Ban đầu Khoa chỉ mượn 10 nghìn và dùng tiền quà sáng trả đủ. Mấy tuần liền ai mượn cũng trả được, nên các bạn cho mượn dễ dần.",
+    "Phong thấy Khoa cẩn thận mà lời ít. Phong có 10 nghìn, mượn thêm 90 nghìn mua 100 nghìn tiền thẻ. Phong không có tiền quà để trả, chỉ trông thẻ lên giá rồi bán. Ai nhắc thì Phong bảo: «Đợt này khác mà!»",
+    "Rồi một tuần thẻ giảm một chút, còn 90 nghìn. Bán hết, Phong vừa đủ trả nợ, 10 nghìn của mình mất sạch. Nhiều bạn giống Phong cùng bán vội, giá càng rơi. Khoa cũng tiếc, nhưng tiền quà vẫn đủ trả nợ."
+   ],
+   "map": [
+    [
+     "Khoa trả bằng tiền quà sáng",
+     "Tài trợ phòng vệ"
+    ],
+    [
+     "Phong trông thẻ lên giá để trả",
+     "Tài trợ Ponzi"
+    ],
+    [
+     "Có 10, mượn 90 để mua 100",
+     "Đòn bẩy 10 lần"
+    ],
+    [
+     "Ai cũng trả được nên cho mượn dễ",
+     "Ổn định sinh ra bất ổn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính gia đình: khoản vay",
+    "d": "Xếp từng khoản nợ vào ba nhóm: thu nhập đủ trả cả gốc lẫn lãi, chỉ đủ trả lãi, hay phải trông vào tài sản tăng giá. Thử lại với lãi suất tăng 3 điểm phần trăm và xem khoản nào đổi nhóm."
+   },
+   {
+    "w": "Đầu tư: hiểu đòn bẩy",
+    "d": "Chia vốn tự có cho tổng tài sản để biết giá giảm bao nhiêu phần trăm thì mất hết vốn. Có 30 mua 100 thì giá giảm 30% là sạch vốn. Tính con số này trước khi nghĩ đến mức lãi."
+   },
+   {
+    "w": "Tâm lý: nghe câu «lần này khác»",
+    "d": "Ghi lại mỗi lần bạn hoặc nhóm dùng câu này để bỏ qua quy tắc cũ. Coi đó là tín hiệu kiểm tra hai việc: tiền vay đang tăng nhanh đến đâu và người mua trả nợ bằng dòng tiền hay bằng hy vọng."
+   }
+  ]
  }
 ]

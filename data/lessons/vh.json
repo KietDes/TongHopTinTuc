@@ -182,7 +182,48 @@
    "t": "Symbols, Values & Norms: Crash Course Sociology #10",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Văn hóa là cách sống chung của một nhóm, học được chứ không di truyền. Phần nhìn thấy mọc lên từ giá trị và niềm tin ngầm, được khen chê giữ cho bền, nhưng vẫn đổi khi có cái mới.",
+  "ex": {
+   "t": "Ngày đầu ở lớp mới của Sơn",
+   "p": [
+    "Sơn chuyển trường. Trên tường lớp mới có tấm bảng to: «Mạnh dạn hỏi bài!» Sơn yên tâm, giơ tay hỏi ngay. Vài bạn khúc khích cười. Một bạn thì thầm: «Hỏi thế người ta tưởng cậu dốt.»",
+    "Mấy hôm sau, Sơn để ý: ai trả lời đúng được cả lớp vỗ tay, ai hỏi lại thì bị nhìn. Chẳng ai dặn, nhưng dần dần Sơn cũng ngồi im. Sơn đã học xong nếp của lớp mà không hay.",
+    "Rồi bạn Thư từ trường khác đến, đem theo trò «mỗi ngày một câu hỏi hay». Cô thích quá, bắt đầu khen người hỏi. Vài tháng sau, cả lớp đua nhau hỏi. Tấm bảng trên tường vẫn y như cũ, chỉ có điều được khen là đã khác."
+   ],
+   "map": [
+    [
+     "Tấm bảng trên tường",
+     "Giá trị được tuyên bố"
+    ],
+    [
+     "Nghĩ rằng hỏi là dốt",
+     "Giả định nền nằm dưới cùng"
+    ],
+    [
+     "Vỗ tay, khúc khích cười",
+     "Chế tài giữ chuẩn mực"
+    ],
+    [
+     "Thư đem trò mới từ trường khác",
+     "Khuếch tán làm văn hóa thay đổi"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: vào công ty mới",
+    "d": "Ghi trong hai tuần đầu ba điều: việc gì được khen, việc gì bị nhắc, người mới học cách làm từ ai. So danh sách ấy với khẩu hiệu trên tường để biết nếp thật nằm ở đâu."
+   },
+   {
+    "w": "Công nghệ: đưa công cụ mới vào nhóm",
+    "d": "Đổi luôn điều được khen khi đổi công cụ. Nếu muốn mọi người ghi tài liệu chung mà vẫn chỉ khen người chữa cháy giỏi, công cụ sẽ bị bỏ quên sau vài tuần."
+   },
+   {
+    "w": "Truyền thông: lời giải thích «do văn hóa»",
+    "d": "Chỉ ra chuẩn mực cụ thể nào, ai truyền lại, điều gì xảy ra với người làm khác đi. Nếu không trả lời được, hãy bỏ cụm «do văn hóa» và tìm nguyên nhân khác."
+   }
+  ]
  },
  {
   "id": "vh-09",
@@ -361,7 +402,49 @@
    "t": "Ethnocentrism and cultural relativism in group and out group | MCAT | Khan Academy",
    "ch": "khanacademymedicine",
    "lang": "en"
-  }
+  },
+  "core": "Ta dễ lấy nếp nhà mình làm thước đo người khác. Muốn hiểu, hãy tạm gác phán xét và hỏi người trong cuộc; hiểu được rồi vẫn có quyền phê phán, miễn nói rõ tiêu chí.",
+  "ex": {
+   "t": "Bữa cơm nhà bạn Kiên",
+   "p": [
+    "Hoa sang nhà Kiên ăn cơm. Cả nhà ăn trong im lặng, không ai nói câu nào. Hoa về kể: «Nhà ấy kỳ lắm, chắc đang giận nhau!» Ở nhà Hoa, bữa cơm lúc nào cũng rôm rả.",
+    "Mẹ bảo: «Con thử hỏi Kiên xem.» Kiên cười: «Bố tớ làm ca đêm, ăn xong là đi. Cả nhà yên lặng cho bố nghỉ. Nhà tớ gọi đó là thương bố.» Rồi Kiên nói thêm: «Lần đầu sang nhà cậu, tớ cũng tưởng mọi người đang cãi nhau.»",
+    "Hoa đỏ mặt. Hóa ra nhà mình cũng lạ trong mắt người khác.",
+    "Nhưng khi em Kiên bị nghẹn mà không dám kêu vì phải im lặng, Hoa vẫn góp ý. Hiểu vì sao có nếp ấy không có nghĩa là thấy điều gì cũng ổn."
+   ],
+   "map": [
+    [
+     "Hoa chê nhà Kiên kỳ",
+     "Vị chủng: lấy mình làm thước đo"
+    ],
+    [
+     "Kiên gọi đó là thương bố",
+     "Góc nhìn của người trong cuộc (emic)"
+    ],
+    [
+     "Tạm gác chê bai để đi hỏi",
+     "Tương đối phương pháp"
+    ],
+    [
+     "Vẫn góp ý chuyện bị nghẹn",
+     "Hiểu không đồng nghĩa với tán thành"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: làm việc với đối tác lạ",
+    "d": "Viết lại hành vi làm mình khó chịu bằng câu trung tính, rồi hỏi đối tác bước ấy giúp họ giải quyết việc gì. Chỉ đề nghị thay đổi sau khi nêu rõ tiêu chí của mình, ví dụ thời hạn giao hàng."
+   },
+   {
+    "w": "Marketing: tìm hiểu nhóm khách trẻ",
+    "d": "Ngồi nghe khách kể bằng từ của chính họ và ghi nguyên từ ấy, trước khi xếp vào bảng phân khúc của công ty. Dùng cả hai góc nhìn: lời người trong cuộc để hiểu, bảng chung để so sánh."
+   },
+   {
+    "w": "Giao tiếp: khác biệt thế hệ trong nhà",
+    "d": "Đổi câu «sao kỳ vậy?» thành «việc này có ý nghĩa gì với con?» rồi nghe hết. Nếu vẫn thấy có hại, nói thẳng điều mình lo là gì, thay vì chê cả một thế hệ."
+   }
+  ]
  },
  {
   "id": "vh-10",
@@ -543,12 +626,54 @@
    "t": "Nguồn gốc tiếng Việt được xác định như thế nào? | VTV4",
    "ch": "VTV4",
    "lang": "vi"
-  }
+  },
+  "core": "Văn hóa Việt Nam hình thành qua nhiều lần tiếp xúc trên nền chung với Đông Nam Á, gồm nhiều dân tộc. «Lớp» chỉ là hình ảnh: cái đến sau có thể góp phần tạo ra chính cái lõi.",
+  "ex": {
+   "t": "Nồi canh của bà ngoại",
+   "p": [
+    "Nhà Mai có món canh ai cũng gọi là «canh nhà mình». Mai hỏi bà món này có từ đâu.",
+    "Bà kể: «Rau trong vườn thì vùng này nhà nào cũng trồng. Cách ninh xương là học của nhà hàng xóm, ở cạnh nhau lâu lắm. Hạt thơm do một bác lái buôn mang tới. Còn cà rốt thì mãi sau mới có.»",
+    "Mai nói: «Vậy chỉ rau mới là của mình, còn lại là đồ thêm vào!» Bà lắc đầu: «Cháu thử vớt từng thứ ra xem. Nước canh đã ngấm hết cả rồi. Bỏ xương đi thì còn gì là canh nhà mình?»",
+    "Bà lại chỉ sang bếp bác Tư, cô Sáu: «Cả xóm này, mỗi nhà một nồi. Nói «canh xóm mình» là nói nhiều nồi, đừng tưởng chỉ có một.»"
+   ],
+   "map": [
+    [
+     "Rau cả vùng đều trồng",
+     "Nền chung với Đông Nam Á"
+    ],
+    [
+     "Xương, hạt thơm, cà rốt",
+     "Tiếp xúc với Trung Hoa, Ấn Độ, phương Tây"
+    ],
+    [
+     "Không vớt riêng ra được",
+     "«Lớp» là ẩn dụ, không phải địa tầng"
+    ],
+    [
+     "Mỗi nhà một nồi canh",
+     "Nhiều dân tộc, nhiều dòng văn hóa"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: gắn nhãn «thuần Việt» cho sản phẩm",
+    "d": "Tra xem chi tiết ấy đến từ lần tiếp xúc nào và đã biến đổi ra sao. Kể đúng câu chuyện vay mượn rồi làm thành của mình, thay cho lời khẳng định khó đứng vững."
+   },
+   {
+    "w": "Kinh doanh: nhập mô hình quản trị ngoại",
+    "d": "Lập hai danh sách. Một bên là thứ đổi nhanh như thuật ngữ, biểu mẫu, chức danh. Bên kia là thứ đổi chậm như ai được quyết, ai phải hỏi ai. Đặt thời hạn riêng cho từng bên."
+   },
+   {
+    "w": "AI: soạn dữ liệu tiếng Việt",
+    "d": "Lấy mẫu từ nhiều vùng, nhiều dân tộc và cả văn bản trang trọng lẫn lời nói hằng ngày. Ghi rõ nguồn từng phần, vì tỉ lệ từ gốc Hán thay đổi theo loại văn bản và cách đếm."
+   }
+  ]
  },
  {
   "id": "vh-01",
   "dom": "vh",
-  "title": "Truyền thống «ngàn đời» có thể chỉ mới vài chục năm tuổi",
+  "title": "Truyền thống «ngàn đời» có thể trẻ hơn ta tưởng rất nhiều",
   "q": "Vì sao nhiều thứ ta tin là có từ thuở xa xưa lại hóa ra được định hình khá gần đây? Và nếu một truyền thống «được sáng tạo» thì nó có kém giá trị đi không?",
   "lv": 1,
   "secs": [
@@ -714,7 +839,48 @@
    "t": "Lịch sử 100 năm của tà Áo dài Việt Nam |VTV2",
    "ch": "VTV2 Chất lượng cuộc sống",
    "lang": "vi"
-  }
+  },
+  "core": "Nhiều truyền thống trông rất xưa thật ra được định hình khá gần đây, để đáp ứng nhu cầu của lúc đó. Trẻ không có nghĩa là giả, và cũng không có nghĩa là cấm thay đổi.",
+  "ex": {
+   "t": "Ngày hội áo vàng của trường",
+   "p": [
+    "Trường của An có ngày hội áo vàng. Ai cũng nói: «Trường mình xưa nay vẫn thế!» An định mặc áo xanh thì bị can ngay: «Không được, phá truyền thống đấy!»",
+    "An tò mò đi hỏi bác bảo vệ. Bác cười: «Hồi trường mới sáp nhập, học sinh hai bên không chơi với nhau. Cô hiệu trưởng nghĩ ra ngày hội cho các cháu thân nhau. Màu vàng là vì năm ấy cửa hàng chỉ còn vải vàng.» Tính ra mới mười hai năm.",
+    "An về kể, có bạn thất vọng: «Hóa ra là đồ giả!» An nghĩ khác. Hôm hội, ai cũng vui thật, thân nhau thật. Vậy là ngày hội vẫn đáng quý. Chỉ có điều, năm nào cần đổi màu áo thì cứ bàn nhau mà đổi, chẳng ai bắt phải vàng mãi."
+   ],
+   "map": [
+    [
+     "«Xưa nay vẫn thế»",
+     "Sự liên tục với quá khứ được dựng nên"
+    ],
+    [
+     "Nghĩ ra để hai bên thân nhau",
+     "Truyền thống được sáng tạo để gắn kết"
+    ],
+    [
+     "Bác bảo vệ kể gốc tích",
+     "Dùng sử liệu kiểm tra tuổi truyền thống"
+    ],
+    [
+     "Vui thật dù mới mười hai năm",
+     "Sáng tạo không có nghĩa là giả"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: dùng chữ «gia truyền»",
+    "d": "Kiểm tra công thức được cố định từ năm nào, ai làm, có giấy tờ gì. Nếu còn mới, hãy kể thật câu chuyện ra đời của nó, vì sản phẩm trẻ vẫn có thể có ý nghĩa."
+   },
+   {
+    "w": "Kinh doanh: nghe câu «xưa nay vẫn thế»",
+    "d": "Hỏi ba điều trong cuộc họp: quy định này có từ khi nào, ai đặt ra, hiện nó phục vụ nhu cầu gì. Nếu nhu cầu đã hết, đề xuất thử bỏ một thời gian rồi xem lại."
+   },
+   {
+    "w": "Giao tiếp: bàn chuyện lễ tết gia đình",
+    "d": "Hỏi ông bà điều gì trong nghi lễ có ý nghĩa nhất với họ, rồi giữ phần ấy và gọn bớt phần còn lại. Cách này tôn trọng ý nghĩa mà không bắt mọi chi tiết phải đứng yên."
+   }
+  ]
  },
  {
   "id": "vh-02",
@@ -888,7 +1054,49 @@
    "t": "HÀNH TRÌNH SÁNG TẠO CHỮ QUỐC NGỮ | VIỆT NAM ĐA SẮC",
    "ch": "VTV3",
    "lang": "vi"
-  }
+  },
+  "core": "Chữ Quốc ngữ học nhanh nên mở cửa đọc viết cho số đông, đổi lại kho sách chữ cũ khó tiếp cận. Chữ dễ thôi chưa đủ, phải có trường lớp và chính sách.",
+  "ex": {
+   "t": "Cuốn sổ nấu ăn của bà cố",
+   "p": [
+    "Bà cố ghi công thức nấu ăn bằng những hình vẽ riêng. Muốn đọc phải học thuộc cả trăm hình, nên trong nhà chỉ hai người đọc nổi.",
+    "Bố nghĩ ra kiểu ghi mới, nghe sao viết vậy. Kiểu này dễ học, thế mà cuốn vở nằm trong ngăn kéo mấy năm liền chẳng ai động tới. Chỉ khi mẹ mở lớp dạy cả nhà mỗi tối, từ ông đến bé Út mới biết ghi. Từ đó nhà có thêm bao nhiêu công thức mới.",
+    "Đến giỗ bà cố, Út mở cuốn sổ cũ định nấu món bánh bà thích nhất. Không ai đọc được nữa. Hai người biết đọc đã đi xa.",
+    "Mẹ tiếc: «Giá hồi đổi kiểu ghi, nhà mình chép lại cuốn này luôn.»"
+   ],
+   "map": [
+    [
+     "Hình vẽ riêng khó học",
+     "Chữ Hán, chữ Nôm"
+    ],
+    [
+     "Kiểu ghi nghe sao viết vậy",
+     "Chữ Quốc ngữ ghi âm tiếng nói"
+    ],
+    [
+     "Mẹ mở lớp mỗi tối",
+     "Phong trào và chính sách học đại trà"
+    ],
+    [
+     "Sổ cũ không ai đọc được",
+     "Mất tiếp cận trực tiếp di sản thành văn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Công nghệ: đổi phần mềm lưu dữ liệu",
+    "d": "Lập kế hoạch chuyển kho dữ liệu cũ ngay trong dự án, có người chịu trách nhiệm và ngày kiểm tra. Thử mở vài hồ sơ lâu năm bằng hệ thống mới trước khi tắt hệ thống cũ."
+   },
+   {
+    "w": "Kinh doanh: áp dụng quy trình mới",
+    "d": "Dành thời gian và người hướng dẫn cho cả nhóm cùng học, đừng chỉ gửi đường dẫn rồi chờ. Công cụ dễ giúp giảm công học, còn số người dùng được là nhờ lớp học và quyết tâm."
+   },
+   {
+    "w": "Truyền thông: viết về nguyên nhân thành công",
+    "d": "Tìm ít nhất một trường hợp có cùng yếu tố mà kết quả khác, hoặc kết quả giống mà thiếu yếu tố ấy. Rồi viết «góp phần» thay cho «nhờ» khi chưa tách được từng nguyên nhân."
+   }
+  ]
  },
  {
   "id": "vh-04",
@@ -1069,7 +1277,49 @@
    "t": "How Language Shapes the Way We Think | Lera Boroditsky | TED",
    "ch": "TED",
    "lang": "en"
-  }
+  },
+  "core": "Ngôn ngữ không nhốt suy nghĩ, nhưng buộc ta để ý vài thông tin khi nói. Tiếng Việt buộc để ý tuổi và vai vế; việc đó có làm ta sống thứ bậc hơn không thì chưa chứng minh được.",
+  "ex": {
+   "t": "Trò chơi gọi theo màu mũ",
+   "p": [
+    "Ở trại hè, đội Ong có luật vui: muốn nói với ai phải gọi theo màu mũ của người đó. «Mũ Đỏ ơi, chuyền bóng!» Đội Kiến thì gọi ai cũng là «bạn».",
+    "Chơi một lúc, thầy hỏi bất ngờ: «Bạn vừa chạy qua đội mũ màu gì?» Các bạn đội Ong đáp nhanh hơn một chút. Dễ hiểu thôi, muốn mở miệng là phải nhìn mũ trước đã.",
+    "Nhưng đội Kiến có mù màu đâu, cần thì vẫn nhìn ra. Đội Ong cũng vẫn hiểu rằng mũ nào thì cũng là bạn như nhau.",
+    "Có bạn đoán: «Luật gọi mũ làm đội Ong mê màu mũ!» Thầy cười: «Hay vì đội Ong vốn mê mũ nên mới đặt luật ấy? Muốn biết phải thử thêm.»"
+   ],
+   "map": [
+    [
+     "Phải nhìn mũ mới gọi được",
+     "Tư duy để nói: chọn từ xưng hô theo vai vế"
+    ],
+    [
+     "Đáp nhanh hơn một chút",
+     "Bản yếu: ảnh hưởng nhỏ đến chú ý"
+    ],
+    [
+     "Đội Kiến vẫn nhìn ra màu",
+     "Bản mạnh sai: ngôn ngữ không nhốt tư duy"
+    ],
+    [
+     "Mê mũ nên mới đặt luật?",
+     "Chiều nhân quả có thể ngược lại"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: chọn cách xưng hô khi họp",
+    "d": "Thử gọi nhau bằng tên trong vài buổi họp, đồng thời đếm xem ai lên tiếng, ai bị ngắt lời. So với các buổi trước rồi mới quyết, vì đổi cách gọi chưa chắc đã đổi cách cư xử."
+   },
+   {
+    "w": "AI: thiết kế trợ lý nói tiếng Việt",
+    "d": "Cho người dùng chọn cặp xưng hô ngay từ đầu và đổi được lúc nào cũng được. Đừng để máy tự đoán tuổi, vì chọn sai có thể khiến người ta thấy bị hỗn hoặc bị xa cách."
+   },
+   {
+    "w": "Truyền thông: câu «họ không có từ đó»",
+    "d": "Hỏi ai đã khảo sát thực địa và kết quả có lặp lại không trước khi chia sẻ. Thiếu một từ không có nghĩa là thiếu ý nghĩ, người ta có thể diễn đạt bằng cách khác."
+   }
+  ]
  },
  {
   "id": "vh-03",
@@ -1243,7 +1493,48 @@
    "t": "The Rice Theory of Culture | Thomas Talhelm | TEDxUVA",
    "ch": "TEDx Talks",
    "lang": "en"
-  }
+  },
+  "core": "Giả thuyết lúa nước nói công việc buộc phải phối hợp sẽ sinh ra nếp nhường nhịn, còn lại cả khi thôi làm ruộng. Bằng chứng đang dày lên nhưng vẫn bị tranh luận.",
+  "ex": {
+   "t": "Hai lớp trồng rau",
+   "p": [
+    "Lớp 5A trồng rau trên một luống dài, chung một vòi nước. Ai tưới lúc nào phải bàn nhau, hôm thu hoạch phải làm giúp nhau mới kịp. Lớp 5B thì mỗi bạn một chậu ngoài sân, mưa xuống là có nước, việc ai nấy lo.",
+    "Hết năm, vườn không còn. Nhưng khi chơi bóng, các bạn 5A hay nhường và tránh va nhau. Các bạn 5B quen tự quyết hơn. Có vẻ cách trồng rau đã để lại nếp.",
+    "Bạn Nhi hỏi: «Chắc không? Lớp 5A còn có cô chủ nhiệm rất hiền nữa mà.» Muốn biết rõ hơn, thầy bốc thăm chia học sinh mới vào hai kiểu vườn rồi quan sát tiếp. Kết quả hơi nghiêng về ý ban đầu, nhưng mới có một trường, chưa thể nói cho mọi nơi."
+   ],
+   "map": [
+    [
+     "Một vòi nước, phải bàn nhau",
+     "Thủy lợi chung và đổi công trong lúa nước"
+    ],
+    [
+     "Hết vườn vẫn còn nếp nhường",
+     "Chuẩn mực sống lâu hơn nghề nông"
+    ],
+    [
+     "Cô chủ nhiệm hiền",
+     "Những khác biệt khác ngoài cây trồng"
+    ],
+    [
+     "Bốc thăm vào hai kiểu vườn",
+     "Hai nông trường Ninh Hạ, dân không tự chọn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: thiết kế nhóm làm việc",
+    "d": "Vẽ xem kết quả của ai phụ thuộc vào ai. Chỗ nào cần hợp tác thì tạo việc chung thật sự, như cùng chịu một thời hạn, thay vì chỉ kêu gọi tinh thần đồng đội trong khi việc ai nấy làm."
+   },
+   {
+    "w": "Marketing: chia khách theo vùng miền",
+    "d": "Hỏi hai vùng còn khác nhau những gì, như thu nhập, tuổi, đô thị hóa, trước khi kết luận «người vùng này vốn thế». Chạy thử nhỏ ở vài nơi mỗi vùng để xem khác biệt có giữ nguyên không."
+   },
+   {
+    "w": "Truyền thông: dẫn nghiên cứu nước ngoài",
+    "d": "Ghi rõ nghiên cứu làm ở Trung Quốc và còn bị phản biện. Tránh suy thẳng sang người miền Bắc hay miền Nam Việt Nam, vì bài gốc không có số liệu nào về các vùng ấy."
+   }
+  ]
  },
  {
   "id": "vh-05",
@@ -1413,7 +1704,49 @@
    "t": "The Hidden Biases in WEIRD Psychology Research",
    "ch": "SciShow Psych",
    "lang": "en"
-  }
+  },
+  "core": "Nhiều kết luận về «con người» dựa trên một nhóm hẹp: người phương Tây, có học, giàu. Chúng không hẳn sai, nhưng cần được kiểm tra lại ở nơi mình sống.",
+  "ex": {
+   "t": "Khảo sát ở bể bơi",
+   "p": [
+    "Đức làm báo tường, hỏi: «Trẻ em thích chơi gì nhất?» Đức hỏi hai mươi bạn ở ngay bể bơi. Gần như ai cũng đáp: «Bơi!» Đức viết tít to: «Trẻ em thích bơi nhất.»",
+    "Chị Đức hỏi: «Em có hỏi các bạn ngoài sân bóng không? Các bạn ở xóm trên núi, không có bể bơi thì sao?» Đức đi hỏi thêm. Câu trả lời khác hẳn: chỗ thì đá bóng, chỗ thì thả diều. Hóa ra nhóm ở bể bơi lại là nhóm khác nhất.",
+    "Các bạn ở bể bơi không nói dối. Chỉ là Đức đã đem câu trả lời của họ gán cho mọi trẻ em.",
+    "Cũng có điều giống nhau ở mọi nơi: chỗ nào các bạn cũng mệt thì buồn ngủ. Vậy nên phải xem mình đang hỏi chuyện gì."
+   ],
+   "map": [
+    [
+     "Chỉ hỏi ở bể bơi",
+     "Mẫu chủ yếu từ các nước phương Tây"
+    ],
+    [
+     "Nhóm bể bơi là nhóm khác nhất",
+     "WEIRD nằm ở một đầu của phân bố"
+    ],
+    [
+     "Tít «Trẻ em thích bơi nhất»",
+     "Khái quát quá mức cho «con người»"
+    ],
+    [
+     "Mệt thì buồn ngủ ở đâu cũng vậy",
+     "Quá trình cơ bản có vẻ ổn định hơn chuẩn mực"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Marketing: áp dụng mẹo thuyết phục nổi tiếng",
+    "d": "Coi mẹo ấy là giả thuyết. Chia khách của mình ngẫu nhiên thành hai nhóm nhỏ, một nhóm dùng mẹo, một nhóm không, rồi so kết quả trước khi sửa toàn bộ trang bán hàng."
+   },
+   {
+    "w": "AI: đánh giá mô hình cho người Việt",
+    "d": "Soạn bộ câu hỏi thử lấy từ người dùng Việt Nam thuộc nhiều tuổi, nghề và vùng. Đừng dựa hết vào điểm của bộ thử nước ngoài, nhất là với câu hỏi về lễ nghĩa hay công bằng."
+   },
+   {
+    "w": "Tâm lý: đọc sách phát triển bản thân",
+    "d": "Ghi bên lề mỗi khẳng định «con người vốn»: người tham gia là ai, ở đâu, đã lặp lại ở nơi giống mình chưa. Chỗ nào trống thì tự thử nhỏ, đừng vội coi là quy luật."
+   }
+  ]
  },
  {
   "id": "vh-06",
@@ -1589,7 +1922,49 @@
    "t": "10 minutes with Geert Hofstede... on Power Distance 10112014",
    "ch": "10 minutes with",
    "lang": "en"
-  }
+  },
+  "core": "Điểm văn hóa quốc gia là số trung bình để so các nước với nhau. Phần lớn khác biệt nằm bên trong mỗi nước, nên không thể lấy điểm ấy đoán một người cụ thể.",
+  "ex": {
+   "t": "Lớp thích đọc sách và bạn Nam",
+   "p": [
+    "Thư viện đếm: trung bình mỗi bạn lớp 4A mượn năm cuốn một tháng, lớp 4B mượn ba cuốn. Cô thủ thư dán bảng: «4A là lớp mê sách.»",
+    "Nam học 4A. Chú bán sách gặp Nam liền bảo: «4A à? Chắc cháu mê đọc lắm!» Nam lắc đầu, cả tháng Nam chẳng mượn cuốn nào. Trong khi đó Vân lớp 4B mượn tới mười hai cuốn.",
+    "Bảng của cô thủ thư có sai không? Không. Nó đúng khi so hai lớp, chẳng hạn để biết nên thêm tủ sách ở đâu. Nhưng trong lớp nào cũng có bạn đọc nhiều, bạn đọc ít, và chỗ chênh nhau ấy lớn hơn chỗ chênh giữa hai lớp.",
+    "Muốn biết Nam thích gì, chú chỉ cần hỏi Nam."
+   ],
+   "map": [
+    [
+     "Trung bình năm cuốn, ba cuốn",
+     "Điểm Hofstede của từng quốc gia"
+    ],
+    [
+     "Đoán Nam mê đọc vì học 4A",
+     "Ngụy biện sinh thái"
+    ],
+    [
+     "Trong lớp chênh nhiều hơn giữa lớp",
+     "Khoảng 80% biến thiên nằm trong quốc gia"
+    ],
+    [
+     "Hỏi thẳng Nam",
+     "Hỏi và quan sát từng người"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Nhân sự: phỏng vấn ứng viên nước ngoài",
+    "d": "Gạch bỏ ghi chú kiểu «người nước ấy thường thế». Hỏi ứng viên một tình huống thật họ từng bất đồng với sếp, rồi chấm theo câu trả lời, cùng một thang cho mọi người."
+   },
+   {
+    "w": "Kinh doanh: vào một thị trường mới",
+    "d": "Dùng điểm quốc gia để viết vài giả thuyết ban đầu, rồi phỏng vấn khách theo nghề và mức sống. Sửa giả thuyết theo điều nghe được, vì hai yếu tố ấy phân nhóm tốt hơn quốc tịch."
+   },
+   {
+    "w": "Quản trị: nhân viên ngại phản biện",
+    "d": "Xem lại lần gần nhất có người góp ý thì cấp trên phản ứng ra sao. Thử cảm ơn và sửa một việc theo góp ý, rồi quan sát, thay vì đổ cho «văn hóa Việt Nam»."
+   }
+  ]
  },
  {
   "id": "vh-07",
@@ -1767,6 +2142,48 @@
    "t": "Moral Economy: 25 Concepts in Anthropology",
    "ch": "Nicholas Herriman",
    "lang": "en"
-  }
+  },
+  "core": "Người trong cộng đồng vừa cần một mức sống an toàn được bảo đảm (Scott), vừa tính lợi ích riêng nên dễ chờ người khác làm (Popkin). Hai điều này có thể cùng tồn tại.",
+  "ex": {
+   "t": "Thùng bánh chung của xóm trọ",
+   "p": [
+    "Xóm trọ có thùng bánh chung, ai có thì góp, ai đói thì lấy. Nhà bé Na nghèo nhất. Mẹ Na nói: «Nhờ thùng bánh mà tháng nào hết tiền, nhà mình vẫn không bị đói.»",
+    "Được ít lâu, thùng vơi dần. Vài nhà nghĩ: «Mình không góp thì vẫn có người khác góp.» Ai cũng chờ nhau. Bác Hai đáng tin đứng ra ghi sổ, nhà nào góp thì được mượn bếp lớn ngày cuối tuần. Thùng lại đầy.",
+    "Rồi chủ trọ ra luật mới: «Góp bao nhiêu lấy bấy nhiêu.» Nghe rất công bằng. Nhưng cả xóm nổi giận, kể cả những nhà góp nhiều. Họ bảo: «Tính thế thì lúc ngặt nghèo, ai cứu ai?»",
+    "Vậy là người trong xóm vừa biết tính toán, vừa biết giữ nghĩa."
+   ],
+   "map": [
+    [
+     "Hết tiền vẫn không bị đói",
+     "Đạo lý sinh tồn, an toàn trước hết của Scott"
+    ],
+    [
+     "Ai cũng chờ nhà khác góp",
+     "Người hưởng lợi không đóng góp của Popkin"
+    ],
+    [
+     "Bác Hai ghi sổ, có quyền lợi riêng",
+     "Cần người tổ chức tin cậy, lợi ích riêng"
+    ],
+    [
+     "Cả xóm giận luật mới",
+     "Phản ứng khi mức sàn an toàn bị xóa"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: sửa chính sách lương thưởng",
+    "d": "Tách rõ phần sàn mà nhân viên coi là được bảo đảm với phần thưởng theo kết quả. Hỏi họ trước xem điều gì không thể mất, rồi mới chạy thử công thức mới ở phạm vi nhỏ."
+   },
+   {
+    "w": "Công nghệ: duy trì tài liệu chung",
+    "d": "Giao một người đáng tin phụ trách và ghi tên người đóng góp ở nơi ai cũng thấy. Kêu gọi chung chung dễ khiến mỗi người chờ người khác viết, còn mình chỉ đọc."
+   },
+   {
+    "w": "Thuế: hiểu phản ứng với khoản thu",
+    "d": "Phân tích riêng hai câu: khoản thu có hợp lý về con số không, và nó có chạm vào mức sống tối thiểu lúc mất mùa hay mất việc không. Mức cố định bất kể thu nhập dễ gây phản ứng ở câu thứ hai."
+   }
+  ]
  }
 ]
