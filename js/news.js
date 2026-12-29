@@ -48,7 +48,7 @@
         <a class="n-title" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${hot ? '🔥 ' : ''}${esc(it.t)}</a>
         ${it.d ? `<p class="n-desc">${esc(it.d)}</p>` : ''}
         <div class="n-meta"><span>${opt.cat ? esc(catName(it.cat).icon + ' ' + catName(it.cat).name) + ' · ' : ''}${esc(it.src || '')}${it.ts ? ' · ' + ago(it.ts) : ''}</span>
-          <span class="n-act"><button class="n-save ${sv ? 'on' : ''}" data-save="${esc(it.id)}" aria-pressed="${sv}" title="${sv ? 'Bỏ lưu' : 'Lưu vào kho'}">${sv ? '🔖 Đã lưu' : '🔖 Lưu'}</button><a class="n-open" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Mở ↗</a></span></div>
+          <span class="n-act">${A.voice.html('i:' + it.id, '🔊 Nghe', true)}<button class="n-save ${sv ? 'on' : ''}" data-save="${esc(it.id)}" aria-pressed="${sv}" title="${sv ? 'Bỏ lưu' : 'Lưu vào kho'}">${sv ? '🔖 Đã lưu' : '🔖 Lưu'}</button><a class="n-open" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Mở ↗</a></span></div>
       </div></article>`;
   }
   /* Ảnh hỏng thì bỏ khung ảnh (sự kiện error không nổi bọt nên bắt ở pha capture). */
@@ -72,7 +72,7 @@
     view.innerHTML = `<div class="page-head"><div class="ph-row"><h2>${title}</h2><button class="icon" id="n-reload" title="Lấy bản tin mới nhất">🔄</button></div><p class="muted">${sub} <span id="n-at"></span></p></div>
       <div class="chips scroll" id="n-cats"></div>
       <div class="search"><input class="input" id="n-q" type="search" placeholder="🔎 Lọc theo từ khóa…" autocomplete="off"></div>
-      <div id="n-wx"></div><div class="nlist" id="n-list"><div class="loading"><span></span> Đang tải tin…</div></div>
+      <div id="n-brief"></div><div id="n-wx"></div><div class="nlist" id="n-list"><div class="loading"><span></span> Đang tải tin…</div></div>
       <p class="small muted center n-foot">Tin chưa lưu sẽ trôi theo ngày. Thấy bài đáng giữ thì bấm 🔖 Lưu: bài nằm trong <a href="#saved">Kho lưu</a> cho tới khi bạn xóa.</p>`;
     const key = kind === 'news' ? 'newsCat' : 'trendCat'; let q = '';
     const paint = () => {
@@ -87,6 +87,9 @@
         }
         if (q) { const n = norm(q); items = doc.items.filter(x => cats.some(c => c.id === x.cat) && norm(x.t + ' ' + (x.d || '') + ' ' + x.src).includes(n)); }
         $('#n-list').innerHTML = items.length ? items.map(x => card(x, { cat: cur === 'all' || !!q })).join('') : `<p class="muted center pad">${q ? 'Không có tin nào khớp từ khóa.' : 'Mục này chưa có tin. Thử bấm 🔄.'}</p>`;
+        const bc = cur === 'all' ? (kind === 'news' ? 'noibat' : 'hot') : cur, bn = doc.cats.find(c => c.id === bc);
+        A.voice.stop(); $('#n-brief').innerHTML = q || !bn ? '' : `<div class="card pad brief"><b>🎙️ Điểm tin 30 giây · ${esc(bn.name)}</b>${A.voice.html('c:' + bc, '▶ Nghe điểm tin')}<details class="small"><summary>Xem lời đọc</summary><div id="n-btx"></div></details></div>`;
+        const dt = $('#n-brief details'); if (dt) dt.ontoggle = () => { $('#n-btx').innerHTML = A.voice.briefParts(bc).map(p => `<p>${esc(p)}</p>`).join(''); };
         const wx = $('#n-wx'); if (cur === 'thoitiet' && !q) weatherCard(wx); else wx.innerHTML = '';
       };
       $$('#n-cats [data-c]').forEach(b => b.onclick = () => { cur = b.dataset.c; S[key] = cur; save(); $$('#n-cats .chip').forEach(x => x.classList.toggle('on', x === b)); list(); });

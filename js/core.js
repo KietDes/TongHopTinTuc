@@ -52,7 +52,7 @@
   const KEY = 'tt1', BAK = 'tt1.bak', SCHEMA = 1;
   const DEF = {
     v: SCHEMA, at: 0, theme: 'light', cards: {}, lessons: {}, history: [], daily: {}, streak: { best: 0 },
-    saved: [], marks: {}, notes: [], feedback: [], aiLessons: [], active: null,
+    saved: [], marks: {}, notes: [], feedback: [], aiLessons: [], surveys: [], active: null,
     ai: { provider: 'anthropic', key: '', model: '' }, city: { name: 'TP. Hồ Chí Minh', lat: 10.8231, lon: 106.6297 },
   };
   const parse = str => { try { const d = JSON.parse(str || 'null'); return d && typeof d === 'object' && !Array.isArray(d) ? d : null; } catch { return null; } };
@@ -94,6 +94,8 @@
     m.saved = uniNew(o.saved, n.saved, x => x.id).filter(live('sv:', x => x.id)).sort((x, y) => (y.at || 0) - (x.at || 0)).slice(0, 2000);
     m.notes = uniNew(o.notes, n.notes, x => x.at).filter(live('nt:', x => x.at)).sort((x, y) => y.at - x.at);
     m.aiLessons = uniNew(o.aiLessons, n.aiLessons, x => x.id).filter(live('al:', x => x.id)).slice(-60);
+    m.surveys = uniNew(o.surveys, n.surveys, x => x.id).sort((x, y) => (x.at || 0) - (y.at || 0)).slice(-400);
+    if (o.tree || n.tree) m.tree = { ...(o.tree || {}), ...(n.tree || {}) };
     m.marks = { ...(o.marks || {}), ...(n.marks || {}) };
     for (const id in m.marks) { m.marks[id] = Math.max(o.marks?.[id] || 0, n.marks?.[id] || 0); if ((m.gone['mk:' + id] || 0) >= m.marks[id]) delete m.marks[id]; }
     /* Ghi chú lỗi: gộp theo từng ghi chú; bản sửa sau cùng (mt) quyết định "đã sửa". */
@@ -116,7 +118,7 @@
   });
 
   const MIGRATE = {};
-  function migrateDoc(d) { while ((d.v || 1) < SCHEMA) { const v = d.v || 1; try { MIGRATE[v]?.(d); } catch (e) { console.error('migrate', v, e); } d.v = v + 1; } for (const k of ['cards', 'lessons', 'daily', 'marks']) if (!d[k] || typeof d[k] !== 'object' || Array.isArray(d[k])) d[k] = {}; for (const k of ['history', 'saved', 'notes', 'feedback', 'aiLessons']) if (!Array.isArray(d[k])) d[k] = []; if (!d.streak || typeof d.streak !== 'object') d.streak = { best: 0 }; return d; }
+  function migrateDoc(d) { while ((d.v || 1) < SCHEMA) { const v = d.v || 1; try { MIGRATE[v]?.(d); } catch (e) { console.error('migrate', v, e); } d.v = v + 1; } for (const k of ['cards', 'lessons', 'daily', 'marks']) if (!d[k] || typeof d[k] !== 'object' || Array.isArray(d[k])) d[k] = {}; for (const k of ['history', 'saved', 'notes', 'feedback', 'aiLessons', 'surveys']) if (!Array.isArray(d[k])) d[k] = []; if (!d.streak || typeof d.streak !== 'object') d.streak = { best: 0 }; return d; }
   migrateDoc(S);
   if (!S.ai || typeof S.ai !== 'object') S.ai = structuredClone(DEF.ai);
   if (!S.city || typeof S.city.lat !== 'number') S.city = structuredClone(DEF.city);
@@ -163,6 +165,10 @@
     L.src = Array.isArray(L.src) ? L.src.filter(s => s && typeof s.c === 'string') : []; L.q = typeof L.q === 'string' ? L.q : '';
     if (!L.think || typeof L.think.q !== 'string') L.think = null; else L.think.pts = Array.isArray(L.think.pts) ? L.think.pts.filter(x => typeof x === 'string') : [];
     L.vid = L.vid && /^[\w-]{11}$/.test(L.vid.id || '') && !ai ? { id: L.vid.id, t: String(L.vid.t || ''), ch: String(L.vid.ch || ''), lang: /^[a-z]{2}$/.test(L.vid.lang || '') ? L.vid.lang : 'en' } : null;
+    /* Ví dụ dễ hiểu, câu cô đọng, vận dụng (tùy chọn): sai khuôn thì bỏ, bài vẫn chạy. */
+    const str = x => typeof x === 'string' && x;
+    L.ex = L.ex && str(L.ex.t) && Array.isArray(L.ex.p) && L.ex.p.every(str) ? { t: L.ex.t, p: L.ex.p, map: (Array.isArray(L.ex.map) ? L.ex.map : []).filter(m => Array.isArray(m) && str(m[0]) && str(m[1])) } : null;
+    L.core = str(L.core) || ''; L.use = Array.isArray(L.use) ? L.use.filter(u => u && str(u.w) && str(u.d)) : [];
     if (ai) L.ai = true;
     L.ord = (D.byDom[L.dom] || []).length; /* thứ tự trong tệp = thứ tự học: từ nền đến nâng cao */
     D.lessons.push(L); D.byId[L.id] = L; (D.byDom[L.dom] ||= []).push(L); return true;
@@ -204,7 +210,7 @@
     return c;
   }
   /** Chấm một thẻ. ms: thời gian trả lời (đúng nhưng quá 25 giây coi là "đúng chậm"). */
-  function grade(cid, ok, ms = 0) { const g = !ok ? 1 : ms > 25000 ? 2 : 3; S.cards[cid] = fsrs(S.cards[cid], g); return g; }
+  function grade(cid, ok, ms = 0) { const g = !ok ? 1 : ms > 25000 ? 2 : 3, r = dayRec(); r.q = (r.q || 0) + 1; if (ok) r.ok = (r.ok || 0) + 1; S.cards[cid] = fsrs(S.cards[cid], g); return g; }
   /** Thẻ đến hạn, sắp quên nhất trước. Chỉ lấy thẻ của bài còn tồn tại. */
   function dueCards(limit = 99, today = dayNum()) {
     const out = [];

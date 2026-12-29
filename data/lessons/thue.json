@@ -191,7 +191,48 @@
    "t": "Taxes: Crash Course Economics #31",
    "ch": "CrashCourse",
    "lang": "en"
-  }
+  },
+  "core": "Mọi sắc thuế đều trả lời: ai nộp, đánh vào gì, tính trên số nào, thuế suất bao nhiêu, miễn giảm gì. Nhiều người nộp hằng ngày mà không hay vì tiền nằm trong giá.",
+  "ex": {
+   "t": "Làng góp tiền xây cây cầu",
+   "p": [
+    "Làng cần tiền xây cầu và nuôi đội đèn đường. Trưởng làng xin góp từ ba thứ: tiền mọi người làm ra, món mọi người mua, và đất đai mọi người có.",
+    "Tiền đến hòm chung theo ba đường. Cô chủ xưởng may tự tính, tự mang đến. Anh thợ may thì khỏi đi, cô chủ giữ lại một chút tiền công của anh rồi nộp giùm. Còn bác bán bánh cộng sẵn một chút vào giá mỗi cái bánh, cuối tháng đem nộp.",
+    "Bé Na nói: «Con chưa góp đồng nào!» Mẹ cười, chỉ cái bánh trên tay Na. Trong giá bánh đã có phần góp rồi. Na không tự tay nộp, nhưng cây cầu có một phần của Na. Cũng có khi bác bán bánh bớt lời để bánh khỏi đắt, vậy là bác chịu chung với Na."
+   ],
+   "map": [
+    [
+     "Tiền làm ra, món mua, đất đai",
+     "Ba cơ sở thuế"
+    ],
+    [
+     "Cô chủ giữ lại rồi nộp giùm",
+     "Khấu trừ tại nguồn"
+    ],
+    [
+     "Cộng sẵn vào giá bánh",
+     "Thuế gián thu"
+    ],
+    [
+     "Bác bán bánh chịu bớt lời",
+     "Người nộp khác người gánh"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Thuế: đọc một quy định mới",
+    "d": "Kẻ năm dòng: ai nộp, đánh vào gì, tính trên số nào, thuế suất, miễn giảm. Điền từng dòng trước khi lo lắng, vì thường chỉ một dòng thay đổi. Sau đó đối chiếu văn bản hiện hành."
+   },
+   {
+    "w": "Truyền thông: viết tin thuế",
+    "d": "Kiểm tra căn cứ tính thuế trước khi viết câu «thuế suất giữ nguyên nên gánh nặng không đổi». Mức giảm trừ hay ngưỡng doanh thu thay đổi cũng làm số thuế đổi. Nêu rõ ai nộp, và ai có thể gánh."
+   },
+   {
+    "w": "Kinh doanh: vẽ dòng tiền",
+    "d": "Đánh dấu từng khoản thu chi của cửa hàng: chỗ nào mình tự khai, chỗ nào bị giữ lại, chỗ nào mình phải giữ giùm người khác. Gắn tên một người chịu trách nhiệm và ngày hạn cho mỗi chỗ."
+   }
+  ]
  },
  {
   "id": "thue-10",
@@ -376,7 +417,48 @@
    "t": "Luật Quản lý thuế (sửa đổi): Minh bạch hơn, thuận lợi hơn cho doanh nghiệp tư nhân | VOV",
    "ch": "Báo Điện tử Tiếng nói Việt Nam (VOV)",
    "lang": "vi"
-  }
+  },
+  "core": "Bạn tự khai, tự nộp và tự chịu trách nhiệm; cơ quan thuế kiểm tra sau theo rủi ro. Người ta khai đúng chủ yếu khi thông tin đã có nơi khác báo.",
+  "ex": {
+   "t": "Thư viện để học sinh tự tính tiền trả trễ",
+   "p": [
+    "Thư viện trường có quy định: trả sách trễ thì bỏ tiền phạt vào hộp, mỗi ngày trễ một chút. Cô thủ thư không đứng canh. Mỗi bạn tự ghi mình trễ mấy ngày, tự bỏ tiền. Lâu lâu cô mới mở xem vài tờ.",
+    "Lạ thay, sách mượn ở quầy gần như ai cũng ghi đúng. Vì ở quầy, máy đã lưu ngày mượn rồi. Còn sách các lớp chuyền tay nhau, không có sổ nào ghi, thì nhiều bạn ghi thiếu.",
+    "Bạn Hân tưởng tờ của mình đúng vì cô không hỏi gì. Hai tháng sau cô mở trúng tờ đó, thấy thiếu ba ngày. Số tiền đã lớn hơn vì để lâu. Bạn Khang thì tự thấy sai, báo sớm, nên chỉ bù thêm chút ít."
+   ],
+   "map": [
+    [
+     "Tự ghi ngày trễ, tự bỏ tiền",
+     "Tự khai, tự nộp"
+    ],
+    [
+     "Máy ở quầy đã lưu ngày mượn",
+     "Thông tin từ bên thứ ba"
+    ],
+    [
+     "Để lâu, số tiền lớn hơn",
+     "Tiền chậm nộp theo ngày"
+    ],
+    [
+     "Cô không hỏi, chưa chắc là đúng",
+     "Hồ sơ chưa được xem xét"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Thuế: soát thu nhập của mình",
+    "d": "Lập bảng các khoản thu trong năm và ghi ai đã báo cho cơ quan thuế về từng khoản. Khoản không ai báo là khoản phải tự khai cẩn thận nhất, kèm hợp đồng, sao kê và hóa đơn."
+   },
+   {
+    "w": "Kinh doanh: phát hiện khai sai",
+    "d": "Khai bổ sung ngay khi thấy sai thay vì chờ xem có ai hỏi, vì tiền chậm nộp tính theo từng ngày. Ghi lại nguyên nhân sai và thêm một bước đối chiếu vào quy trình của tháng sau."
+   },
+   {
+    "w": "Công nghệ: thiết kế biểu mẫu tự khai",
+    "d": "Điền sẵn dữ liệu đã có từ nguồn độc lập và để người dùng xác nhận, thay vì bắt nhập lại từ đầu. Dồn công kiểm tra vào các ô không có nguồn đối chiếu, nơi sai sót thường nằm."
+   }
+  ]
  },
  {
   "id": "thue-01",
@@ -556,7 +638,48 @@
    "t": "Cách tính thuế thu nhập cá nhân, điều kiện giảm trừ gia cảnh năm 2026",
    "ch": "Báo Tuổi Trẻ",
    "lang": "vi"
-  }
+  },
+  "core": "Lên bậc thuế chỉ làm phần vượt chịu mức cao hơn, nên tiền thực nhận không giảm. Thứ cần tính kỹ là các ngưỡng điều kiện, nơi vượt một chút mất cả quyền lợi.",
+  "ex": {
+   "t": "Hái dâu ở vườn cô Tư",
+   "p": [
+    "Vườn dâu của cô Tư có luật: 10 trái đầu, bạn góp lại 1 trái. Từ trái thứ 11 trở đi, cứ mười trái góp 2 trái.",
+    "An hái được 10 trái, góp 1, còn 9. Thấy thêm dâu chín, An sợ: «Hái nữa là bị tính mức cao, mình lỗ mất!» Chị Mai tính cho An xem. Hái 20 trái thì 10 trái đầu vẫn góp 1, 10 trái sau góp 2. An góp tổng cộng 3, còn 17. Nhiều hơn 9 hẳn! Mức cao chỉ áp cho phần hái thêm.",
+    "Nhưng ngoài cổng có tấm bảng khác: «Ai mang về không quá 17 trái được tặng ly sữa.» Mang 18 trái là mất cả ly. Đó mới là chỗ An cần dừng lại tính: thêm một trái dâu có đáng một ly sữa không?"
+   ],
+   "map": [
+    [
+     "Mười trái sau góp 2",
+     "Thuế suất biên của bậc mới"
+    ],
+    [
+     "Góp 3 trên tổng 20 trái",
+     "Thuế suất trung bình"
+    ],
+    [
+     "An sợ hái thêm bị lỗ",
+     "Ngộ nhận nhảy bậc thuế"
+    ],
+    [
+     "Quá 17 trái mất ly sữa",
+     "Ngưỡng kiểu bậc thềm"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Thuế: nhận việc phụ",
+    "d": "Lấy khoản thu thêm nhân với thuế suất của bậc bạn đang đứng để biết giữ lại bao nhiêu; phần tràn sang bậc trên thì tính mức trên. Kiểm tra thêm có ngưỡng điều kiện nào gần đó không."
+   },
+   {
+    "w": "Giao tiếp: giải thích phiếu lương",
+    "d": "Vẽ các bậc như những chiếc cốc rót đầy lần lượt khi đồng nghiệp sợ tăng lương bị thiệt. Chỉ phần tràn sang cốc sau mới chịu mức mới. Tính một ví dụ bằng số của chính họ."
+   },
+   {
+    "w": "Marketing: thiết kế bậc ưu đãi",
+    "d": "Kiểm tra bảng giá có chỗ nào khách mua thêm một món mà mất trọn quyền lợi cũ không. Nếu có, đổi sang kiểu chỉ áp mức mới cho phần vượt, để khách không cố dừng ngay dưới ngưỡng."
+   }
+  ]
  },
  {
   "id": "thue-02",
@@ -732,7 +855,48 @@
    "t": "Giải đáp băn khoăn về Quyết toán thuế thu nhập cá nhân | VTVMoney",
    "ch": "VTV Index",
    "lang": "vi"
-  }
+  },
+  "core": "Khấu trừ 10% chỉ là tạm thu. Nghĩa vụ thật tính trên thu nhập cả năm sau giảm trừ, nên cuối năm có người nộp thêm, có người được hoàn.",
+  "ex": {
+   "t": "Tiền ăn trại hè thu trước mỗi bữa",
+   "p": [
+    "Ở trại hè, mỗi lần các bạn ghé căng tin, cô giữ trước 10 nghìn. Cô chưa biết bạn nào ăn nhiều, bạn nào ăn ít. Cuối trại, cô mới cộng tất cả rồi tính lại cho từng người.",
+    "Bạn Lâm ăn rất khỏe, bữa nào cũng gọi thêm. Cộng cả tuần, phần của Lâm lớn hơn số cô đã giữ, nên Lâm phải đưa thêm. Bạn Chi chỉ uống nước, lại có phiếu ăn miễn phí của trại. Tính ra Chi không phải trả gì, cô nợ lại Chi toàn bộ số đã giữ.",
+    "Nhưng cô có ba trăm trại viên. Chi phải đến bàn tính sổ thì mới nhận lại tiền. Bạn nào tưởng «cô giữ 10 nghìn là xong rồi» có thể thiếu nợ mà không biết, hoặc bỏ quên tiền của mình."
+   ],
+   "map": [
+    [
+     "Giữ trước 10 nghìn mỗi lần",
+     "Khấu trừ tại nguồn"
+    ],
+    [
+     "Cuối trại cộng và tính lại",
+     "Quyết toán thuế"
+    ],
+    [
+     "Phiếu ăn miễn phí của Chi",
+     "Giảm trừ gia cảnh"
+    ],
+    [
+     "Chi phải đến bàn tính sổ",
+     "Phải quyết toán mới được hoàn"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Thuế: người làm tự do",
+    "d": "Lưu chứng từ khấu trừ của từng nơi trả tiền ngay khi nhận. Đến cuối quý cộng thử tổng thu nhập, trừ giảm trừ, so với số đã bị giữ để biết mình sẽ nộp thêm hay được hoàn."
+   },
+   {
+    "w": "Tài chính cá nhân: dành sẵn tiền",
+    "d": "So bậc thuế của lương chính với mức 10% đã bị giữ trên thù lao. Nếu bậc của bạn cao hơn, chuyển phần chênh vào một khoản riêng ngay khi nhận tiền, để cuối năm không bị hụt."
+   },
+   {
+    "w": "Kinh doanh: trả thù lao cộng tác viên",
+    "d": "Báo rõ số bị giữ lại, lý do và cách lấy chứng từ khi thanh toán. Thêm một câu rằng đây là tạm thu và họ cần tự tính lại cả năm. Làm vậy đỡ nhiều cuộc gọi thắc mắc."
+   }
+  ]
  },
  {
   "id": "thue-03",
@@ -907,7 +1071,48 @@
    "t": "Who Pays the Tax?",
    "ch": "Marginal Revolution University",
    "lang": "en"
-  }
+  },
+  "core": "Luật định ai nộp thuế, còn thị trường quyết định ai gánh. Bên khó đổi hành vi hơn chịu nhiều hơn, nên giảm thuế không chắc làm giá giảm tương ứng.",
+  "ex": {
+   "t": "Hai nghìn đồng ở chợ phiên đầu làng",
+   "p": [
+    "Chợ phiên ra luật: bán mỗi món, người bán nộp 2 nghìn cho quỹ làng. Vậy ai mất 2 nghìn đó?",
+    "Quầy của Hà bán kẹo mút 5 nghìn. Hà thử tăng lên 7 nghìn. Khách liền chạy sang ăn bắp rang. Hà đành để lại giá 5 nghìn và chịu mất 2 nghìn. Quầy của Vinh bán phiếu gửi xe, ai đi xe cũng phải mua. Vinh tăng 2 nghìn, ai cũng vẫn trả. Ở đây người mua chịu hết. Cùng một luật mà hai kết quả khác nhau.",
+    "Phiên sau, làng bớt khoản nộp còn 1 nghìn. Vinh hạ giá một chút xíu, còn lại cất vào túi. Người mua phiếu ngạc nhiên: «Ủa, sao không bớt đủ 1 nghìn?»"
+   ],
+   "map": [
+    [
+     "Người bán nộp cho quỹ làng",
+     "Người nộp thuế theo luật"
+    ],
+    [
+     "Khách bỏ kẹo sang bắp rang",
+     "Cầu co giãn, người bán gánh"
+    ],
+    [
+     "Ai đi xe cũng phải mua",
+     "Cầu kém co giãn, người mua gánh"
+    ],
+    [
+     "Bớt 1 nghìn, giá hạ chút xíu",
+     "Truyền dẫn không trọn khi giảm thuế"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: thuế suất thay đổi",
+    "d": "Đoán khách có dễ chuyển sang chỗ khác không trước khi sửa bảng giá. Nếu dễ, tính trước phần biên lợi nhuận phải gánh. Trong hợp đồng dài, ghi giá chưa thuế và thuế tính theo thời điểm lập hóa đơn."
+   },
+   {
+    "w": "Truyền thông: tin giảm thuế",
+    "d": "Ghi lại giá vài mặt hàng trước và sau ngày giảm thuế rồi mới viết người mua được lợi bao nhiêu. Nếu chưa có số liệu, dùng câu «có thể giảm» thay cho «sẽ giảm đúng bằng mức thuế»."
+   },
+   {
+    "w": "Công nghệ: phí nền tảng tăng",
+    "d": "Áp cùng câu hỏi khi chợ ứng dụng hay sàn tăng phí: người dùng có lựa chọn thay thế không? Thử tăng giá ở một nhóm nhỏ, đo số người rời đi, rồi quyết định phần nào mình tự gánh."
+   }
+  ]
  },
  {
   "id": "thue-04",
@@ -949,7 +1154,7 @@
     "h": "Vận dụng",
     "p": [
      "Với doanh nghiệp và hộ kinh doanh nộp thuế theo phương pháp khấu trừ: hóa đơn đầu vào là tài sản có điều kiện. Cần kiểm tra tình trạng hoạt động của nhà cung cấp, thanh toán qua ngân hàng với khoản từ ngưỡng luật định và lưu chứng từ chứng minh giao dịch có thật (hợp đồng, phiếu giao nhận). Theo các bản tóm tắt Nghị định 252/2026/NĐ-CP, khi cơ quan có thẩm quyền kết luận người bán sử dụng hóa đơn không hợp pháp, người mua phải khai bổ sung.",
-     "Với người tiêu dùng: yêu cầu hóa đơn là cách duy nhất đưa giao dịch bán lẻ vào chuỗi thông tin của cơ quan thuế.",
+     "Với người tiêu dùng: yêu cầu hóa đơn là cách trực tiếp nhất để đưa giao dịch bán lẻ vào chuỗi thông tin của cơ quan thuế.",
      "Quy định nêu trong bài là theo văn bản tra cứu được đến tháng 12/2026; luật thuế thay đổi thường xuyên, cần đối chiếu văn bản hiện hành trước khi áp dụng."
     ]
    }
@@ -1086,7 +1291,48 @@
    "t": "What is VAT? | Back to Basics",
    "ch": "IMF",
    "lang": "en"
-  }
+  },
+  "core": "Thuế GTGT thu rải ở từng khâu và cho trừ phần đã trả, nên hóa đơn giúp hai bên canh nhau. Cũng vì vậy hóa đơn khống có thể rút tiền ngân sách.",
+  "ex": {
+   "t": "Tờ giấy đi từ bột mì đến ổ bánh",
+   "p": [
+    "Làng bánh góp quỹ bằng một phần mười giá bán. Bác xay bột bán bột giá 100, thu thêm 10 và nộp 10. Chú làm bánh bán cho quầy giá 200, thu thêm 20, nhưng được trừ 10 đã trả cho bác xay, nên nộp 10. Cô bán quầy bán giá 300, thu 30, trừ 20, nộp 10. Quỹ được đúng 30.",
+    "Muốn được trừ, chú làm bánh phải có tờ giấy của bác xay ghi đủ số. Bác muốn ghi ít, chú nhất định không chịu. Thế là hai bên tự canh nhau.",
+    "Nhưng khách mua bánh chẳng cần tờ giấy nào, nên ở quầy dễ bị ghi thiếu nhất. Và có kẻ viết tờ giấy giả, chẳng mua bột mà vẫn đòi trừ tiền. Quỹ mất tiền thật vì một tờ giấy bịa."
+   ],
+   "map": [
+    [
+     "Thu 20, trừ 10, nộp 10",
+     "Thuế đầu ra trừ thuế đầu vào"
+    ],
+    [
+     "Chú không chịu ghi thiếu",
+     "Tính tự cưỡng chế"
+    ],
+    [
+     "Khách mua bánh chẳng cần giấy",
+     "Mắt xích yếu: người tiêu dùng cuối"
+    ],
+    [
+     "Tờ giấy giả đòi trừ tiền",
+     "Hóa đơn khống"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Thuế: nhận hóa đơn đầu vào",
+    "d": "Kiểm tra người bán còn hoạt động, trả qua ngân hàng với khoản đạt ngưỡng luật định, lưu hợp đồng và phiếu giao hàng cùng hóa đơn. Thiếu bằng chứng giao dịch thật thì chưa nên coi là được trừ."
+   },
+   {
+    "w": "Công nghệ: chống khai sai bằng thiết kế",
+    "d": "Để hai bên có lợi ích ngược nhau cùng xác nhận một con số, như người giao và người nhận cùng ký số lượng. Rồi tìm chỗ chỉ có một bên quan tâm, vì đó là nơi cần kiểm tra thêm."
+   },
+   {
+    "w": "Marketing: khuyến khích lấy hóa đơn",
+    "d": "Tặng điểm hoặc lượt quay thưởng cho khách lấy hóa đơn, vì bình thường họ không có lý do để xin. Nói rõ cách nhận trong một câu ngay tại quầy, và dùng dữ liệu đó để đối chiếu doanh thu."
+   }
+  ]
  },
  {
   "id": "thue-09",
@@ -1273,7 +1519,48 @@
    "t": "Corporate tax in 5 1/2 minutes",
    "ch": "KPMG",
    "lang": "en"
-  }
+  },
+  "core": "Thuế doanh nghiệp tính trên thu nhập tính thuế, không phải lãi trên sổ, vì có khoản chi không được trừ. Gánh nặng cuối cùng chia cho chủ vốn, người lao động và bên khác.",
+  "ex": {
+   "t": "Mai bán vòng tay và cuốn sổ của mẹ",
+   "p": [
+    "Mai bán vòng tay được 100 nghìn. Mai chi 60 nghìn nên khoe lời 40 nghìn. Mẹ có luật: góp một phần năm tiền lời vào quỹ nhà. Mai nhẩm: góp 8 nghìn.",
+    "Mẹ mở sổ. «30 nghìn mua hạt có giấy của tiệm, mẹ trừ. 20 nghìn mua dây không có giấy, mẹ không biết thật hay không, nên không trừ. 10 nghìn đền chậu hoa con làm vỡ là tiền phạt, cũng không trừ.» Vậy mẹ tính tiền lời là 70, Mai góp 14 nghìn. Mai tiếc hùi hụi, tự nhủ lần sau phải xin giấy.",
+    "Ai chịu 14 nghìn ấy? Mai mang tiền đi góp, nhưng Mai cũng bớt tiền công của bé Út xâu hạt. Thế là mỗi người chịu một phần."
+   ],
+   "map": [
+    [
+     "Mai khoe lời 40 nghìn",
+     "Lợi nhuận kế toán"
+    ],
+    [
+     "Mẹ tính lời 70 nghìn",
+     "Thu nhập tính thuế"
+    ],
+    [
+     "Dây không giấy, tiền đền chậu",
+     "Chi phí không được trừ"
+    ],
+    [
+     "Bớt tiền công của bé Út",
+     "Người lao động gánh một phần thuế"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: dự trù thuế cuối năm",
+    "d": "Rà sổ chi trước khi nhân thuế suất: đánh dấu khoản thiếu hóa đơn, khoản trả tiền mặt vượt ngưỡng và tiền phạt, cộng chúng trở lại vào lãi. Trừ lỗ được chuyển sang rồi mới tính số tiền cần để dành."
+   },
+   {
+    "w": "Đầu tư: đọc thuế trong báo cáo",
+    "d": "Chia thuế đã nộp cho lợi nhuận để ra thuế suất thực tế, rồi so với mức trong luật. Nếu thấp hơn, tìm trong thuyết minh xem do ưu đãi có thời hạn hay do lỗ cũ, vì cả hai đều sẽ hết."
+   },
+   {
+    "w": "Truyền thông: tin công ty nộp ít thuế",
+    "d": "Hỏi ba câu trước khi kết luận: có lỗ chuyển sang không, có đang được ưu đãi không, thu nhập tính thuế khác lãi trên sổ ở đâu. Viết nguyên nhân cụ thể thay vì ngầm nói họ gian dối."
+   }
+  ]
  },
  {
   "id": "thue-05",
@@ -1452,7 +1739,48 @@
    "t": "Nâng ngưỡng doanh thu chịu thuế lên 1 tỷ đồng: Tiếp sức cho cá nhân, hộ kinh doanh | VTV24",
    "ch": "VTV24",
    "lang": "vi"
-  }
+  },
+  "core": "Hết thuế khoán, hộ kinh doanh tính theo doanh thu thật. Ngưỡng kiểu bậc thềm đánh trên toàn bộ khi vượt một chút, nên phải tính cả thuế lẫn công giấy tờ.",
+  "ex": {
+   "t": "Quầy bánh quy và con số một trăm",
+   "p": [
+    "Công viên có hai khu bán bánh quy. Khu Đông ra luật: bán từ 100 cái trở xuống thì khỏi nộp gì. Bán từ cái thứ 101 thì chỉ những cái bán thêm phải nộp 1 nghìn mỗi cái. Bán 101 cái, nộp 1 nghìn. Nhẹ tênh.",
+    "Khu Tây ra luật khác: quá 100 cái thì nộp 1 nghìn cho tất cả các cái, kể cả 100 cái đầu, lại phải ghi sổ mỗi ngày. Bán 101 cái, nộp luôn 101 nghìn!",
+    "Ở khu Tây, nhiều bạn bán đúng 100 cái là dọn hàng. Có bạn sợ tiền nộp, có bạn chỉ ngại ghi sổ. Bạn Ngân thì ngồi tính: bán hẳn 200 cái có bù được tiền nộp và công ghi sổ không? Ngân không giấu số bánh, vì giấu là sai luật."
+   ],
+   "map": [
+    [
+     "Khu Đông tính phần bán thêm",
+     "Ngưỡng kiểu điểm gãy"
+    ],
+    [
+     "Khu Tây tính tất cả các cái",
+     "Ngưỡng kiểu bậc thềm"
+    ],
+    [
+     "Bán đúng 100 cái rồi dọn",
+     "Dồn cụm dưới ngưỡng"
+    ],
+    [
+     "Ngại ghi sổ mỗi ngày",
+     "Chi phí tuân thủ"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Thuế: hộ kinh doanh gần ngưỡng",
+    "d": "Cộng doanh thu của mọi kênh từ đầu năm, rồi tính hai kịch bản dưới và trên ngưỡng gồm thuế, hóa đơn, giờ ghi sổ. So với tiền lời tăng thêm để quyết định, và tra văn bản hiện hành trước khi làm."
+   },
+   {
+    "w": "Công nghệ: đặt gói giá phần mềm",
+    "d": "Nhìn số khách ở ngay dưới mỗi giới hạn gói. Nếu rất đông người dừng ở đó, giá có thể đang nhảy quá mạnh hoặc việc nâng gói quá phiền. Thử tính tiền theo phần vượt để khách dễ lớn dần."
+   },
+   {
+    "w": "Tâm lý: hiểu vì sao người ta né",
+    "d": "Hỏi người dừng dưới ngưỡng họ ngại điều gì nhất: tiền hay giấy tờ. Nếu là giấy tờ, giảm số bước và làm mẫu sẵn có thể hiệu quả hơn giảm phí. Đừng vội cho rằng họ chỉ tiếc tiền."
+   }
+  ]
  },
  {
   "id": "thue-06",
@@ -1631,7 +1959,48 @@
    "t": "Vướng mắc khi sàn thương mại điện tử nộp thuế thay người bán | VTV24",
    "ch": "VTV24",
    "lang": "vi"
-  }
+  },
+  "core": "Sàn giữ thuế trên từng đơn vì nắm dữ liệu và dòng tiền. Đó là tạm nộp; cuối năm phải cộng doanh thu gộp mọi kênh rồi tính lại.",
+  "ex": {
+   "t": "Quầy thu ngân chung ở hội chợ trường",
+   "p": [
+    "Hội chợ có hàng trăm bạn bán hàng. Trường muốn thu một chút tiền dọn sân, nhưng đi hỏi từng bạn thì mệt mà nhiều bạn nhớ sai. Khách lại trả tiền qua quầy thu ngân chung. Thế là trường nhờ quầy giữ lại 1 đồng trên mỗi 100 đồng.",
+    "Trường cũng có luật: ai bán ít cả ngày thì khỏi nộp. Quầy không biết bạn Thư còn bán ở sân sau, nên cứ giữ trước. Cuối ngày, Thư cộng tiền cả hai chỗ. Nếu vẫn ít, Thư đem giấy đến lấy lại phần đã giữ.",
+    "Thư phải cộng số tiền khách trả, chưa trừ tiền thuê bàn hay tờ rơi. Còn tiền khách đưa tận tay ở sân sau, quầy không thấy, nên Thư phải tự khai."
+   ],
+   "map": [
+    [
+     "Quầy thu ngân chung giữ lại",
+     "Sàn khấu trừ, nộp thay"
+    ],
+    [
+     "Quầy không biết sân sau",
+     "Sàn không biết doanh thu mọi kênh"
+    ],
+    [
+     "Cuối ngày cộng rồi lấy lại",
+     "Kê khai cuối năm, hoàn hoặc bù trừ"
+    ],
+    [
+     "Chưa trừ thuê bàn, tờ rơi",
+     "Doanh thu gộp"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Thuế: người bán nhiều kênh",
+    "d": "Làm một bảng tính chung ghi doanh thu gộp từng kênh mỗi tháng và số thuế đã bị giữ. Tải báo cáo đối soát về lưu ngay, để cuối năm biết mình ở phía nào của ngưỡng và cần khai gì."
+   },
+   {
+    "w": "Truyền thông: người làm nội dung",
+    "d": "Liệt kê từng nguồn tiền như quảng cáo, tiếp thị liên kết, bán khóa học, rồi ghi ai giữ thuế ở nguồn đó. Nguồn nào không ai giữ, nhất là nền tảng nước ngoài, thì đánh dấu phải tự khai."
+   },
+   {
+    "w": "Kinh doanh: định giá trên sàn",
+    "d": "Tính lời của từng món sau giá vốn, phí sàn, quảng cáo và phần thuế bị giữ trên doanh thu. Món có biên mỏng chịu tỷ lệ này nặng hơn, nên xem lại giá hoặc cách bán trước khi đẩy số lượng."
+   }
+  ]
  },
  {
   "id": "thue-07",
@@ -1816,6 +2185,47 @@
    "t": "Khẩn trương thích ứng với thuế tối thiểu toàn cầu | VTV24",
    "ch": "VTV24",
    "lang": "vi"
-  }
+  },
+  "core": "Trốn thuế là phạm luật; tránh thuế hợp lệ về hình thức nhưng trái ý định của luật. Mức sàn 15% khiến nước không thu phần thiếu sẽ nhường cho nước khác.",
+  "ex": {
+   "t": "Hai khu phố và mấy chiếc ly giá trên trời",
+   "p": [
+    "Tí và Tèo là hai anh em chung một túi tiền. Tí bán nước chanh ở phố Trên, nơi phải góp 20 đồng trên mỗi 100 đồng lời. Tèo ở phố Dưới, nơi chỉ góp 5.",
+    "Tí mua ly giấy của Tèo với giá đắt gấp mười ngoài chợ. Thế là sổ của Tí gần như không lời, còn Tèo lời to. Sổ nào cũng ghi đúng số đã trả, nhưng phố Trên thấy kỳ: nước chanh bán ở đây cơ mà!",
+    "Phố Trên bảo: «Anh em mua của nhau phải theo giá ngoài chợ.» Rồi các phố cùng hẹn: ai góp dưới 15 thì phố quê nhà của túi tiền được thu nốt phần thiếu. Phố Dưới nghĩ ngay: mình không thu 10 đồng ấy thì phố khác thu mất. Vậy là phố Dưới tự thu."
+   ],
+   "map": [
+    [
+     "Mua ly đắt gấp mười",
+     "Chuyển giá"
+    ],
+    [
+     "Phải theo giá ngoài chợ",
+     "Nguyên tắc giao dịch độc lập"
+    ],
+    [
+     "Góp ít nhất 15",
+     "Mức sàn thuế tối thiểu toàn cầu"
+    ],
+    [
+     "Phố Dưới tự thu phần thiếu",
+     "Thuế bổ sung nội địa QDMTT"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Thuế: công ty có bên liên kết",
+    "d": "Lập danh sách các bên có quan hệ sở hữu hoặc quản lý và mọi giao dịch với họ. Lưu giá so sánh với bên độc lập ngay khi ký, và kiểm tra nghĩa vụ kê khai theo văn bản hiện hành."
+   },
+   {
+    "w": "Truyền thông: đưa tin tập đoàn",
+    "d": "Phân biệt rõ hai chữ trong bài: trốn thuế khi có vi phạm được kết luận, tránh thuế khi hợp lệ về hình thức. Hỏi lợi nhuận ghi ở đâu và người, máy móc, khách hàng thật nằm ở đâu."
+   },
+   {
+    "w": "Kinh doanh: chọn nơi đầu tư",
+    "d": "So các địa điểm bằng hạ tầng, nhân lực và hỗ trợ ngoài thuế, không chỉ bằng thuế suất ưu đãi. Với tập đoàn thuộc diện mức sàn 15%, phần ưu đãi thấp hơn mức ấy có thể bị thu bù."
+   }
+  ]
  }
 ]

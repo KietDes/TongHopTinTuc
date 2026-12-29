@@ -60,7 +60,6 @@
   const readMin = L => Math.max(3, Math.round(A.lessonWords(L) / 170));
   /** opt.keys: hiện ý chốt (trong buổi học, ý chốt chỉ hiện SAU khi làm câu hỏi để việc nhớ lại là thật). */
   /* Video và nghe đọc: học ngay trong app, không mở trang khác. Video chỉ nạp khi bấm (nhẹ máy, và YouTube không biết gì cho tới lúc đó). */
-  const canSpeak = () => 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   function mediaHtml(L) {
     const v = L.vid;
     return `<div class="l-media">
@@ -68,7 +67,7 @@
         <figcaption><b>🎬 ${esc(v.t)}</b><small>${esc(v.ch)} · ${LANG[v.lang] || v.lang} · Video của bên thứ ba để nghe giảng thêm; câu hỏi dựa trên bài viết bên dưới.</small>
           <div class="vid-sub" data-src="${esc(v.lang)}"><span>Phụ đề:</span>${subBtns(v.lang)}</div>
           ${v.lang === 'vi' ? '' : '<small>Phụ đề tiếng Việt do YouTube dịch máy từ lời gốc nên có chỗ chưa mượt. YouTube chưa cho app bật lồng tiếng Việt; muốn nghe tiếng Việt thì dùng nút «Nghe đọc bài» bên dưới.</small>'}</figcaption></figure>` : ''}
-      ${canSpeak() ? `<button class="btn ghost sm l-speak" data-speak="${esc(L.id)}">🔊 Nghe đọc bài</button>` : ''}
+      ${A.voice.html('l:' + L.id)}
     </div>`;
   }
   /* Phụ đề của video (góp ý người học: video tiếng nước ngoài phải có tiếng Việt, mặc định bật).
@@ -84,16 +83,7 @@
     cmd('loadModule', 'captions');
     setTimeout(() => cmd('setOption', 'captions', 'track', mode === 'vi' && src !== 'vi' ? { languageCode: src, translationLanguage: { languageCode: 'vi', languageName: 'Vietnamese' } } : { languageCode: src }), 400);
   }
-  let speaking = '';
-  function stopSpeak() { if (!speaking) return; speaking = ''; try { speechSynthesis.cancel(); } catch { } $$('.l-speak').forEach(b => { b.textContent = '🔊 Nghe đọc bài'; b.classList.remove('on'); }); }
-  function speak(L, btn) {
-    if (speaking) { const same = speaking === L.id; stopSpeak(); if (same) return; }
-    const plain = t => String(t).replace(/\*\*/g, '').replace(/\[\d+\]/g, '');
-    const parts = [L.title, L.q, ...L.secs.flatMap(s => [s.h, ...s.p])].filter(Boolean).map(plain);
-    const voice = speechSynthesis.getVoices().find(v => /^vi/i.test(v.lang));
-    speaking = L.id; btn.textContent = '⏹ Dừng đọc'; btn.classList.add('on');
-    parts.forEach((t, i) => { const u = new SpeechSynthesisUtterance(t); u.lang = 'vi-VN'; if (voice) u.voice = voice; u.rate = 1; if (i === parts.length - 1) u.onend = () => { if (speaking === L.id) stopSpeak(); }; u.onerror = e => { if (e.error !== 'canceled' && e.error !== 'interrupted' && speaking === L.id) { stopSpeak(); A.toast('Máy này chưa có giọng đọc tiếng Việt. Vào Cài đặt của máy → Trợ năng → Nội dung được đọc để thêm giọng.', 6000); } }; speechSynthesis.speak(u); });
-  }
+  const stopSpeak = () => A.voice.stop(); /* giọng đọc: voice.js */
   document.addEventListener('click', e => {
     const t = e.target.closest?.('.vid-thumb');
     if (t) {
@@ -110,9 +100,11 @@
       const f = box.closest('.l-vid')?.querySelector('iframe'); if (f) applySub(f, src, mode);
       return;
     }
-    const b = e.target.closest?.('.l-speak'); if (b) { const L = D.byId[b.dataset.speak]; if (L) speak(L, b); }
   });
-  addEventListener('hashchange', stopSpeak); addEventListener('pagehide', stopSpeak);
+  const exHtml = L => L.ex ? `<section class="ex-box"><h3>🧒 Dễ hiểu như lớp 5: ${esc(L.ex.t)}</h3>${L.ex.p.map(p => `<p>${md(p)}</p>`).join('')}${L.ex.map.length ? `<table class="ex-map"><tr><th>Trong câu chuyện</th><th>Trong bài học</th></tr>${L.ex.map.map(m => `<tr><td>${esc(m[0])}</td><td>${esc(m[1])}</td></tr>`).join('')}</table>` : ''}</section>` : '';
+  const useHtml = L => L.use.length ? `<section class="use-box"><h3>🛠️ Đưa vào thực tế</h3>${L.use.map(u => `<div><b>${esc(u.w)}</b><p>${md(u.d)}</p></div>`).join('')}</section>` : '';
+  const coreHtml = L => L.core ? `<p class="core-box"><b>Cô đọng:</b> ${md(L.core)}</p>` : '';
+  /** opt.keys: hiện ý chốt; opt.ex === false: không vẽ ví dụ (đã vẽ ở chỗ khác); opt.fold: gấp phần chữ (kiểu «Xem trước, đọc sau»). */
   function lessonHtml(L, opt = { keys: true }) {
     const dom = DOM[L.dom];
     return `<article class="lesson" data-lesson="${esc(L.id)}">
@@ -121,7 +113,12 @@
       ${L.ai ? '<p class="tip ai-flag">✨ Bài do AI soạn theo yêu cầu của bạn. Nguồn dẫn chưa được kiểm chứng độc lập: hãy tra lại trước khi dùng.</p>' : ''}
       ${L.q ? `<p class="l-q">${esc(L.q)}</p>` : ''}
       ${mediaHtml(L)}
-      ${L.secs.map(s => `<h3>${esc(s.h)}</h3>${s.p.map(p => `<p>${md(p, L.id)}</p>`).join('')}`).join('')}
+      ${opt.ex === false ? '' : exHtml(L)}
+      ${opt.fold ? '<details class="l-box l-fold"><summary>📖 Mở bài viết</summary>' : ''}
+      ${L.secs.map(s => `<div class="l-sec"><h3>${esc(s.h)}</h3>${s.p.map(p => `<p>${md(p, L.id)}</p>`).join('')}</div>`).join('')}
+      ${opt.fold ? '</details>' : ''}
+      ${useHtml(L)}
+      ${opt.keys ? coreHtml(L) : ''}
       ${opt.keys && L.keys.length ? `<div class="keys"><h4>🔑 Ý chốt</h4><ul>${L.keys.map(k => `<li>${md(k)}</li>`).join('')}</ul></div>` : ''}
       ${L.terms.length ? `<details class="l-box"><summary>📘 Thuật ngữ (${L.terms.length})</summary><dl>${L.terms.map(t => `<dt>${esc(t.t)}</dt><dd>${esc(t.d)}</dd>`).join('')}</dl></details>` : ''}
       ${L.src.length ? `<details class="l-box l-src"><summary>📎 Nguồn dẫn (${L.src.length})</summary><ol>${L.src.map((s, i) => `<li id="src-${esc(L.id)}-${i + 1}">${esc(s.c)}${A.safeUrl(s.u) ? ` <a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">mở nguồn ↗</a>` : ''}</li>`).join('')}</ol></details>` : ''}
@@ -163,6 +160,44 @@
     save();
   }
 
+  /* ---------- Kiểu học (góp ý: bài nào cũng một khuôn thì chán) ----------
+     Mỗi buổi 3 bài học theo 3 kiểu khác nhau, mỗi ngày một thứ tự khác. Mỗi kiểu dựa trên một cách học đã được nghiên cứu.
+     Đủ 7 phiếu khảo sát: kiểu nào bị chê từ 3 lần và nhiều hơn số lần được thích thì ra khỏi vòng xoay (luôn giữ ít nhất 4 kiểu). */
+  const MODES = {
+    doc: { icon: '📖', name: 'Đọc sâu', how: 'Đọc trọn bài một mạch, rồi trả lời từ trí nhớ.' },
+    chuyen: { icon: '🧒', name: 'Chuyện trước', how: 'Đọc câu chuyện, tự nối nó với khái niệm, rồi mới vào bài.', why: 'Đi từ cụ thể đến trừu tượng', ok: L => L.ex?.map.length >= 2 },
+    khuc: { icon: '🧩', name: 'Từng khúc', how: 'Đọc một phần, gấp lại, tự nhắc ý chính, rồi mở phần sau.', why: 'Nhớ lại ngay giúp giữ lâu hơn đọc lại' },
+    nghe: { icon: '🎧', name: 'Xem và nghe trước', how: 'Xem video hoặc nghe đọc bài trước. Cần thì mở bài viết.', why: 'Kết hợp hình và lời' },
+    san: { icon: '🔎', name: 'Săn thuật ngữ', how: 'Vừa đọc vừa để ý các thuật ngữ, đọc xong ghép chúng với nghĩa.', why: 'Đọc có mục tiêu', ok: L => L.terms.length >= 3 },
+    day: { icon: '👩‍🏫', name: 'Dạy lại', how: 'Đọc xong, giảng lại bằng lời của mình cho một em lớp 5.', why: 'Tự giải thích làm lộ chỗ chưa hiểu' },
+  };
+  function modePool() {
+    const all = Object.keys(MODES), sv = S.surveys || []; if (sv.length < 7) return all;
+    const n = (f, k) => sv.filter(x => (x[f] || []).includes(k)).length;
+    const bad = all.filter(k => n('dis', k) >= 3 && n('dis', k) > n('like', k)).sort((a, b) => n('dis', b) - n('dis', a)).slice(0, all.length - 4);
+    return all.filter(k => !bad.includes(k));
+  }
+  function pickModes(ids) {
+    const pool = modePool(), base = dayNum() + S.history.filter(h => h.date === dateKey()).length, step = pool.length >= 5 ? 2 : 1, used = [];
+    return ids.map((id, i) => {
+      const L = D.byId[id], fit = k => L && (!MODES[k].ok || MODES[k].ok(L)) && !used.includes(k);
+      for (let j = 0; j < pool.length; j++) { const k = pool[(base + i * step + j) % pool.length]; if (fit(k)) { used.push(k); return k; } }
+      return 'doc';
+    });
+  }
+  /** Ghép cặp: bấm một ô bên trái rồi ô đúng nghĩa bên phải. onDone(số lần ghép sai). */
+  function match(box, pairs, title, onDone) {
+    const right = A.shuffle(pairs.map((_, i) => i)); let sel = null, left = pairs.length, miss = 0;
+    box.innerHTML = `<div class="match"><h3>${title}</h3><p class="small muted">Bấm một ô bên trái, rồi bấm ô khớp với nó bên phải.</p><div class="mt-g"><div>${pairs.map((p, i) => `<button type="button" data-a="${i}">${esc(p[0])}</button>`).join('')}</div><div>${right.map(i => `<button type="button" data-b="${i}">${esc(pairs[i][1])}</button>`).join('')}</div></div><p class="mt-msg" aria-live="polite"></p></div>`;
+    const as = [...box.querySelectorAll('[data-a]')], bs = [...box.querySelectorAll('[data-b]')], msg = box.querySelector('.mt-msg');
+    as.forEach(b => b.onclick = () => { sel = b; as.forEach(x => x.classList.toggle('on', x === b)); });
+    bs.forEach(b => b.onclick = () => {
+      if (!sel) { msg.textContent = 'Chọn một ô bên trái trước.'; return; }
+      if (b.dataset.b === sel.dataset.a) { [b, sel].forEach(x => { x.disabled = true; x.classList.remove('on'); x.classList.add('ok'); }); sel = null; msg.textContent = '✅ Khớp.'; A.act(1); if (!--left) { msg.textContent = miss ? `Xong, nhầm ${miss} lần.` : '🎯 Ghép đúng hết ngay lần đầu.'; onDone(miss); } }
+      else { miss++; b.classList.add('no'); setTimeout(() => b.classList.remove('no'), 500); msg.textContent = 'Chưa khớp, thử ô khác.'; }
+    });
+  }
+
   /* ---------- Buổi học ---------- */
   let timer = 0, paused = false, tickN = 0;
   const ses = () => S.active;
@@ -171,7 +206,7 @@
   const lessonsOf = s => s.ids.map(id => D.byId[id]).filter(Boolean);
 
   function start(ids) {
-    S.active = { id: 's' + Date.now().toString(36), date: dateKey(), ids, step: 0, sub: {}, spent: STEPS.map(() => 0), sc: { review: [0, 0], l: ids.map(() => null), think: null, recap: [0, 0] }, wrong: [], at: Date.now() };
+    S.active = { id: 's' + Date.now().toString(36), date: dateKey(), ids, modes: pickModes(ids), step: 0, sub: {}, spent: STEPS.map(() => 0), sc: { review: [0, 0], l: ids.map(() => null), think: null, recap: [0, 0] }, wrong: [], at: Date.now() };
     save(); A.go('learn');
   }
   function clock() {
@@ -211,9 +246,11 @@
     const box = A.modal(`<h2>Thoát buổi học?</h2>
       <p>Các câu đã trả lời đều đã được ghi vào lịch ôn.</p>
       <div class="col"><button class="btn big" id="ex-keep">⏸ Tạm nghỉ, lát học tiếp</button>
+      ${ses().sc.l.some(Boolean) ? '<button class="btn ghost" id="ex-end">🏁 Kết thúc sớm và ghi kết quả</button>' : ''}
       <button class="btn ghost" id="ex-drop">🗑 Bỏ buổi này (không ghi điểm buổi)</button>
       <button class="link" id="ex-back">Quay lại học</button></div>`, 'narrow');
     box.querySelector('#ex-keep').onclick = () => { save(); A.closeModal(); A.go('today'); };
+    box.querySelector('#ex-end')?.addEventListener('click', () => { A.closeModal(); finish(); });
     box.querySelector('#ex-drop').onclick = () => { S.active = null; save(); A.closeModal(); A.go('today'); A.toast('Đã bỏ buổi học. Chọn lại bất cứ lúc nào.', 3000); };
     box.querySelector('#ex-back').onclick = A.closeModal;
   }
@@ -259,10 +296,50 @@
   function stepLesson(box, s, i) {
     const L = lessonsOf(s)[i];
     if (!L) return nextStep();
+    if (!Array.isArray(s.modes) || s.modes.length !== s.ids.length) s.modes = pickModes(s.ids);
+    const fits = k => MODES[k] && (!MODES[k].ok || MODES[k].ok(L));
     const read = () => {
+      const k = fits(s.modes[i]) ? s.modes[i] : 'doc', M = MODES[k]; s.modes[i] = k;
       s.sub = { stage: 'read' }; save();
-      box.innerHTML = lessonHtml(L, { keys: false }) + `<div class="read-foot"><p class="small muted">Học xong (xem video, đọc hoặc nghe) thì bài sẽ được gấp lại và bạn trả lời ${ASK} câu hỏi từ trí nhớ. Chưa chắc thì cứ đọc lại, không ai giục.</p><button class="btn big" id="read-done">✅ Học xong · làm ${ASK} câu hỏi</button></div>`;
-      $('#read-done').onclick = quiz; scrollTo(0, 0);
+      const foot = `<div class="read-foot"><p class="small muted">Bấm nút dưới thì bài được gấp lại và bạn trả lời ${ASK} câu hỏi từ trí nhớ. Chưa chắc thì cứ xem lại, không ai giục.</p><button class="btn big" id="read-done">✅ Học xong · làm ${ASK} câu hỏi</button></div>`;
+      const endFoot = () => { $('#l-end').innerHTML = foot; $('#read-done').onclick = quiz; };
+      const goOn = () => $('#l-end').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      box.innerHTML = `<div class="mode"><span class="mode-ic">${M.icon}</span><span><b>Kiểu học: ${M.name}</b><small>${M.how}${M.why ? ` <i>(${M.why})</i>` : ''}</small></span><button type="button" class="link" id="mode-sw">↻ Đổi kiểu</button></div><div id="l-pre"></div><div id="l-main"></div><div id="l-end"></div>`;
+      $('#mode-sw').onclick = () => { stopSpeak(); const ks = modePool().filter(fits); s.modes[i] = ks[(ks.indexOf(k) + 1) % ks.length]; read(); };
+      const main = $('#l-main'), pre = $('#l-pre');
+      if (k === 'chuyen') {
+        pre.innerHTML = `<section class="ex-box"><h3>🧒 ${esc(L.ex.t)}</h3>${L.ex.p.map(p => `<p>${md(p)}</p>`).join('')}</section><div id="l-mt"></div>`;
+        const show = () => { main.innerHTML = lessonHtml(L, { keys: false, ex: false }); endFoot(); };
+        match($('#l-mt'), L.ex.map, 'Chi tiết nào ứng với khái niệm nào?', show);
+        $('#l-mt').insertAdjacentHTML('beforeend', '<button type="button" class="link" id="mt-skip">Vào bài luôn ›</button>');
+        $('#mt-skip').onclick = () => { $('#mt-skip').remove(); show(); };
+      } else if (k === 'khuc') {
+        main.innerHTML = lessonHtml(L, { keys: false }); const secs = $$('#l-main .l-sec'), use = $('#l-main .use-box'); let n = 0;
+        secs.forEach((x, q) => { x.hidden = q > 0; }); if (use) use.hidden = true;
+        const ask = () => {
+          const cur = secs[n], h = L.secs[n].h, bar = document.createElement('div'); bar.className = 'kh-bar'; bar.innerHTML = `<button type="button" class="btn">Đọc xong phần ${n + 1}/${secs.length} · gấp lại</button>`; cur.after(bar);
+          bar.querySelector('button').onclick = () => {
+            cur.hidden = true; bar.innerHTML = `<div class="tip"><b>Không nhìn lại: phần «${esc(h)}» nói điều gì chính?</b><p class="small muted">Nói thành lời một câu, rồi bấm tiếp.</p><div class="row"><button type="button" class="btn ghost" data-r="0">Chưa nhớ · xem lại</button><button type="button" class="btn" data-r="1">Nói được rồi ➜</button></div></div>`;
+            bar.querySelector('[data-r="0"]').onclick = () => { cur.hidden = false; bar.remove(); ask(); };
+            bar.querySelector('[data-r="1"]').onclick = () => { bar.remove(); cur.hidden = false; A.act(1); n++; if (n < secs.length) { secs[n].hidden = false; ask(); secs[n].scrollIntoView({ block: 'start', behavior: 'smooth' }); } else { if (use) use.hidden = false; endFoot(); goOn(); } };
+          };
+        }; ask();
+      } else if (k === 'san') {
+        const T = A.shuffle(L.terms).slice(0, 5).map(t => [t.t, t.d]);
+        pre.innerHTML = `<div class="tip"><b>🔎 Để ý khi đọc:</b> ${T.map(t => esc(t[0])).join(' · ')}</div>`;
+        main.innerHTML = lessonHtml(L, { keys: false });
+        $('#l-end').innerHTML = '<div class="read-foot"><button type="button" class="btn big" id="mt-go">🔎 Đọc xong · ghép thuật ngữ</button></div>';
+        $('#mt-go').onclick = () => { stopSpeak(); pre.innerHTML = ''; main.innerHTML = ''; $('#l-end').innerHTML = ''; match(main, T, 'Ghép thuật ngữ với nghĩa', () => { endFoot(); goOn(); }); scrollTo(0, 0); };
+      } else if (k === 'day') {
+        main.innerHTML = lessonHtml(L, { keys: false });
+        $('#l-end').innerHTML = '<div class="read-foot"><button type="button" class="btn big" id="dy-go">👩‍🏫 Đọc xong · giảng lại</button></div>';
+        $('#dy-go').onclick = () => {
+          stopSpeak(); main.innerHTML = `<h3>👩‍🏫 Giảng lại cho một em lớp 5</h3><p class="think-q">${esc(L.title)}</p><p class="muted small">3–4 câu, từ dễ hiểu, có một ví dụ của riêng bạn. Có thể bấm micro trên bàn phím để nói.</p><textarea id="dy-t" rows="5" placeholder="Em biết không, …"></textarea>`;
+          $('#dy-t').onkeydown = e => e.stopPropagation(); $('#l-end').innerHTML = '<div class="row end"><button type="button" class="btn big" id="dy-ok">So với ý chốt ➜</button></div>'; scrollTo(0, 0);
+          $('#dy-ok').onclick = () => { if ($('#dy-t').value.trim().length < 20) return A.toast('Viết ít nhất một hai câu rồi mới so.', 2500); A.act(2); $('#dy-t').readOnly = true; main.insertAdjacentHTML('beforeend', `<div class="keys"><h4>🔑 Lời giảng của bạn đã có những ý này chưa?</h4><ul>${L.keys.map(x => `<li>${md(x)}</li>`).join('')}</ul></div>`); endFoot(); goOn(); };
+        };
+      } else { main.innerHTML = lessonHtml(L, { keys: false, fold: k === 'nghe' }); endFoot(); }
+      scrollTo(0, 0);
     };
     const quiz = () => {
       s.sub = { stage: 'quiz' }; save(); stopSpeak();
@@ -276,7 +353,7 @@
     const sum = () => {
       const [ok, n] = s.sc.l[i] || [0, 0];
       box.innerHTML = `<div class="step-head"><h2>${ok === n ? '🎯' : ok / n >= 0.5 ? '👍' : '🧩'} Bài ${i + 1}: đúng ${ok}/${n}</h2><p class="muted">${esc(L.title)}</p></div>
-        <div class="keys"><h4>🔑 Ý chốt cần mang theo</h4><ul>${L.keys.map(k => `<li>${md(k)}</li>`).join('')}</ul></div>
+        ${coreHtml(L)}<div class="keys"><h4>🔑 Ý chốt cần mang theo</h4><ul>${L.keys.map(k => `<li>${md(k)}</li>`).join('')}</ul></div>
         <div class="row"><button class="btn ghost" id="re-read">📖 Xem lại bài</button><button class="btn ghost" id="note-it">📒 Ghi vào sổ</button><button class="btn ghost" id="ask-it">💬 Hỏi thêm về bài này</button></div>
         ${nextBtn(i < 2 ? `Sang Bài ${i + 2} ➜` : 'Sang phần Tự luận ➜')}`;
       $('#re-read').onclick = () => A.modal(lessonHtml(L), 'wide');
@@ -355,9 +432,9 @@
     return { parts, overall: Math.round(parts.reduce((a, p) => a + p[1] * p[2], 0) / w) };
   }
   function finish() {
-    const s = ses(); clearInterval(timer);
+    const s = ses(); clearInterval(timer); stopSpeak();
     const { parts, overall } = score(s), sec = s.spent.reduce((a, b) => a + b, 0);
-    const rec = { id: s.id, at: Date.now(), date: dateKey(), min: Math.round(sec / 60), overall, ids: s.ids, parts: Object.fromEntries(parts.map(p => [p[0], p[1]])), wrong: [...new Set(s.wrong)].slice(0, 30) };
+    const rec = { id: s.id, at: Date.now(), date: dateKey(), min: Math.round(sec / 60), overall, ids: s.ids.filter((_, k) => s.sc.l[k]), modes: (s.modes || []).filter((_, k) => s.sc.l[k]), parts: Object.fromEntries(parts.map(p => [p[0], p[1]])), wrong: [...new Set(s.wrong)].slice(0, 30) };
     S.history.push(rec); S.active = null; A.markSession(); save(); A.sync?.flush?.();
     A.go('report', rec.id);
   }
@@ -389,12 +466,14 @@
         <div class="rep-head"><div class="grade g-${g}">${g}</div><div><p class="eyebrow">KẾT QUẢ BUỔI HỌC · ${esc(rec.date.split('-').reverse().join('/'))}</p><h2>${rec.overall}/100 · ${rec.overall >= PASS ? 'Đạt' : 'Chưa đạt'}</h2><p class="muted">${rec.min} phút học · ${Ls.length} bài · 🔥 chuỗi ${A.streakAlive()} ngày</p></div></div>
         ${Object.entries(rec.parts).map(([k, v]) => `<div class="rbar"><span>${esc(k)}</span><div><i class="${v >= 85 ? 'g' : v >= PASS ? 'y' : 'r'}" style="width:${v}%"></i></div><b>${v}</b></div>`).join('')}
         <div class="teacher"><div class="t-ava">🧑‍🏫</div><div>${teacher(rec).map(l => `<p>${l}</p>`).join('')}<p><b>Bước tiếp theo:</b> ngày mai có ${due} câu đến hạn ôn và 3 bài mới.</p></div></div>
+        <div id="sv"></div>
         <h3>Bài đã học</h3>
         <div class="col">${Ls.map(L => `<a class="lrow" href="#lesson/${esc(L.id)}"><span class="l-ic" style="--c:${DOM[L.dom].color}">${DOM[L.dom].icon}</span><span><b>${esc(L.title)}</b><small>${esc(DOM[L.dom].name)}</small></span><span class="muted">Xem lại ›</span></a>`).join('')}</div>
         ${wrong.length ? `<details class="l-box" open><summary>❗ ${wrong.length} câu đã sai trong buổi (đọc lại lời giải)</summary>${wrong.map(w => `<div class="wq"><b>${esc(w.q.q)}</b><p class="good">✔ ${esc(w.q.o[w.q.a])}</p><p class="small muted">${esc(w.q.why || '')}</p></div>`).join('')}</details>` : ''}
         ${rec.min < TOTAL - 5 ? `<div class="tip">⏱ Còn khoảng <b>${TOTAL - rec.min} phút</b> cho đủ 50′. <a href="#lib">Đọc thêm một bài</a> hoặc <a href="#news">xem bảng tin hôm nay</a>.</div>` : ''}
         <div class="row center"><a class="btn big" href="#today">🏠 Về trang Hôm nay</a><a class="btn ghost" href="#news">📰 Đọc tin hôm nay</a></div>
       </section>`;
+      A.surveyCard($('#sv'), rec);
     },
   };
 
@@ -441,12 +520,13 @@
       view.innerHTML = `<div class="page-head"><h2>📚 Thư viện tri thức</h2><p class="muted">${total} bài trong 13 lĩnh vực · đã học ${done}. Mỗi bài mở bằng một vấn đề ít người nghĩ tới, có lập luận, phản biện và nguồn dẫn.</p></div>
         <div class="search"><input class="input" id="lib-q" type="search" placeholder="🔎 Tìm bài theo tên, thuật ngữ…" autocomplete="off"></div>
         <div id="lib-res"></div>
+        <div id="lib-tree"><div class="sec-h"><h3>🌳 Cây tư tưởng</h3></div>${A.treeLinks()}<div class="sec-h"><h3>13 lĩnh vực</h3></div></div>
         <div class="dgrid" id="lib-doms">${DOMS.map(d => { const st = domStat(d), on = domOn(d.id); return `<a class="dcard ${on ? '' : 'off'}" href="#lib/${d.id}" style="--c:${d.color}"><span class="d-ic">${d.icon}</span><b>${esc(d.name)}</b><small>${st.done}/${st.n} bài${on ? '' : ' · đang tắt'}</small><span class="mini"><i style="width:${st.n ? st.done / st.n * 100 : 0}%"></i></span></a>`; }).join('')}</div>
         ${D.missing.length ? `<p class="small warn">Chưa tải được: ${D.missing.map(x => esc(DOM[x].name)).join(', ')}. Kiểm tra mạng rồi bấm 🔄.</p>` : ''}`;
       const inp = $('#lib-q'), res = $('#lib-res'), norm = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
       inp.onkeydown = e => e.stopPropagation();
       inp.oninput = () => {
-        const q = norm(inp.value.trim()); $('#lib-doms').hidden = !!q;
+        const q = norm(inp.value.trim()); $('#lib-doms').hidden = $('#lib-tree').hidden = !!q;
         if (!q) return res.innerHTML = '';
         const hit = D.lessons.filter(L => norm(L.title + ' ' + L.q + ' ' + L.keys.join(' ') + ' ' + L.terms.map(t => t.t).join(' ')).includes(q)).slice(0, 30);
         res.innerHTML = hit.length ? `<div class="col">${hit.map(L => lrow(L)).join('')}</div>` : '<p class="muted pad center">Không thấy bài nào khớp.</p>';
@@ -469,6 +549,7 @@
     const Ls = D.byDom[d.id] || [], st = domStat(d), core = Ls.filter(L => !L.ai), extra = Ls.filter(L => L.ai), next = core.find(L => !S.lessons[L.id]);
     view.innerHTML = `<div class="page-head"><a class="back" href="#lib">‹ Thư viện</a><h2><span style="color:${d.color}">${d.icon}</span> ${esc(d.name)}</h2>
         <div class="dom-prog" style="--c:${d.color}"><div><i style="width:${st.n ? st.done / st.n * 100 : 0}%"></i></div><b>Đã học ${st.done}/${st.n} bài</b><span class="muted">· còn nhớ trung bình ${st.m}%</span></div></div>
+      ${d.id === 'tl' ? A.treeLinks() : ''}
       <div id="dom-map"></div>
       <div class="sec-h"><h3>🪜 Lộ trình: từ nền đến nâng cao</h3>${next ? `<a href="#lesson/${esc(next.id)}">Học bài tiếp theo ›</a>` : ''}</div>
       <div class="col">${core.length ? core.map((L, i) => lrow(L, i + 1)).join('') : '<p class="muted pad center">Chưa có bài nào cho lĩnh vực này.</p>'}</div>
@@ -526,7 +607,7 @@
   };
 
   A.session = {
-    STEPS, TOTAL, PASS, plan, swap, start, doneToday, where, lessonHtml, quickReview,
+    STEPS, MODES, modePool, TOTAL, PASS, plan, swap, start, doneToday, where, lessonHtml, quickReview,
     get running() { return running(); }, get busy() { return running(); }, get active() { return ses(); },
     resumeLabel() { const s = ses(); return s ? STEPS[Math.min(s.step, STEPS.length - 1)].name : ''; },
   };

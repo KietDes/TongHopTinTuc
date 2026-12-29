@@ -1,0 +1,910 @@
+{
+ "id": "nho",
+ "t": "Nho giáo",
+ "ic": "📜",
+ "sum": "Cây đi từ chữ Nhân, Ngũ thường, Ngũ luân, Tứ đoan đến Đại học, Tứ thư, Ngũ kinh, Tống Nho và vài mốc ở Việt Nam. Bấm vào từng nút để đọc lời giải, nguyên ngữ chữ Hán và nguồn.",
+ "note": "Cây dựa trên Luận ngữ, Mạnh Tử, Tuân Tử, Đại học, Trung dung và ghi rõ chỗ nào là hệ thống hóa của thời Hán (Ngũ thường, Tam cương) hay của Chu Hy thời Tống (Tứ thư, tám điều mục). Số chương Luận ngữ theo bản Wikisource tiếng Trung, có thể lệch một số so với bản khác. Các nhà nho hiểu khác nhau về tính người, về «thân dân» hay «tân dân», và về «cách vật».",
+ "src": [
+  {
+   "c": "Luận ngữ, 20 thiên, Wikisource tiếng Trung; số chương theo bản này",
+   "u": "https://zh.wikisource.org/wiki/論語"
+  },
+  {
+   "c": "Mạnh Tử, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/孟子"
+  },
+  {
+   "c": "Lễ ký, thiên Đại học, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/禮記/大學"
+  },
+  {
+   "c": "Lễ ký, thiên Trung dung, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/禮記/中庸"
+  },
+  {
+   "c": "Chu Hy, Đại học chương cú (trong Tứ thư chương cú tập chú), Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/大學章句"
+  },
+  {
+   "c": "Tuân Tử, thiên 23 Tính ác, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/荀子/性惡篇"
+  },
+  {
+   "c": "Tuân Tử, thiên 19 Lễ luận, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/荀子/禮論篇"
+  },
+  {
+   "c": "Bạch Hổ thông, quyển 7 (Tam cương lục kỷ) và quyển 8 (Tính tình, Ngũ kinh), Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/白虎通"
+  },
+  {
+   "c": "Hán thư, quyển 56, truyện Đổng Trọng Thư, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/漢書_(維基文庫點校本)/卷056"
+  },
+  {
+   "c": "Hàn Phi Tử, thiên Trung hiếu, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/韓非子/忠孝"
+  },
+  {
+   "c": "Mục từ Confucius, Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/confucius/"
+  },
+  {
+   "c": "Mục từ Mencius, Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/mencius/"
+  },
+  {
+   "c": "Mục từ Xunzi, Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/xunzi/"
+  },
+  {
+   "c": "Mục từ Zhu Xi, Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/zhu-xi/"
+  },
+  {
+   "c": "Mục từ Song-Ming Confucianism, Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/song-ming-confucianism/"
+  },
+  {
+   "c": "Đại Việt sử ký toàn thư, Bản kỷ quyển 3, 5, 7, 11, 13, nguyên văn chữ Hán, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/大越史記全書"
+  },
+  {
+   "c": "UNESCO Memory of the World: Stone Stele Records of Royal Examinations of the Le and Mac Dynasties (1442-1779)",
+   "u": "https://www.unesco.org/en/memory-world/stone-stele-records-royal-examinations-le-and-mac-dynasties-1442-1779"
+  },
+  {
+   "c": "Vương Dương Minh, Truyền tập lục, quyển thượng, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/傳習錄/卷上"
+  },
+  {
+   "c": "Hán thư, quyển 6, Vũ Đế kỷ, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/漢書_(維基文庫點校本)/卷006"
+  },
+  {
+   "c": "Chu Hy, Trung dung chương cú, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/中庸章句"
+  },
+  {
+   "c": "Confucian court examination system in Vietnam, Wikipedia tiếng Anh (nguồn thứ cấp)",
+   "u": "https://en.wikipedia.org/wiki/Confucian_court_examination_system_in_Vietnam"
+  },
+  {
+   "c": "Kinh Thi, trang giới thiệu, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/詩經"
+  },
+  {
+   "c": "Thượng thư (Kinh Thư), trang giới thiệu, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/尚書"
+  },
+  {
+   "c": "Lễ ký, trang giới thiệu, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/禮記"
+  },
+  {
+   "c": "Chu Dịch (Kinh Dịch), trang giới thiệu, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/周易"
+  },
+  {
+   "c": "Xuân Thu, trang giới thiệu, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/春秋"
+  }
+ ],
+ "root": {
+  "k": "goc",
+  "t": "Nho giáo",
+  "o": "儒家 · 儒教 (Rújiā · Rújiào)",
+  "s": "Học thuyết tu mình để sống đúng với người và góp phần trị nước.",
+  "d": [
+   "Nho giáo khởi từ lời dạy của Khổng Tử (sinh năm 551 trước Công nguyên theo truyền thống), được Mạnh Tử và Tuân Tử phát triển, rồi được nhà Hán, nhà Tống sắp xếp lại.",
+   "Vì thế nên phân biệt ba lớp: Nho gia tiên Tần, Nho học thời Hán, và Tống Nho. Nhiều công thức quen thuộc như Ngũ thường, Tứ thư là kết quả của các lớp sau."
+  ],
+  "e": "Giống một ngôi nhà nhiều đời: nền móng của ông tổ, các gian thêm vào là của con cháu.",
+  "r": [
+   8,
+   11,
+   14
+  ],
+  "kids": [
+   {
+    "k": "nhan",
+    "t": "Nhân",
+    "o": "仁 (rén)",
+    "s": "Lòng thương người; đức quan trọng nhất trong Luận ngữ.",
+    "d": [
+     "Khổng Tử trả lời câu hỏi về nhân mỗi lúc một khác, tùy người hỏi. Với Phàn Trì, ông nói «yêu người» (12.22). Với Nhan Uyên, ông nói «khắc kỷ phục lễ», thắng mình để trở về với lễ (12.1).",
+     "Tăng Tử tóm đạo của thầy bằng hai chữ «trung thứ» (4.15). Luận ngữ không định nghĩa riêng từng chữ, nên cách giải thích dưới đây theo lối hiểu phổ biến."
+    ],
+    "e": "Thấy bạn mới vào lớp ngồi một mình, bạn chủ động tới bắt chuyện.",
+    "r": [
+     1,
+     11
+    ],
+    "kids": [
+     {
+      "k": "trung",
+      "t": "Trung",
+      "o": "忠 (zhōng)",
+      "s": "Hết lòng với người, với việc mình đã nhận.",
+      "d": [
+       "Trong Luận ngữ, trung là làm hết lòng. Mỗi ngày Tăng Tử tự hỏi: mưu việc cho người, mình đã hết lòng chưa (1.4). Trung chưa bó hẹp ở lòng trung với vua; khi nói về vua, câu 3.19 đặt điều kiện hai phía: vua dùng bề tôi theo lễ, bề tôi thờ vua hết lòng.",
+       "Mặt tích cực của nhân thường được dẫn kèm: mình muốn đứng vững thì giúp người đứng vững (6.28)."
+      ],
+      "e": "Nhận trông nhà giúp hàng xóm thì tưới cây, khóa cửa cẩn thận như nhà mình.",
+      "r": [
+       1
+      ]
+     },
+     {
+      "k": "thu",
+      "t": "Thứ",
+      "o": "恕 (shù)",
+      "s": "Suy từ lòng mình ra lòng người.",
+      "d": [
+       "Tử Cống hỏi có một chữ nào để làm theo suốt đời không. Khổng Tử đáp: «Có lẽ là chữ thứ chăng? Điều mình không muốn, đừng làm cho người» (15.23). Thứ là lấy mình làm thước đo để hiểu người khác, chứ không phải bỏ qua mọi lỗi lầm. Câu này cũng xuất hiện khi Trọng Cung hỏi về nhân (12.2)."
+      ],
+      "e": "Bạn ghét bị đọc trộm tin nhắn, vậy đừng cầm điện thoại người khác lên đọc.",
+      "r": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "k": "ngu-thuong",
+    "t": "Ngũ thường",
+    "o": "五常 (wǔcháng)",
+    "s": "Năm đức thường hằng: nhân, nghĩa, lễ, trí, tín.",
+    "d": [
+     "Mạnh Tử nói về bốn đức nhân, nghĩa, lễ, trí. Việc gộp thêm tín thành «ngũ thường» rõ ràng ở thời Hán: Đổng Trọng Thư gọi đó là «đạo ngũ thường» mà bậc vua nên trau dồi. Bạch Hổ thông ghi đủ năm đức theo thứ tự này và giải nghĩa từng chữ.",
+     "Vì vậy không nên nói chính Khổng Tử lập ra danh sách Ngũ thường, dù cả năm chữ đều có trong Luận ngữ."
+    ],
+    "r": [
+     2,
+     8,
+     9,
+     11
+    ],
+    "kids": [
+     {
+      "k": "nt-nhan",
+      "t": "Nhân",
+      "o": "仁 (rén)",
+      "s": "Không nỡ thấy người khổ, muốn điều tốt cho người.",
+      "d": [
+       "Bạch Hổ thông giải nhân là «bất nhẫn», tức không nỡ, là làm ơn, nuôi sống và yêu người. Trong Nho gia, tình thương có gần có xa: Mạnh Tử nói thân yêu người thân, rồi có lòng nhân với dân, rồi thương tiếc muôn vật (7A.45). Có thân sơ nhưng không dừng ở người thân."
+      ],
+      "e": "Lo cho bà ở nhà, rồi từ đó biết nhường ghế cho cụ già lạ mặt trên xe buýt.",
+      "r": [
+       2,
+       8
+      ]
+     },
+     {
+      "k": "nt-nghia",
+      "t": "Nghĩa",
+      "o": "義 (yì)",
+      "s": "Điều nên làm, làm vì đúng chứ không vì lợi.",
+      "d": [
+       "Bạch Hổ thông giải nghĩa là «nghi», tức thích đáng, biết quyết đoán cho đúng mức. Khổng Tử nói: «Quân tử hiểu ở nghĩa, tiểu nhân hiểu ở lợi» (4.16). Mạnh Tử ví nhân là ngôi nhà yên ổn, nghĩa là con đường ngay thẳng của con người (4A.10)."
+      ],
+      "e": "Được thối dư tiền, bạn trả lại dù người bán không hay biết.",
+      "r": [
+       1,
+       2,
+       8
+      ]
+     },
+     {
+      "k": "nt-le",
+      "t": "Lễ",
+      "o": "禮 (lǐ)",
+      "s": "Khuôn phép giúp cư xử đúng mực, có kính trọng.",
+      "d": [
+       "Bạch Hổ thông giải lễ là «lý», tức giẫm lên, thực hành: đi theo đạo mà thành nếp đẹp. Lễ gồm nghi thức lẫn cách cư xử hằng ngày. Trong danh sách bốn đức của Mạnh Tử, lễ bắt rễ từ lòng từ nhượng hoặc cung kính. Mục «Lễ» ở nhánh tu thân nói kỹ hơn về vai trò trị nước."
+      ],
+      "e": "Vào nhà người khác thì chào hỏi, bỏ giày, không tự ý mở tủ.",
+      "r": [
+       2,
+       8
+      ]
+     },
+     {
+      "k": "nt-tri",
+      "t": "Trí",
+      "o": "智 (zhì)",
+      "s": "Biết phân biệt phải trái, không lầm khi gặp việc.",
+      "d": [
+       "Bạch Hổ thông giải trí là biết: thấy trước, không bị sự việc làm lầm lẫn, nhìn ra điều còn nhỏ kín. Khổng Tử dạy Tử Lộ: biết thì nói biết, không biết thì nói không biết, thế là biết (2.17). Với Mạnh Tử, trí bắt nguồn từ lòng phân biệt phải trái, nên thiên về hiểu biết đạo đức hơn là chỉ nhiều kiến thức."
+      ],
+      "e": "Nhận tin nhắn báo trúng thưởng, bạn dừng lại kiểm tra trước khi bấm vào.",
+      "r": [
+       1,
+       2,
+       8
+      ]
+     },
+     {
+      "k": "nt-tin",
+      "t": "Tín",
+      "o": "信 (xìn)",
+      "s": "Thành thật, giữ lời, trước sau như một.",
+      "d": [
+       "Bạch Hổ thông giải tín là «thành», chuyên nhất không đổi dời. Khổng Tử nói: người mà không có tín thì không biết làm sao được, như xe lớn không có đòn ngang, xe nhỏ không có chốt, lấy gì mà đi (2.22). Đây là đức được thêm vào sau cùng để đủ con số năm."
+      ],
+      "e": "Hẹn bảy giờ thì bảy giờ có mặt; nếu trễ thì báo trước.",
+      "r": [
+       1,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "k": "ngu-luan",
+    "t": "Ngũ luân",
+    "o": "五倫 · 人倫 (wǔlún · rénlún)",
+    "s": "Năm mối quan hệ căn bản, mỗi mối có một phẩm chất riêng.",
+    "d": [
+     "Mạnh Tử (3A.4) kể việc vua Thuấn sai ông Tiết dạy dân «nhân luân»: cha con, vua tôi, chồng vợ, lớn nhỏ, bạn bè. Trung dung cũng nêu năm mối, thứ tự hơi khác.",
+     "Tam cương là chuyện khác và muộn hơn. Hàn Phi, một nhà Pháp gia, nói đến ba mối phục tùng. Thời Hán, Bạch Hổ thông mới ghi rõ «vua là giềng của bề tôi, chồng là giềng của vợ». Nhấn mạnh trên dưới một chiều như thế không có trong câu của Mạnh Tử."
+    ],
+    "r": [
+     2,
+     4,
+     8,
+     10
+    ],
+    "kids": [
+     {
+      "k": "phu-tu",
+      "t": "Cha con có thân",
+      "o": "父子有親 (fùzǐ yǒu qīn)",
+      "s": "Giữa cha mẹ và con là tình thân.",
+      "d": [
+       "Mối đầu tiên trong lời Mạnh Tử, phẩm chất là «thân»: thương yêu, gần gũi. Từ phía con, đó là hiếu. Khổng Tử nhấn mạnh hiếu không chỉ là nuôi ăn, vì chó ngựa người ta cũng nuôi; thiếu lòng kính thì lấy gì mà phân biệt (2.7). Đại học thì nói làm cha thì dừng ở lòng hiền từ, tức bổn phận có ở cả hai phía."
+      ],
+      "e": "Gửi tiền về cho mẹ là tốt; gọi điện hỏi han mẹ mới là phần «kính» và «thân».",
+      "r": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "k": "quan-than",
+      "t": "Vua tôi có nghĩa",
+      "o": "君臣有義 (jūnchén yǒu yì)",
+      "s": "Giữa người lãnh đạo và người dưới quyền là lẽ phải.",
+      "d": [
+       "Phẩm chất ở đây là «nghĩa», không phải tình thân cũng không phải vâng lời vô điều kiện. Luận ngữ 3.19 đặt bổn phận cho cả hai: vua dùng bề tôi theo lễ, bề tôi thờ vua bằng lòng trung. Ngày nay không còn quan hệ vua tôi ở nhiều nơi, người đọc thường liên hệ với quan hệ cấp trên và cấp dưới."
+      ],
+      "e": "Quản lý giao việc rõ ràng, tôn trọng; nhân viên làm hết lòng và dám nói thẳng khi thấy sai.",
+      "r": [
+       1,
+       2
+      ]
+     },
+     {
+      "k": "phu-phu",
+      "t": "Chồng vợ có phân biệt",
+      "o": "夫婦有別 (fūfù yǒu bié)",
+      "s": "Giữa chồng và vợ có phần việc riêng.",
+      "d": [
+       "Chữ «biệt» nghĩa là phân biệt, thường được hiểu là mỗi người có vai trò và phần việc khác nhau trong gia đình. Câu của Mạnh Tử không nói rõ ai hơn ai. Nhưng thời Hán, Bạch Hổ thông viết «chồng là giềng của vợ», thành quan hệ trên dưới. Đây là quan niệm của xã hội xưa, ngày nay bị phê bình nhiều."
+      ],
+      "e": "Vợ chồng bàn nhau chia việc nhà theo sức và thời gian mỗi người: cách vận dụng ngày nay, không phải nghĩa cổ.",
+      "r": [
+       2,
+       8
+      ]
+     },
+     {
+      "k": "truong-au",
+      "t": "Lớn nhỏ có thứ tự",
+      "o": "長幼有序 (zhǎngyòu yǒu xù)",
+      "s": "Giữa người lớn và người nhỏ có trước có sau.",
+      "d": [
+       "Phẩm chất ở đây là «tự», thứ tự trước sau. Trung dung ghi mối này là anh em (côn đệ), còn Mạnh Tử nói rộng hơn là lớn và nhỏ. Trong gia đình, đức của người em được gọi là đễ. Hữu Tử, học trò Khổng Tử, xem hiếu và đễ là gốc của việc làm điều nhân (1.2)."
+      ],
+      "e": "Bữa cơm mời ông bà trước; anh chị thì nhường nhịn, chỉ bảo em.",
+      "r": [
+       1,
+       2,
+       4
+      ]
+     },
+     {
+      "k": "bang-huu",
+      "t": "Bạn bè có tín",
+      "o": "朋友有信 (péngyǒu yǒu xìn)",
+      "s": "Giữa bạn bè là sự tin cậy.",
+      "d": [
+       "Đây là mối cuối trong năm mối, và là mối duy nhất không dựa trên huyết thống, hôn nhân hay ngôi thứ. Phẩm chất là «tín», giữ lời và thành thật. Trong ba điều Tăng Tử tự xét mỗi ngày có câu: giao thiệp với bạn, mình đã giữ chữ tín chưa (1.4)."
+      ],
+      "e": "Bạn kể chuyện riêng và dặn đừng nói với ai, bạn giữ kín thật.",
+      "r": [
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "k": "tu-doan",
+    "t": "Tứ đoan của Mạnh Tử",
+    "o": "四端 (sìduān)",
+    "s": "Bốn mầm thiện có sẵn: trắc ẩn, tu ố, từ nhượng, thị phi.",
+    "d": [
+     "Mạnh Tử (2A.6) kể: ai bỗng thấy đứa trẻ sắp rơi xuống giếng cũng giật mình thương xót, không phải để lấy lòng cha mẹ nó hay để được khen. Từ đó ông nói con người có bốn «đoan», như có tay chân.",
+     "Đoan là đầu mối, mầm. Mầm phải được nuôi lớn thì mới thành đức, như lửa mới nhen, suối mới chảy."
+    ],
+    "e": "Thấy người đi xe máy ngã, bạn chạy lại ngay trước khi kịp suy nghĩ.",
+    "r": [
+     2,
+     12
+    ],
+    "kids": [
+     {
+      "k": "trac-an",
+      "t": "Lòng trắc ẩn",
+      "o": "惻隱之心 (cèyǐn zhī xīn)",
+      "s": "Thương xót khi thấy người gặp nạn; mầm của nhân.",
+      "d": [
+       "Đây là mầm đầu tiên và là mầm Mạnh Tử chứng minh kỹ nhất bằng chuyện đứa trẻ bên miệng giếng. Điểm chính là phản ứng xảy ra trước khi tính toán lợi hại. Ông không nói rằng ai cũng sẽ luôn hành động tốt, chỉ nói rằng cái mầm ấy ai cũng có."
+      ],
+      "e": "Nghe trẻ con khóc vì lạc mẹ trong siêu thị, bạn thấy xót và muốn giúp.",
+      "r": [
+       2,
+       12
+      ]
+     },
+     {
+      "k": "tu-o",
+      "t": "Lòng tu ố",
+      "o": "羞惡之心 (xiūwù zhī xīn)",
+      "s": "Biết hổ thẹn và ghét điều xấu; mầm của nghĩa.",
+      "d": [
+       "Tu là thẹn về điều sai của mình, ố là ghét điều sai, thường được hiểu là ở người khác. Chữ 惡 ở đây đọc là ố (wù, ghét), không đọc là ác. Mầm này lớn lên thành nghĩa: không làm điều mình thấy đáng hổ thẹn dù có lợi."
+      ],
+      "e": "Lỡ đổ lỗi cho bạn, tối về bạn thấy nóng mặt và muốn xin lỗi.",
+      "r": [
+       2
+      ]
+     },
+     {
+      "k": "tu-nhuong",
+      "t": "Lòng từ nhượng",
+      "o": "辭讓之心 (círàng zhī xīn)",
+      "s": "Biết khiêm nhường, nhường nhịn; mầm của lễ.",
+      "d": [
+       "Từ là chối bớt phần mình, nhượng là nhường cho người. Mầm này lớn lên thành lễ, tức cách cư xử có kính trọng. Ở chỗ khác (6A.6), Mạnh Tử thay bằng «lòng cung kính», cho thấy hai cách nói này gần nhau. Như vậy lễ không chỉ là quy tắc từ bên ngoài mà có gốc trong lòng người."
+      ],
+      "e": "Còn một miếng bánh cuối, bạn tự nhiên hỏi người khác có ăn không.",
+      "r": [
+       2
+      ]
+     },
+     {
+      "k": "thi-phi",
+      "t": "Lòng thị phi",
+      "o": "是非之心 (shìfēi zhī xīn)",
+      "s": "Biết phân biệt đúng sai; mầm của trí.",
+      "d": [
+       "Thị là phải, phi là trái. Chữ «thị phi» trong tiếng Việt ngày nay hay chỉ lời đàm tiếu, nhưng ở đây là khả năng nhận ra điều đúng và điều sai. Mầm này lớn lên thành trí. Theo Mạnh Tử, bốn đức nhân, nghĩa, lễ, trí không phải từ ngoài nung đúc vào, mà ta vốn có sẵn (6A.6)."
+      ],
+      "e": "Trẻ nhỏ xem phim đã nói được «chú kia làm vậy là sai».",
+      "r": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "k": "tinh-thien-ac",
+    "t": "Tính thiện và tính ác",
+    "o": "性善 · 性惡 (xìngshàn · xìng'è)",
+    "s": "Mạnh Tử và Tuân Tử bàn trái nhau về bản tính con người.",
+    "d": [
+     "Khổng Tử chỉ nói tính người gần nhau, do tập quen mà xa nhau (17.2). Mạnh Tử cho rằng tính người hướng thiện như nước chảy xuống. Tuân Tử viết: «Tính người là ác, phần thiện là do ngụy», ngụy nghĩa là công sức con người, không phải giả dối.",
+     "Hai ông dùng chữ «tính» theo nghĩa khác nhau. Cả hai đều tin ai cũng có thể thành người tốt nhờ học và rèn."
+    ],
+    "e": "Cùng khu vườn: người này nói hạt vốn tốt, chỉ cần chăm; người kia nói phải uốn, tỉa thì mới thành vườn.",
+    "r": [
+     1,
+     2,
+     6,
+     12,
+     13
+    ]
+   },
+   {
+    "k": "tu-than-tri-nuoc",
+    "t": "Tu thân và trị nước",
+    "o": "修己以安人 (xiū jǐ yǐ ān rén)",
+    "s": "Bốn khái niệm nối việc sửa mình với việc trị nước.",
+    "d": [
+     "Nho gia không tách đạo đức cá nhân khỏi chính trị. Người cầm quyền được đòi hỏi làm gương trước khi đòi hỏi dân. Bốn mục dưới đây là lễ, chính danh, trung dung, quân tử và tiểu nhân. Cách gom nhóm này do cây sơ đồ đặt ra cho dễ học, không phải một danh sách có sẵn trong kinh điển."
+    ],
+    "r": [
+     1
+    ],
+    "kids": [
+     {
+      "k": "le",
+      "t": "Lễ",
+      "o": "禮 (lǐ)",
+      "s": "Nghi thức và khuôn phép giữ cho đời sống chung có trật tự.",
+      "d": [
+       "Khổng Tử so sánh: dùng lệnh và hình phạt thì dân tránh tội mà không biết hổ thẹn; dùng đức và lễ thì dân biết hổ thẹn (2.3). Ông cũng nhắc lễ không chỉ là ngọc lụa (17.11), và không có lòng nhân thì lễ còn nghĩa gì (3.3).",
+       "Tuân Tử giải thích xã hội hơn: người ta có ham muốn, không có giới hạn thì tranh giành, nên các vua xưa đặt ra lễ."
+      ],
+      "e": "Xếp hàng mua vé: không ai phạt, nhưng ai cũng thấy ngại khi chen ngang.",
+      "r": [
+       1,
+       7
+      ]
+     },
+     {
+      "k": "chinh-danh",
+      "t": "Chính danh",
+      "o": "正名 (zhèngmíng)",
+      "s": "Tên gọi và vai trò phải đúng với thực chất.",
+      "d": [
+       "Tử Lộ hỏi nếu trị nước Vệ thì làm gì trước, Khổng Tử đáp: phải chính danh. Danh không chính thì lời nói không thuận, lời không thuận thì việc không thành (13.3).",
+       "Ở chỗ khác ông nói: vua ra vua, tôi ra tôi, cha ra cha, con ra con (12.11). Câu này đòi hỏi mỗi người, kể cả vua, làm đúng điều tên gọi của mình hàm chứa."
+      ],
+      "e": "Đã gọi là «người giám sát» thì phải thật sự kiểm tra, không chỉ ký tên cho có.",
+      "r": [
+       1
+      ]
+     },
+     {
+      "k": "trung-dung",
+      "t": "Trung dung",
+      "o": "中庸 (zhōngyōng)",
+      "s": "Vừa đúng mức trong từng lúc, không thái quá, không bất cập.",
+      "d": [
+       "Khổng Tử gọi trung dung là đức cao nhất mà dân ít giữ được lâu (6.27). Sách Trung dung viết: vui giận buồn sướng chưa phát ra gọi là trung, phát ra đúng mức gọi là hòa. Chu Hy giải: trung là không lệch, không thái quá hay bất cập, dung là bình thường.",
+       "Trung dung không phải ba phải hay luôn chọn điểm giữa. Sách nói quân tử «thời trung»: đúng mức theo từng lúc."
+      ],
+      "e": "Góp ý cho bạn: im lặng là thiếu, mắng giữa đám đông là quá, nói riêng và nói rõ là vừa.",
+      "r": [
+       1,
+       4,
+       20
+      ]
+     },
+     {
+      "k": "quan-tu",
+      "t": "Quân tử và tiểu nhân",
+      "o": "君子 · 小人 (jūnzǐ · xiǎorén)",
+      "s": "Hai kiểu người đối chiếu nhau trong Luận ngữ, xét theo phẩm cách.",
+      "d": [
+       "Luận ngữ hay đặt hai kiểu người cạnh nhau. Quân tử hòa mà không đồng, tiểu nhân đồng mà không hòa (13.23). Quân tử thản nhiên thư thái, tiểu nhân thường lo âu (7.36). Quân tử tìm ở mình, tiểu nhân tìm ở người (15.20).",
+       "Trong những câu này, hai chữ nói về phẩm cách và lựa chọn. Nên dùng để tự soi mình hơn là để dán nhãn cho người khác."
+      ],
+      "e": "Nhóm làm hỏng việc: người tự hỏi mình thiếu gì, người chỉ lo tìm ai để trách.",
+      "r": [
+       1,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "k": "dai-hoc",
+    "t": "Đại học",
+    "o": "大學 (Dàxué)",
+    "s": "Bài văn ngắn chỉ con đường từ sửa mình đến thiên hạ yên.",
+    "d": [
+     "Đại học vốn là một thiên của Lễ ký. Chu Hy tách ra, sắp xếp lại, chú giải và đặt vào Tứ thư. Chính ông gọi ba điều đầu là «cương lĩnh» và tám bước sau là «điều mục»; hai tên ấy không có trong nguyên văn.",
+     "Câu then chốt: từ thiên tử đến thường dân, ai cũng lấy tu thân làm gốc."
+    ],
+    "r": [
+     3,
+     5
+    ],
+    "kids": [
+     {
+      "k": "tam-cuong-linh",
+      "t": "Tam cương lĩnh",
+      "o": "三綱領 (sān gānglǐng)",
+      "s": "Ba mục tiêu lớn mở đầu sách Đại học.",
+      "d": [
+       "Câu mở đầu: «Đạo của đại học là ở làm sáng đức sáng, ở thân dân, ở dừng nơi chí thiện». Chu Hy gọi ba điều này là cương lĩnh của sách. Đừng lẫn với Tam cương (vua tôi, cha con, chồng vợ) thời Hán: chữ cương giống nhau nhưng nội dung khác hẳn."
+      ],
+      "r": [
+       3,
+       5
+      ],
+      "kids": [
+       {
+        "k": "minh-minh-duc",
+        "t": "Minh minh đức",
+        "o": "明明德 (míng míngdé)",
+        "s": "Làm sáng lại đức sáng vốn có của mình.",
+        "d": [
+         "Chữ minh thứ nhất là động từ, làm cho sáng; chữ thứ hai là tính từ, sáng. Theo Chu Hy, đức sáng là điều con người nhận được từ trời, có lúc bị ham muốn che mờ, nhưng cái sáng ấy chưa từng tắt. Người học lau cho sáng lại. Đây là cách giải của Tống Nho, đọc nguyên văn thì chỉ có chữ «làm sáng đức sáng»."
+        ],
+        "e": "Lau tấm gương bị bụi: gương vốn soi được, chỉ cần lau.",
+        "r": [
+         3,
+         5
+        ]
+       },
+       {
+        "k": "than-dan",
+        "t": "Thân dân (tân dân)",
+        "o": "親民 · 新民 (qīnmín · xīnmín)",
+        "s": "Gần gũi dân, hoặc theo Chu Hy: giúp dân đổi mới.",
+        "d": [
+         "Nguyên văn trong Lễ ký viết «thân dân», nghĩa là thân gần, yêu dân. Chu Hy theo Trình Tử cho rằng chữ thân phải đọc là «tân», tức làm mới: mình đã sáng đức thì giúp người khác bỏ nếp cũ xấu. Hai cách đọc này là một điểm tranh luận lâu đời, nên biết cả hai."
+        ],
+        "e": "Người bỏ được thuốc lá rồi rủ cả nhóm bạn cùng bỏ, gần với nghĩa «tân dân».",
+        "r": [
+         3,
+         5
+        ]
+       },
+       {
+        "k": "chi-chi-thien",
+        "t": "Chỉ ư chí thiện",
+        "o": "止於至善 (zhǐ yú zhìshàn)",
+        "s": "Đạt tới và giữ vững ở chỗ tốt nhất.",
+        "d": [
+         "Chỉ là dừng lại, ở yên nơi đáng ở. Chu Hy giải là phải tới được đó và không dời đi. Sách nêu chỗ dừng cho từng vai: làm vua dừng ở nhân, làm bề tôi dừng ở kính, làm con dừng ở hiếu, làm cha dừng ở từ, giao thiệp với người thì dừng ở tín."
+        ],
+        "e": "Người thợ có chuẩn riêng: chưa đạt thì làm lại, đạt rồi thì giữ đều mỗi ngày.",
+        "r": [
+         3,
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bat-dieu-muc",
+      "t": "Bát điều mục",
+      "o": "八條目 (bā tiáomù)",
+      "s": "Tám bước nối nhau, từ cách vật đến bình thiên hạ.",
+      "d": [
+       "Nguyên văn kể xuôi rồi kể ngược chuỗi tám việc. Theo thứ tự thực hành: cách vật, trí tri, thành ý, chính tâm, tu thân, tề gia, trị quốc, bình thiên hạ. Chu Hy xếp năm việc đầu vào phần làm sáng đức của mình, ba việc sau vào phần làm mới dân. Tu thân là chỗ nối giữa trong và ngoài."
+      ],
+      "r": [
+       3,
+       5
+      ],
+      "kids": [
+       {
+        "k": "cach-vat",
+        "t": "1. Cách vật",
+        "o": "格物 (géwù)",
+        "s": "Tiếp cận sự vật để hiểu lẽ của nó.",
+        "d": [
+         "Nguyên văn không giải thích hai chữ này, nên đời sau tranh luận nhiều. Chu Hy giải «cách» là đến: đến tận sự vật mà xét cho cùng cái lý của nó. Ông cho rằng phần giải thích trong sách đã mất và tự viết một đoạn bổ sung. Cách hiểu của Chu Hy chỉ là một trong các cách hiểu."
+        ],
+        "e": "Muốn biết vì sao cây héo thì ra xem đất, rễ, nắng, chứ không ngồi đoán.",
+        "r": [
+         3,
+         5
+        ]
+       },
+       {
+        "k": "tri-tri",
+        "t": "2. Trí tri",
+        "o": "致知 (zhìzhī)",
+        "s": "Mở rộng hiểu biết đến mức thấu đáo.",
+        "d": [
+         "Chữ trí đầu (致) nghĩa là đẩy tới cùng, chữ tri (知) nghĩa là biết. Nguyên văn viết «trí tri ở nơi cách vật», nên hai bước này gắn chặt: xét sự vật thì hiểu biết mở ra. Chu Hy hiểu là đẩy cái biết của mình đến chỗ không còn điều gì chưa thấu."
+        ],
+        "e": "Xem nhiều cây héo, bạn rút ra được quy luật tưới nước cho cả vườn.",
+        "r": [
+         3,
+         5
+        ]
+       },
+       {
+        "k": "thanh-y",
+        "t": "3. Thành ý",
+        "o": "誠意 (chéngyì)",
+        "s": "Ý nghĩ chân thật, không tự dối mình.",
+        "d": [
+         "Sách giải: thành ý là «đừng tự dối mình», như ghét mùi hôi, như thích sắc đẹp, yêu ghét thật lòng. Vì vậy người quân tử cẩn thận cả khi chỉ có một mình (thận độc). Sách tả kẻ ở một mình thì làm điều xấu, gặp người tốt thì che đậy, nhưng người ta nhìn vào như thấy cả gan phổi."
+        ],
+        "e": "Không ai chấm công ở nhà, bạn vẫn học đúng giờ đã hứa với mình.",
+        "r": [
+         3
+        ]
+       },
+       {
+        "k": "chinh-tam",
+        "t": "4. Chính tâm",
+        "o": "正心 (zhèngxīn)",
+        "s": "Giữ lòng ngay, không để cảm xúc kéo lệch.",
+        "d": [
+         "Sách nói khi lòng đang giận dữ, sợ hãi, ham thích hay lo buồn thì khó giữ được ngay thẳng. Lòng không đặt ở đó thì nhìn mà không thấy, nghe mà không rõ, ăn mà không biết mùi vị. Chính tâm là nhận ra cảm xúc đang kéo mình lệch đi, không phải là không có cảm xúc."
+        ],
+        "e": "Đang giận thì khoan gửi tin nhắn; để nguội rồi đọc lại.",
+        "r": [
+         3
+        ]
+       },
+       {
+        "k": "tu-than",
+        "t": "5. Tu thân",
+        "o": "修身 (xiūshēn)",
+        "s": "Sửa mình; gốc của tất cả các bước.",
+        "d": [
+         "Sách viết: từ thiên tử đến thường dân, tất cả đều lấy tu thân làm gốc; gốc rối mà ngọn yên thì không có. Bốn bước trước là việc bên trong, tu thân gom lại thành con người cư xử ngoài đời. Sách nhắc phải tránh thiên vị: yêu mà biết chỗ dở của người, ghét mà biết chỗ hay của người."
+        ],
+        "e": "Trước khi nhắc con bớt xem điện thoại, cha mẹ tự đặt điện thoại xuống.",
+        "r": [
+         3,
+         5
+        ]
+       },
+       {
+        "k": "te-gia",
+        "t": "6. Tề gia",
+        "o": "齊家 (qíjiā)",
+        "s": "Làm cho gia đình hòa thuận, có nền nếp.",
+        "d": [
+         "Tề nghĩa là làm cho đều, cho ngay ngắn. Sách nói thân không sửa thì không thể tề gia, vì người ta thường thiên lệch với người mình yêu hay ghét. Sách dẫn tục ngữ: người ta không biết cái xấu của con mình. Gia ở thời cổ là gia tộc, rộng hơn gia đình nhỏ ngày nay."
+        ],
+        "e": "Hai con cãi nhau, cha mẹ nghe cả hai bên thay vì luôn bênh đứa út.",
+        "r": [
+         3
+        ]
+       },
+       {
+        "k": "tri-quoc",
+        "t": "7. Trị quốc",
+        "o": "治國 (zhìguó)",
+        "s": "Trị nước bằng cách làm gương từ trong nhà.",
+        "d": [
+         "Sách cho rằng người không dạy được nhà mình thì không dạy được người khác. Lòng hiếu, đễ, từ trong nhà là gốc của cách đối xử ngoài xã hội. Người cầm quyền phải có điều tốt ở mình rồi mới đòi hỏi ở người. Quốc ở thời cổ là nước chư hầu, nhỏ hơn «thiên hạ»."
+        ],
+        "e": "Giám đốc đi làm đúng giờ thì lời nhắc nhân viên đúng giờ mới có sức nặng.",
+        "r": [
+         3
+        ]
+       },
+       {
+        "k": "binh-thien-ha",
+        "t": "8. Bình thiên hạ",
+        "o": "平天下 (píng tiānxià)",
+        "s": "Làm cho thiên hạ yên ổn, công bằng.",
+        "d": [
+         "Đây là bước sau cùng. Bình là làm cho bằng, cho yên, không phải đi đánh dẹp. Theo Chu Hy, phần cuối sách bàn cách cùng dân chia sẻ điều yêu ghét và không giữ riêng mối lợi cho mình: được vậy thì mọi người đều có chỗ của mình và thiên hạ yên. Ngày nay câu này thường được đọc như một lý tưởng, không phải mục tiêu của từng người."
+        ],
+        "e": "Người làm chính sách tự hỏi: nếu mình là người dân bị ảnh hưởng, mình có chấp nhận được không?",
+        "r": [
+         3,
+         5
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "k": "kinh-sach",
+    "t": "Tứ thư và Ngũ kinh",
+    "o": "四書五經 (Sìshū Wǔjīng)",
+    "s": "Chín bộ sách nền của việc học Nho.",
+    "d": [
+     "Ngũ kinh được triều đình tôn làm kinh điển từ thời Hán. Tứ thư do Chu Hy gom lại vào thời Nam Tống, muộn hơn hơn một nghìn năm. Từ thời Nguyên, bản Tứ thư của Chu Hy thành nền tảng của khoa cử. Người học đời sau thường học Tứ thư trước rồi mới tới Ngũ kinh."
+    ],
+    "r": [
+     14,
+     19
+    ],
+    "kids": [
+     {
+      "k": "tu-thu",
+      "t": "Tứ thư",
+      "o": "四書 (Sìshū)",
+      "s": "Đại học, Luận ngữ, Mạnh Tử, Trung dung.",
+      "d": [
+       "Đại học và Trung dung vốn là hai thiên trong Lễ ký; Luận ngữ và Mạnh Tử là sách riêng. Chu Hy (1130 đến 1200) gom bốn sách, chú giải và đặt tên chung. Thứ tự các sách được kể khác nhau tùy nơi; ở đây theo thứ tự học mà Chu Hy gợi ý ở đầu Đại học: Đại học trước, rồi Luận ngữ và Mạnh Tử."
+      ],
+      "r": [
+       5,
+       14
+      ],
+      "kids": [
+       {
+        "k": "s-dai-hoc",
+        "t": "Đại học",
+        "o": "大學 (Dàxué)",
+        "s": "Cửa vào của người mới học, theo Trình Tử.",
+        "d": [
+         "Một thiên ngắn trong Lễ ký. Chu Hy dẫn lời Trình Tử rằng đây là sách họ Khổng để lại, là cửa cho người mới học bước vào đức. Ông chia sách thành một phần kinh và mười chương truyện. Việc quy sách cho Khổng Tử và học trò là quan điểm của truyền thống. Nội dung chính xem ở nhánh Đại học."
+        ],
+        "r": [
+         3,
+         5
+        ]
+       },
+       {
+        "k": "s-luan-ngu",
+        "t": "Luận ngữ",
+        "o": "論語 (Lúnyǔ)",
+        "s": "Lời nói, việc làm của Khổng Tử và học trò, 20 thiên.",
+        "d": [
+         "Sách gồm những mẩu đối thoại ngắn, do học trò và học trò đời sau ghi chép, không phải Khổng Tử tự viết. Bản hiện nay có 20 thiên, lấy vài chữ đầu làm tên thiên, chẳng hạn Học nhi. Đây là nguồn được dùng nhiều nhất để tìm hiểu tư tưởng của Khổng Tử, dù quá trình hình thành sách khá phức tạp."
+        ],
+        "e": "Giống sổ tay của học trò chép lại những câu thầy nói trong nhiều dịp khác nhau.",
+        "r": [
+         1,
+         11
+        ]
+       },
+       {
+        "k": "s-manh-tu",
+        "t": "Mạnh Tử",
+        "o": "孟子 (Mèngzǐ)",
+        "s": "Lời đối đáp của Mạnh Tử, bàn về tính thiện và nhân chính.",
+        "d": [
+         "Mạnh Tử sống ở thế kỷ 4 trước Công nguyên. Sách có bảy thiên, về sau mỗi thiên chia thành thượng và hạ. Sách ghi các cuộc tranh luận với vua chư hầu, với Cáo Tử và người khác, nổi bật là thuyết tính thiện, tứ đoan và chủ trương trị nước bằng lòng nhân. Ký hiệu 2A.6 nghĩa là thiên 2, phần thượng, chương 6."
+        ],
+        "r": [
+         2,
+         12
+        ]
+       },
+       {
+        "k": "s-trung-dung",
+        "t": "Trung dung",
+        "o": "中庸 (Zhōngyōng)",
+        "s": "Bàn về mức vừa đúng và chữ thành.",
+        "d": [
+         "Vốn là một thiên trong Lễ ký. Chu Hy theo truyền thống cho rằng Tử Tư viết ra để truyền lại tâm pháp của Khổng môn. Câu mở đầu: «Mệnh trời gọi là tính, theo tính gọi là đạo, sửa đạo gọi là giáo». Sách cũng nêu năm việc học: học rộng, hỏi kỹ, nghĩ cẩn thận, phân biệt rõ, làm hết lòng."
+        ],
+        "r": [
+         4,
+         20
+        ]
+       }
+      ]
+     },
+     {
+      "k": "ngu-kinh",
+      "t": "Ngũ kinh",
+      "o": "五經 (Wǔjīng)",
+      "s": "Thi, Thư, Lễ, Dịch, Xuân Thu.",
+      "d": [
+       "Năm 136 trước Công nguyên (Kiến Nguyên thứ 5), Hán Vũ Đế đặt chức Ngũ kinh bác sĩ. Bạch Hổ thông kể năm kinh là Dịch, Thư, Thi, Lễ, Xuân Thu; tiếng Việt quen đọc Thi, Thư, Lễ, Dịch, Xuân Thu. Kinh Nhạc cũng được nhắc tới trong sách xưa nhưng không nằm trong năm kinh này."
+      ],
+      "r": [
+       8,
+       11,
+       19
+      ],
+      "kids": [
+       {
+        "k": "kinh-thi",
+        "t": "Kinh Thi",
+        "o": "詩經 (Shījīng)",
+        "s": "Tuyển tập thơ ca cổ nhất của Trung Quốc, 305 bài.",
+        "d": [
+         "Kinh Thi gồm 305 bài có lời, nên hay gọi tròn là «ba trăm bài». Bản truyền đến nay là bản họ Mao. Tác giả của phần lớn bài thơ không còn biết được. Bạch Hổ thông dẫn câu nói rằng sự ôn nhu, khoan hậu là cái dạy của Thi. Thơ thời xưa còn được dùng để dẫn chứng trong đối đáp, như Đại học dẫn nhiều câu."
+        ],
+        "r": [
+         3,
+         8,
+         22
+        ]
+       },
+       {
+        "k": "kinh-thu",
+        "t": "Kinh Thư",
+        "o": "書經 · 尚書 (Shūjīng · Shàngshū)",
+        "s": "Tập văn kiện lịch sử, lời vua và bề tôi thời cổ.",
+        "d": [
+         "Còn gọi là Thượng thư, là tập tài liệu lịch sử thuộc loại cổ nhất của Trung Quốc. Sách có phần Kim văn và phần Cổ văn; phần Cổ văn truyền lại từ lâu bị nghi ngờ, nay phần đông học giả xem là ngụy tác. Bạch Hổ thông nói cái dạy của Thư là thông suốt, biết chuyện xa."
+        ],
+        "r": [
+         8,
+         23
+        ]
+       },
+       {
+        "k": "kinh-le",
+        "t": "Kinh Lễ",
+        "o": "禮 · 禮記 (Lǐ · Lǐjì)",
+        "s": "Sách về lễ nghi và ý nghĩa của lễ.",
+        "d": [
+         "Chữ Lễ trong Ngũ kinh có thể chỉ những sách khác nhau tùy thời. Lễ ký, bản thông dụng 49 thiên, là tập bài của học trò Khổng Tử và nhà nho thời Chiến Quốc giải thích về lễ, do nhà nho thời Hán tuyển lại. Đại học và Trung dung đều từ sách này. Bạch Hổ thông nói cái dạy của Lễ là cung kính, trang trọng."
+        ],
+        "r": [
+         8,
+         24
+        ]
+       },
+       {
+        "k": "kinh-dich",
+        "t": "Kinh Dịch",
+        "o": "易經 · 周易 (Yìjīng · Zhōuyì)",
+        "s": "Sách bói cổ, về sau đọc như sách về sự biến đổi.",
+        "d": [
+         "Sách gồm 64 quẻ, chia Thượng kinh 30 quẻ và Hạ kinh 34 quẻ, kèm phần giải thích gọi là Dịch truyện hay Thập dực. Truyền thống cho là Khổng Tử viết Thập dực; đây là điều do truyền thống kể. Cả Nho gia và Đạo gia đều dùng sách này. Bạch Hổ thông nói cái dạy của Dịch là trong sạch, tinh vi."
+        ],
+        "r": [
+         8,
+         25
+        ]
+       },
+       {
+        "k": "kinh-xuan-thu",
+        "t": "Kinh Xuân Thu",
+        "o": "春秋 (Chūnqiū)",
+        "s": "Biên niên sử nước Lỗ, từ năm 722 đến 481 trước Công nguyên.",
+        "d": [
+         "Sách chép việc theo từng năm của nước Lỗ, lời rất ngắn. Truyền thống nói Khổng Tử dựa trên sử nước Lỗ mà sửa lại; cũng có ý kiến cho là công trình chung của sử quan. Vì lời quá gọn nên phải đọc cùng các truyện giải thích là Tả truyện, Công Dương và Cốc Lương. Tên sách được dùng để gọi thời Xuân Thu."
+        ],
+        "r": [
+         8,
+         26
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "k": "tong-nho",
+    "t": "Tống Nho",
+    "o": "宋明理學 · 道學 (Sòng-Míng lǐxué · Dàoxué)",
+    "s": "Nho học đổi mới thời Tống và Minh, bàn sâu về lý, khí, tâm.",
+    "d": [
+     "Trước ảnh hưởng của Phật giáo và Đạo giáo, các nhà nho Bắc Tống như Chu Đôn Di, Trương Tái, Trình Hạo, Trình Di xây lại nền siêu hình cho Nho học. Chu Hy tổng hợp, chủ trương xét từng sự vật để thấy lý. Khái niệm lý và khí kiểu này không có sẵn như vậy ở Khổng Tử.",
+     "Lục Tượng Sơn và Vương Dương Minh nhấn mạnh tâm. Vương nói tri hành hợp nhất: biết mà không làm thì chỉ là chưa biết."
+    ],
+    "e": "Theo Vương Dương Minh, nói mình biết hiếu mà không làm gì cho cha mẹ thì chưa gọi là biết.",
+    "r": [
+     14,
+     15,
+     18
+    ]
+   },
+   {
+    "k": "viet-nam",
+    "t": "Nho giáo ở Việt Nam",
+    "o": "越南儒學 (Yuènán Rúxué)",
+    "s": "Vài mốc ghi trong chính sử: Văn Miếu, khoa cử, bia tiến sĩ.",
+    "d": [
+     "Đại Việt sử ký toàn thư ghi: năm 1070 sửa Văn Miếu, đắp tượng Khổng Tử, Chu Công; năm 1075 mở khoa thi Nho học, Lê Văn Thịnh đỗ; năm 1076 chọn quan viên biết chữ vào Quốc Tử Giám; năm 1370 Chu Văn An mất, được thờ ở Văn Miếu; năm 1435 khắc xong ván Tứ thư đại toàn.",
+     "Năm 1484 dựng bia ghi tên tiến sĩ từ khoa 1442. UNESCO ghi nhận 82 bia ở Văn Miếu. Khoa thi cuối cùng tổ chức năm 1919."
+    ],
+    "e": "Đến Văn Miếu ở Hà Nội, bạn có thể tận mắt xem các bia đá đặt trên lưng rùa.",
+    "r": [
+     16,
+     17,
+     21
+    ]
+   }
+  ]
+ }
+}

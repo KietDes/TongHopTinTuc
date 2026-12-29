@@ -1,0 +1,1615 @@
+{
+ "id": "phat",
+ "t": "Đạo Phật",
+ "ic": "☸️",
+ "sum": "Sơ đồ các giáo lý căn bản của đạo Phật, từ Tam bảo và Tứ diệu đế tới các truyền thống lớn. Mỗi nút có lời giải ngắn, phần lớn có ví dụ đời thường, và có nguồn để đối chiếu.",
+ "note": "Khung chính theo kinh tạng Pali (truyền thống Nguyên thủy), đối chiếu tên gọi với các kinh A-hàm Hán dịch. Sáu ba-la-mật và một số cách giải thích lấy từ Đại thừa, chủ yếu là Đại trí độ luận và Tâm kinh, đều có ghi rõ. Các bản khác nhau nhiều nhất ở Tam pháp ấn, cách hiểu mười hai nhân duyên và danh sách ba-la-mật. Các ví dụ đời thường là của người soạn, không phải trích kinh, trừ chỗ ghi rõ tên kinh.",
+ "src": [
+  {
+   "c": "Kinh Chuyển Pháp Luân, Tương ưng bộ 56.11, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn56.11/en/sujato"
+  },
+  {
+   "c": "Kinh Phân biệt về sự thật, Trung bộ 141, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/mn141/en/sujato"
+  },
+  {
+   "c": "Kinh Vấn đáp về khổ, Tương ưng bộ 38.14, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn38.14/en/sujato"
+  },
+  {
+   "c": "Kinh Vấn đáp về Niết-bàn, Tương ưng bộ 38.1, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn38.1/en/sujato"
+  },
+  {
+   "c": "Kinh Phân tích (Bát chánh đạo), Tương ưng bộ 45.8, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn45.8/en/sujato"
+  },
+  {
+   "c": "Tiểu kinh Phương quảng, Trung bộ 44, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/mn44/en/sujato"
+  },
+  {
+   "c": "Kinh Các nghề buôn, Tăng chi bộ 5.177, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/an5.177/en/sujato"
+  },
+  {
+   "c": "Kinh Niệm xứ, Trung bộ 10, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/mn10/en/sujato"
+  },
+  {
+   "c": "Kinh Xuất hiện, Tăng chi bộ 3.136, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/an3.136/en/sujato"
+  },
+  {
+   "c": "Kinh Vô ngã tướng, Tương ưng bộ 22.59, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn22.59/en/sujato"
+  },
+  {
+   "c": "Kinh Các uẩn, Tương ưng bộ 22.48, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn22.48/en/sujato"
+  },
+  {
+   "c": "Kinh Đáng bị ăn, Tương ưng bộ 22.79, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn22.79/en/sujato"
+  },
+  {
+   "c": "Kinh Đống bọt, Tương ưng bộ 22.95, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn22.95/en/sujato"
+  },
+  {
+   "c": "Kinh Phân tích (Duyên khởi), Tương ưng bộ 12.2, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn12.2/en/sujato"
+  },
+  {
+   "c": "Kinh Bó lau, Tương ưng bộ 12.67, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn12.67/en/sujato"
+  },
+  {
+   "c": "Kinh Đại duyên, Trường bộ 15, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/dn15/en/sujato"
+  },
+  {
+   "c": "Kinh Tam minh, Trường bộ 13, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/dn13/en/sujato"
+  },
+  {
+   "c": "Đại kinh Giáo giới La-hầu-la, Trung bộ 62, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/mn62/en/sujato"
+  },
+  {
+   "c": "Kinh Từ bi, Kinh tập 1.8, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/snp1.8/en/sujato"
+  },
+  {
+   "c": "Kinh Nguồn phước, Tăng chi bộ 8.39, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/an8.39/en/sujato"
+  },
+  {
+   "c": "Kinh Sālā, Trung bộ 41, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/mn41/en/sujato"
+  },
+  {
+   "c": "Kinh Chướng ngại, Tăng chi bộ 5.51, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/an5.51/en/sujato"
+  },
+  {
+   "c": "Kinh Saṅgārava, Tương ưng bộ 46.55, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn46.55/en/sujato"
+  },
+  {
+   "c": "Ba nơi nương tựa, Tiểu tụng 1, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/kp1/en/sujato"
+  },
+  {
+   "c": "Kinh Năm sợ hãi, thù oán, Tương ưng bộ 12.41, bản Pali và bản dịch Anh của Bhikkhu Sujato (SuttaCentral)",
+   "u": "https://suttacentral.net/sn12.41/en/sujato"
+  },
+  {
+   "c": "Tạp A-hàm, kinh 262 (T99), Cầu-na-bạt-đà-la dịch",
+   "u": "https://suttacentral.net/sa262/lzh/taisho"
+  },
+  {
+   "c": "Tăng nhất A-hàm 26.8 (T125), Cù-đàm Tăng-già-đề-bà dịch",
+   "u": "https://suttacentral.net/ea26.8/lzh/taisho"
+  },
+  {
+   "c": "Tạp A-hàm, kinh 298 (T99), bản Hán về mười hai chi",
+   "u": "https://suttacentral.net/sa298/lzh/taisho"
+  },
+  {
+   "c": "Tạp A-hàm, kinh 784 (T99), tên Hán của tám chi đạo",
+   "u": "https://suttacentral.net/sa784/lzh/taisho"
+  },
+  {
+   "c": "Trung A-hàm, kinh 31 Phân biệt Thánh đế (T26), tên Hán của các khổ",
+   "u": "https://suttacentral.net/ma31/lzh/taisho"
+  },
+  {
+   "c": "Trường A-hàm, kinh 10 (T1), tên Hán của ba ái",
+   "u": "https://suttacentral.net/da10/lzh/taisho"
+  },
+  {
+   "c": "Tạp A-hàm, kinh 707 (T99), tên Hán của năm cái",
+   "u": "https://suttacentral.net/sa707/lzh/taisho"
+  },
+  {
+   "c": "Đại trí độ luận, quyển 11 (Bố thí), truyền thống gán cho Long Thọ, Cưu-ma-la-thập dịch (T1509)",
+   "u": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96/%E5%8D%B7011"
+  },
+  {
+   "c": "Đại trí độ luận, quyển 13 (Trì giới), truyền thống gán cho Long Thọ, Cưu-ma-la-thập dịch (T1509)",
+   "u": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96/%E5%8D%B7013"
+  },
+  {
+   "c": "Đại trí độ luận, quyển 14 (Nhẫn nhục), truyền thống gán cho Long Thọ, Cưu-ma-la-thập dịch (T1509)",
+   "u": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96/%E5%8D%B7014"
+  },
+  {
+   "c": "Đại trí độ luận, quyển 15 (Tinh tấn), truyền thống gán cho Long Thọ, Cưu-ma-la-thập dịch (T1509)",
+   "u": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96/%E5%8D%B7015"
+  },
+  {
+   "c": "Đại trí độ luận, quyển 17 (Thiền định, năm cái), truyền thống gán cho Long Thọ, Cưu-ma-la-thập dịch (T1509)",
+   "u": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96/%E5%8D%B7017"
+  },
+  {
+   "c": "Đại trí độ luận, quyển 18 (Trí tuệ), truyền thống gán cho Long Thọ, Cưu-ma-la-thập dịch (T1509)",
+   "u": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96/%E5%8D%B7018"
+  },
+  {
+   "c": "Đại trí độ luận, quyển 19 (Bốn niệm xứ), truyền thống gán cho Long Thọ, Cưu-ma-la-thập dịch (T1509)",
+   "u": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96/%E5%8D%B7019"
+  },
+  {
+   "c": "Đại trí độ luận, quyển 20 (Bốn vô lượng tâm), truyền thống gán cho Long Thọ, Cưu-ma-la-thập dịch (T1509)",
+   "u": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96/%E5%8D%B7020"
+  },
+  {
+   "c": "Đại trí độ luận, quyển 22 (Ba pháp ấn), truyền thống gán cho Long Thọ, Cưu-ma-la-thập dịch (T1509)",
+   "u": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96/%E5%8D%B7022"
+  },
+  {
+   "c": "Bát-nhã ba-la-mật-đa tâm kinh, Huyền Trang dịch (Wikisource)",
+   "u": "https://zh.wikisource.org/wiki/%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E5%A4%9A%E5%BF%83%E7%B6%93_(%E7%8E%84%E5%A5%98)"
+  },
+  {
+   "c": "Phật thuyết A Di Đà kinh (Wikisource)",
+   "u": "https://zh.wikisource.org/wiki/%E4%BD%9B%E8%AA%AA%E9%98%BF%E5%BD%8C%E9%99%80%E7%B6%93"
+  },
+  {
+   "c": "Stanford Encyclopedia of Philosophy, mục về đạo đức học Phật giáo Ấn Độ và Tây Tạng",
+   "u": "https://plato.stanford.edu/entries/ethics-indian-buddhism/"
+  },
+  {
+   "c": "Stanford Encyclopedia of Philosophy, mục \"Buddha\"",
+   "u": "https://plato.stanford.edu/entries/buddha/"
+  },
+  {
+   "c": "Stanford Encyclopedia of Philosophy, mục \"Chan Buddhism\"",
+   "u": "https://plato.stanford.edu/entries/buddhism-chan/"
+  },
+  {
+   "c": "Wikipedia, \"Pratītyasamutpāda\", phần các cách diễn giải (dẫn Anālayo, Bodhi, Schmithausen); nguồn thứ cấp",
+   "u": "https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da"
+  },
+  {
+   "c": "Wikipedia, \"Pāramitā\" (danh sách mười pháp theo Buddhavaṃsa); nguồn thứ cấp",
+   "u": "https://en.wikipedia.org/wiki/P%C4%81ramit%C4%81"
+  },
+  {
+   "c": "Wikipedia, \"Schools of Buddhism\"; nguồn thứ cấp",
+   "u": "https://en.wikipedia.org/wiki/Schools_of_Buddhism"
+  },
+  {
+   "c": "Tạp A-hàm, kinh 379 (T99), bản Hán của Kinh Chuyển Pháp Luân",
+   "u": "https://suttacentral.net/sa379/lzh/taisho"
+  }
+ ],
+ "root": {
+  "k": "dao-phat",
+  "t": "Đạo Phật",
+  "o": "Pali: buddha (Phật), dhamma (Pháp); Hán: 佛法 (fófǎ)",
+  "s": "Lời dạy của Phật về khổ và con đường hết khổ.",
+  "d": [
+   "Theo giới học giả, đạo Phật bắt nguồn từ lời dạy của Gotama (Cồ-đàm) ở Ấn Độ cổ. Tứ diệu đế là khung chính; các nhánh khác giải thích thêm từng phần.",
+   "Bấm vào từng nhánh để xem lời giải, ví dụ và nguồn. Danh sách nào chỉ có ở một truyền thống thì được ghi rõ."
+  ],
+  "r": [
+   45,
+   1,
+   34
+  ],
+  "kids": [
+   {
+    "k": "tam-bao",
+    "t": "Tam bảo",
+    "o": "Pali: saraṇattaya; Hán: 三寶 (sānbǎo)",
+    "s": "Phật, Pháp, Tăng: ba nơi nương tựa của người theo đạo Phật.",
+    "d": [
+     "Tam bảo gồm Phật (người chỉ đường), Pháp (lời dạy) và Tăng (cộng đồng thực hành). Công thức quy y trong Tiểu tụng được đọc ba lần: nương tựa Phật, nương tựa Pháp, nương tựa Tăng. Đây là điểm chung của các truyền thống Phật giáo, dù mỗi nơi có thể giải thích từng ngôi báu khác nhau."
+    ],
+    "e": "Muốn học bơi, bạn cần một người thầy biết bơi, một cách tập đúng và những bạn cùng tập.",
+    "r": [
+     24,
+     25,
+     34
+    ],
+    "kids": [
+     {
+      "k": "phat-bao",
+      "t": "Phật bảo",
+      "o": "Pali: buddha; Hán: 佛 (fó)",
+      "s": "Bậc đã tỉnh thức và chỉ đường cho người khác.",
+      "d": [
+       "Trong kinh Pali, Phật được mô tả là bậc giác ngộ hoàn toàn, đủ trí tuệ và đức hạnh, thầy của trời và người. Kinh A Di Đà của Đại thừa còn nói tới nhiều vị Phật ở nhiều cõi, như Phật A Di Đà."
+      ],
+      "e": "Giống người đã đi qua khu rừng, quay lại chỉ lối cho người đi sau.",
+      "r": [
+       25,
+       43
+      ]
+     },
+     {
+      "k": "phap-bao",
+      "t": "Pháp bảo",
+      "o": "Pali: dhamma; Hán: 法 (fǎ)",
+      "s": "Lời dạy của Phật, để mỗi người tự kiểm nghiệm.",
+      "d": [
+       "Kinh mô tả Pháp là lời dạy khéo giảng, thấy được ngay trong đời này, mời người đến xem và người trí tự mình hiểu được. Chữ dhamma còn có nghĩa khác là \"sự vật, hiện tượng\", nên cần đọc theo ngữ cảnh."
+      ],
+      "e": "Giống công thức nấu ăn: đọc thôi chưa đủ, phải nấu thử mới biết vị.",
+      "r": [
+       25,
+       10,
+       34
+      ]
+     },
+     {
+      "k": "tang-bao",
+      "t": "Tăng bảo",
+      "o": "Pali: saṅgha; Hán: 僧 (sēng)",
+      "s": "Cộng đồng đệ tử thực hành đúng theo lời dạy.",
+      "d": [
+       "Trong công thức kinh Pali, Tăng là hội chúng đệ tử thực hành tốt đẹp và ngay thẳng, gồm \"bốn đôi, tám vị\", tức các bậc đã đạt những tầng giác ngộ. Trong đời thường, chữ Tăng còn chỉ cộng đồng người xuất gia."
+      ],
+      "e": "Một nhóm chạy bộ giúp bạn giữ nhịp tập đều hơn khi chạy một mình.",
+      "r": [
+       25,
+       34
+      ]
+     }
+    ]
+   },
+   {
+    "k": "tu-dieu-de",
+    "t": "Tứ diệu đế",
+    "o": "Pali: cattāri ariyasaccāni; Hán: 四聖諦 (sì shèngdì)",
+    "s": "Bốn sự thật: khổ, nguồn gốc, sự chấm dứt và con đường.",
+    "d": [
+     "Đây là khung chính của lời dạy, được trình bày trong Kinh Chuyển Pháp Luân. Kinh kể rằng Phật nói bài này cho năm vị tỳ-kheo ở vườn Nai gần Vārāṇasī.",
+     "Mỗi sự thật đi kèm một việc cần làm: khổ cần hiểu trọn vẹn, nguồn gốc cần từ bỏ, sự chấm dứt cần chứng ngộ, con đường cần tu tập. Tên Việt \"Tứ diệu đế\" cũng được gọi là Tứ thánh đế."
+    ],
+    "e": "Giống khám bệnh: nhận ra bệnh, tìm nguyên nhân, biết có thể hết, rồi theo cách chữa. Đây chỉ là ví dụ so sánh, không phải lời khuyên y khoa.",
+    "r": [
+     1,
+     45,
+     50
+    ],
+    "kids": [
+     {
+      "k": "kho-de",
+      "t": "Khổ đế",
+      "o": "Pali: dukkhaṁ ariyasaccaṁ; Hán: 苦聖諦 (kǔ shèngdì)",
+      "s": "Sự thật rằng đời sống có khổ và bất toại nguyện.",
+      "d": [
+       "Khổ (dukkha) rộng hơn đau đớn: nó gồm cả sự không trọn vẹn, không như ý. Kinh Chuyển Pháp Luân kể các dạng khổ dưới đây; truyền thống Hán quen gọi là \"tám khổ\" khi tách sinh, già, bệnh, chết thành bốn. Kinh Trung bộ 141 liệt kê hơi khác. Tương ưng bộ 38.14 lại chia ba loại: khổ do cảm giác đau, khổ do các hành, khổ do biến đổi. Việc cần làm với sự thật này là hiểu trọn vẹn."
+      ],
+      "e": "Kỳ nghỉ rất vui, nhưng ngày cuối bạn thấy hụt hẫng: đó là kiểu khổ do biến đổi.",
+      "r": [
+       1,
+       2,
+       3,
+       30
+      ],
+      "kids": [
+       {
+        "k": "sinh-gia-benh-chet",
+        "t": "Sinh, già, bệnh, chết",
+        "o": "Pali: jāti, jarā, byādhi, maraṇa; Hán: 生苦 (shēngkǔ), 老苦 (lǎokǔ), 病苦 (bìngkǔ), 死苦 (sǐkǔ)",
+        "s": "Bốn dạng khổ gắn với thân thể và đời người.",
+        "d": [
+         "Đây là bốn dạng khổ đầu trong Kinh Chuyển Pháp Luân. \"Sinh\" ở đây là sự ra đời của một kiếp sống, mở đầu cho già, bệnh và chết. Trung bộ 141 không nêu bệnh trong danh sách này mà nêu sầu, than khóc, đau, buồn, tuyệt vọng."
+        ],
+        "e": "Đầu gối bắt đầu đau khi leo cầu thang: tuổi già đến dù ta không mời.",
+        "r": [
+         1,
+         2,
+         30
+        ]
+       },
+       {
+        "k": "oan-tang-hoi",
+        "t": "Gần điều không ưa",
+        "o": "Pali: appiyehi sampayogo; Hán: 怨憎會苦 (yuàn zēng huì kǔ, oán tăng hội khổ)",
+        "s": "Phải ở cạnh người hoặc việc mình không thích.",
+        "d": [
+         "Khổ này đến từ hoàn cảnh ta không chọn nhưng vẫn phải chịu: gặp người mình ghét, làm việc mình sợ, sống trong cảnh khó chịu. Nó nằm trong danh sách của Kinh Chuyển Pháp Luân và có trong bản Hán Trung A-hàm 31."
+        ],
+        "e": "Bạn phải ngồi cạnh người vừa cãi nhau với mình suốt chuyến xe dài.",
+        "r": [
+         1,
+         30
+        ]
+       },
+       {
+        "k": "ai-biet-ly",
+        "t": "Xa điều mình thương",
+        "o": "Pali: piyehi vippayogo; Hán: 愛別離苦 (ài biélí kǔ, ái biệt ly khổ)",
+        "s": "Phải chia lìa người hoặc điều mình yêu quý.",
+        "d": [
+         "Đây là mặt ngược lại của dạng trước: điều mình quý không ở lại với mình. Chia tay, mất mát, dọn đi xa đều thuộc loại này. Theo cách nhìn của kinh, càng bám chặt vào điều vốn đổi thay thì càng dễ khổ khi nó rời đi."
+        ],
+        "e": "Người bạn thân chuyển sang nước khác, căn phòng trọ bỗng trống hẳn.",
+        "r": [
+         1,
+         30
+        ]
+       },
+       {
+        "k": "cau-bat-dac",
+        "t": "Cầu mà không được",
+        "o": "Pali: yampicchaṁ na labhati; Hán: 所求不得苦 (suǒ qiú bù dé kǔ, cầu bất đắc khổ)",
+        "s": "Mong muốn một điều mà không có được.",
+        "d": [
+         "Trung bộ 141 giải thích dạng khổ này bằng những mong ước không thể thành: chúng sinh phải già, bệnh, chết lại ước \"giá mà mình không phải như vậy\". Mong ước ấy không thể đạt được chỉ bằng cách mong. Người đời nay hiểu rộng ra cho mọi điều mong mà không được."
+        ],
+        "e": "Bạn mong trời đừng mưa đúng ngày cưới, nhưng mưa không nghe theo.",
+        "r": [
+         2,
+         1,
+         30
+        ]
+       },
+       {
+        "k": "ngu-thu-uan-kho",
+        "t": "Tóm lại, năm thủ uẩn là khổ",
+        "o": "Pali: pañcupādānakkhandhā dukkhā; Hán: 五盛陰苦 (wǔ shèng yīn kǔ)",
+        "s": "Năm nhóm tạo nên con người, khi bị bám chấp, là khổ.",
+        "d": [
+         "Kinh gom mọi dạng khổ về một câu: năm thủ uẩn là khổ. Đó là thân, cảm thọ, tri giác, các hành và thức, khi chúng là chỗ cho sự bám chấp. Xem nhánh Ngũ uẩn để biết từng nhóm một."
+        ],
+        "e": "Chỉ một lời chê về ngoại hình cũng làm bạn buồn cả ngày, vì bạn coi thân này là \"tôi\".",
+        "r": [
+         1,
+         11,
+         30
+        ]
+       }
+      ]
+     },
+     {
+      "k": "tap-de",
+      "t": "Tập đế",
+      "o": "Pali: dukkhasamudayaṁ ariyasaccaṁ; Hán: 苦集聖諦 (kǔ jí shèngdì)",
+      "s": "Sự thật về nguồn gốc của khổ: ái, tức khát khao.",
+      "d": [
+       "\"Tập\" nghĩa là nhóm lại, phát sinh. Kinh chỉ ra nguồn gốc của khổ là ái (taṇhā, nghĩa đen là cơn khát): thứ khát khao dẫn tới tái sinh, đi cùng thích thú và tham, tìm vui chỗ này chỗ kia. Kinh chia ái thành ba loại. Việc cần làm với sự thật này là từ bỏ ái."
+      ],
+      "e": "Uống nước muối khi khát: càng uống càng khát thêm.",
+      "r": [
+       1,
+       31,
+       50
+      ],
+      "kids": [
+       {
+        "k": "duc-ai",
+        "t": "Dục ái",
+        "o": "Pali: kāmataṇhā; Hán: 欲愛 (yù ài)",
+        "s": "Khát khao khoái lạc qua các giác quan.",
+        "d": [
+         "Dục ái là khao khát những gì dễ chịu qua mắt, tai, mũi, lưỡi và thân. Kinh không nói cảm giác dễ chịu tự nó là nguồn gốc của khổ; nguồn gốc là sự khát khao, thích thú và dính mắc vào nó."
+        ],
+        "e": "Ăn xong một gói bánh, tay đã tự mở gói thứ hai dù bụng không còn đói.",
+        "r": [
+         1,
+         31
+        ]
+       },
+       {
+        "k": "huu-ai",
+        "t": "Hữu ái",
+        "o": "Pali: bhavataṇhā; Hán: 有愛 (yǒu ài)",
+        "s": "Khát khao được tồn tại, được trở thành.",
+        "d": [
+         "\"Hữu\" là sự tồn tại. Hữu ái thường được hiểu là khao khát được sống mãi, được tiếp tục hiện hữu hay trở thành một ai đó. Kinh Chuyển Pháp Luân chỉ nêu tên mà không giải thích chi tiết, nên phần giải nghĩa này theo cách hiểu phổ biến."
+        ],
+        "e": "Mong mình mãi là \"người giỏi nhất lớp\" và sợ mất danh hiệu đó.",
+        "r": [
+         1,
+         31
+        ]
+       },
+       {
+        "k": "phi-huu-ai",
+        "t": "Phi hữu ái",
+        "o": "Pali: vibhavataṇhā; Hán: 無有愛 (wú yǒu ài)",
+        "s": "Khát khao không còn tồn tại, muốn mọi thứ biến mất.",
+        "d": [
+         "Đây là chiều ngược lại của hữu ái: muốn chấm dứt sự tồn tại, muốn xóa sạch. Theo kinh, khát khao này vẫn là ái, nên vẫn thuộc nguồn gốc của khổ, không phải lối ra. Nghĩa chi tiết cũng do truyền thống giải thích thêm."
+        ],
+        "e": "Bị quê giữa đám đông, bạn chỉ muốn \"độn thổ\" cho xong.",
+        "r": [
+         1,
+         31
+        ]
+       }
+      ]
+     },
+     {
+      "k": "diet-de",
+      "t": "Diệt đế",
+      "o": "Pali: dukkhanirodhaṁ ariyasaccaṁ; Hán: 苦滅聖諦 (kǔ miè shèngdì)",
+      "s": "Sự thật rằng khổ có thể chấm dứt khi ái chấm dứt.",
+      "d": [
+       "Diệt là sự phai nhạt và chấm dứt hoàn toàn của ái: buông, bỏ, thoát ra, không còn dính. Trạng thái này gắn với Niết-bàn, được Tương ưng bộ 38.1 định nghĩa là sự chấm dứt của tham, sân, si. Việc cần làm với sự thật này là tự mình chứng ngộ."
+      ],
+      "e": "Lửa tắt khi hết củi: không cần dập, chỉ cần thôi thêm củi.",
+      "r": [
+       1,
+       4,
+       50
+      ]
+     },
+     {
+      "k": "dao-de",
+      "t": "Đạo đế",
+      "o": "Pali: dukkhanirodhagāminī paṭipadā ariyasaccaṁ; Hán: 苦滅道聖諦 (kǔ miè dào shèngdì)",
+      "s": "Sự thật về con đường đưa tới chấm dứt khổ.",
+      "d": [
+       "Kinh nói rõ: con đường ấy chính là Bát chánh đạo, tám chi từ chánh kiến tới chánh định. Đây cũng là \"trung đạo\", tránh hai cực đoan: đắm chìm trong khoái lạc và hành hạ thân xác. Hãy mở nhánh Bát chánh đạo của cây này để xem từng chi. Việc cần làm là tu tập."
+      ],
+      "e": "Biết đường lên núi chưa đủ, phải bước đi từng bước.",
+      "r": [
+       1,
+       30
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bat-chanh-dao",
+    "t": "Bát chánh đạo",
+    "o": "Pali: ariyo aṭṭhaṅgiko maggo; Hán: 八聖道 (bā shèngdào), 八正道 (bā zhèngdào)",
+    "s": "Con đường tám chi, xếp thành ba nhóm giới, định, tuệ.",
+    "d": [
+     "Thứ tự trong kinh là: 1 chánh kiến, 2 chánh tư duy, 3 chánh ngữ, 4 chánh nghiệp, 5 chánh mạng, 6 chánh tinh tấn, 7 chánh niệm, 8 chánh định.",
+     "Trung bộ 44 xếp tám chi vào ba nhóm giới, định, tuệ. Vì cây này chia theo nhóm nên chi 1 và 2 nằm ở nhóm tuệ, xếp cuối. Tám chi thường được hiểu là hỗ trợ lẫn nhau, không phải tám bậc thang tách rời."
+    ],
+    "e": "Như bánh xe tám nan: thiếu một nan thì bánh xe yếu đi.",
+    "r": [
+     5,
+     6,
+     29,
+     39
+    ],
+    "kids": [
+     {
+      "k": "nhom-gioi",
+      "t": "Nhóm giới (chi 3, 4, 5)",
+      "o": "Pali: sīlakkhandha; Hán: 戒 (jiè)",
+      "s": "Lời nói, hành động và nghề nghiệp không gây hại.",
+      "d": [
+       "Trung bộ 44 xếp chánh ngữ, chánh nghiệp và chánh mạng vào nhóm giới. Nhóm này nói về cách sống với người khác: nói gì, làm gì, kiếm sống ra sao. Nó thường được xem là nền cho việc luyện tâm, vì người ít gây hại thì ít hối hận hơn."
+      ],
+      "r": [
+       6,
+       5,
+       31
+      ],
+      "kids": [
+       {
+        "k": "chanh-ngu",
+        "t": "3. Chánh ngữ",
+        "o": "Pali: sammāvācā; Hán: 正語 (zhèngyǔ)",
+        "s": "Lời nói chân thật, hòa hợp, dịu dàng, có ích.",
+        "d": [
+         "Chánh ngữ là tránh bốn loại lời nói: nói dối, nói chia rẽ, nói thô ác và nói vô ích. Trung bộ 41 mô tả mặt tích cực: người bỏ lời chia rẽ thì hòa giải người bất hòa và vui với sự hòa thuận."
+        ],
+        "e": "Trước khi gửi tin nhắn lúc đang giận, bạn đọc lại và xóa câu mỉa mai.",
+        "r": [
+         5,
+         21,
+         29
+        ]
+       },
+       {
+        "k": "chanh-nghiep",
+        "t": "4. Chánh nghiệp",
+        "o": "Pali: sammākammanto; Hán: 正業 (zhèngyè)",
+        "s": "Hành động không giết, không trộm, không tà hạnh.",
+        "d": [
+         "Chánh nghiệp là tránh giết hại, tránh lấy của không cho và giữ mình trong chuyện tình dục. Ở điểm thứ ba, Tương ưng bộ 45.8 ghi là sống phạm hạnh (không dâm dục), còn Trung bộ 141 ghi là không tà dâm."
+        ],
+        "e": "Nhặt được ví, bạn tìm cách trả lại cho người mất.",
+        "r": [
+         5,
+         2,
+         29
+        ]
+       },
+       {
+        "k": "chanh-mang",
+        "t": "5. Chánh mạng",
+        "o": "Pali: sammāājīvo; Hán: 正命 (zhèngmìng)",
+        "s": "Kiếm sống bằng nghề không gây hại.",
+        "d": [
+         "Chánh mạng là bỏ cách kiếm sống sai và nuôi thân bằng cách đúng. Tăng chi bộ 5.177 nêu năm nghề buôn mà cư sĩ không nên làm: buôn vũ khí, buôn chúng sinh, buôn thịt, buôn chất say và buôn chất độc."
+        ],
+        "e": "Người bán hàng nói rõ sản phẩm có lỗi thay vì giấu đi để bán được giá.",
+        "r": [
+         5,
+         7,
+         29
+        ]
+       }
+      ]
+     },
+     {
+      "k": "nhom-dinh",
+      "t": "Nhóm định (chi 6, 7, 8)",
+      "o": "Pali: samādhikkhandha; Hán: 定 (dìng)",
+      "s": "Luyện tâm: nỗ lực, tỉnh thức và tập trung.",
+      "d": [
+       "Trung bộ 44 xếp chánh tinh tấn, chánh niệm và chánh định vào nhóm định. Ba chi này là phần luyện tâm: cố gắng đúng chỗ, nhận biết rõ điều đang xảy ra và gom tâm lại cho thật yên lắng."
+      ],
+      "r": [
+       6,
+       5,
+       31
+      ],
+      "kids": [
+       {
+        "k": "chanh-tinh-tan",
+        "t": "6. Chánh tinh tấn",
+        "o": "Pali: sammāvāyāmo; Hán: 正方便 (zhèng fāngbiàn), 正精進 (zhèng jīngjìn)",
+        "s": "Bốn nỗ lực với điều xấu và điều tốt trong tâm.",
+        "d": [
+         "Kinh nêu bốn nỗ lực: ngăn điều bất thiện chưa sinh, bỏ điều bất thiện đã sinh, làm sinh điều thiện chưa có, giữ và phát triển điều thiện đã có. Như vậy nỗ lực ở đây có hướng rõ ràng, không phải cứ gắng sức thật nhiều."
+        ],
+        "e": "Chăm vườn: ngừa cỏ mới, nhổ cỏ cũ, gieo hạt và tưới cây đã mọc.",
+        "r": [
+         5,
+         29,
+         39
+        ]
+       },
+       {
+        "k": "chanh-niem",
+        "t": "7. Chánh niệm",
+        "o": "Pali: sammāsati; Hán: 正念 (zhèngniàn)",
+        "s": "Tỉnh thức quan sát thân, thọ, tâm và pháp.",
+        "d": [
+         "Kinh định nghĩa chánh niệm bằng chính bốn niệm xứ: quan sát thân, cảm thọ, tâm và pháp với nhiệt tâm, tỉnh giác, tạm gác tham muốn và buồn phiền về thế gian. Xem nhánh Tứ niệm xứ để biết từng phần."
+        ],
+        "e": "Rửa bát thì biết mình đang rửa bát, không để đầu óc trôi về cuộc họp ngày mai.",
+        "r": [
+         5,
+         8,
+         29
+        ]
+       },
+       {
+        "k": "chanh-dinh",
+        "t": "8. Chánh định",
+        "o": "Pali: sammāsamādhi; Hán: 正定 (zhèngdìng)",
+        "s": "Tâm gom lại, yên lắng qua bốn tầng thiền.",
+        "d": [
+         "Kinh định nghĩa chánh định bằng bốn tầng thiền (jhāna). Tầng đầu có hỷ lạc do rời dục và điều bất thiện; các tầng sau lắng dần; tầng thứ tư không còn khổ hay lạc, chỉ có xả và niệm trong sáng."
+        ],
+        "e": "Mặt hồ hết gợn sóng thì nhìn rõ đáy. Đây chỉ là hình ảnh so sánh.",
+        "r": [
+         5,
+         29
+        ]
+       }
+      ]
+     },
+     {
+      "k": "nhom-tue",
+      "t": "Nhóm tuệ (chi 1, 2)",
+      "o": "Pali: paññākkhandha; Hán: 慧 (huì)",
+      "s": "Hiểu đúng và định hướng ý nghĩ cho đúng.",
+      "d": [
+       "Trung bộ 44 xếp chánh kiến và chánh tư duy vào nhóm tuệ. Trong danh sách tám chi, hai chi này đứng đầu, vì hiểu đúng thì mới biết đi hướng nào. Trong thứ tự giới, định, tuệ thì tuệ lại đứng cuối; hai cách xếp cùng có trong kinh."
+      ],
+      "r": [
+       6,
+       5,
+       31
+      ],
+      "kids": [
+       {
+        "k": "chanh-kien",
+        "t": "1. Chánh kiến",
+        "o": "Pali: sammādiṭṭhi; Hán: 正見 (zhèngjiàn)",
+        "s": "Hiểu đúng về bốn sự thật.",
+        "d": [
+         "Tương ưng bộ 45.8 định nghĩa chánh kiến là hiểu biết về khổ, nguồn gốc của khổ, sự chấm dứt khổ và con đường đưa tới chấm dứt khổ. Nói cách khác, chánh kiến là nhìn đời qua khung Tứ diệu đế."
+        ],
+        "e": "Xem đúng bản đồ trước khi lên xe thì đỡ đi lạc.",
+        "r": [
+         5,
+         29
+        ]
+       },
+       {
+        "k": "chanh-tu-duy",
+        "t": "2. Chánh tư duy",
+        "o": "Pali: sammāsaṅkappo; Hán: 正志 (zhèngzhì), 正思惟 (zhèng sīwéi)",
+        "s": "Ý định buông bỏ, không ác ý, không gây hại.",
+        "d": [
+         "Kinh nêu ba loại ý định đúng: ý định xuất ly (buông bớt ham muốn), ý định không ác ý và ý định không làm hại. Chữ saṅkappa thiên về ý hướng, chủ định, hơn là suy nghĩ nói chung."
+        ],
+        "e": "Trước khi góp ý, bạn tự hỏi: mình muốn giúp hay muốn thắng?",
+        "r": [
+         5,
+         29,
+         39
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "k": "tu-niem-xu",
+    "t": "Tứ niệm xứ",
+    "o": "Pali: cattāro satipaṭṭhānā; Hán: 四念處 (sì niànchù)",
+    "s": "Bốn chỗ đặt sự tỉnh thức: thân, thọ, tâm, pháp.",
+    "d": [
+     "Kinh Niệm xứ dạy quan sát bốn đối tượng này với nhiệt tâm, tỉnh giác và chánh niệm. Đây cũng là nội dung của chánh niệm trong Bát chánh đạo.",
+     "Đại trí độ luận, một bộ luận Đại thừa, tóm bốn phép quán thành: thân bất tịnh, thọ là khổ, tâm vô thường, pháp vô ngã. Cách tóm này quen thuộc ở Đông Á nhưng gọn hơn bài kinh."
+    ],
+    "e": "Giống người gác cổng: thấy rõ ai ra ai vào mà không chạy theo.",
+    "r": [
+     8,
+     5,
+     39
+    ],
+    "kids": [
+     {
+      "k": "niem-than",
+      "t": "Niệm thân",
+      "o": "Pali: kāyānupassī; Hán: 身念處 (shēn niànchù)",
+      "s": "Quan sát hơi thở, tư thế, cử động và các phần của thân.",
+      "d": [
+       "Kinh hướng dẫn nhiều cách: biết hơi thở dài hay ngắn, biết mình đang đi, đứng, ngồi, nằm, tỉnh giác trong mọi cử động, xét các bộ phận của thân, xét bốn yếu tố đất nước lửa gió, và quán các giai đoạn tử thi tan rã."
+      ],
+      "e": "Đang đi bộ, bạn để ý bàn chân chạm đất và biết \"mình đang đi\".",
+      "r": [
+       8,
+       39
+      ]
+     },
+     {
+      "k": "niem-tho",
+      "t": "Niệm thọ",
+      "o": "Pali: vedanānupassī; Hán: 受念處 (shòu niànchù)",
+      "s": "Nhận biết cảm giác dễ chịu, khó chịu hoặc trung tính.",
+      "d": [
+       "Khi có cảm giác dễ chịu thì biết là dễ chịu; khó chịu hay trung tính cũng vậy. Kinh còn phân biệt cảm thọ thuộc vật chất và không thuộc vật chất. \"Thọ\" ở đây là sắc thái của cảm giác, chưa phải cảm xúc phức tạp như ghen hay tự hào."
+      ],
+      "e": "Nước tắm quá lạnh: bạn nhận ra \"khó chịu\" trước khi kịp bực mình.",
+      "r": [
+       8,
+       39
+      ]
+     },
+     {
+      "k": "niem-tam",
+      "t": "Niệm tâm",
+      "o": "Pali: cittānupassī; Hán: 心念處 (xīn niànchù)",
+      "s": "Biết tâm đang có tham, sân, si hay không.",
+      "d": [
+       "Người thực hành nhận biết tình trạng của tâm: có tham hay không, có sân hay không, có si hay không, đang tán loạn hay tập trung. Kinh chỉ yêu cầu biết đúng như thế, chứ không bảo phải tự trách mình."
+      ],
+      "e": "\"À, mình đang giận.\" Nhận ra được câu đó thì đã khác với việc bị cơn giận kéo đi.",
+      "r": [
+       8,
+       39
+      ]
+     },
+     {
+      "k": "niem-phap",
+      "t": "Niệm pháp",
+      "o": "Pali: dhammānupassī; Hán: 法念處 (fǎ niànchù)",
+      "s": "Quan sát trải nghiệm theo các nhóm lời dạy.",
+      "d": [
+       "Trong Trung bộ 10, phần này gồm năm nhóm: năm triền cái, năm thủ uẩn, sáu giác quan cùng đối tượng, bảy yếu tố giác ngộ và bốn sự thật. Người thực hành xem chúng có mặt hay không, sinh ra và mất đi thế nào."
+      ],
+      "e": "Ngồi học mà buồn ngủ, bạn nhận ra: đây là hôn trầm, một trong năm triền cái.",
+      "r": [
+       8,
+       39
+      ]
+     }
+    ]
+   },
+   {
+    "k": "tam-phap-an",
+    "t": "Tam pháp ấn",
+    "o": "Pali: aniccā, dukkhā, anattā; Hán: 三法印 (sān fǎyìn)",
+    "s": "Những dấu ấn để nhận ra lời dạy của Phật.",
+    "d": [
+     "\"Ấn\" là con dấu. Có hơn một danh sách. Bản Pali: vô thường, khổ, vô ngã. Tạp A-hàm 262 và Đại trí độ luận: vô thường, vô ngã, Niết-bàn tịch tĩnh.",
+     "Vì vậy cây này đặt đủ bốn dấu, kèm một nút so sánh các bản. Chính tên \"ba pháp ấn\" thấy trong Đại trí độ luận; đoạn kinh Pali Tăng chi bộ 3.136 không gọi như vậy."
+    ],
+    "e": "Như con dấu trên giấy tờ: nhìn dấu là biết giấy từ đâu ra.",
+    "r": [
+     9,
+     26,
+     41
+    ],
+    "kids": [
+     {
+      "k": "vo-thuong",
+      "t": "Vô thường",
+      "o": "Pali: sabbe saṅkhārā aniccā; Hán: 一切行無常 (yīqiè xíng wúcháng)",
+      "s": "Mọi thứ do điều kiện tạo thành đều thay đổi.",
+      "d": [
+       "Câu kinh nói về các hành (saṅkhārā), tức mọi thứ do điều kiện tạo nên. Khi điều kiện đổi thì chúng đổi theo. Dấu ấn này có mặt trong cả ba bản liệt kê được so sánh ở nhánh này."
+      ],
+      "e": "Tấm ảnh chụp mười năm trước: cùng một người mà đã khác nhiều.",
+      "r": [
+       9,
+       26,
+       27,
+       41
+      ]
+     },
+     {
+      "k": "kho-an",
+      "t": "Khổ",
+      "o": "Pali: sabbe saṅkhārā dukkhā; Hán: 一切諸行苦 (yīqiè zhū xíng kǔ)",
+      "s": "Điều do điều kiện tạo thành thì không làm ta thỏa mãn mãi.",
+      "d": [
+       "Dấu ấn này có trong bản Pali và Tăng nhất A-hàm, nhưng không có trong bản ba ấn của Đại trí độ luận. Kinh Vô ngã tướng nối các ý với nhau: cái gì vô thường thì là khổ, và không nên coi là \"của tôi\"."
+      ],
+      "e": "Điện thoại mới làm bạn vui một tuần, rồi trở thành bình thường.",
+      "r": [
+       9,
+       27,
+       10
+      ]
+     },
+     {
+      "k": "vo-nga",
+      "t": "Vô ngã",
+      "o": "Pali: sabbe dhammā anattā; Hán: 一切法無我 (yīqiè fǎ wúwǒ)",
+      "s": "Không có cái gì là một \"cái tôi\" cố định.",
+      "d": [
+       "Kinh Vô ngã tướng lập luận: nếu thân hay tâm là \"tôi\" thì ta đã có thể ra lệnh cho nó đừng bệnh, đừng đổi. Câu kinh dùng chữ \"mọi pháp\", rộng hơn \"các hành\". Học giả còn tranh luận đây là chủ trương siêu hình hay lời khuyên thực hành."
+      ],
+      "e": "Bạn không thể ra lệnh cho mái tóc: \"Đừng bạc nữa!\"",
+      "r": [
+       9,
+       10,
+       26,
+       45
+      ]
+     },
+     {
+      "k": "niet-ban-tich-tinh",
+      "t": "Niết-bàn tịch tĩnh",
+      "o": "Hán: 涅槃寂滅 (nièpán jímiè), 寂滅涅槃 (jímiè nièpán)",
+      "s": "Niết-bàn là sự vắng lặng, lắng yên.",
+      "d": [
+       "Dấu ấn này có trong Tạp A-hàm 262, Tăng nhất A-hàm 26.8 và Đại trí độ luận, nhưng không nằm trong bộ ba của Tăng chi bộ 3.136. Kinh Pali vẫn nói về Niết-bàn ở chỗ khác, là sự chấm dứt của tham, sân, si."
+      ],
+      "e": "Tiếng máy ồn suốt ngày bỗng tắt: yên hẳn. Đây chỉ là hình ảnh gợi ý.",
+      "r": [
+       26,
+       27,
+       41,
+       4
+      ]
+     },
+     {
+      "k": "so-sanh-phap-an",
+      "t": "So sánh các bản liệt kê",
+      "o": "Hán: 三法印 (sān fǎyìn), 四法本末 (sì fǎ běnmò)",
+      "s": "Ba dấu hay bốn dấu là tùy bản kinh, bản luận.",
+      "d": [
+       "Pali, Tăng chi bộ 3.136: vô thường, khổ, vô ngã. Tạp A-hàm 262: vô thường, vô ngã, Niết-bàn tịch diệt. Tăng nhất A-hàm 26.8 có bốn: vô thường, khổ, vô ngã, Niết-bàn.",
+       "Đại trí độ luận nêu ba ấn và nói thêm rằng nói rộng thì có bốn, nói gọn thì có một. Như vậy các bản khác nhau ở chỗ chọn nêu điều nào, không hẳn là phủ nhận nhau."
+      ],
+      "r": [
+       9,
+       26,
+       27,
+       41
+      ]
+     }
+    ]
+   },
+   {
+    "k": "ngu-uan",
+    "t": "Ngũ uẩn",
+    "o": "Pali: pañcakkhandhā; Hán: 五蘊 (wǔyùn), 五陰 (wǔyīn)",
+    "s": "Năm nhóm tạo nên điều ta gọi là \"con người\".",
+    "d": [
+     "\"Uẩn\" là nhóm, đống. Kinh phân tích con người thành năm nhóm thân và tâm thay vì một \"cái tôi\" duy nhất. Khi có bám chấp thì gọi là năm thủ uẩn.",
+     "Tương ưng bộ 22.95 ví năm nhóm với bọt nước, bong bóng, ảo ảnh, thân chuối và trò ảo thuật. Tâm kinh của Đại thừa nói \"năm uẩn đều không\", tức nhấn mạnh tính không của cả năm nhóm."
+    ],
+    "e": "Như chiếc xe: tháo ra chỉ thấy bánh, khung, máy, không thấy \"cái xe\" riêng.",
+    "r": [
+     11,
+     13,
+     42,
+     30
+    ],
+    "kids": [
+     {
+      "k": "sac-uan",
+      "t": "Sắc",
+      "o": "Pali: rūpa; Hán: 色 (sè)",
+      "s": "Phần vật chất: thân thể và những gì có hình.",
+      "d": [
+       "Kinh giải thích sắc bằng việc nó bị tác động, bị biến đổi: bởi lạnh, nóng, đói, khát, muỗi mòng, gió và nắng. Tương ưng bộ 12.2 nói sắc gồm bốn yếu tố lớn và những dạng dựa trên chúng."
+      ],
+      "e": "Da bạn sạm đi sau một ngày phơi nắng ở biển.",
+      "r": [
+       12,
+       14,
+       30
+      ]
+     },
+     {
+      "k": "tho-uan",
+      "t": "Thọ",
+      "o": "Pali: vedanā; Hán: 受 (shòu)",
+      "s": "Cảm giác dễ chịu, khó chịu hoặc trung tính.",
+      "d": [
+       "Thọ là sắc thái cảm nhận của mỗi trải nghiệm. Kinh nêu ba loại: vui, khổ, không khổ không vui. Trong chuỗi nhân duyên, thọ là điều kiện cho ái, nên đây là chỗ đáng chú ý khi thực hành."
+      ],
+      "e": "Ngụm trà nóng ngày lạnh: thấy dễ chịu ngay, trước khi kịp nghĩ gì.",
+      "r": [
+       12,
+       14,
+       30
+      ]
+     },
+     {
+      "k": "tuong-uan",
+      "t": "Tưởng",
+      "o": "Pali: saññā; Hán: 想 (xiǎng)",
+      "s": "Nhận ra và gọi tên: đây là xanh, kia là vàng.",
+      "d": [
+       "Tưởng là khả năng nhận biết dấu hiệu của sự vật. Ví dụ trong kinh là nhận ra màu xanh, vàng, đỏ, trắng. Ở đây \"tưởng\" không có nghĩa là tưởng tượng. Kinh ví tưởng như ảo ảnh trưa hè, vì ta có thể nhận nhầm."
+      ],
+      "e": "Trong bóng tối bạn tưởng sợi dây là con rắn: tưởng đã gán nhầm nhãn.",
+      "r": [
+       12,
+       13,
+       30
+      ]
+     },
+     {
+      "k": "hanh-uan",
+      "t": "Hành",
+      "o": "Pali: saṅkhārā; Hán: 行 (xíng)",
+      "s": "Ý chí, chủ định và các tâm hành tạo tác.",
+      "d": [
+       "Kinh nói hành được gọi như vậy vì nó tạo tác ra những gì có điều kiện. Bhikkhu Sujato dịch là \"lựa chọn\". Chữ saṅkhārā có nhiều nghĩa: trong câu \"các hành vô thường\", nó chỉ mọi thứ do điều kiện tạo thành."
+      ],
+      "e": "Bạn quyết định dậy sớm và đặt báo thức: ý định ấy thuộc về hành.",
+      "r": [
+       12,
+       9,
+       26
+      ]
+     },
+     {
+      "k": "thuc-uan",
+      "t": "Thức",
+      "o": "Pali: viññāṇa; Hán: 識 (shí)",
+      "s": "Sự nhận biết qua mắt, tai, mũi, lưỡi, thân, ý.",
+      "d": [
+       "Kinh lấy ví dụ thức nhận biết vị: chua, đắng, cay, ngọt, mặn, nhạt. Tương ưng bộ 12.2 nêu sáu loại thức theo sáu giác quan, tính cả ý. Kinh không coi thức là linh hồn cố định, vì thức cũng thay đổi và không phải là \"tôi\"."
+      ],
+      "e": "Nếm canh và biết là mặn: đó là thức của lưỡi đang làm việc.",
+      "r": [
+       12,
+       14,
+       10,
+       30
+      ]
+     }
+    ]
+   },
+   {
+    "k": "muoi-hai-nhan-duyen",
+    "t": "Mười hai nhân duyên",
+    "o": "Pali: paṭiccasamuppāda; Hán: 十二因緣 (shí'èr yīnyuán)",
+    "s": "Chuỗi mười hai điều kiện làm khổ sinh ra và chấm dứt.",
+    "d": [
+     "Mỗi chi là điều kiện cho chi sau; khi vô minh chấm dứt thì cả chuỗi chấm dứt. Trường bộ 15 có bản ngắn hơn, nên nhiều học giả cho rằng danh sách mười hai hình thành dần; người khác như Bhikkhu Bodhi không đồng ý.",
+     "Truyền thống luận giải thường trải chuỗi này qua ba đời; cũng có cách hiểu nó là tiến trình tâm trong hiện tại. Hai nhóm dưới đây chỉ để dễ xem."
+    ],
+    "e": "Một hàng domino: rút một quân ra thì các quân sau không đổ.",
+    "r": [
+     14,
+     16,
+     45,
+     47,
+     41
+    ],
+    "kids": [
+     {
+      "k": "duyen-1-7",
+      "t": "Chi 1 đến 7: từ vô minh đến thọ",
+      "o": "Pali: avijjā đến vedanā; Hán: 無明 (wúmíng) đến 受 (shòu)",
+      "s": "Từ không hiểu biết tới lúc có cảm giác.",
+      "d": [
+       "Nửa đầu của chuỗi: vì không hiểu nên có tạo tác, có thức, danh sắc, sáu giác quan, tiếp xúc rồi cảm thọ. Cách chia bảy và năm ở đây là để tiện xem; bài kinh Tương ưng bộ 12.2 đọc liền một mạch."
+      ],
+      "r": [
+       14,
+       28,
+       47
+      ],
+      "kids": [
+       {
+        "k": "vo-minh",
+        "t": "1. Vô minh",
+        "o": "Pali: avijjā; Hán: 無明 (wúmíng)",
+        "s": "Không hiểu bốn sự thật.",
+        "d": [
+         "Kinh định nghĩa vô minh là không biết về khổ, nguồn gốc của khổ, sự chấm dứt khổ và con đường. Đây không phải là thiếu học vấn. Vô minh đứng đầu danh sách, nhưng kinh trình bày nó như một điều kiện trong chuỗi."
+        ],
+        "e": "Đi trong phòng tối, bạn vấp ghế vì không thấy, chứ ghế không cố ý.",
+        "r": [
+         14,
+         28
+        ]
+       },
+       {
+        "k": "hanh-duyen",
+        "t": "2. Hành",
+        "o": "Pali: saṅkhārā; Hán: 行 (xíng)",
+        "s": "Tạo tác có chủ ý bằng thân, lời và ý.",
+        "d": [
+         "Do vô minh mà có hành. Kinh nêu ba loại: hành của thân, hành của lời và hành của tâm. Truyền thống luận giải thường hiểu đây là nghiệp, tức những hành động có chủ ý để lại kết quả về sau."
+        ],
+        "e": "Nói một câu nóng nảy, và câu đó còn ảnh hưởng tới nhiều ngày sau.",
+        "r": [
+         14,
+         28,
+         47
+        ]
+       },
+       {
+        "k": "thuc-duyen",
+        "t": "3. Thức",
+        "o": "Pali: viññāṇa; Hán: 識 (shí)",
+        "s": "Sáu loại nhận biết qua sáu giác quan.",
+        "d": [
+         "Do hành mà có thức. Kinh nêu sáu loại: thức của mắt, tai, mũi, lưỡi, thân và ý. Trong Trường bộ 15, thức và danh sắc làm điều kiện cho nhau, nên chuỗi không phải lúc nào cũng chạy một chiều."
+        ],
+        "e": "Tương ưng bộ 12.67 ví như hai bó lau dựa nhau: rút một bó thì bó kia đổ.",
+        "r": [
+         14,
+         16,
+         28,
+         15
+        ]
+       },
+       {
+        "k": "danh-sac",
+        "t": "4. Danh sắc",
+        "o": "Pali: nāmarūpa; Hán: 名色 (míngsè)",
+        "s": "Phần tâm và phần vật chất của một con người.",
+        "d": [
+         "\"Danh\" trong kinh gồm thọ, tưởng, tư (chủ ý), xúc và tác ý. \"Sắc\" gồm bốn yếu tố lớn và những gì dựa trên chúng. Hai phần cùng tạo nên cơ cấu thân tâm của một chúng sinh đang sống."
+        ],
+        "e": "Như điện thoại cần cả máy lẫn phần mềm mới chạy được.",
+        "r": [
+         14,
+         28
+        ]
+       },
+       {
+        "k": "sau-xu",
+        "t": "5. Sáu xứ (lục nhập)",
+        "o": "Pali: saḷāyatana; Hán: 六入處 (liù rùchù)",
+        "s": "Sáu cửa giác quan: mắt, tai, mũi, lưỡi, thân, ý.",
+        "d": [
+         "Do danh sắc mà có sáu xứ. Đó là sáu cửa để trải nghiệm đi vào: mắt, tai, mũi, lưỡi, thân và ý. Phật giáo tính ý là giác quan thứ sáu, nhận biết ý nghĩ và ký ức như mắt nhận biết hình ảnh."
+        ],
+        "e": "Ngôi nhà có sáu cửa sổ: tin tức bên ngoài vào nhà qua các cửa ấy.",
+        "r": [
+         14,
+         28
+        ]
+       },
+       {
+        "k": "xuc",
+        "t": "6. Xúc",
+        "o": "Pali: phassa; Hán: 觸 (chù)",
+        "s": "Sự tiếp xúc giữa giác quan và đối tượng.",
+        "d": [
+         "Do sáu xứ mà có xúc. Kinh nêu sáu loại xúc, ứng với mắt, tai, mũi, lưỡi, thân và ý. Xúc ở đây rộng hơn sự va chạm bằng tay: nghe một tiếng động hay nhớ lại một chuyện cũng là xúc."
+        ],
+        "e": "Chuông điện thoại reo, tai bắt lấy tiếng: đó là lúc xúc xảy ra.",
+        "r": [
+         14,
+         28
+        ]
+       },
+       {
+        "k": "tho-duyen",
+        "t": "7. Thọ",
+        "o": "Pali: vedanā; Hán: 受 (shòu)",
+        "s": "Cảm giác sinh ra từ tiếp xúc.",
+        "d": [
+         "Do xúc mà có thọ. Kinh chia theo sáu cửa: cảm giác sinh từ tiếp xúc của mắt, tai, mũi, lưỡi, thân và ý. Thọ có thể dễ chịu, khó chịu hoặc trung tính, và là điều kiện để ái khởi lên."
+        ],
+        "e": "Nghe tên mình được khen: thấy dễ chịu ngay lập tức.",
+        "r": [
+         14,
+         12,
+         28
+        ]
+       }
+      ]
+     },
+     {
+      "k": "duyen-8-12",
+      "t": "Chi 8 đến 12: từ ái đến lão tử",
+      "o": "Pali: taṇhā đến jarāmaraṇa; Hán: 愛 (ài) đến 老死 (lǎosǐ)",
+      "s": "Từ khát khao tới bám chấp, tái sinh và khổ.",
+      "d": [
+       "Nửa sau của chuỗi: từ cảm giác sinh ra khát khao, rồi bám chấp, hiện hữu, sinh và già chết. Chi 8 cũng chính là nguồn gốc của khổ trong Tập đế, nên hai nhánh này nối liền với nhau."
+      ],
+      "r": [
+       14,
+       1,
+       28
+      ],
+      "kids": [
+       {
+        "k": "ai-duyen",
+        "t": "8. Ái",
+        "o": "Pali: taṇhā; Hán: 愛 (ài)",
+        "s": "Khát khao đối với hình, tiếng, mùi, vị, xúc chạm, ý.",
+        "d": [
+         "Do thọ mà có ái. Ở bài kinh này, ái được chia theo sáu đối tượng: hình ảnh, âm thanh, mùi, vị, xúc chạm và ý tưởng. Trong Tập đế, ái được chia cách khác, thành ba loại: dục ái, hữu ái và phi hữu ái."
+        ],
+        "e": "Thấy quảng cáo món mới, bạn bỗng muốn có nó dù phút trước chưa hề nghĩ tới.",
+        "r": [
+         14,
+         1,
+         28
+        ]
+       },
+       {
+        "k": "thu",
+        "t": "9. Thủ",
+        "o": "Pali: upādāna; Hán: 取 (qǔ)",
+        "s": "Bám chặt vào điều mình khát khao.",
+        "d": [
+         "Do ái mà có thủ, tức nắm giữ. Kinh nêu bốn loại: bám vào khoái lạc, bám vào quan điểm, bám vào giới điều và nghi thức, bám vào thuyết về cái tôi. Như vậy người ta có thể bám cả vào ý kiến của mình."
+        ],
+        "e": "Cãi nhau tới khuya chỉ vì không chịu nhận rằng mình nhớ nhầm.",
+        "r": [
+         14,
+         28
+        ]
+       },
+       {
+        "k": "huu",
+        "t": "10. Hữu",
+        "o": "Pali: bhava; Hán: 有 (yǒu)",
+        "s": "Sự hiện hữu, trạng thái tồn tại được tiếp nối.",
+        "d": [
+         "Do thủ mà có hữu. Kinh nêu ba loại hiện hữu: ở cõi dục, cõi sắc và cõi vô sắc, theo vũ trụ quan Phật giáo. Các nhà chú giải bàn nhiều về nghĩa của chữ này, nên bản dịch có thể khác nhau."
+        ],
+        "e": "Lặp lại một thói quen lâu ngày, bạn dần trở thành \"người như thế\". Đây là ví dụ theo cách hiểu tâm lý.",
+        "r": [
+         14,
+         28
+        ]
+       },
+       {
+        "k": "sinh",
+        "t": "11. Sinh",
+        "o": "Pali: jāti; Hán: 生 (shēng)",
+        "s": "Sự ra đời của một chúng sinh.",
+        "d": [
+         "Do hữu mà có sinh. Kinh định nghĩa sinh là sự ra đời, sự xuất hiện của các uẩn và sự có được các giác quan. Cách đọc hiện đại đôi khi hiểu thêm là sự sinh ra của ý niệm \"tôi\" trong từng lúc."
+        ],
+        "e": "Có ngày khai trương thì mới có chuyện quán cũ đi rồi đóng cửa.",
+        "r": [
+         14,
+         28,
+         47
+        ]
+       },
+       {
+        "k": "lao-tu",
+        "t": "12. Lão tử",
+        "o": "Pali: jarāmaraṇa; Hán: 老死 (lǎosǐ)",
+        "s": "Già và chết, kéo theo sầu khổ.",
+        "d": [
+         "Do sinh mà có già chết. Kinh tả già là răng rụng, tóc bạc, da nhăn, sức giảm; chết là các uẩn tan rã. Đi kèm là sầu, than khóc, đau, buồn và tuyệt vọng. Kinh kết: toàn bộ khối khổ sinh ra như thế."
+        ],
+        "e": "Soi gương thấy sợi tóc bạc đầu tiên.",
+        "r": [
+         14,
+         28
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "k": "song-va-luyen-tam",
+    "t": "Sống và luyện tâm",
+    "o": "Pali: sīla, bhāvanā; Hán: 五戒 (wǔjiè), 五蓋 (wǔ gài), 四無量心 (sì wúliàng xīn)",
+    "s": "Điều cần giữ, điều cần vượt qua và điều cần nuôi dưỡng.",
+    "d": [
+     "Nhánh này gom ba danh sách hay dùng trong thực hành hằng ngày: năm giới (điều cần giữ), năm triền cái (điều che lấp tâm) và bốn tâm vô lượng (điều cần nuôi dưỡng). Việc gom chung là cách sắp xếp của sơ đồ này cho dễ xem; trong kinh, chúng là ba danh sách riêng."
+    ],
+    "e": "Làm vườn cũng vậy: rào vườn, nhổ cỏ, rồi trồng cây.",
+    "r": [
+     20,
+     22,
+     17,
+     40,
+     34,
+     32,
+     37
+    ],
+    "kids": [
+     {
+      "k": "ngu-gioi",
+      "t": "Ngũ giới",
+      "o": "Hán: 五戒 (wǔjiè)",
+      "s": "Năm điều cư sĩ tự nguyện giữ để không gây hại.",
+      "d": [
+       "Năm giới dành cho người tại gia: không giết, không trộm, không tà dâm, không nói dối, không dùng chất say. Tăng chi bộ 8.39 gọi đây là năm món quà lớn, vì người giữ giới đem sự không sợ hãi tới cho vô số chúng sinh. Người xuất gia giữ giới luật chi tiết hơn nhiều."
+      ],
+      "e": "Mọi người đều chạy đúng làn thì ai cũng yên tâm ra đường.",
+      "r": [
+       20,
+       44,
+       34
+      ],
+      "kids": [
+       {
+        "k": "khong-giet",
+        "t": "1. Không giết hại",
+        "o": "Pali: pāṇātipātā; Hán: 不殺生 (bù shāshēng)",
+        "s": "Không lấy đi mạng sống của chúng sinh.",
+        "d": [
+         "Giới này áp dụng cho mọi chúng sinh, không riêng con người. Trung bộ 41 mô tả người giữ giới là người bỏ gậy, bỏ dao, có lòng thương mọi loài. Việc ăn chay thì các truyền thống Phật giáo thực hành khác nhau."
+        ],
+        "e": "Thấy con nhện trong nhà, bạn úp cốc rồi thả nó ra vườn.",
+        "r": [
+         20,
+         21,
+         44,
+         34
+        ]
+       },
+       {
+        "k": "khong-trom",
+        "t": "2. Không trộm cắp",
+        "o": "Pali: adinnādānā; Hán: 不盜 (bù dào)",
+        "s": "Không lấy của không được cho.",
+        "d": [
+         "Nghĩa đen của chữ Pali là \"lấy cái không được cho\". Trung bộ 41 giải thích là lấy tài sản của người khác với ý trộm cắp, dù ở làng hay ở rừng. Như vậy ý định chiếm đoạt là điểm quan trọng."
+        ],
+        "e": "Người bán thối thừa tiền, bạn gửi lại phần dư.",
+        "r": [
+         20,
+         21,
+         34
+        ]
+       },
+       {
+        "k": "khong-ta-dam",
+        "t": "3. Không tà dâm",
+        "o": "Pali: kāmesumicchācārā; Hán: 不邪婬 (bù xiéyín)",
+        "s": "Không có quan hệ tình dục sai trái, gây hại.",
+        "d": [
+         "Trung bộ 41 giải thích là không quan hệ với người đang được gia đình bảo hộ, người đã có chồng hay đã đính ước, theo khung xã hội thời ấy. Ngày nay nhiều người diễn giải theo hướng chung thủy, đồng thuận và không gây hại."
+        ],
+        "e": "Giữ lời hứa chung thủy với người mình đã cam kết.",
+        "r": [
+         20,
+         21,
+         34
+        ]
+       },
+       {
+        "k": "khong-noi-doi",
+        "t": "4. Không nói dối",
+        "o": "Pali: musāvādā; Hán: 不妄語 (bù wàngyǔ)",
+        "s": "Không cố ý nói sai sự thật.",
+        "d": [
+         "Trung bộ 41 lấy ví dụ người làm chứng: biết thì nói biết, không biết thì nói không biết, không cố ý nói dối vì mình, vì người khác hay vì chút lợi nhỏ. Điểm chính là sự cố ý đánh lừa."
+        ],
+        "e": "Không nhớ thì nói \"tôi không nhớ\", thay vì bịa ra một câu trả lời.",
+        "r": [
+         20,
+         21,
+         34
+        ]
+       },
+       {
+        "k": "khong-chat-say",
+        "t": "5. Không dùng chất say",
+        "o": "Pali: surāmerayamajjapamādaṭṭhānā; Hán: 不飲酒 (bù yǐnjiǔ)",
+        "s": "Không uống rượu và các chất gây say.",
+        "d": [
+         "Câu Pali nêu các loại rượu và chất say, kèm chữ pamāda nghĩa là buông lung, lơ đễnh. Lý do thường được nêu: khi say, người ta dễ phạm các điều khác. Bản Hán gọi gọn là \"không uống rượu\". Người giữ giới có thể hiểu mức độ khác nhau."
+        ],
+        "e": "Đi tiệc bằng xe máy, bạn chọn nước ngọt.",
+        "r": [
+         20,
+         34,
+         44
+        ]
+       }
+      ]
+     },
+     {
+      "k": "ngu-trien-cai",
+      "t": "Ngũ triền cái",
+      "o": "Pali: pañca nīvaraṇā; Hán: 五蓋 (wǔ gài)",
+      "s": "Năm thứ che lấp tâm, làm yếu sự sáng suốt.",
+      "d": [
+       "\"Cái\" là che phủ. Tăng chi bộ 5.51 gọi đây là năm chướng ngại làm yếu trí tuệ, như con sông bị xẻ rãnh hai bên nên dòng chảy yếu đi. Tương ưng bộ 46.55 ví tâm như bát nước để soi mặt: mỗi triền cái làm nước hỏng theo một kiểu, nên không soi được."
+      ],
+      "r": [
+       22,
+       23,
+       32
+      ],
+      "kids": [
+       {
+        "k": "tham-duc",
+        "t": "1. Tham dục",
+        "o": "Pali: kāmacchanda; Hán: 貪欲蓋 (tānyù gài)",
+        "s": "Ham muốn khoái lạc giác quan kéo tâm đi.",
+        "d": [
+         "Tham dục là tâm bị cuốn theo điều hấp dẫn các giác quan. Kinh ví như bát nước pha phẩm màu: nước đẹp nhưng không soi rõ mặt được. Khi muốn quá, ta chỉ thấy đúng điều mình muốn thấy."
+        ],
+        "e": "Đang học thì cứ mở điện thoại xem món hàng giảm giá.",
+        "r": [
+         22,
+         23,
+         32
+        ]
+       },
+       {
+        "k": "san-han",
+        "t": "2. Sân hận",
+        "o": "Pali: byāpāda; Hán: 瞋恚蓋 (chēnhuì gài)",
+        "s": "Ác ý, tức giận, muốn điều xấu cho người khác.",
+        "d": [
+         "Kinh ví tâm sân như bát nước bị đun sôi sùng sục: không ai soi mặt được trong nước ấy. Khi giận, ta nhìn người kia lệch đi. Trung bộ 62 nêu tâm từ là cách tu tập để bỏ ác ý."
+        ],
+        "e": "Đọc email lúc đang bực, câu nào cũng thấy như đang chê mình.",
+        "r": [
+         22,
+         23,
+         18,
+         32
+        ]
+       },
+       {
+        "k": "hon-tram",
+        "t": "3. Hôn trầm, thụy miên",
+        "o": "Pali: thinamiddha; Hán: 睡眠蓋 (shuìmián gài)",
+        "s": "Tâm lờ đờ, nặng nề, buồn ngủ.",
+        "d": [
+         "Triền cái này gộp hai trạng thái: tâm trì trệ và buồn ngủ. Kinh ví như bát nước bị rong rêu phủ kín: nước vẫn còn đó nhưng không thấy gì. Nó nói về sự uể oải che lấp tâm, khác với nhu cầu ngủ bình thường của cơ thể."
+        ],
+        "e": "Đọc một trang sách ba lần mà không nhớ chữ nào.",
+        "r": [
+         22,
+         23,
+         32
+        ]
+       },
+       {
+        "k": "trao-cu",
+        "t": "4. Trạo cử, hối quá",
+        "o": "Pali: uddhaccakukkucca; Hán: 掉悔蓋 (diàohuǐ gài)",
+        "s": "Tâm bồn chồn và day dứt vì chuyện đã qua.",
+        "d": [
+         "Triền cái này cũng gộp hai trạng thái: bồn chồn không yên và hối tiếc, lo lắng. Kinh ví như bát nước bị gió thổi gợn sóng. Tâm chạy tới chạy lui nên không thấy rõ điều đang ở trước mặt."
+        ],
+        "e": "Nằm trên giường mà cứ nghĩ mãi về câu mình lỡ nói hồi chiều.",
+        "r": [
+         22,
+         23,
+         32
+        ]
+       },
+       {
+        "k": "nghi",
+        "t": "5. Nghi",
+        "o": "Pali: vicikicchā; Hán: 疑蓋 (yí gài)",
+        "s": "Do dự, phân vân khiến không bước tới được.",
+        "d": [
+         "Kinh ví nghi như bát nước đục ngầu, đầy bùn, đặt trong bóng tối. Đây là sự lưỡng lự làm tê liệt việc thực hành, khác với việc đặt câu hỏi để hiểu rõ hơn; kinh vẫn mô tả Pháp là điều mời người đến xem."
+        ],
+        "e": "Đứng mãi ở ngã ba, không đi đường nào nên không tới đâu cả.",
+        "r": [
+         22,
+         23,
+         25,
+         32
+        ]
+       }
+      ]
+     },
+     {
+      "k": "tu-vo-luong-tam",
+      "t": "Tứ vô lượng tâm",
+      "o": "Pali: mettā, karuṇā, muditā, upekkhā; Hán: 四無量心 (sì wúliàng xīn)",
+      "s": "Bốn thái độ rộng mở: từ, bi, hỷ, xả.",
+      "d": [
+       "Trong Trường bộ 13, người thực hành trải tâm từ, bi, hỷ, xả ra mọi phương, không giới hạn, không thù oán. Bốn tâm này còn gọi là bốn phạm trú. Trung bộ 62 nêu mỗi tâm giúp bỏ một trạng thái trái ngược. Cả Nguyên thủy lẫn Đại thừa đều dạy; Đại trí độ luận có một phần riêng về bốn tâm."
+      ],
+      "e": "Đèn trong phòng soi mọi người như nhau, không chọn riêng ai.",
+      "r": [
+       17,
+       18,
+       40,
+       44
+      ],
+      "kids": [
+       {
+        "k": "tu",
+        "t": "Từ",
+        "o": "Pali: mettā; Hán: 慈 (cí)",
+        "s": "Mong mọi loài được vui, được an.",
+        "d": [
+         "Từ là lòng mong người khác được hạnh phúc. Trung bộ 62 nói tu tập tâm từ thì ác ý được bỏ. Kinh Từ bi ví tâm này như người mẹ bảo vệ đứa con duy nhất, mở rộng ra cho mọi loài."
+        ],
+        "e": "Thầm chúc người lạ trên xe buýt một ngày bình yên.",
+        "r": [
+         17,
+         18,
+         19,
+         44,
+         40
+        ]
+       },
+       {
+        "k": "bi",
+        "t": "Bi",
+        "o": "Pali: karuṇā; Hán: 悲 (bēi)",
+        "s": "Mong người khác bớt khổ.",
+        "d": [
+         "Bi là lòng mong chúng sinh thoát khổ. Theo Trung bộ 62, tu tập tâm bi thì sự tàn hại được bỏ. Bi khác với buồn rầu: điểm chính là có mặt với nỗi khổ của người khác và mong họ hết khổ."
+        ],
+        "e": "Bạn ngồi lắng nghe người đang khóc, không vội khuyên bảo.",
+        "r": [
+         17,
+         18,
+         40,
+         44
+        ]
+       },
+       {
+        "k": "hy",
+        "t": "Hỷ",
+        "o": "Pali: muditā; Hán: 喜 (xǐ)",
+        "s": "Vui với niềm vui và điều tốt của người khác.",
+        "d": [
+         "Hỷ là vui theo hạnh phúc và phẩm chất tốt của người khác, không ganh tị. Theo Trung bộ 62, tu tập tâm hỷ thì sự bất mãn, chán chường được bỏ. Chữ này thường được dịch là \"tùy hỷ\" khi nói về việc vui cùng người khác."
+        ],
+        "e": "Đồng nghiệp được thăng chức và bạn thật lòng mừng cho họ.",
+        "r": [
+         17,
+         18,
+         40,
+         44
+        ]
+       },
+       {
+        "k": "xa",
+        "t": "Xả",
+        "o": "Pali: upekkhā; Hán: 捨 (shě)",
+        "s": "Tâm quân bình, không thiên vị yêu ghét.",
+        "d": [
+         "Xả là nhìn mọi loài bình đẳng, không bị yêu ghét kéo đi. Theo Trung bộ 62, tu tập tâm xả thì sự chống đối, khó chịu được bỏ. Xả không phải là thờ ơ: nó giúp ba tâm kia mở rộng đều cho mọi người."
+        ],
+        "e": "Trọng tài thổi phạt đúng luật, kể cả với đội mình yêu thích.",
+        "r": [
+         17,
+         18,
+         40,
+         44
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "k": "sau-ba-la-mat",
+    "t": "Sáu ba-la-mật (Đại thừa)",
+    "o": "Sanskrit: pāramitā; Hán: 六波羅蜜 (liù bōluómì)",
+    "s": "Sáu phẩm chất của con đường Bồ-tát trong Đại thừa.",
+    "d": [
+     "Đây là danh sách của Đại thừa. Con đường Bồ-tát hướng tới thành Phật để giúp mọi loài được sắp xếp theo sáu phẩm chất này. Chữ ba-la-mật thường được giải thích là \"sang bờ bên kia\".",
+     "Nguyên thủy có danh sách mười pāramī trong Buddhavaṃsa, gồm cả xuất ly, chân thật, quyết định, từ và xả. Vì vậy không nên nhầm hai danh sách. Phần giải thích dưới đây dựa nhiều vào Đại trí độ luận."
+    ],
+    "r": [
+     44,
+     38,
+     48
+    ],
+    "kids": [
+     {
+      "k": "bo-thi",
+      "t": "1. Bố thí",
+      "o": "Sanskrit: dāna-pāramitā; Hán: 檀波羅蜜 (tán bōluómì), 布施 (bùshī)",
+      "s": "Cho đi với tâm trong sạch, không mong đổi lại.",
+      "d": [
+       "Đại trí độ luận phân biệt cho đi trong sạch với cho đi vì danh tiếng, vì sợ hay vì muốn hơn người. Bố thí thành ba-la-mật khi không bám vào người cho, người nhận và cả món đồ đem cho."
+      ],
+      "e": "Bạn ủng hộ quỹ sách mà không cần ghi tên mình lên bảng.",
+      "r": [
+       33,
+       44
+      ]
+     },
+     {
+      "k": "tri-gioi",
+      "t": "2. Trì giới",
+      "o": "Sanskrit: śīla-pāramitā; Hán: 尸羅波羅蜜 (shīluó bōluómì), 持戒 (chíjiè)",
+      "s": "Giữ nếp sống lành, không làm hại.",
+      "d": [
+       "Đại trí độ luận giải thích chữ thi-la là ưa làm điều lành và không buông lung. Bộ luận kể tám điều về thân và lời, như không hại, không trộm, không nói dối, không uống rượu. Ở mức ba-la-mật, giới được giữ vì mọi loài."
+      ],
+      "e": "Bạn không vượt đèn đỏ dù đường vắng và không ai nhìn.",
+      "r": [
+       34,
+       44
+      ]
+     },
+     {
+      "k": "nhan-nhuc",
+      "t": "3. Nhẫn nhục",
+      "o": "Sanskrit: kṣānti-pāramitā; Hán: 羼提波羅蜜 (chàntí bōluómì), 忍辱 (rěnrǔ)",
+      "s": "Không nổi giận khi bị hại hay gặp khó.",
+      "d": [
+       "Đại trí độ luận chia hai loại: nhẫn đối với chúng sinh (bị mắng, bị đánh mà không sinh ác tâm) và nhẫn đối với pháp. Học giả hiện nay coi \"không nổi giận khi người khác gây khó\" là nghĩa chính của chữ kṣānti."
+      ],
+      "e": "Khách hàng to tiếng, bạn thở chậm lại và trả lời bình tĩnh.",
+      "r": [
+       35,
+       44
+      ]
+     },
+     {
+      "k": "tinh-tan",
+      "t": "4. Tinh tấn",
+      "o": "Sanskrit: vīrya-pāramitā; Hán: 毘梨耶波羅蜜 (pílíyé bōluómì), 精進 (jīngjìn)",
+      "s": "Bền bỉ, không lười mỏi trên con đường.",
+      "d": [
+       "Đại trí độ luận giải thích vì sao tinh tấn đứng thứ tư: bố thí, trì giới, nhẫn nhục nhiều người vẫn làm được, còn thiền định và trí tuệ thì cần sức cố gắng lớn. Bộ luận ví như đào giếng đã thấy đất ướt thì càng đào thêm."
+      ],
+      "e": "Học ngoại ngữ mỗi ngày mười lăm phút, kể cả hôm thấy lười.",
+      "r": [
+       36,
+       44
+      ]
+     },
+     {
+      "k": "thien-dinh",
+      "t": "5. Thiền định",
+      "o": "Sanskrit: dhyāna-pāramitā; Hán: 禪波羅蜜 (chán bōluómì), 禪定 (chándìng)",
+      "s": "Gom tâm lại, làm nền cho trí tuệ.",
+      "d": [
+       "Đại trí độ luận nói thiền định thâu gom tâm tán loạn: tâm nhẹ hơn lông hồng, khó giữ hơn khỉ. Muốn có trí tuệ trong sáng thì cần thiền định, như đèn đặt trong phòng kín gió mới soi rõ."
+      ],
+      "e": "Tắt hết thông báo rồi mới giải được bài toán khó.",
+      "r": [
+       36,
+       37,
+       44
+      ]
+     },
+     {
+      "k": "tri-tue",
+      "t": "6. Trí tuệ",
+      "o": "Sanskrit: prajñā-pāramitā; Hán: 般若波羅蜜 (bōrě bōluómì), 智慧 (zhìhuì)",
+      "s": "Thấy đúng bản chất của mọi sự, không bám chấp.",
+      "d": [
+       "Đại trí độ luận gọi đây là trí tuệ biết thực tướng của các pháp. Tâm kinh diễn đạt bằng câu \"sắc tức là không, không tức là sắc\". \"Không\" ở đây thường được hiểu là không có bản chất riêng cố định, chứ không phải là không có gì."
+      ],
+      "e": "Cầu vồng có thật để ngắm, nhưng không có \"vật cầu vồng\" để cầm.",
+      "r": [
+       38,
+       42,
+       44
+      ]
+     }
+    ]
+   },
+   {
+    "k": "cac-truyen-thong",
+    "t": "Các truyền thống lớn",
+    "o": "Pali: theravāda; Sanskrit: mahāyāna, vajrayāna; Hán: 大乘 (dàshèng)",
+    "s": "Ba truyền thống còn tồn tại tới ngày nay.",
+    "d": [
+     "Các học giả thường xếp những dòng Phật giáo còn lại ngày nay thành ba truyền thống: Nguyên thủy, Đại thừa và Kim cương thừa. Có người xem Kim cương thừa là một phần của Đại thừa. Khác biệt chính nằm ở kinh điển được công nhận, mục tiêu tu tập và phương pháp."
+    ],
+    "e": "Một gốc cây chia thành nhiều cành, mỗi cành mọc theo khí hậu nơi nó sống.",
+    "r": [
+     44,
+     49,
+     42
+    ],
+    "kids": [
+     {
+      "k": "nguyen-thuy",
+      "t": "Phật giáo Nguyên thủy",
+      "o": "Pali: theravāda (lời dạy của các bậc trưởng lão)",
+      "s": "Dựa trên kinh tạng Pali, mạnh ở Nam Á và Đông Nam Á.",
+      "d": [
+       "Truyền thống này là dòng chính ở Sri Lanka, Thái Lan, Campuchia, Myanmar và Lào. Nền tảng là kinh tạng Pali. Phần lớn người thực hành hướng tới quả A-la-hán, tức bậc không còn tái sinh. Truyền thống này không coi kinh Đại thừa là kinh điển."
+      ],
+      "r": [
+       44,
+       49
+      ]
+     },
+     {
+      "k": "dai-thua",
+      "t": "Phật giáo Đại thừa",
+      "o": "Sanskrit: mahāyāna; Hán: 大乘 (dàshèng), 摩訶衍 (móhēyǎn)",
+      "s": "Con đường Bồ-tát, phổ biến ở Đông Á và Việt Nam.",
+      "d": [
+       "Hình thành ở Ấn Độ, nay là dòng chính ở Trung Quốc, Nhật Bản, Hàn Quốc và Việt Nam. Đại thừa đề cao lý tưởng Bồ-tát và có thêm nhiều kinh riêng.",
+       "Thiền tông là dòng bản địa của Trung Quốc, phát triển từ thế kỷ 6 rồi lan sang các nước Đông Á. Tịnh độ dựa vào kinh như A Di Đà kinh, dạy trì giữ danh hiệu Phật A Di Đà với tâm chuyên nhất, nguyện sinh về cõi Cực lạc."
+      ],
+      "e": "Nhiều chùa ở Việt Nam vừa có tượng Phật A Di Đà vừa có giờ ngồi thiền.",
+      "r": [
+       44,
+       46,
+       43,
+       49,
+       38,
+       42
+      ]
+     },
+     {
+      "k": "kim-cuong-thua",
+      "t": "Kim cương thừa (Mật tông)",
+      "o": "Sanskrit: vajrayāna",
+      "s": "Dòng có thêm mật điển, mạnh ở vùng Himalaya.",
+      "d": [
+       "Phổ biến ở Tây Tạng, Bhutan, Nepal và Mông Cổ; ở Nhật Bản có một số ít người theo. Truyền thống này vẫn học các kinh luận Đại thừa, và thêm các mật điển (tantra) cùng thực hành thần chú. Vì vậy nó còn được gọi là Mật giáo hay Chân ngôn thừa."
+      ],
+      "r": [
+       44,
+       49
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

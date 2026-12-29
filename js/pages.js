@@ -32,6 +32,7 @@
           <a class="card stat" href="#progress"><b>${Math.round(sec / 60)}′</b><span>đã học hôm nay</span></a>
           <a class="card stat" href="#saved"><b>${S.saved.length}</b><span>tin đã lưu</span></a>
         </div>
+        <h3 class="sec-h">🌳 Cây tư tưởng <small class="muted">· bấm từng nhánh để xem lời giải</small></h3>${A.treeLinks()}
         <div id="home-wx"></div>
         <h3 class="sec-h">📰 Tin nổi bật <a class="small" href="#news">Xem tất cả ›</a></h3>
         <div class="nlist" id="home-news"><div class="loading"><span></span> Đang tải tin…</div></div>
@@ -74,26 +75,49 @@
     };
     on.onclick = () => run(true); off.onclick = () => run(false);
   }
+  /* Nguyên tắc của trang này (góp ý người học: «đừng để số liệu nào vô nghĩa»): số nào cũng nói rõ nghĩa, bấm vào được, và dẫn tới một việc làm được ngay. Chưa có dữ liệu thì không vẽ thanh rỗng. */
+  const keyAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return dateKey(d); };
+  function advice(due, weak) {
+    const act = A.session.active, t = S.daily[dateKey()] || {};
+    if (act) return ['▶ Học tiếp buổi đang dở', `Đang ở phần «${A.session.resumeLabel()}». Làm nốt thì buổi học mới được chấm điểm.`, '#learn'];
+    if (due) return [`🔁 Ôn ${due} câu đến hạn`, `Khoảng ${Math.max(1, Math.round(due * 0.5))} phút. Đây là các câu bạn sắp quên.`, '#review'];
+    if (!A.session.doneToday()) return ['▶ Học buổi hôm nay', (t.sec || 0) >= 60 ? `Hôm nay đã học ${Math.round(t.sec / 60)} phút.` : 'Hôm nay chưa học phút nào.', '#today'];
+    if (weak) return [`📖 Đọc lại «${weak.title}»`, `Bài này bạn chỉ còn nhớ khoảng ${A.mastery(weak)}%.`, '#lesson/' + weak.id];
+    return ['📚 Đọc thêm một bài', 'Hôm nay đã học xong và không còn câu nào đến hạn.', '#lib'];
+  }
   A.pages.progress = {
     title: 'Tiến độ',
     render(view) {
-      const H = S.history, mins = Math.round(Object.values(S.daily).reduce((a, d) => a + (d.sec || 0), 0) / 60), cards = Object.values(S.cards);
-      const solid = cards.filter(c => (c.s || 0) >= 21).length, today = dayNum();
+      const H = S.history, today = dayNum(), cards = Object.entries(S.cards).filter(([k]) => { const [l, q] = k.split('#'); return D.byId[l]?.quiz[+q]; }).map(x => x[1]);
+      const asked = cards.filter(c => c.n), solid = asked.filter(c => c.s >= 21).length, due = A.dueCards(999).length;
+      const week = [...Array(7)].map((_, i) => { const k = keyAgo(6 - i), d = S.daily[k] || {}; return { k, m: Math.round((d.sec || 0) / 60), q: d.q || 0, ok: d.ok || 0 }; });
+      const wm = week.reduce((a, d) => a + d.m, 0), wq = week.reduce((a, d) => a + d.q, 0), wok = week.reduce((a, d) => a + d.ok, 0), days = week.filter(d => A.studied(d.k)).length, top = Math.max(50, ...week.map(d => d.m));
+      const learned = D.lessons.filter(L => S.lessons[L.id]), weakL = learned.map(L => [L, A.mastery(L)]).filter(x => x[1] != null && x[1] < 70).sort((a, b) => a[1] - b[1]);
       const fc = [...Array(7)].map((_, i) => cards.filter(c => i === 0 ? (c.due ?? 0) <= today : c.due === today + i).length), mx = Math.max(1, ...fc);
-      const avg = H.length ? Math.round(H.slice(-10).reduce((a, h) => a + h.overall, 0) / Math.min(10, H.length)) : 0;
-      view.innerHTML = `<div class="page-head"><h2>📈 Tiến độ</h2><p class="muted">Số đo thật: thời gian học, bài đã qua, và trí nhớ còn giữ được bao nhiêu.</p></div>
+      const [aT, aD, aH] = advice(due, weakL[0]?.[0]), sv = A.surveySummary(), started = DOMS.map(d => [d, A.domStat(d)]).filter(x => x[1].done), rest = DOMS.length - started.length;
+      const stat = (id, big, label, sub) => `<button type="button" class="card stat" data-st="${id}"><b>${big}</b><span>${label}</span><small>${sub} ›</small></button>`;
+      view.innerHTML = `<div class="page-head"><h2>📈 Tiến độ</h2><p class="muted">Bấm vào số nào cũng xem được nó nghĩa là gì và cần làm gì.</p></div>
+        <section class="card pad next-do"><small class="muted">NÊN LÀM NGAY</small><a class="btn big" href="${aH}">${esc(aT)}</a><p class="muted">${esc(aD)}</p></section>
         <div class="stats">
-          <div class="card stat"><b>🔥 ${A.streakAlive()}</b><span>ngày liên tiếp · kỷ lục ${Math.max(S.streak.best || 0, A.streakAlive())}</span></div>
-          <div class="card stat"><b>${H.length}</b><span>buổi học · TB 10 buổi gần nhất ${avg || '–'}</span></div>
-          <div class="card stat"><b>${mins >= 120 ? (mins / 60).toFixed(1) + ' giờ' : mins + '′'}</b><span>tổng thời gian học</span></div>
-          <div class="card stat"><b>${solid}<small>/${cards.length}</small></b><span>câu đã nhớ bền (≥ 3 tuần)</span></div>
+          ${stat('streak', `🔥 ${A.streakAlive()}`, 'ngày liên tiếp', A.studied(dateKey()) ? 'hôm nay đã tính' : 'hôm nay chưa tính')}
+          ${stat('time', wm + '′', '7 ngày qua', `${days}/7 ngày có học`)}
+          ${stat('learned', `${learned.length}<small>/${D.lessons.length}</small>`, 'bài đã học', weakL.length ? `${weakL.length} bài cần xem lại` : 'xem danh sách')}
+          ${stat('mem', asked.length ? `${solid}<small>/${asked.length}</small>` : '–', 'câu đã nhớ bền', wq ? `tuần này đúng ${Math.round(100 * wok / wq)}%` : 'chưa có câu nào tuần này')}
         </div>
+        <section class="card pad"><h3>Số phút học 7 ngày qua</h3>${wm ? `<div class="bars goal" style="--g:${50 / top}">${week.map((d, i) => `<div class="${d.m >= 50 ? 'full' : ''}"><b>${d.m || ''}</b><i style="height:${Math.round(d.m / top * 78)}%"></i><small>${i === 6 ? 'Nay' : WD[new Date(d.k + 'T00:00:00').getDay()].replace('Thứ ', '').replace('Chủ nhật', 'CN')}</small></div>`).join('')}</div><p class="small muted">Mục tiêu mỗi ngày 50 phút; cột xanh là ngày đã đạt. ${wm >= 350 ? 'Tuần này đã đủ 350 phút.' : `Tuần này còn thiếu ${350 - wm} phút.`}</p>` : '<p class="muted">7 ngày qua chưa có phút học nào. Học một buổi là biểu đồ có số ngay.</p>'}</section>
+        ${cards.length ? `<section class="card pad"><h3>Câu cần ôn trong 7 ngày tới</h3><div class="bars">${fc.map((n, i) => `<div><b>${n || ''}</b><i style="height:${Math.round(n / mx * 78)}%"></i><small>${i === 0 ? 'Nay' : i === 1 ? 'Mai' : '+' + i}</small></div>`).join('')}</div>${due ? `<div class="row"><a class="btn" href="#review">🔁 Ôn ${due} câu hôm nay</a></div>` : '<p class="small muted">Hôm nay không còn câu nào cần ôn.</p>'}</section>` : ''}
+        ${started.length ? `<section class="card pad"><h3>Lĩnh vực đang học</h3>${started.map(([d, st]) => `<a class="rbar dom" href="#lib/${d.id}"><span>${d.icon} ${esc(d.name)}</span><div><i style="width:${st.done / st.n * 100}%;background:${d.color}"></i></div><b>${st.done}/${st.n}</b></a>`).join('')}<p class="small muted">Thanh là số bài đã học. ${rest ? `<a href="#lib">Còn ${rest} lĩnh vực chưa bắt đầu ›</a>` : ''}</p></section>` : ''}
+        <section class="card pad"><h3>📝 Khảo sát sau buổi học</h3>${sv.n ? `<p>Hài lòng trung bình <b>${sv.avg.toFixed(1).replace('.', ',')}/5</b> · ${sv.n} phiếu. Thích: ${esc(sv.like)}. Chưa thích: ${esc(sv.dis)}.</p>` : ''}<p class="muted">${sv.left === 7 && sv.n ? 'Vừa đủ 7 phiếu: bản tổng hợp đã vào 💬 Lỗi.' : `Còn ${sv.left} phiếu nữa là đủ 7 để chỉnh bài học theo ý bạn.`} Phiếu hiện ở trang kết quả sau mỗi buổi.</p></section>
         <section class="card pad" id="pg-mail"></section>
-        <section class="card pad"><h3>28 ngày gần đây</h3><div class="dots wide">${dots(28)}</div><p class="small muted">Xanh: học xong một buổi. Vàng: có học (≥ 10 phút hoặc ≥ 10 câu). Xám: nghỉ.</p></section>
-        <section class="card pad"><h3>Câu đến hạn ôn trong 7 ngày tới</h3><div class="bars">${fc.map((n, i) => `<div><i style="height:${Math.round(n / mx * 100)}%"></i><b>${n}</b><small>${i === 0 ? 'Nay' : i === 1 ? 'Mai' : '+' + i}</small></div>`).join('')}</div></section>
-        <section class="card pad"><h3>13 lĩnh vực</h3>${DOMS.map(d => { const st = A.domStat(d); return `<a class="rbar dom" href="#lib/${d.id}"><span>${d.icon} ${esc(d.name)}</span><div><i style="width:${st.n ? st.done / st.n * 100 : 0}%;background:${d.color}"></i></div><b>${st.done}/${st.n}</b></a>`; }).join('')}<p class="small muted">Thanh: số bài đã học trong lĩnh vực.</p></section>
-        <section class="card pad"><h3>Lịch sử buổi học</h3>${H.length ? `<div class="tbl"><table class="hist"><tr><th>Ngày</th><th>Điểm</th><th>Phút</th><th>Bài</th></tr>${[...H].reverse().slice(0, 40).map(h => `<tr data-h="${esc(h.id)}"><td>${esc(h.date.split('-').reverse().slice(0, 2).join('/'))}</td><td><b class="${h.overall >= 85 ? 'good' : h.overall >= 70 ? '' : 'bad'}">${h.overall}</b></td><td>${h.min}</td><td class="small">${h.ids.map(id => D.byId[id] ? DOM[D.byId[id].dom].icon : '').join(' ')} ${esc(h.ids.map(id => D.byId[id]?.title).filter(Boolean)[0] || '')}…</td></tr>`).join('')}</table></div>` : '<p class="muted">Chưa có buổi học nào. Bắt đầu ở trang Hôm nay.</p>'}</section>`;
-      $$('[data-h]').forEach(r => r.onclick = () => A.go('report', r.dataset.h));
+        ${H.length ? `<section class="card pad"><h3>Lịch sử buổi học</h3><div class="tbl"><table class="hist"><tr><th>Ngày</th><th>Điểm</th><th>Phút</th><th>Bài</th></tr>${[...H].reverse().slice(0, 40).map(h => `<tr data-h="${esc(h.id)}"><td>${esc(h.date.split('-').reverse().slice(0, 2).join('/'))}</td><td><b class="${h.overall >= 85 ? 'good' : h.overall >= 70 ? '' : 'bad'}">${h.overall}</b></td><td>${h.min}</td><td class="small">${h.ids.map(id => D.byId[id] ? DOM[D.byId[id].dom].icon : '').join(' ')} ${esc(h.ids.map(id => D.byId[id]?.title).filter(Boolean)[0] || '')}</td></tr>`).join('')}</table></div></section>` : ''}`;
+      $$('[data-h]').forEach(x => x.onclick = () => A.go('report', x.dataset.h));
+      const INFO = {
+        streak() { const t = S.daily[dateKey()] || {}, m = Math.floor((t.sec || 0) / 60), a = t.acts || 0; A.modal(`<h2>🔥 Chuỗi ${A.streakAlive()} ngày</h2><p>Kỷ lục: ${Math.max(S.streak.best || 0, A.streakAlive())} ngày.</p><p>${A.studied(dateKey()) ? '✅ Hôm nay đã được tính vào chuỗi.' : `Hôm nay chưa tính. Cần <b>thêm ${10 - m} phút học</b> hoặc <b>trả lời thêm ${10 - a} câu</b>.`}</p><h4>28 ngày gần đây</h4><div class="dots wide">${dots(28)}</div><p class="small muted">Xanh: xong một buổi. Vàng: có học (từ 10 phút hoặc 10 câu). Xám: nghỉ. Nghỉ trọn một ngày thì chuỗi về 0.</p>`); },
+        time() { const all = Math.round(Object.values(S.daily).reduce((a, d) => a + (d.sec || 0), 0) / 60); A.modal(`<h2>⏱ Thời gian học</h2><p>7 ngày qua: <b>${wm} phút</b>, có học ${days}/7 ngày. Từ trước tới nay: <b>${all} phút</b>, ${H.length} buổi hoàn thành.</p><p class="muted">Chỉ đếm lúc đang mở buổi học. Tạm dừng, chuyển ứng dụng hay đọc tin không tính.</p>${!H.length && all ? '<p class="tip">Bạn đã học nhưng chưa kết thúc buổi nào nên chưa có điểm. Bận thì bấm ✕ Thoát → «Kết thúc sớm và ghi kết quả».</p>' : ''}`); },
+        learned() { A.modal(`<h2>📚 Bài đã học</h2>${learned.length ? `${weakL.length ? `<h4>Nhớ dưới 70%, nên xem lại</h4><div class="col">${weakL.map(x => A.lrow(x[0])).join('')}</div>` : ''}<h4>Tất cả ${learned.length} bài</h4><div class="col">${learned.map(L => A.lrow(L)).join('')}</div>` : '<p class="muted">Chưa học bài nào.</p>'}`, 'wide'); $('#modal').addEventListener('click', e => { if (e.target.closest('a')) A.closeModal(); }); },
+        mem() { const wk = Object.entries(S.cards).filter(([, c]) => c.l).sort((a, b) => b[1].l - a[1].l).map(([k, c]) => { const [l, q] = k.split('#'), L = D.byId[l]; return L?.quiz[+q] && { L, q: L.quiz[+q], c }; }).filter(Boolean).slice(0, 10); A.modal(`<h2>🧠 Trí nhớ</h2><p><b>${solid}</b> trong ${asked.length} câu đã trả lời được coi là nhớ bền: app dự đoán sau 3 tuần không ôn bạn vẫn nhớ khoảng 90%.</p>${wq ? `<p>7 ngày qua: đúng ${wok}/${wq} câu.</p>` : ''}${wk.length ? `<h4>Các câu hay sai nhất</h4>${wk.map(w => `<div class="wq"><b>${esc(w.q.q)}</b><p class="good">✔ ${esc(w.q.o[w.q.a])}</p><p class="small muted">Sai ${w.c.l} lần · <a href="#lesson/${esc(w.L.id)}">${esc(w.L.title)}</a></p></div>`).join('')}` : ''}`, 'wide'); $('#modal').addEventListener('click', e => { if (e.target.closest('a')) A.closeModal(); }); },
+      };
+      $$('[data-st]').forEach(b => b.onclick = () => INFO[b.dataset.st]());
       mailCard($('#pg-mail'));
     },
   };

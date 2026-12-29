@@ -2,13 +2,15 @@
 
 Đọc [BRAIN.md](BRAIN.md) trước. Tệp này chỉ ghi trạng thái hiện tại và việc còn mở.
 
-## Trạng thái (2026-12-26)
+## Trạng thái (2026-12-29)
 
-- Phiên bản đang phát: **v3** tại https://kietdes.github.io/TongHopTinTuc/ (Pages đã bật, nguồn «GitHub Actions», 2026-12-26).
+- Phiên bản đang phát: **v4** tại https://kietdes.github.io/TongHopTinTuc/ (Pages đã bật, nguồn «GitHub Actions», 2026-12-26).
 - Kho: `KietDes/TongHopTinTuc`, nhánh `main`. GitHub Pages lấy nguồn từ **GitHub Actions** (quy trình `site.yml`).
 - 130 bài học (13 lĩnh vực × 10), 120 bài có video, 13 sơ đồ hệ thống; mọi tệp qua `validate_lessons.py`.
 - Người học đã bật đồng bộ; ghi chú lỗi nằm ở `trithuc.json` trong kho dữ liệu. 6 ghi chú đầu đã sửa ở v2.
 - Bảng tin tự chạy theo lịch 4 lần mỗi ngày.
+- Giọng đọc mp3 do quy trình «Lam giong doc bai hoc» làm, nằm trong bộ nhớ đệm của Actions (xem BRAIN, phiên 4).
+- Khi trong ghi chú có mục «TỔNG HỢP 7 KHẢO SÁT»: đọc và chỉnh bài học theo đó.
 
 ## Chưa kiểm được với dịch vụ thật
 

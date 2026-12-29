@@ -351,3 +351,34 @@ html.locked,html.locked body{overflow:hidden}
 .vid-sub span{color:var(--muted);font-weight:600}
 .vid-sub button{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-weight:600;cursor:pointer;min-height:36px}
 .vid-sub button.on{background:var(--pri);border-color:var(--pri);color:#fff}
+
+/* v4: thanh giọng đọc */
+.vo{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0;position:relative}
+.vo-ctl,.vo-bar{display:none}.vo.live .vo-ctl{display:inline-flex;gap:4px}.vo.live .vo-bar{display:block}
+.vo-ctl button,.vo-rate button{border:1px solid var(--line);background:var(--paper);border-radius:10px;min-height:36px;min-width:40px;padding:4px 10px;font-weight:600;font-size:.88rem}
+.vo-rate{display:inline-flex;align-items:center;gap:6px}.vo-rate b{min-width:44px;text-align:center;font-variant-numeric:tabular-nums}
+.vo-bar{flex:1 0 100%;height:6px;border-radius:6px;background:var(--line);overflow:hidden}.vo-bar i{display:block;height:100%;width:0;background:var(--pri)}
+.mini-vo{display:inline-flex;margin:0}.mini-vo button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:4px 12px;min-height:34px;font-size:.86rem;font-weight:600;white-space:nowrap}.mini-vo button.on{background:var(--pri);color:#fff}
+.n-act{flex-wrap:wrap}.brief{margin:10px 0}
+/* v4: ví dụ, cô đọng, vận dụng, kiểu học */
+.ex-box{background:color-mix(in srgb,var(--teal) 10%,var(--paper));border:1px solid color-mix(in srgb,var(--teal) 35%,var(--line));border-radius:14px;padding:12px 16px;margin:14px 0}.ex-box h3{margin-top:.1em}
+.ex-map{width:100%;border-collapse:collapse;font-size:.92rem}.ex-map th{text-align:left;color:var(--muted);font-size:.82rem}.ex-map td,.ex-map th{padding:7px 8px;border-top:1px solid var(--line);vertical-align:top;width:50%}
+.use-box{margin:18px 0}.use-box div{border-left:4px solid var(--pri);padding:2px 0 2px 14px;margin:12px 0}.use-box p{margin:.2em 0}
+.core-box{font-size:1.08rem;background:var(--soft);border-radius:12px;padding:12px 16px}
+.mode{display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:14px;padding:10px 14px;margin-bottom:14px}.mode>span:nth-child(2){flex:1}.mode b,.mode small{display:block}.mode small{color:var(--muted)}.mode-ic{font-size:1.6rem}
+.kh-bar{margin:14px 0}
+.mt-g{display:grid;grid-template-columns:2fr 3fr;gap:10px}.mt-g>div{display:flex;flex-direction:column;gap:8px}
+.mt-g button{text-align:left;border:2px solid var(--line);background:var(--paper);border-radius:12px;padding:10px 12px;min-height:48px;font-size:.94rem;line-height:1.4;overflow-wrap:anywhere}
+.mt-g button.on{border-color:var(--pri);background:var(--soft)}.mt-g button.ok{border-color:var(--good);opacity:.65}.mt-g button.no{border-color:var(--bad)}.mt-msg{min-height:1.5em;font-weight:600}
+/* v4: cây tư tưởng */
+.tr-links{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 14px}.tr-links a{padding:14px;margin:0;text-decoration:none;color:var(--ink)}.tr-links span{font-size:1.6rem}.tr-links b,.tr-links small{display:block}.tr-links small{color:var(--muted)}
+a.tab{text-decoration:none}
+.tree,.tree ul{list-style:none;margin:0;padding:0}.tree ul{margin-left:17px;padding-left:14px;border-left:2px solid var(--line)}
+.tr-n{display:flex;align-items:stretch;gap:6px;margin:6px 0}.tr-x,.tr-dot{width:36px;flex:none;display:grid;place-items:center}.tr-x{border:1px solid var(--line);background:var(--soft);border-radius:10px;font-weight:700;color:var(--pri)}.tr-dot{color:var(--muted)}
+.tr-t{flex:1;min-width:0;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:8px 12px;min-height:46px}.tr-t:hover{border-color:var(--pri)}.tr-t i{color:var(--muted);font-size:.84rem;margin-left:8px}.tr-t small{display:block;color:var(--muted)}
+.tr-n.d0 .tr-t{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff}.tr-n.d0 .tr-t i,.tr-n.d0 .tr-t small{color:#e6e6ff}.tr-n.d1 .tr-t{border-left:5px solid var(--pri)}.tr-n.seen .tr-t b::after{content:' ✓';color:var(--good)}.tr-n.d0.seen .tr-t b::after{color:#fff}
+/* v4: khảo sát, tiến độ */
+.sv{border:2px solid var(--acc);border-radius:14px;padding:6px 16px 16px;margin:16px 0}.sv textarea{width:100%;margin:12px 0}.sv-stars button{border:0;background:none;font-size:2.2rem;color:var(--acc);min-width:48px;min-height:52px;padding:0}
+button.stat{text-align:left;font:inherit;color:var(--ink);cursor:pointer}button.stat:hover{border-color:var(--pri)}button.stat>small{display:block;color:var(--pri);font-size:.8rem;margin-top:4px}
+.next-do .btn{display:flex;margin:8px 0;text-align:center}.bars .full i{background:var(--good)}
+@media(max-width:640px){.tr-links{grid-template-columns:1fr;gap:8px}.tr-links a{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;padding:10px 14px}.tr-links span{grid-row:1/3}.tree ul{margin-left:10px;padding-left:8px}.tr-x,.tr-dot{width:32px}.mode{flex-wrap:wrap}}

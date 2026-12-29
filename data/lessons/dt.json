@@ -178,7 +178,48 @@
     "Tính đến lạm phát và chi phí khi so các khoản với nhau.",
     "Nhận ra tỷ lệ giữa các loại tài sản của mình là do chủ động chọn hay hình thành ngẫu nhiên."
    ]
-  }
+  },
+  "core": "Lợi nhuận đến từ dòng tiền tài sản trả ra và từ thay đổi giá. Phần trông đợi cao hơn là tiền công của việc chịu bấp bênh, không phải lời hứa.",
+  "ex": {
+   "t": "Quầy nước cam của anh Tuấn",
+   "p": [
+    "Anh Tuấn mở quầy nước cam và cần tiền mua máy ép. Chị Hoa cho anh mượn 100 nghìn. Anh hứa cuối hè trả đủ, thêm 5 nghìn, dù quầy đắt hay ế. Bạn Khôi thì góp 100 nghìn và nhận một phần tiền lời còn lại, sau khi anh đã trả tiền cam và trả chị Hoa.",
+    "Hè nắng to, quầy đông. Chị Hoa vẫn nhận 105. Khôi nhận tới 140. Nếu hè mưa suốt, chị Hoa gần như chắc chắn được trả trước, còn Khôi có thể chẳng còn gì.",
+    "Vì chịu phần bấp bênh nên Khôi mới đòi cơ hội được nhiều hơn. Nếu cả hai chỉ mong được 5 nghìn như nhau, chẳng ai chịu đứng chỗ của Khôi. Còn ai hứa «được 140 mà chắc chắn như chị Hoa» thì nên hỏi lại thật kỹ."
+   ],
+   "map": [
+    [
+     "Chị Hoa cho mượn, biết trước 105",
+     "Trái phiếu, tiền gửi"
+    ],
+    [
+     "Khôi nhận phần còn lại",
+     "Cổ phiếu"
+    ],
+    [
+     "Khôi đòi cơ hội được nhiều hơn",
+     "Phần bù rủi ro"
+    ],
+    [
+     "Hứa 140 mà chắc chắn",
+     "Lời mời lãi cao, không rủi ro"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Đầu tư: trước một lời mời",
+    "d": "Hỏi đủ bốn câu và viết câu trả lời ra giấy: ai trả lợi nhuận, trả từ dòng tiền nào, mình gánh rủi ro gì, lạm phát và chi phí lấy đi bao nhiêu. Câu nào người mời né tránh thì dừng lại."
+   },
+   {
+    "w": "Kinh doanh: rủ người góp vốn",
+    "d": "Tách rõ người cho vay với người góp cổ phần khi nói chuyện. Ghi ai được trả trước, ai nhận phần còn lại và điều gì xảy ra nếu lỗ, để không ai góp vốn mà tưởng mình đang cho mượn có hẹn trả."
+   },
+   {
+    "w": "Truyền thông: soát quảng cáo tài chính",
+    "d": "Kiểm tra mỗi con số lãi có đi kèm rủi ro, giai đoạn và chi phí hay không trước khi đăng. Bỏ các cụm như «lãi cao, an toàn tuyệt đối», vì chúng mâu thuẫn với cách lợi nhuận được tạo ra."
+   }
+  ]
  },
  {
   "id": "dt-09",
@@ -366,7 +407,48 @@
     "Nêu được mức dao động hoặc mức sụt giảm lớn nhất đi kèm con số lợi nhuận đó.",
     "Phân biệt phần rủi ro riêng có thể phân tán với phần rủi ro chung phải chấp nhận."
    ]
-  }
+  },
+  "core": "Nhìn lãi kép, lạm phát và mức sụt giảm, đừng chỉ nhìn số bình quân. Theo CAPM, chỉ rủi ro chung mới được trả công, dù bằng chứng thực tế còn yếu.",
+  "ex": {
+   "t": "Kem, áo mưa và hôm cả chợ mất điện",
+   "p": [
+    "Bác Sáu bán kem: nắng thì lời to, mưa thì ế. Cô Bảy bán áo mưa: mưa thì lời to, nắng thì ế. Mỗi quầy lúc lên lúc xuống rất mạnh.",
+    "Hai nhà bàn nhau góp chung, chia đôi tiền lời. Từ đó nắng hay mưa cũng có tiền, đều đều. Chuyện nắng mưa riêng của từng quầy coi như hết đáng sợ, mà chẳng tốn đồng nào. Vì vậy sẽ không ai trả thêm tiền cho bác Sáu chỉ vì bác thích bán kem một mình cho hồi hộp.",
+    "Nhưng có hôm cả chợ mất điện, đóng cửa. Kem ế, áo mưa cũng ế. Góp chung thêm mười quầy nữa vẫn thế. Ai chịu nổi loại chuyện chung này mới có lý do đòi được trả công thêm."
+   ],
+   "map": [
+    [
+     "Nắng mưa của từng quầy",
+     "Rủi ro riêng, phân tán được"
+    ],
+    [
+     "Góp chung, chia đôi",
+     "Đa dạng hóa"
+    ],
+    [
+     "Cả chợ mất điện",
+     "Rủi ro chung của thị trường"
+    ],
+    [
+     "Đòi trả công cho chuyện chung",
+     "Phần bù rủi ro theo beta"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Đầu tư: đọc bảng thành tích",
+    "d": "Lấy số vốn cuối kỳ chia số vốn đầu kỳ rồi tự tính lãi kép, thay vì cộng phần trăm từng năm chia ra. Ghi thêm mức sụt giảm sâu nhất và con số đã trừ lạm phát, chi phí hay chưa."
+   },
+   {
+    "w": "Marketing: báo cáo tăng trưởng",
+    "d": "Kiểm tra câu «bình quân tăng 0%» bằng số thật: tháng này tăng 50%, tháng sau giảm 50% thì chỉ còn 75% so với ban đầu. Trình bày điểm đầu và điểm cuối cùng nhau để người nghe không hiểu lầm."
+   },
+   {
+    "w": "Kinh doanh: phân loại rủi ro",
+    "d": "Chia rủi ro của công ty thành hai cột: chuyện riêng như một khách lớn bỏ đi, và chuyện chung như cả ngành giảm cầu. Cột đầu xử lý bằng cách thêm nguồn khách; cột sau cần khoản dự phòng."
+   }
+  ]
  },
  {
   "id": "dt-01",
@@ -527,7 +609,48 @@
     "Nêu được ít nhất một dữ kiện cần tìm thêm: xác suất thua mốc an toàn, hoặc tỷ lệ đóng góp của nhóm đứng đầu.",
     "Thừa nhận giới hạn: nhóm thắng lớn chỉ thấy rõ sau khi sự việc đã xảy ra."
    ]
-  }
+  },
+  "core": "Cả thị trường cổ phiếu thắng nhờ một nhóm rất nhỏ thắng lớn, còn đa số mã thua tài sản an toàn. Trung bình không nói lên số phận của một mã điển hình.",
+  "ex": {
+   "t": "Vườn một trăm cây ổi của ông ngoại",
+   "p": [
+    "Ông ngoại có 100 cây ổi con. Người hàng xóm bảo: «Đổi cho tôi, mỗi cây tôi đưa ông chắc chắn 10 trái.» Ông không đổi, ông trồng cả vườn.",
+    "Nhiều năm sau, đếm lại. Sáu mươi cây còi cọc, mỗi cây chỉ cho 2 trái, thua cả 10 trái chắc chắn. Ba mươi sáu cây cho 12 trái, nhỉnh hơn chút. Nhưng bốn cây lớn khổng lồ, mỗi cây 500 trái. Cả vườn được hơn 2.500 trái, trong khi đổi chỉ được 1.000.",
+    "Bé Su nói: «Vậy con chỉ cần trồng một cây là thắng!» Ông lắc đầu. Lấy đại một cây thì nhiều khả năng trúng cây còi. Mà lúc cây còn bé xíu, ông cũng không biết bốn cây nào sẽ thành khổng lồ."
+   ],
+   "map": [
+    [
+     "Mỗi cây đổi chắc chắn 10 trái",
+     "Tín phiếu kho bạc"
+    ],
+    [
+     "Sáu mươi cây thua 10 trái",
+     "Đa số cổ phiếu thua tín phiếu"
+    ],
+    [
+     "Bốn cây khổng lồ",
+     "Khoảng 4% công ty tạo giá trị ròng"
+    ],
+    [
+     "Lúc bé không biết cây nào",
+     "Nhóm thắng chỉ rõ khi đã xảy ra"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Truyền thông: kỳ vọng cho kênh",
+    "d": "Xem số trung vị bên cạnh số trung bình khi báo cáo lượt xem. Nếu vài video kéo cả kênh lên, nói rõ điều đó và lập kế hoạch theo video điển hình, đồng thời làm đủ nhiều để có cơ hội trúng."
+   },
+   {
+    "w": "Công nghệ: danh mục sản phẩm thử",
+    "d": "Chia nguồn lực cho nhiều thử nghiệm nhỏ khi kết quả của ngành lệch mạnh về vài sản phẩm lớn. Đặt trước tiêu chí dừng và tiêu chí nuôi tiếp, vì lúc đầu không ai biết chắc cái nào sẽ thắng."
+   },
+   {
+    "w": "Đầu tư: nghe câu «giữ lâu là thắng»",
+    "d": "Hỏi lại người nói đang nói về cả thị trường hay về một mã cụ thể. Khi xem danh mục ít mã, tìm xem kết quả có dựa vào một hai mã hay không trước khi kết luận về tài năng."
+   }
+  ]
  },
  {
   "id": "dt-02",
@@ -553,7 +676,7 @@
     "h": "Lập luận: phép cộng của Sharpe",
     "p": [
      "William Sharpe (1991) chia mọi nhà đầu tư trong một thị trường thành hai nhóm: nhóm thụ động nắm đúng tỷ trọng của thị trường, và nhóm chủ động gồm những người còn lại. Nhóm thụ động theo định nghĩa nhận đúng lợi nhuận thị trường. Vì thị trường là tổng của hai nhóm, **đồng vốn chủ động bình quân, trước chi phí, cũng phải nhận đúng lợi nhuận thị trường**. Chủ động tốn phí cao hơn, nên sau chi phí đồng vốn chủ động bình quân chắc chắn thua đồng vốn thụ động bình quân. [1]",
-     "Điểm tinh tế: kết luận này đúng trong mọi giai đoạn và không phụ thuộc năng lực. Người chủ động này thắng thì phải có người chủ động khác thua một lượng tương ứng. Nó không nói rằng không ai thắng; nó nói rằng nhóm thắng không thể là số đông tính theo vốn."
+     "Điểm tinh tế: kết luận này đúng trong mọi giai đoạn và không phụ thuộc năng lực. Người chủ động này thắng thì phải có người chủ động khác thua một lượng tương ứng. Nó không nói rằng không ai thắng; nó nói rằng tính theo vốn và trước phí, tổng phần thắng luôn bằng tổng phần thua, nên trung bình cả nhóm chỉ ngang thị trường; trừ phí đi thì trung bình phải thua."
     ]
    },
    {
@@ -705,7 +828,48 @@
     "Nêu được mốc so sánh phù hợp và hỏi liệu thành tích được quảng cáo đã trừ phí, đã tính quỹ đã đóng hay chưa.",
     "Nhận ra câu hỏi «ai ở phía bên kia giao dịch» khi kỳ vọng thắng thị trường."
    ]
-  }
+  },
+  "core": "Gộp lại, nhóm chủ động nhận đúng kết quả thị trường trước phí, nên sau phí phải thua nhóm thụ động. Vẫn có người thắng, nhưng phần họ hơn là phần người khác thua.",
+  "ex": {
+   "t": "Hai mươi bạn và rổ kẹo của cô giáo",
+   "p": [
+    "Cô đưa lớp một rổ 200 viên kẹo cho 20 bạn, tính ra mỗi bạn 10 viên. Nhóm Lá gồm mười bạn nhận luôn 10 viên rồi ngồi chơi.",
+    "Nhóm Hoa cũng mười bạn, cũng được chia tổng cộng 100 viên. Nhưng các bạn muốn nhiều hơn nên oẳn tù tì ăn kẹo của nhau. Mỗi bạn phải trả 1 viên cho trọng tài.",
+    "Cuối buổi, bạn Quân thắng to, có 18 viên. Ai cũng trầm trồ. Nhưng kẹo của Quân là lấy từ các bạn khác trong nhóm. Đếm cả nhóm Hoa chỉ còn 90 viên, bình quân 9. Nhóm Lá vẫn 10. Dù các bạn nhóm Hoa có ra tay giỏi đến đâu, số kẹo trong nhóm cũng không tự sinh thêm."
+   ],
+   "map": [
+    [
+     "Nhóm Lá nhận đúng 10 viên",
+     "Nhà đầu tư thụ động"
+    ],
+    [
+     "Nhóm Hoa chơi ăn kẹo của nhau",
+     "Nhà đầu tư chủ động"
+    ],
+    [
+     "1 viên cho trọng tài",
+     "Phí quản lý và giao dịch"
+    ],
+    [
+     "Quân có 18 viên",
+     "Có người thắng, bù bởi người thua"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Đầu tư: đọc bảng xếp hạng quỹ",
+    "d": "Tìm hai thông tin trước khi tin bảng: đã trừ phí chưa và có tính cả quỹ đã đóng cửa không. Thiếu một trong hai, bảng sẽ đẹp hơn sự thật, vì phần xấu đã bị bỏ ra ngoài."
+   },
+   {
+    "w": "Tài chính cá nhân: tính phí",
+    "d": "Nhân dồn mức phí mỗi năm qua số năm dự định giữ, thay vì nhìn một con số nhỏ. Với lãi giả định 7% trong 30 năm, mất thêm 1,5 điểm mỗi năm làm số tiền cuối kỳ hụt khoảng một phần ba."
+   },
+   {
+    "w": "Marketing: cuộc đua giành khách",
+    "d": "Áp phép cộng này khi cả ngành cùng tăng tiền quảng cáo trong một thị trường không lớn thêm. Khách bạn giành được là khách nơi khác mất, còn chi phí thì mọi người đều trả. Hãy tìm cách mở thêm nhu cầu mới."
+   }
+  ]
  },
  {
   "id": "dt-10",
@@ -884,7 +1048,48 @@
     "Chỉ ra giả định nào (tăng trưởng, tỷ suất chiết khấu) chi phối kết quả định giá và thử xê dịch nó.",
     "Thừa nhận thông tin công khai nhiều khả năng đã được phản ánh, và nêu giới hạn của chính lập luận thị trường hiệu quả."
    ]
-  }
+  },
+  "core": "Giá trị là dòng tiền tương lai quy về hôm nay và rất nhạy với giả định. Giá thường đã chứa điều mọi người biết, nên chủ yếu bất ngờ mới làm giá đổi.",
+  "ex": {
+   "t": "Con gà mái đẻ giỏi nhất làng",
+   "p": [
+    "Con gà mái đáng giá bao nhiêu? Bác Thìn bảo: hãy đếm số trứng nó sẽ đẻ từ nay về sau. Trứng có ngay tuần này quý hơn trứng của năm tới, vì phải chờ lâu, lỡ gà bệnh thì mất.",
+    "Trong làng có con gà Mơ, ai cũng biết nó đẻ giỏi. Vì ai cũng biết, giá của nó đã cao gấp đôi gà thường. Bạn Tí mua gà Mơ. Quả nhiên nó đẻ rất đều, nhưng Tí bán lại chẳng lời thêm. Tin tốt đó đã nằm trong giá từ trước.",
+    "Rồi một hôm, gà Mơ bỗng đẻ trứng hai lòng đỏ, không ai ngờ. Sáng đó giá nó nhảy vọt. Còn nếu nó chỉ đẻ ít hơn mọi người mong một chút, giá lại rớt, dù nó vẫn là gà giỏi."
+   ],
+   "map": [
+    [
+     "Đếm trứng từ nay về sau",
+     "Dòng tiền tương lai"
+    ],
+    [
+     "Trứng năm tới kém quý hơn",
+     "Chiết khấu về hiện tại"
+    ],
+    [
+     "Ai cũng biết nên giá đã cao",
+     "Giá phản ánh thông tin sẵn có"
+    ],
+    [
+     "Trứng hai lòng đỏ không ai ngờ",
+     "Chỉ tin bất ngờ làm giá đổi"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Đầu tư: công ty tốt, giá giảm",
+    "d": "Tách hai câu khi đọc tin lãi tăng: lãi tăng bao nhiêu, và mọi người đã trông đợi bao nhiêu. Giá phản ứng với khoảng chênh giữa hai số, nên tin tốt vẫn có thể đi cùng giá giảm."
+   },
+   {
+    "w": "Kinh doanh: định giá một dự án",
+    "d": "Đổi giả định tăng trưởng và tỷ suất chiết khấu lên xuống một điểm phần trăm, rồi ghi cả khoảng kết quả. Trình bày một khoảng thay vì một con số, để người duyệt thấy phần nào là phỏng đoán."
+   },
+   {
+    "w": "Giao tiếp: quản lý kỳ vọng",
+    "d": "Nói trước mức kết quả thực tế có thể đạt khi hứa với sếp hoặc khách. Người nghe đánh giá theo phần lệch so với điều họ chờ, nên lời hứa quá đẹp khiến kết quả tốt vẫn thành thất vọng."
+   }
+  ]
  },
  {
   "id": "dt-05",
@@ -1059,7 +1264,48 @@
     "Phân biệt rủi ro riêng (có thể phân tán) với rủi ro chung (không phân tán được trong cùng loại tài sản).",
     "Nêu rằng tương quan đo lúc bình thường có thể thấp hơn tương quan lúc khủng hoảng."
    ]
-  }
+  },
+  "core": "Nắm nhiều thứ không cùng lên xuống giúp giảm rủi ro riêng, nhưng rủi ro chung vẫn còn. Khi khủng hoảng, mọi thứ dễ giảm cùng nhau nên lớp bảo vệ mỏng đi.",
+  "ex": {
+   "t": "Bốn ao cá của nhà Tèo và trận lụt",
+   "p": [
+    "Nhà Tèo có một ao cá lớn. Năm nọ cá bị bệnh, chết cả ao. Bố bèn chia thành bốn ao nhỏ ở bốn góc ruộng. Từ đó ao này bệnh thì còn ba ao kia. Năm nào nhà cũng có cá ăn, chẳng tốn thêm bao nhiêu.",
+    "Bố khoe: «Bốn ao rồi, khỏi lo!» Nhưng đến mùa lụt, nước sông tràn lên. Bốn ao thành một biển nước, cá trôi đi gần hết. Ngày thường các ao chẳng liên quan gì nhau, đúng lúc xấu nhất chúng lại dính vào nhau.",
+    "Bốn ao vẫn hơn một ao, vì bệnh cá xảy ra nhiều hơn lụt. Nhưng để chống lụt, đào thêm mười ao cạnh sông không giúp mấy. Bố nuôi thêm gà trên gò cao."
+   ],
+   "map": [
+    [
+     "Một ao bệnh, ba ao còn",
+     "Rủi ro riêng được phân tán"
+    ],
+    [
+     "Lụt nối bốn ao thành một",
+     "Tương quan tăng khi thị trường giảm"
+    ],
+    [
+     "Đào thêm mười ao cạnh sông",
+     "Thêm tên nhưng cùng nguồn rủi ro"
+    ],
+    [
+     "Nuôi gà trên gò cao",
+     "Đa dạng nguồn rủi ro thật"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: nguồn khách hàng",
+    "d": "Ghi cạnh mỗi khách lớn yếu tố khiến họ ngừng mua. Nếu năm khách cùng một ngành và cùng phụ thuộc lãi suất, coi họ như một khách. Tìm thêm nhóm khách bị ảnh hưởng bởi chuyện khác."
+   },
+   {
+    "w": "Truyền thông: đừng dựa một nền tảng",
+    "d": "Kiểm tra các kênh của bạn có cùng sống nhờ một thuật toán hoặc một tài khoản không. Xây thêm một kênh tiếp cận trực tiếp như danh sách thư, vì ba trang trên cùng nền tảng có thể tắt cùng lúc."
+   },
+   {
+    "w": "Đầu tư: soi danh mục",
+    "d": "Gom các khoản đang nắm theo nguồn rủi ro như tín dụng, lãi suất, bất động sản, thay vì đếm số tên. Tự hỏi trong một năm rất xấu, bao nhiêu khoản sẽ giảm cùng nhau, và mình chịu được mức đó không."
+   }
+  ]
  },
  {
   "id": "dt-03",
@@ -1236,7 +1482,48 @@
     "Đặt lại quyết định bằng câu hỏi «nếu bắt đầu từ hôm nay thì có chọn không».",
     "Nêu được một cách đo khách quan: so kết quả ròng với một mốc so sánh trong cùng giai đoạn."
    ]
-  }
+  },
+  "core": "Giao dịch nhiều làm chi phí ăn mất lãi. Ta còn hay bán sớm món đang lời, giữ mãi món đang lỗ vì cứ nhìn vào giá đã mua.",
+  "ex": {
+   "t": "Hai anh em ở phiên chợ đổi đồ chơi",
+   "p": [
+    "Ở chợ đổi đồ chơi, mỗi lần đổi phải trả 1 nghìn cho người giữ bàn. Bin đổi hai lần cả ngày. Anh Bon đổi ba mươi lần, lúc nào cũng tin mình tinh mắt. Đồ của hai anh em cuối ngày tốt như nhau. Nhưng Bon mất 30 nghìn tiền bàn, Bin chỉ mất 2 nghìn.",
+    "Bon còn một tật nữa. Bon có con quay mua 10 nghìn, giờ đáng 15. Bon bán liền để khoe: «Lời rồi nhé!» Còn chiếc xe hỏng mua 20 nghìn, giờ đáng 8, Bon nhất định giữ: «Bán là lỗ!»",
+    "Bin hỏi: «Nếu hôm nay chưa có chiếc xe, anh có bỏ 8 nghìn mua nó không?» Bon nghĩ một lúc rồi lắc đầu. Bon hiểu giá 20 nghìn đã là chuyện cũ."
+   ],
+   "map": [
+    [
+     "1 nghìn mỗi lần đổi",
+     "Chi phí giao dịch"
+    ],
+    [
+     "Tin mình tinh mắt, đổi ba mươi lần",
+     "Tự tin thái quá"
+    ],
+    [
+     "Bán con quay, ôm xe hỏng",
+     "Hiệu ứng ngược vị thế"
+    ],
+    [
+     "Giá 20 nghìn đã là chuyện cũ",
+     "Giá mua chỉ là điểm mốc tâm lý"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Đầu tư: xem lại sổ giao dịch",
+    "d": "Cộng toàn bộ phí và chênh lệch mua bán của một năm, chia cho số vốn. Sau đó đếm số lần bán khi lời và khi lỗ để biết mình có bán vội món lời, giữ mãi món lỗ hay không."
+   },
+   {
+    "w": "Kinh doanh: dừng một dự án",
+    "d": "Hỏi nhóm: nếu hôm nay chưa bỏ đồng nào, ta có bắt đầu dự án này không? Câu trả lời dựa vào triển vọng từ nay về sau. Tiền đã chi chỉ ghi để rút kinh nghiệm, không dùng làm lý do đi tiếp."
+   },
+   {
+    "w": "Tâm lý: chống ngứa tay",
+    "d": "Viết lý do và điều kiện thay đổi trước mỗi quyết định, rồi chờ một ngày mới làm. Nếu lý do chỉ là thấy bứt rứt hoặc muốn chứng minh mình đúng, bỏ qua và ghi lại lần đó."
+   }
+  ]
  },
  {
   "id": "dt-04",
@@ -1406,7 +1693,48 @@
     "Biết dùng tỷ suất hoàn vốn nội bộ theo ngày thay vì chia lãi cho tổng tiền nộp.",
     "Tự xét dòng tiền của mình vào theo lịch hay theo diễn biến giá, và nêu giới hạn của cách diễn giải «lỗi hành vi»."
    ]
-  }
+  },
+  "core": "Kết quả của quỹ và của người góp vốn là hai số khác nhau, vì tiền vào ra lúc nào làm thay đổi kết quả. Khoảng cách này không hẳn đều do lỗi hành vi.",
+  "ex": {
+   "t": "Vụ khoai tốt và vụ khoai mất mùa",
+   "p": [
+    "Năm đầu, cả xóm góp cho bác Ba 10 củ khoai giống. Trúng mùa! 10 củ thành 15 củ. Tin lan khắp nơi, ai cũng muốn góp. Bác giữ 15 củ ấy và nhận thêm 85 củ nữa, trồng cả thảy 100 củ.",
+    "Năm sau sâu ăn, 100 củ chỉ còn 80. Bác Ba nói: «Ai góp 1 củ từ đầu, nay được 1,2 củ. Ruộng của tôi vẫn có lời!» Bác nói đúng.",
+    "Nhưng cả xóm đã góp tổng cộng 95 củ, giờ chỉ còn 80. Cả xóm lỗ 15 củ, cũng đúng luôn. Không ai nói dối. Chỉ là năm tốt thì ruộng có ít khoai, năm xấu lại có rất nhiều khoai. Muốn biết mình lời hay lỗ, mỗi nhà phải tính theo số củ của chính nhà mình."
+   ],
+   "map": [
+    [
+     "1 củ từ đầu thành 1,2 củ",
+     "Lợi nhuận theo thời gian"
+    ],
+    [
+     "Góp 95, còn 80",
+     "Lợi nhuận theo dòng tiền"
+    ],
+    [
+     "Góp ồ ạt sau vụ trúng mùa",
+     "Tiền đổ vào sau khi giá tăng"
+    ],
+    [
+     "Tính theo củ của nhà mình",
+     "Tỷ suất hoàn vốn nội bộ"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Tài chính cá nhân: kết quả thật",
+    "d": "Liệt kê ngày và số tiền từng lần nộp, rút cùng giá trị hiện tại, rồi dùng hàm tính tỷ suất hoàn vốn nội bộ trong bảng tính. So với số quỹ công bố và ghi nhận khoảng chênh, chưa vội đổ lỗi cho mình."
+   },
+   {
+    "w": "Marketing: đo một kênh quảng cáo",
+    "d": "Tính kết quả theo số tiền thật chi mỗi tháng, không lấy trung bình các tháng như nhau. Tháng thử nghiệm nhỏ có thể rất đẹp, nhưng phần lớn ngân sách lại nằm ở tháng sau đó."
+   },
+   {
+    "w": "Truyền thông: dẫn số lợi nhuận",
+    "d": "Ghi rõ đó là kết quả của quỹ hay của người góp vốn khi viết bài. Nếu nêu khoảng chênh, thêm một câu rằng một phần do cách tiền vào dần theo lương, không phải mọi người đều chọn sai lúc."
+   }
+  ]
  },
  {
   "id": "dt-06",
@@ -1584,7 +1912,48 @@
     "Đếm số quan sát thật sự độc lập thay vì số điểm trên đồ thị.",
     "Tính đến chi phí của việc đúng nhưng sớm: phải chịu sai bao lâu trước khi chỉ báo ứng nghiệm."
    ]
-  }
+  },
+  "core": "Định giá cao thường đi trước lợi nhuận dài hạn thấp, nhưng không cho biết khi nào giá giảm. Dùng nó để chỉnh kỳ vọng, đừng dùng làm chuông báo mua bán.",
+  "ex": {
+   "t": "Cơn sốt con quay phát sáng",
+   "p": [
+    "Mọi năm, một con quay đổi được 5 viên kẹo. Năm nay cả trường mê con quay phát sáng, giá lên 20 viên. Bạn Minh ghi sổ giá mấy năm liền nên bảo: «Đắt quá rồi, sớm muộn cũng xuống.»",
+    "Tuần sau, giá lên 25 viên. Tháng sau, 40 viên. Các bạn trêu Minh là nhát. Minh vẫn thấy đắt, nhưng thú thật: «Mình không biết bao giờ nó xuống.»",
+    "Gần hết học kỳ, trò mới xuất hiện, con quay chỉ còn 6 viên. Minh nói đúng về lâu dài, nhưng nếu ai hỏi Minh ngày nào xuống thì Minh đã sai suốt mấy tháng. Vả lại, sổ của Minh mới có vài năm. Biết đâu con quay mới bền hơn thật, mức 5 viên ngày xưa không còn đúng nữa."
+   ],
+   "map": [
+    [
+     "Sổ ghi giá mấy năm liền",
+     "CAPE dùng bình quân mười năm"
+    ],
+    [
+     "20 viên còn lên 40 viên",
+     "Đắt có thể đắt thêm rất lâu"
+    ],
+    [
+     "Cuối cùng còn 6 viên",
+     "Định giá cao, lợi nhuận dài hạn thấp"
+    ],
+    [
+     "Mức 5 viên có thể đã đổi",
+     "Mức bình thường không cố định"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Đầu tư: đặt kỳ vọng",
+    "d": "Dùng mức định giá để thử một kịch bản lợi nhuận dài hạn thấp hơn quá khứ, rồi xem kế hoạch của bạn còn đủ không. Đừng lấy nó làm căn cứ đoán ngày thị trường quay đầu."
+   },
+   {
+    "w": "AI: nói về một cơn sốt",
+    "d": "Tách hai nhận định khi bình luận: giá hoặc kỳ vọng đang cao so với kết quả thật, và khi nào nó hạ. Nêu bằng chứng cho phần đầu, thừa nhận không biết phần sau, để không mất uy tín vì đoán sai ngày."
+   },
+   {
+    "w": "Tâm lý: khi khác đám đông",
+    "d": "Viết ra lý do bạn đứng ngoài và điều gì sẽ khiến bạn đổi ý. Khi bị trêu suốt nhiều tháng, đọc lại tờ giấy thay vì nhìn người khác. Nếu dữ kiện thật sự đổi thì sửa, không cố chấp."
+   }
+  ]
  },
  {
   "id": "dt-07",
@@ -1766,6 +2135,47 @@
     "Thừa nhận xác suất thành công là ước lượng có sai số và nêu cách giảm kích cỡ để bù cho sai số đó.",
     "Nhắc được giới hạn: mức ngại rủi ro mỗi người khác nhau nên không có một tỷ lệ đúng cho mọi người."
    ]
-  }
+  },
+  "core": "Khi kết quả nhân dồn, trò có lợi thế vẫn làm cháy túi nếu đặt quá tay. Một người chỉ sống một dòng thời gian, nên cỡ mỗi lần đặt quyết định sống còn.",
+  "ex": {
+   "t": "Hũ bi của Dũng và hũ bi của Thảo",
+   "p": [
+    "Trò tung đồng xu: ra ngửa, số bi đem ra tăng thêm một nửa. Ra sấp, mất bốn phần mười số bi đem ra. Nghe thì có lợi, vì thắng được nhiều hơn thua.",
+    "Dũng có 100 viên, lượt nào cũng đem ra hết. Ngửa: 150. Sấp: còn 90. Ngửa: 135. Sấp: còn 81. Thắng thua đều nhau mà hũ cứ vơi dần. Vài bạn gặp may ngửa liên tục thì giàu to, nên tính trung bình cả trường vẫn thấy lời. Nhưng hầu hết đều cạn hũ như Dũng.",
+    "Thảo cũng có 100 viên, nhưng mỗi lượt chỉ đem ra một phần năm. Ngửa: 110. Sấp: còn hơn 101. Hũ của Thảo lớn chậm mà lớn thật. Cùng một trò chơi, khác nhau ở chỗ đem ra bao nhiêu."
+   ],
+   "map": [
+    [
+     "Trung bình cả trường vẫn lời",
+     "Giá trị kỳ vọng dương"
+    ],
+    [
+     "Hũ của Dũng vơi dần",
+     "Tăng trưởng âm theo thời gian"
+    ],
+    [
+     "Chỉ đem ra một phần năm",
+     "Đặt cỡ nhỏ, theo tinh thần Kelly"
+    ],
+    [
+     "Vài bạn giàu to kéo trung bình",
+     "Quá trình không ergodic"
+    ]
+   ]
+  },
+  "use": [
+   {
+    "w": "Kinh doanh: thử hướng mới",
+    "d": "Đặt trước số tiền tối đa cho mỗi lần thử, sao cho thua liền năm lần vẫn đủ trả lương và tiền thuê. Ý tưởng hay đến mấy cũng không đáng dồn hết, vì phá sản là mất luôn các lượt sau."
+   },
+   {
+    "w": "Marketing: ngân sách thử nghiệm",
+    "d": "Chia ngân sách thành nhiều lần chạy nhỏ thay vì dồn vào một chiến dịch được đoán là chắc thắng. Tăng dần tiền cho cách đã có kết quả, và giảm ước tính lợi thế xuống vì ta hay đoán quá đẹp."
+   },
+   {
+    "w": "Tâm lý: sau khi vừa thua",
+    "d": "Đặt quy tắc cỡ từng lần quyết định trước khi bắt đầu và không đổi khi đang nóng ruột. Nếu thấy mình muốn gấp đôi để gỡ, nghỉ một ngày. Đó là lúc dễ đặt quá tay nhất."
+   }
+  ]
  }
 ]

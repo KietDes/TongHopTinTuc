@@ -1,0 +1,615 @@
+{
+ "id": "dao",
+ "t": "Đạo gia và Đạo giáo",
+ "ic": "☯️",
+ "sum": "Cây đi từ các ý chính của Lão Tử và Trang Tử đến Đạo giáo, tôn giáo hình thành từ cuối thời Hán. Bấm vào từng nút để đọc lời giải, nguyên ngữ chữ Hán và nguồn.",
+ "note": "Phần triết học theo nguyên văn Lão Tử (bản 81 chương) và Trang Tử (bản 33 thiên của Quách Tượng). Phần tôn giáo chủ yếu theo mục Religious Daoism của Stanford Encyclopedia of Philosophy, tức nguồn học thuật thứ cấp. Các dòng Chính Nhất, Toàn Chân, Nam tông và Bắc tông khác nhau về cách tu. Các mục dưỡng sinh, nội đan chỉ giới thiệu lịch sử tư tưởng, không phải hướng dẫn sức khỏe.",
+ "src": [
+  {
+   "c": "Lão Tử (Đạo Đức Kinh), bản hội hiệu, Wikisource tiếng Trung; số chương theo bản 81 chương",
+   "u": "https://zh.wikisource.org/wiki/老子_(匯校版)"
+  },
+  {
+   "c": "Trang Tử, nguyên văn chữ Hán, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/莊子"
+  },
+  {
+   "c": "Mục từ Laozi, Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/laozi/"
+  },
+  {
+   "c": "Mục từ Zhuangzi, Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/zhuangzi/"
+  },
+  {
+   "c": "Mục từ Religious Daoism, Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/daoism-religion/"
+  },
+  {
+   "c": "Mục từ Metaphysics in Chinese Philosophy, Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/chinese-metaphysics/"
+  },
+  {
+   "c": "Tư Mã Thiên, Sử ký, quyển 63 (truyện Lão Tử, Trang Tử, Thân Bất Hại, Hàn Phi), Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷063"
+  },
+  {
+   "c": "Hán thư, quyển 30, Nghệ văn chí, Wikisource tiếng Trung",
+   "u": "https://zh.wikisource.org/wiki/漢書_(維基文庫點校本)/卷030"
+  }
+ ],
+ "root": {
+  "k": "goc",
+  "t": "Đạo gia và Đạo giáo",
+  "o": "道家 · 道教 (Dàojiā · Dàojiào)",
+  "s": "Từ sách Lão Tử, Trang Tử đến một tôn giáo có kinh, thần và nghi lễ.",
+  "d": [
+   "Cây này có hai phần nên phân biệt. Phần đầu là tư tưởng trong hai sách cổ Lão Tử và Trang Tử, thường gọi là Đạo gia. Phần sau là Đạo giáo, tôn giáo có tổ chức xuất hiện từ cuối thời Hán.",
+   "Cách chia đôi này tiện cho người học nhưng không tuyệt đối. Nhiều học giả lưu ý rằng trong kinh sách của chính Đạo giáo, hai chữ Đạo gia và Đạo giáo gần như dùng thay nhau."
+  ],
+  "e": "Giống như phân biệt một cuốn sách triết học với cộng đồng tín ngưỡng về sau tôn cuốn sách ấy làm kinh.",
+  "r": [
+   5
+  ],
+  "kids": [
+   {
+    "k": "lao-tu",
+    "t": "Lão Tử: các ý chính",
+    "o": "老子 (Lǎozǐ)",
+    "s": "Các ý nền của sách Đạo Đức Kinh, 81 chương ngắn.",
+    "d": [
+     "Đạo Đức Kinh nói về Đạo, về Đức, và về cách sống, cách trị nước thuận theo Đạo. Sử ký kể rằng Lão Tử họ Lý, tên Nhĩ, làm quan giữ sách nhà Chu, viết hơn năm nghìn chữ rồi đi về phía tây.",
+     "Tiểu sử ấy có nhiều chỗ mang tính truyền thuyết. Giới nghiên cứu chưa thống nhất về tác giả và niên đại của sách."
+    ],
+    "r": [
+     1,
+     3,
+     7
+    ],
+    "kids": [
+     {
+      "k": "dao",
+      "t": "Đạo",
+      "o": "道 (dào)",
+      "s": "Con đường và nguồn gốc của muôn vật, không gọi tên trọn vẹn được.",
+      "d": [
+       "Chữ Đạo nghĩa gốc là con đường. Chương 25 tả một cái «hỗn thành», có trước trời đất, không biết tên nên tạm gọi là Đạo. Chương 1 nhắc rằng Đạo nói ra được thì không phải Đạo thường hằng.",
+       "Đạo không được tả như một vị thần ra lệnh: chương 34 nói nó nuôi muôn vật mà không làm chủ. Trang Tử nói Đạo «không đâu không có», ngay cả ở con kiến, viên ngói."
+      ],
+      "e": "Bản đồ chỉ đường nhưng không phải con đường. Lời nói về Đạo cũng vậy: gợi hướng đi, không thay được việc tự đi.",
+      "r": [
+       1,
+       2
+      ]
+     },
+     {
+      "k": "duc",
+      "t": "Đức",
+      "o": "德 (dé)",
+      "s": "Đạo thể hiện nơi từng vật, từng người.",
+      "d": [
+       "Chương 51 viết: Đạo sinh ra muôn vật, Đức nuôi dưỡng chúng. Có thể hiểu Đức là phần Đạo biểu hiện nơi mỗi vật, chứ không chỉ là đạo đức theo nghĩa giữ khuôn phép.",
+       "Chương 38 nói «thượng đức bất đức»: đức cao thì không khoe mình có đức, nhờ vậy mới thật có đức. «Huyền đức» là sinh ra mà không chiếm giữ, làm mà không cậy công, nuôi lớn mà không làm chủ."
+      ],
+      "e": "Người giúp bạn xong rồi quên, không nhắc lại để bạn mang ơn, gần với tinh thần «thượng đức bất đức».",
+      "r": [
+       1,
+       3
+      ]
+     },
+     {
+      "k": "vo-vi",
+      "t": "Vô vi",
+      "o": "無為 (wúwéi)",
+      "s": "Không gượng ép, không can thiệp thừa; không phải ngồi yên.",
+      "d": [
+       "Vô vi không có nghĩa là lười biếng. Chương 37 viết: Đạo thường không làm mà không gì không làm. Chương 64 nói người khôn giúp muôn vật được tự nhiên mà không dám làm quá.",
+       "Trong sách, vô vi còn là lời khuyên cho người cầm quyền: chương 57 cho rằng càng nhiều lệnh cấm dân càng nghèo. Vương Bật, người chú giải thế kỷ 3, hiểu vô vi thiên về việc không để ham muốn sai khiến."
+      ],
+      "e": "Người làm vườn tưới đủ nước rồi để cây tự lớn, không kéo ngọn cây lên cho nhanh.",
+      "r": [
+       1,
+       3
+      ]
+     },
+     {
+      "k": "tu-nhien",
+      "t": "Tự nhiên",
+      "o": "自然 (zìrán)",
+      "s": "Tự mình như thế, không do ai ép buộc.",
+      "d": [
+       "Trong Lão Tử, tự nhiên chưa phải là «thiên nhiên» theo nghĩa rừng núi. Hai chữ ấy nghĩa là «tự nó như vậy». Chương 25 viết: người theo đất, đất theo trời, trời theo Đạo, Đạo theo tự nhiên.",
+       "Câu cuối không đặt thêm một thứ cao hơn Đạo; cách hiểu phổ biến là Đạo vốn cứ như chính nó. Chương 17 tả người trị nước giỏi: việc xong, dân đều nói «chúng tôi tự mình như thế»."
+      ],
+      "e": "Trẻ con cười khi thấy vui, không cần ai dặn. Nụ cười ấy là tự nhiên.",
+      "r": [
+       1,
+       3
+      ]
+     },
+     {
+      "k": "tam-bao",
+      "t": "Tam bảo của Lão Tử",
+      "o": "三寶 (sānbǎo)",
+      "s": "Ba điều quý ở chương 67: từ, kiệm, không dám đứng trước thiên hạ.",
+      "d": [
+       "Chương 67 viết: «Ta có ba vật báu, nắm giữ và gìn lấy», rồi kể theo thứ tự: một là từ, hai là kiệm, ba là không dám đứng trước thiên hạ. Sách cảnh báo rằng bỏ gốc mà chỉ lấy ngọn, như bỏ từ mà đòi dũng, thì chết.",
+       "Đừng lẫn với «tam bảo» của Đạo giáo về sau là tinh, khí, thần."
+      ],
+      "r": [
+       1,
+       5
+      ],
+      "kids": [
+       {
+        "k": "tu",
+        "t": "Từ",
+        "o": "慈 (cí)",
+        "s": "Lòng thương; nhờ thương mà có dũng.",
+        "d": [
+         "Từ là lòng thương yêu, che chở. Lão Tử nói «từ nên có thể dũng»: can đảm thật bắt nguồn từ lòng thương, không từ tính hiếu thắng. Cùng chương còn viết rằng lấy lòng từ mà đánh thì thắng, mà giữ thì vững. Trong mạch văn này, từ đi trước, dũng theo sau."
+        ],
+        "e": "Người mẹ nhút nhát vẫn lao ra kéo con khỏi xe đang chạy tới.",
+        "r": [
+         1
+        ]
+       },
+       {
+        "k": "kiem",
+        "t": "Kiệm",
+        "o": "儉 (jiǎn)",
+        "s": "Dè sẻn, không phung phí; nhờ vậy mà rộng rãi được.",
+        "d": [
+         "Kiệm là biết dè sẻn, không tiêu phí của cải và sức lực. Lão Tử nói «kiệm nên có thể rộng»: có giữ lại thì mới có mà mở ra. Ý này gần với chương 59, nơi sách khuyên trị người, thờ trời không gì bằng chữ «sắc», tức là biết tiết chế, dành dụm."
+        ],
+        "e": "Nhà biết để dành thì khi hàng xóm gặp khó mới có cái để giúp.",
+        "r": [
+         1
+        ]
+       },
+       {
+        "k": "bat-cam-vi-tien",
+        "t": "Không dám đứng trước thiên hạ",
+        "o": "不敢為天下先 (bù gǎn wéi tiānxià xiān)",
+        "s": "Khiêm nhường, không tranh chỗ đứng đầu.",
+        "d": [
+         "Đây là điều quý thứ ba. Sách nói nhờ không dám đứng trước thiên hạ nên mới làm được người đứng đầu của muôn việc. Điều này nghe ngược đời nhưng nhất quán với chương 66: sông biển làm vua trăm khe suối vì chịu ở chỗ thấp hơn. Nó nói về thái độ khiêm nhường, không phải cấm làm điều mới."
+        ],
+        "e": "Trưởng nhóm nghe mọi người nói hết rồi mới nêu ý mình thường được nhóm tin theo.",
+        "r": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "k": "nhu-thang-cuong",
+      "t": "Nhu thắng cương",
+      "o": "柔弱勝剛強 (róuruò shèng gāngqiáng)",
+      "s": "Mềm yếu thắng cứng mạnh, như nước mòn đá.",
+      "d": [
+       "Chương 78 viết: dưới trời không gì mềm yếu hơn nước, mà đánh vào vật cứng mạnh thì không gì hơn được nó. Chương 36 nói gọn: mềm yếu thắng cứng mạnh.",
+       "Chương 76 đưa thêm hình ảnh: người và cây cỏ khi sống thì mềm, khi chết thì cứng khô. Nhu ở đây là dẻo dai, linh hoạt, không phải hèn nhát."
+      ],
+      "e": "Gió bão làm gãy cây to đứng cứng, còn bụi tre uốn theo gió rồi lại thẳng.",
+      "r": [
+       1
+      ]
+     },
+     {
+      "k": "phan-phuc",
+      "t": "Phản phục",
+      "o": "反 · 復 (fǎn · fù)",
+      "s": "Đạo vận hành bằng sự quay trở lại.",
+      "d": [
+       "Chương 40 viết: «Phản là cái động của Đạo». Chữ phản vừa có nghĩa là ngược lại, vừa có nghĩa là quay về. Sự vật đi tới cực điểm thì đổi chiều; chương 58 nói họa là chỗ phúc dựa vào, phúc là chỗ họa ẩn nấp.",
+       "Chương 16 nói về nghĩa quay về: muôn vật đông đúc rồi đều trở lại gốc của mình, trở lại gốc gọi là tĩnh."
+      ],
+      "e": "Trăng tròn rồi khuyết, khuyết rồi lại tròn. Lúc thuận lợi nên dè dặt, lúc khó khăn chưa nên tuyệt vọng.",
+      "r": [
+       1
+      ]
+     },
+     {
+      "k": "tri-tuc",
+      "t": "Tri túc",
+      "o": "知足 (zhīzú)",
+      "s": "Biết đủ thì thấy đủ.",
+      "d": [
+       "Chương 33 viết: «Người biết đủ là người giàu». Chương 44 nói biết đủ thì không bị nhục, biết dừng thì không gặp nguy, nhờ vậy lâu bền. Chương 46 cho rằng không họa nào lớn bằng không biết đủ.",
+       "Lời khuyên này nhắm vào lòng ham muốn không đáy. Trong chương 46, nó đi liền với cảnh chiến tranh, nên cũng có thể đọc như lời nhắc người cầm quyền."
+      ],
+      "e": "Điện thoại vẫn dùng tốt mà cứ bứt rứt vì có mẫu mới. Biết đủ là nhận ra mình không thiếu gì.",
+      "r": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "k": "am-duong-khi",
+    "t": "Âm dương và khí",
+    "o": "陰陽 · 氣 (yīnyáng · qì)",
+    "s": "Cách người xưa giải thích sự biến đổi của muôn vật.",
+    "d": [
+     "Âm dương và khí là vốn chung của tư tưởng Trung Hoa cổ, không riêng của Đạo gia. Sách Lão Tử chỉ nhắc âm dương một lần, ở chương 42: muôn vật cõng âm ôm dương, khí xung hòa làm nên sự hài hòa.",
+     "Về sau, các nhà chú giải thời Hán và Đạo giáo dùng hai khái niệm này nhiều hơn để nói về vũ trụ và thân người."
+    ],
+    "r": [
+     1,
+     3,
+     6
+    ],
+    "kids": [
+     {
+      "k": "am-duong",
+      "t": "Âm và dương",
+      "o": "陰陽 (yīnyáng)",
+      "s": "Hai mặt đối nhau mà cần nhau, luân phiên chuyển đổi.",
+      "d": [
+       "Ban đầu dương chỉ sườn núi phía nam có nắng, âm chỉ sườn phía bắc khuất nắng. Dần dần hai chữ được dùng cho nhiều cặp: sáng và tối, mạnh và nhường, nóng và lạnh.",
+       "Chúng không phải thiện và ác. Mỗi bên được hiểu trong quan hệ với bên kia; sự thay phiên của bốn mùa là hình mẫu thường được nêu."
+      ],
+      "e": "Cùng một quả đồi, buổi sáng sườn này nắng, buổi chiều sườn kia nắng.",
+      "r": [
+       6
+      ]
+     },
+     {
+      "k": "khi",
+      "t": "Khí",
+      "o": "氣 (qì)",
+      "s": "Chất và sức sống làm nên muôn vật, tụ rồi tan.",
+      "d": [
+       "Thiên Tri bắc du trong Trang Tử viết: người sống là do khí tụ lại; tụ thì sống, tan thì chết, và «suốt thiên hạ chỉ là một khí». Vì thế sống chết được xem như bạn đồng hành, không đáng lo sợ.",
+       "Đây là khái niệm triết học và tôn giáo thời xưa, không tương ứng với một đại lượng đo được của khoa học ngày nay."
+      ],
+      "e": "Có thể hình dung như hơi nước tụ thành mây rồi tan; hình thì mất nhưng nước vẫn còn trong trời đất.",
+      "r": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "k": "trang-tu",
+    "t": "Trang Tử",
+    "o": "莊子 (Zhuāngzǐ)",
+    "s": "Sách kể chuyện ngụ ngôn để nới rộng cách nhìn của người đọc.",
+    "d": [
+     "Theo Sử ký, Trang Tử tên Chu, người đất Mông, từng làm chức lại nhỏ ở Tất Viên. Sách mang tên ông dùng nhiều ngụ ngôn và đối thoại hóm hỉnh.",
+     "Bản hiện nay gồm 33 thiên do Quách Tượng biên tập: Nội thiên 1 đến 7, Ngoại thiên 8 đến 22, Tạp thiên 23 đến 33. Theo truyền thống, bảy Nội thiên gần với Trang Tử nhất, phần còn lại phần nhiều do người sau viết."
+    ],
+    "r": [
+     2,
+     4,
+     7
+    ],
+    "kids": [
+     {
+      "k": "te-vat",
+      "t": "Tề vật",
+      "o": "齊物 (qíwù)",
+      "s": "Nhìn muôn vật ngang nhau, bớt chấp vào phải trái của mình.",
+      "d": [
+       "Thiên 2, Tề vật luận, chỉ ra rằng mỗi bên đều có cái đúng cái sai nhìn từ chỗ đứng của mình. Thánh nhân không kẹt vào một phía mà đứng ở «đạo xu», cái trục cửa, để ứng với cả hai.",
+       "Truyện «sáng ba chiều bốn» kể bầy khỉ giận khi được sáng ba chiều bốn hạt dẻ, nhưng vui khi đổi thành sáng bốn chiều ba. Tổng số không đổi. Có học giả đọc thiên này là hoài nghi, có người đọc là tương đối luận."
+      ],
+      "e": "Hai người cãi nhau số 6 hay số 9 vì đứng ở hai đầu tờ giấy.",
+      "r": [
+       2,
+       4
+      ]
+     },
+     {
+      "k": "tieu-dao",
+      "t": "Tiêu dao",
+      "o": "逍遙遊 (xiāoyáo yóu)",
+      "s": "Rong chơi tự tại, không lệ thuộc vào điều kiện bên ngoài.",
+      "d": [
+       "Thiên 1 mở đầu bằng cá Côn hóa chim Bằng khổng lồ bay về biển Nam, bị ve sầu và chim nhỏ chê cười. Liệt Tử cưỡi gió mà đi, nhưng vẫn còn phải chờ có gió.",
+       "Người tiêu dao thật sự thì không còn phải dựa vào điều gì. Thiên này kết lại: bậc chí nhân không có mình, bậc thần nhân không có công, bậc thánh nhân không có danh."
+      ],
+      "e": "Người vẽ vì thích vẽ thì vui dù không ai khen. Người vẽ chỉ để được khen thì niềm vui nằm trong tay người khác.",
+      "r": [
+       2
+      ]
+     },
+     {
+      "k": "tam-trai",
+      "t": "Tâm trai",
+      "o": "心齋 (xīnzhāi)",
+      "s": "Cho tâm «ăn chay»: để tâm trống mà tiếp nhận.",
+      "d": [
+       "Ở thiên 4, Nhân gian thế, Khổng Tử (nhân vật trong ngụ ngôn) dạy Nhan Hồi rằng chay tịnh không chỉ là kiêng rượu thịt. Hãy gom ý về một, đừng nghe bằng tai mà nghe bằng tâm, rồi đừng nghe bằng tâm mà nghe bằng khí.",
+       "Khí thì trống rỗng nên đón được sự vật; «trống rỗng ấy là tâm trai». Đạo giáo về sau dùng chữ này để chỉ phép tu tập."
+      ],
+      "e": "Nghe bạn kể chuyện mà không vội chuẩn bị câu trả lời trong đầu.",
+      "r": [
+       2,
+       5
+      ]
+     },
+     {
+      "k": "toa-vong",
+      "t": "Tọa vong",
+      "o": "坐忘 (zuòwàng)",
+      "s": "Ngồi mà quên: buông hình thể, trí khôn và cả khuôn phép.",
+      "d": [
+       "Ở thiên 6, Đại tông sư, Nhan Hồi kể mình lần lượt quên đi nhiều thứ, trong đó có lễ nhạc, rồi đến «ngồi quên»: buông thân thể, gạt thông minh, rời hình bỏ trí, hòa cùng «đại thông».",
+       "Khổng Tử trong truyện nghe xong xin theo học. Đây là ngụ ngôn, không phải lời Khổng Tử lịch sử. Đạo giáo về sau dùng tọa vong làm tên một lối tu tập."
+      ],
+      "e": "Người bơi giỏi không còn nghĩ tay chân phải làm gì, cũng quên cả mình đang bơi.",
+      "r": [
+       2,
+       5
+      ]
+     },
+     {
+      "k": "ho-diep",
+      "t": "Trang Chu mộng hồ điệp",
+      "o": "莊周夢蝶 (Zhuāng Zhōu mèng dié)",
+      "s": "Trang Chu mơ hóa bướm, hay bướm mơ hóa Trang Chu?",
+      "d": [
+       "Cuối thiên 2, Trang Chu mơ mình là bướm, bay lượn thích thú, không biết mình là Chu. Tỉnh dậy, ông không rõ Chu mơ làm bướm hay bướm mơ làm Chu. Nguyên văn vẫn nói giữa Chu và bướm «ắt có phân biệt», và gọi đó là «vật hóa», sự chuyển hóa của muôn vật. Người đời sau hiểu truyện theo nhiều cách, không có một đáp án duy nhất."
+      ],
+      "e": "Có giấc mơ thật đến nỗi khi vừa tỉnh, ta mất một lúc mới biết đâu là đời thường.",
+      "r": [
+       2,
+       4
+      ]
+     },
+     {
+      "k": "bao-dinh",
+      "t": "Bào Đinh mổ trâu",
+      "o": "庖丁解牛 (Páo Dīng jiě niú)",
+      "s": "Làm việc thuận theo thớ tự nhiên thì nhẹ nhàng và bền lâu.",
+      "d": [
+       "Thiên 3, Dưỡng sinh chủ, kể người đầu bếp mổ trâu cho Văn Huệ Quân, tiếng dao nghe như nhạc. Ông nói điều mình chuộng là Đạo, vượt lên trên tay nghề. Ông không nhìn bằng mắt mà để thần dẫn, nương theo thớ tự nhiên, đưa dao vào những khe hở. Truyện thường được đọc như minh họa cho việc hành động thuận theo sự vật."
+      ],
+      "e": "Thợ mộc lành nghề bào xuôi thớ gỗ nên nhẹ tay, người mới bào ngược thớ thì vừa mệt vừa xước gỗ.",
+      "r": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "k": "dao-giao",
+    "t": "Đạo giáo (tôn giáo)",
+    "o": "道教 (Dàojiào)",
+    "s": "Tôn giáo có cộng đồng, đạo sĩ, kinh điển, thần linh và nghi lễ.",
+    "d": [
+     "Đạo giáo kế thừa Lão Tử, đồng thời thu nhận vũ trụ luận thời Hán, tín ngưỡng địa phương và các phép dưỡng sinh. Đây không phải một giáo hội thống nhất mà gồm nhiều dòng phái.",
+     "Hai nhánh chính còn đến nay là Chính Nhất, tiếp nối Thiên Sư đạo, và Toàn Chân."
+    ],
+    "r": [
+     5
+    ],
+    "kids": [
+     {
+      "k": "thien-su-dao",
+      "t": "Thiên Sư đạo",
+      "o": "天師道 (Tiānshī dào)",
+      "s": "Tổ chức Đạo giáo đầu tiên, cuối thời Đông Hán.",
+      "d": [
+       "Theo truyền thống, năm 142 Lão Quân (Lão Tử được thần hóa) hiện ra với Trương Đạo Lăng và phong ông làm Thiên Sư. Đây là niên đại do đạo truyền lại, không phải sự kiện sử học kiểm chứng được.",
+       "Cháu nội ông là Trương Lỗ lập một cộng đồng tự trị ở Hán Trung, chia thành 24 «trị». Về sau dòng này mang tên Chính Nhất; đạo sĩ được lập gia đình."
+      ],
+      "r": [
+       3,
+       5
+      ]
+     },
+     {
+      "k": "thuong-thanh-linh-bao",
+      "t": "Thượng Thanh và Linh Bảo",
+      "o": "上清 · 靈寶 (Shàngqīng · Língbǎo)",
+      "s": "Hai hệ kinh: một thiên về tu riêng, một thiên về nghi lễ chung.",
+      "d": [
+       "Hai hệ kinh này hình thành ở vùng Giang Nam; kinh Linh Bảo được truyền ra khoảng năm 397 đến 402. Thượng Thanh thiên về tu tập cá nhân như quán tưởng, Linh Bảo thiên về nghi lễ cho cộng đồng. Thế kỷ 5, chúng được xếp cùng nhóm kinh Tam Hoàng thành «Tam động», khung phân loại mà Đạo Tạng về sau dựa theo."
+      ],
+      "r": [
+       5
+      ]
+     },
+     {
+      "k": "toan-chan",
+      "t": "Toàn Chân",
+      "o": "全真 (Quánzhēn)",
+      "s": "Dòng tu xuất gia, lập ở miền Bắc Trung Quốc thế kỷ 12.",
+      "d": [
+       "Toàn Chân do Vương Triết (1113 đến 1170) lập ra dưới thời nhà Kim, cùng bảy đệ tử lớn, trong đó có Mã Ngọc, Tôn Bất Nhị và Khâu Xứ Cơ. Đạo sĩ Toàn Chân sống độc thân trong đạo quán, chú trọng thiền định và nội đan. Bạch Vân Quán ở Bắc Kinh thuộc dòng này nay là trụ sở Hiệp hội Đạo giáo Trung Quốc."
+      ],
+      "r": [
+       5
+      ]
+     },
+     {
+      "k": "tam-thanh",
+      "t": "Tam Thanh",
+      "o": "三清 (Sānqīng)",
+      "s": "Ba vị thần tối cao, cũng là tên ba cõi trời của các vị.",
+      "d": [
+       "Tam Thanh là ba vị cao nhất trong thần điện Đạo giáo, mỗi vị cai quản một cõi trời và gắn với một nhóm kinh trong Tam động. Hệ thống này định hình sau khi có các kinh Thượng Thanh và Linh Bảo, nên không có trong sách Lão Tử. Ngọc Hoàng vốn là thần tối cao của tín ngưỡng dân gian, đến thời Tống mới được đưa vào thần điện Đạo giáo."
+      ],
+      "r": [
+       5
+      ],
+      "kids": [
+       {
+        "k": "nguyen-thuy",
+        "t": "Nguyên Thủy Thiên Tôn",
+        "o": "元始天尊 (Yuánshǐ tiānzūn)",
+        "s": "Vị Thiên Tôn của lúc khởi đầu.",
+        "d": [
+         "Tên gọi có nghĩa là vị Thiên Tôn của sự khởi nguyên. Trong hệ thống Tam động, vị này được kể đầu tiên, tương ứng với nhóm kinh Thượng Thanh. Các vị Tam Thanh được gắn với những thời kỳ trước khi có vũ trụ, nên hình tượng này nói về nguồn cội hơn là về một nhân vật lịch sử."
+        ],
+        "r": [
+         5
+        ]
+       },
+       {
+        "k": "linh-bao-thien-ton",
+        "t": "Linh Bảo Thiên Tôn",
+        "o": "靈寶天尊 (Língbǎo tiānzūn)",
+        "s": "Vị Thiên Tôn gắn với nhóm kinh Linh Bảo.",
+        "d": [
+         "Linh Bảo nghĩa là vật báu linh thiêng, cũng là tên của hệ kinh chú trọng nghi lễ cộng đồng. Trong hệ thống Tam động, vị này được kể thứ hai và cai quản nhóm kinh Linh Bảo. Đạo giáo quan niệm các vị thần tối cao truyền kinh và phép tu cho con người, trực tiếp hoặc qua sứ giả."
+        ],
+        "r": [
+         5
+        ]
+       },
+       {
+        "k": "dao-duc-thien-ton",
+        "t": "Đạo Đức Thiên Tôn",
+        "o": "道德天尊 (Dàodé tiānzūn)",
+        "s": "Lão Tử được tôn làm thần, còn gọi là Lão Quân.",
+        "d": [
+         "Đây là một danh hiệu của Lão Tử sau khi được thần hóa, thường gọi là Thái Thượng Lão Quân. Việc thờ Lão Tử đã có ghi nhận trong thế kỷ 2: năm 166, Hán Hoàn Đế làm lễ tế ông trong cung. Nên tách hình tượng tôn giáo này khỏi tác giả, hoặc các tác giả, của sách Lão Tử."
+        ],
+        "r": [
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "k": "tinh-khi-than",
+      "t": "Tinh, khí, thần",
+      "o": "精 · 氣 · 神 (jīng · qì · shén)",
+      "s": "Ba phần làm nên con người, cũng gọi là tam bảo.",
+      "d": [
+       "Đạo giáo gọi tinh, khí, thần là ba báu vật. Thần gắn với phần phi vật chất, tinh gắn với phần vật chất, khí giữ cho toàn thể vận hành. Mỗi thứ đều có mặt «tiên thiên» (trước khi hiện hình) và «hậu thiên» (trong thế giới đã hiện hình). Đây là cách nhìn của tôn giáo về vũ trụ và thân người, không phải mô tả của y học hiện đại."
+      ],
+      "e": "Thử hình dung ngọn nến: sáp, sức cháy và ánh sáng là ba mặt của cùng một ngọn nến.",
+      "r": [
+       5
+      ]
+     },
+     {
+      "k": "duong-sinh",
+      "t": "Dưỡng sinh",
+      "o": "養生 (yǎngshēng)",
+      "s": "Các phép nuôi dưỡng thân thể: vận động, thở, ăn uống.",
+      "d": [
+       "Dưỡng sinh là tên chung của nhiều phép như đạo dẫn (động tác co duỗi), điều tức (luyện thở) và ăn uống. Chúng không chỉ có trong Đạo giáo và đã xuất hiện ít nhất từ thế kỷ 3 hoặc 2 trước Công nguyên.",
+       "Thiên Khắc ý trong Trang Tử nhắc đến người bắt chước gấu vươn, chim duỗi để sống lâu, nhưng xem đó chưa phải mức cao nhất. Mục này giới thiệu lịch sử, không phải lời khuyên chữa bệnh."
+      ],
+      "r": [
+       2,
+       5
+      ]
+     },
+     {
+      "k": "noi-dan",
+      "t": "Nội đan",
+      "o": "內丹 (nèidān)",
+      "s": "Mượn hình ảnh luyện đan để nói việc tu luyện trong thân tâm.",
+      "d": [
+       "Ngoại đan là luyện thuốc trong lò. Nội đan mượn ngôn ngữ ấy nhưng «lò» là chính người tu. Theo tư liệu hiện có, nội đan phát triển từ khoảng đầu thế kỷ 8.",
+       "Nội đan chủ trương tu cả «tính» (bản tính, thuộc tâm) lẫn «mệnh» (sự sống, thuộc khí). Nam tông khởi đầu từ mệnh, Bắc tông chú trọng tính. Cách trình bày phổ biến gồm ba giai đoạn, đưa tinh, khí, thần trở về hư không."
+      ],
+      "r": [
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "k": "kinh-sach",
+    "t": "Kinh sách chính",
+    "o": "經書 (jīngshū)",
+    "s": "Từ hai sách triết học cổ đến bộ Đạo Tạng đồ sộ.",
+    "d": [
+     "Hán thư xếp Lão Tử và Trang Tử vào nhóm «Đạo gia», một nhóm sách do người làm thư mục thời Hán đặt tên. Đạo giáo về sau tôn hai sách ấy làm kinh và soạn thêm rất nhiều kinh mới. Các mục dưới đây chỉ chọn những sách tiêu biểu, xếp theo niên đại ước chừng."
+    ],
+    "r": [
+     3,
+     5,
+     8
+    ],
+    "kids": [
+     {
+      "k": "dao-duc-kinh",
+      "t": "Đạo Đức Kinh",
+      "o": "道德經 (Dàodé jīng)",
+      "s": "Hơn năm nghìn chữ, 81 chương, chia Đạo kinh và Đức kinh.",
+      "d": [
+       "Bản thông dụng gồm Đạo kinh (chương 1 đến 37) và Đức kinh (chương 38 đến 81), truyền qua các bản chú giải của Vương Bật và Hà Thượng Công.",
+       "Hai bản lụa ở Mã Vương Đôi, tìm thấy năm 1973 trong ngôi mộ đóng năm 168 trước Công nguyên, và bản thẻ tre Quách Điếm còn cổ hơn cho thấy sách hình thành dần. Cách chia 81 chương có thể khá muộn."
+      ],
+      "r": [
+       1,
+       3
+      ]
+     },
+     {
+      "k": "nam-hoa-kinh",
+      "t": "Trang Tử (Nam Hoa Kinh)",
+      "o": "莊子 · 南華真經 (Nánhuá zhēnjīng)",
+      "s": "33 thiên, đọc trước hết bảy Nội thiên.",
+      "d": [
+       "Bảy Nội thiên theo thứ tự: Tiêu dao du, Tề vật luận, Dưỡng sinh chủ, Nhân gian thế, Đức sung phù, Đại tông sư, Ứng đế vương. Tên Nam Hoa Chân Kinh có từ thời Đường, khi Huyền Tông phong Trang Tử làm Nam Hoa Chân Nhân. Từ thế kỷ 4, sách ảnh hưởng rõ đến phái Thượng Thanh."
+      ],
+      "e": "Người mới đọc có thể bắt đầu từ truyện Bào Đinh ở thiên 3 vì ngắn và dễ hình dung.",
+      "r": [
+       2,
+       4,
+       5
+      ]
+     },
+     {
+      "k": "thai-binh-kinh",
+      "t": "Thái Bình Kinh",
+      "o": "太平經 (Tàipíng jīng)",
+      "s": "Kinh thời Hán về một thời thái bình sắp tới.",
+      "d": [
+       "Sách vốn có từ thế kỷ 1 hoặc 2, trình bày mong đợi về thời «thái bình», chữ bình còn mang nghĩa công bằng. Khi ấy một vị vua hoàn hảo sẽ dựng nên xã hội hoàn hảo, sau những tai họa. Đây là tư liệu chính để hiểu không khí tôn giáo cuối thời Hán, lúc Đạo giáo có tổ chức bắt đầu hình thành."
+      ],
+      "r": [
+       5
+      ]
+     },
+     {
+      "k": "bao-phac-tu",
+      "t": "Bão Phác Tử",
+      "o": "抱朴子 (Bàopǔ zǐ)",
+      "s": "Sách của Cát Hồng, khoảng năm 320, bàn về phép thành tiên.",
+      "d": [
+       "Cát Hồng (283 đến 343) viết phần Nội thiên khoảng năm 320. Sách ghi lại đời sống tôn giáo vùng Giang Nam trước khi Thiên Sư đạo truyền tới. Ông đánh giá cao việc luyện đan và phép «thủ nhất», tức giữ cái Một. Ngày nay sách được đọc như tư liệu lịch sử; các công thức luyện đan trong đó không phải để làm theo."
+      ],
+      "r": [
+       5
+      ]
+     },
+     {
+      "k": "tham-dong-khe",
+      "t": "Tham Đồng Khế",
+      "o": "參同契 (Cāntóng qì)",
+      "s": "Sách nền của lý thuyết luyện đan, dùng hình ảnh Kinh Dịch.",
+      "d": [
+       "Truyền thống cho rằng sách viết vào thế kỷ 2, nhưng nghiên cứu hiện nay đặt bản còn lại vào khoảng giữa thế kỷ 5 đến giữa thế kỷ 7. Sách dùng các quẻ Càn, Khôn, Khảm, Ly để nói quan hệ giữa vũ trụ và Đạo. Hầu như toàn bộ nội đan về sau dựa trên khung này, một phần ngoại đan cũng vậy."
+      ],
+      "r": [
+       5
+      ]
+     },
+     {
+      "k": "dao-tang",
+      "t": "Đạo Tạng",
+      "o": "道藏 (Dàozàng)",
+      "s": "Bộ tổng tập kinh sách Đạo giáo; bản thời Minh in năm 1445.",
+      "d": [
+       "Đạo Tạng là bộ sưu tập kinh sách Đạo giáo, được biên soạn nhiều lần qua các triều đại. Bản thời Minh in năm 1445 là bản các học giả thường dùng. Cách xếp loại dựa trên khung Tam động. Bộ này gồm cả sách khó gọi là Đạo giáo theo nghĩa hẹp, chẳng hạn Hoài Nam Tử."
+      ],
+      "r": [
+       5
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

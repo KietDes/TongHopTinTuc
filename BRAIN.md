@@ -262,3 +262,14 @@ Video chỉ được chọn theo tiêu đề, kênh, thời lượng (không ai 
 - Ghi chú của người học: video tiếng Anh/Trung phải có nút bật tiếng Việt, mặc định bật; không lồng tiếng được thì hiện phụ đề.
 - Đã làm: nút chọn phụ đề dưới video, mặc định tiếng Việt (YouTube dịch máy khi không có bản Việt). Thử trên trình duyệt với 2 video tiếng Anh: phụ đề Việt hiện đúng.
 - Chưa làm được: lồng tiếng Việt (YouTube không mở cho khung nhúng).
+
+### 2026-12-29 · Phiên 4 · giọng đọc AI, 6 kiểu học, ví dụ lớp 5, cây tư tưởng, khảo sát (v4)
+Bảy ghi chú của người học và cách xử lý:
+- **Giọng đọc** (`js/voice.js`, `scripts/make_audio.py`, `.github/workflows/giong-doc.yml`): mp3 giọng nơ-ron Piper `vi_VN-vais1000-medium` (dữ liệu VAIS-1000, CC BY 4.0), làm trên GitHub Actions, miễn phí, không khóa. mp3 KHÔNG commit: bài học nằm ở bộ nhớ đệm `audio-l-*`, bản tin ở `audio-n-*`, `site.yml` chép vào trang khi phát. Bộ nhớ đệm mất (7 ngày không chạy) thì bấm Run workflow «Lam giong doc bai hoc». `audio/index.json` = `{l:{bài:tệp}, c:{mục:[tệp, lời đọc]}, i:{tin:tệp}}`. Thiếu tệp thì app dùng giọng của máy. Tốc độ `S.rate` 0,7–2×; chọn giọng lưu riêng từng máy ở `tt.voice`. `lesson_parts` (Python) và `lessonParts` (JS) phải đọc cùng nội dung.
+- **Điểm tin 30 giây**: mỗi mục tin có bản đọc tối đa 100 tiếng ghép từ tiêu đề và câu mô tả đầu; mỗi tin có nút 🔊 Nghe (đọc tiêu đề + mô tả). App không đọc toàn văn bài báo, nên đây là điểm tin chứ không phải tóm tắt cả bài.
+- **Sáu kiểu học** (`MODES` trong `learn.js`): đọc sâu, chuyện trước, từng khúc, xem và nghe trước, săn thuật ngữ, dạy lại. Ba bài một buổi luôn khác kiểu, thứ tự đổi theo ngày, đổi tay được.
+- **Trường mới của bài** (tùy chọn): `core` (cô đọng), `ex {t,p[],map[[chuyện,bài]]}` (ví dụ tầm lớp 5), `use[{w,d}]` (vận dụng).
+- **Cây tư tưởng** (`js/more.js`, `data/trees/{phat,dao,nho}.json`, trang `#tree/<id>`): bấm nút nào có lời giải và nguồn; mục đã xem lưu ở `S.tree`.
+- **Tiến độ**: bỏ thanh rỗng, số nào cũng bấm được, có một nút «nên làm ngay». Thoát buổi sớm vẫn ghi được kết quả (`#ex-end`).
+- **Khảo sát** (`S.surveys`): hiện ở trang kết quả. Đủ 7 phiếu: app bỏ kiểu học bị chê (`modePool`) và ghi bản «TỔNG HỢP 7 KHẢO SÁT» vào `S.feedback` để phiên sửa app đọc rồi cải tiến nội dung.
+

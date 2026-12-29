@@ -24,7 +24,7 @@
   const OWNER = (location.hostname.match(/^([^.]+)\.github\.io$/) || [])[1] || 'KietDes';
   const DEF_REPO = `${OWNER}/HocTiengTrung-data`;
   const LOCAL = ['active', 'fbPos', 'bubbleTab', 'plan'];
-  const RECORDS = ['cards', 'lessons', 'history', 'daily', 'saved', 'notes', 'feedback', 'aiLessons', 'marks', 'streak', 'gone'];
+  const RECORDS = ['cards', 'lessons', 'history', 'daily', 'saved', 'notes', 'feedback', 'aiLessons', 'marks', 'streak', 'gone', 'surveys', 'tree'];
   const SKIP = new Set([...LOCAL, ...RECORDS, 'ai', 'at', 'v', 'epoch']);
   const TOK = /^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/;
   const on = () => !!(cfg.token && cfg.repo);
